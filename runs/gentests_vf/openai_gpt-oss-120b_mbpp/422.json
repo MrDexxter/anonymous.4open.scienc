@@ -1,0 +1,23 @@
+{
+  "task_id": "422",
+  "asserts": [
+    "assert find_Average_Of_Cube(1) == 1",
+    "assert find_Average_Of_Cube(2) == 4.5",
+    "assert find_Average_Of_Cube(3) == 12",
+    "assert find_Average_Of_Cube(4) == 25",
+    "assert find_Average_Of_Cube(5) == 45",
+    "assert find_Average_Of_Cube(6) == 73.5",
+    "assert find_Average_Of_Cube(7) == 112",
+    "assert find_Average_Of_Cube(8) == 162",
+    "assert find_Average_Of_Cube(9) == 225",
+    "assert find_Average_Of_Cube(10) == 302.5",
+    "assert find_Average_Of_Cube(11) == 396",
+    "assert find_Average_Of_Cube(12) == 507",
+    "assert find_Average_Of_Cube(13) == 637",
+    "assert find_Average_Of_Cube(14) == 787.5",
+    "assert find_Average_Of_Cube(15) == 960"
+  ],
+  "raw": "```python\nassert find_Average_Of_Cube(1) == 1\nassert find_Average_Of_Cube(2) == 4.5\nassert find_Average_Of_Cube(3) == 12\nassert find_Average_Of_Cube(4) == 25\nassert find_Average_Of_Cube(5) == 45\nassert find_Average_Of_Cube(6) == 73.5\nassert find_Average_Of_Cube(7) == 112\nassert find_Average_Of_Cube(8) == 162\nassert find_Average_Of_Cube(9) == 225\nassert find_Average_Of_Cube(10) == 302.5\nassert find_Average_Of_Cube(11) == 396\nassert find_Average_Of_Cube(12) == 507\nassert find_Average_Of_Cube(13) == 637\nassert find_Average_Of_Cube(14) == 787.5\nassert find_Average_Of_Cube(15) == 960\n```",
+  "prompt_tokens": 228,
+  "completion_tokens": 1687
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/14",
+  "asserts": [
+    "assert all_prefixes('abc') == ['a', 'ab', 'abc']",
+    "assert all_prefixes('a') == ['a']",
+    "assert all_prefixes('') == []",
+    "assert all_prefixes('hello') == ['h', 'he', 'hel', 'hell', 'hello']",
+    "assert all_prefixes('prefix') == ['p', 'pr', 'pre', 'pref', 'prefi', 'prefix']",
+    "assert all_prefixes('testcase') == ['t', 'te', 'tes', 'test', 'testc', 'testca', 'testcas', 'testcase']",
+    "assert all_prefixes('123') == ['1', '12', '123']",
+    "assert all_prefixes('!@#') == ['!', '!@', '!@#']",
+    "assert all_prefixes('a1!') == ['a', 'a1', 'a1!']",
+    "assert all_prefixes('longerstring') == ['l', 'lo', 'lon', 'long', 'longe', 'longer', 'longers', 'longerst', 'longerstr', 'longerstri', 'longerstrin', 'longerstring']",
+    "assert all_prefixes('single') == ['s', 'si', 'sin', 'sing', 'singl', 'single']",
+    "assert all_prefixes('double') == ['d', 'do', 'dou', 'doub', 'doubl', 'double']",
+    "assert all_prefixes('triple') == ['t', 'tr', 'tri', 'trip', 'tripl', 'triple']",
+    "assert all_prefixes('quadruple') == ['q', 'qu', 'qua', 'quad', 'quadr', 'quadru', 'quadrup', 'quadrupl', 'quadruple']",
+    "assert all_prefixes('racecar') == ['r', 'ra', 'rac', 'race', 'racec', 'raceca', 'racecar']"
+  ],
+  "raw": "```python\nassert all_prefixes('abc') == ['a', 'ab', 'abc']\nassert all_prefixes('a') == ['a']\nassert all_prefixes('') == []\nassert all_prefixes('hello') == ['h', 'he', 'hel', 'hell', 'hello']\nassert all_prefixes('prefix') == ['p', 'pr', 'pre', 'pref', 'prefi', 'prefix']\nassert all_prefixes('testcase') == ['t', 'te', 'tes', 'test', 'testc', 'testca', 'testcas', 'testcase']\nassert all_prefixes('123') == ['1', '12', '123']\nassert all_prefixes('!@#') == ['!', '!@', '!@#']\nassert all_prefixes('a1!') == ['a', 'a1', 'a1!']\nassert all_prefixes('longerstring') == ['l', 'lo', 'lon', 'long', 'longe', 'longer', 'longers', 'longerst', 'longerstr', 'longerstri', 'longerstrin', 'longerstring']\nassert all_prefixes('single') == ['s', 'si', 'sin', 'sing', 'singl', 'single']\nassert all_prefixes('double') == ['d', 'do', 'dou', 'doub', 'doubl', 'double']\nassert all_prefixes('triple') == ['t', 'tr', 'tri', 'trip', 'tripl', 'triple']\nassert all_prefixes('quadruple') == ['q', 'qu', 'qua', 'quad', 'quadr', 'quadru', 'quadrup', 'quadrupl', 'quadruple']\nassert all_prefixes('racecar') == ['r', 'ra', 'rac', 'race', 'racec', 'raceca', 'racecar']\n```",
+  "prompt_tokens": 180,
+  "completion_tokens": 417
+}

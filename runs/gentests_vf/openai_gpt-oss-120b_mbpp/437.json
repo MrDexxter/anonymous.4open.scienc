@@ -1,0 +1,23 @@
+{
+  "task_id": "437",
+  "asserts": [
+    "assert remove_odd(\"\") == \"\"",
+    "assert remove_odd(\"a\") == \"\"",
+    "assert remove_odd(\"ab\") == \"b\"",
+    "assert remove_odd(\"abc\") == \"b\"",
+    "assert remove_odd(\"abcd\") == \"bd\"",
+    "assert remove_odd(\"abcde\") == \"bd\"",
+    "assert remove_odd(\"a b c d\") == \"   \"",
+    "assert remove_odd(\"1234567890\") == \"24680\"",
+    "assert remove_odd(\"!@#$%^&*()\") == \"@$^*)\"",
+    "assert remove_odd(\"aaaaaa\") == \"aaa\"",
+    "assert remove_odd(\"AbCdEfG\") == \"bdf\"",
+    "assert remove_odd(\"\u00f1\u00f6\u00e7\u00fc\u00df\") == \"\u00f6\u00fc\"",
+    "assert remove_odd(\"abcdefghijklmnopqrst\") == \"bdfhjlnprt\"",
+    "assert remove_odd(\"line1\\nline2\") == \"ie\\nie\"",
+    "assert remove_odd(\"\ud83d\ude00\ud83d\ude03\ud83d\ude04\ud83d\ude01\ud83d\ude06\") == \"\ud83d\ude03\ud83d\ude01\""
+  ],
+  "raw": "```python\nassert remove_odd(\"\") == \"\"\nassert remove_odd(\"a\") == \"\"\nassert remove_odd(\"ab\") == \"b\"\nassert remove_odd(\"abc\") == \"b\"\nassert remove_odd(\"abcd\") == \"bd\"\nassert remove_odd(\"abcde\") == \"bd\"\nassert remove_odd(\"a b c d\") == \"   \"\nassert remove_odd(\"1234567890\") == \"24680\"\nassert remove_odd(\"!@#$%^&*()\") == \"@$^*)\"\nassert remove_odd(\"aaaaaa\") == \"aaa\"\nassert remove_odd(\"AbCdEfG\") == \"bdf\"\nassert remove_odd(\"\u00f1\u00f6\u00e7\u00fc\u00df\") == \"\u00f6\u00fc\"\nassert remove_odd(\"abcdefghijklmnopqrst\") == \"bdfhjlnprt\"\nassert remove_odd(\"line1\\nline2\") == \"ie\\nie\"\nassert remove_odd(\"\ud83d\ude00\ud83d\ude03\ud83d\ude04\ud83d\ude01\ud83d\ude06\") == \"\ud83d\ude03\ud83d\ude01\"\n```",
+  "prompt_tokens": 209,
+  "completion_tokens": 1746
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/143",
+  "asserts": [
+    "assert words_in_sentence(\"This is a test\") == \"is\"",
+    "assert words_in_sentence(\"lets go for swimming\") == \"go for\"",
+    "assert words_in_sentence(\"hello\") == \"hello\"",
+    "assert words_in_sentence(\"abcd efgh ijkl\") == \"\"",
+    "assert words_in_sentence(\"to be or not\") == \"to be or not\"",
+    "assert words_in_sentence(\"hi extraordinary test\") == \"hi extraordinary\"",
+    "assert words_in_sentence(\"abcde fghij klmno pqrstu\") == \"abcde fghij klmno\"",
+    "assert words_in_sentence(\"a\") == \"\"",
+    "assert words_in_sentence(\"go\") == \"go\"",
+    "assert words_in_sentence(\"aa bbb cccc ddddd eeeeee ggggggg hhhhhhhh iiiiiiiii jjjjjjjjjj kkkkkkkkkkk\") == \"aa bbb ddddd ggggggg kkkkkkkkkkk\"",
+    "assert words_in_sentence(\"Apple BANANA cat\") == \"Apple cat\"",
+    "assert words_in_sentence(\"go go go\") == \"go go go\"",
+    "assert words_in_sentence(\"testing abcde xyz\") == \"testing abcde xyz\"",
+    "assert words_in_sentence(\"Prime PRIME prime\") == \"Prime PRIME prime\"",
+    "assert words_in_sentence(\"a  bc   def\") == \"bc def\""
+  ],
+  "raw": "```python\nassert words_in_sentence(\"This is a test\") == \"is\"\nassert words_in_sentence(\"lets go for swimming\") == \"go for\"\nassert words_in_sentence(\"hello\") == \"hello\"\nassert words_in_sentence(\"abcd efgh ijkl\") == \"\"\nassert words_in_sentence(\"to be or not\") == \"to be or not\"\nassert words_in_sentence(\"hi extraordinary test\") == \"hi extraordinary\"\nassert words_in_sentence(\"abcde fghij klmno pqrstu\") == \"abcde fghij klmno\"\nassert words_in_sentence(\"a\") == \"\"\nassert words_in_sentence(\"go\") == \"go\"\nassert words_in_sentence(\"aa bbb cccc ddddd eeeeee ggggggg hhhhhhhh iiiiiiiii jjjjjjjjjj kkkkkkkkkkk\") == \"aa bbb ddddd ggggggg kkkkkkkkkkk\"\nassert words_in_sentence(\"Apple BANANA cat\") == \"Apple cat\"\nassert words_in_sentence(\"go go go\") == \"go go go\"\nassert words_in_sentence(\"testing abcde xyz\") == \"testing abcde xyz\"\nassert words_in_sentence(\"Prime PRIME prime\") == \"Prime PRIME prime\"\nassert words_in_sentence(\"a  bc   def\") == \"bc def\"\n```",
+  "prompt_tokens": 325,
+  "completion_tokens": 1696
+}

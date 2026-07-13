@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/116",
+  "asserts": [
+    "assert sort_array([]) == []",
+    "assert sort_array([0]) == [0]",
+    "assert sort_array([5]) == [5]",
+    "assert sort_array([1, 2, 3, 4, 5]) == [1, 2, 4, 3, 5]",
+    "assert sort_array([8, 1, 4, 16, 2]) == [1, 2, 4, 8, 16]",
+    "assert sort_array([0, 0, 0]) == [0, 0, 0]",
+    "assert sort_array([1023, 1024, 512, 256]) == [256, 512, 1024, 1023]",
+    "assert sort_array([3, 3, 2, 2, 1]) == [1, 2, 2, 3, 3]",
+    "assert sort_array([0, 1, 2, 3, 4, 5]) == [0, 1, 2, 4, 3, 5]",
+    "assert sort_array([-6, -5, -4, -3, -2]) == [-6, -5, -4, -3, -2]",
+    "assert sort_array([7, 8, 9]) == [8, 9, 7]",
+    "assert sort_array([6, 5, 3]) == [3, 5, 6]",
+    "assert sort_array([0, 1]) == [0, 1]",
+    "assert sort_array([0, 1, 0, 1]) == [0, 0, 1, 1]"
+  ],
+  "raw": "```python\nassert sort_array([]) == []\nassert sort_array([0]) == [0]\nassert sort_array([5]) == [5]\nassert sort_array([1, 2, 3, 4, 5]) == [1, 2, 4, 3, 5]\nassert sort_array([8, 1, 4, 16, 2]) == [1, 2, 4, 8, 16]\nassert sort_array([0, 0, 0]) == [0, 0, 0]\nassert sort_array([1023, 1024, 512, 256]) == [256, 512, 1024, 1023]\nassert sort_array([3, 3, 2, 2, 1]) == [1, 2, 2, 3, 3]\nassert sort_array([0, 1, 2, 3, 4, 5]) == [0, 1, 2, 4, 3, 5]\nassert sort_array([-6, -5, -4, -3, -2]) == [-6, -5, -4, -3, -2]\nassert sort_array([7, 8, 9]) == [8, 9, 7]\nassert sort_array([6, 5, 3]) == [3, 5, 6]\nassert sort_array([0, 1]) == [0, 1]\nassert sort_array([0, 1, 0, 1]) == [0, 0, 1, 1]\n```",
+  "prompt_tokens": 346,
+  "completion_tokens": 3316
+}

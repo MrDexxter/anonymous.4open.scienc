@@ -1,0 +1,18 @@
+{
+  "task_id": "HumanEval/114",
+  "asserts": [
+    "assert minSubArraySum([2, 3, 4, 1, 2, 4]) == 1",
+    "assert minSubArraySum([-1, -2, -3]) == -6",
+    "assert minSubArraySum([5]) == 5",
+    "assert minSubArraySum([-5]) == -5",
+    "assert minSubArraySum([0, 0, 0]) == 0",
+    "assert minSubArraySum([1, -2, 3, -4, 5]) == -4",
+    "assert minSubArraySum([1, -2, 3, -4, 5, -6]) == -6",
+    "assert minSubArraySum([10, -1, -2, 3, -4, 5]) == -4",
+    "assert minSubArraySum([100, -200, 50, -300, 400]) == -450",
+    "assert minSubArraySum([1, 2, 3, 4, 5]) == 1"
+  ],
+  "raw": "```python\nassert minSubArraySum([2, 3, 4, 1, 2, 4]) == 1\nassert minSubArraySum([-1, -2, -3]) == -6\nassert minSubArraySum([5]) == 5\nassert minSubArraySum([-5]) == -5\nassert minSubArraySum([0, 0, 0]) == 0\nassert minSubArraySum([1, -2, 3, -4, 5]) == -4\nassert minSubArraySum([1, -2, 3, -4, 5, -6]) == -6\nassert minSubArraySum([10, -1, -2, 3, -4, 5]) == -4\nassert minSubArraySum([100, -200, 50, -300, 400]) == -450\nassert minSubArraySum([1, 2, 3, 4, 5]) == 1\nassert minSubArraySum([-1, -2, ",
+  "prompt_tokens": 268,
+  "completion_tokens": 4096
+}

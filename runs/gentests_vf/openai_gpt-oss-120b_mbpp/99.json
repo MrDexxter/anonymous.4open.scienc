@@ -1,0 +1,23 @@
+{
+  "task_id": "99",
+  "asserts": [
+    "assert decimal_to_binary(0) == '0'",
+    "assert decimal_to_binary(1) == '1'",
+    "assert decimal_to_binary(2) == '10'",
+    "assert decimal_to_binary(3) == '11'",
+    "assert decimal_to_binary(4) == '100'",
+    "assert decimal_to_binary(5) == '101'",
+    "assert decimal_to_binary(7) == '111'",
+    "assert decimal_to_binary(8) == '1000'",
+    "assert decimal_to_binary(15) == '1111'",
+    "assert decimal_to_binary(16) == '10000'",
+    "assert decimal_to_binary(31) == '11111'",
+    "assert decimal_to_binary(32) == '100000'",
+    "assert decimal_to_binary(255) == '11111111'",
+    "assert decimal_to_binary(256) == '100000000'",
+    "assert decimal_to_binary(1023) == '1111111111'"
+  ],
+  "raw": "```python\nassert decimal_to_binary(0) == '0'\nassert decimal_to_binary(1) == '1'\nassert decimal_to_binary(2) == '10'\nassert decimal_to_binary(3) == '11'\nassert decimal_to_binary(4) == '100'\nassert decimal_to_binary(5) == '101'\nassert decimal_to_binary(7) == '111'\nassert decimal_to_binary(8) == '1000'\nassert decimal_to_binary(15) == '1111'\nassert decimal_to_binary(16) == '10000'\nassert decimal_to_binary(31) == '11111'\nassert decimal_to_binary(32) == '100000'\nassert decimal_to_binary(255) == '11111111'\nassert decimal_to_binary(256) == '100000000'\nassert decimal_to_binary(1023) == '1111111111'\n```",
+  "prompt_tokens": 222,
+  "completion_tokens": 823
+}

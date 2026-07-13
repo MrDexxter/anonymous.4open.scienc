@@ -1,0 +1,23 @@
+{
+  "task_id": "120",
+  "asserts": [
+    "assert max_product_tuple([(2, 7), (2, 6), (1, 8), (4, 9)]) == 36",
+    "assert max_product_tuple([(-3, -5), (-2, -8)]) == 16",
+    "assert max_product_tuple([(-4, 5), (3, -2), (-1, -1)]) == 20",
+    "assert max_product_tuple([(0, 10), (5, 0), (-3, 0)]) == 0",
+    "assert max_product_tuple([(1000, 2000), (-3000, 4000)]) == 12000000",
+    "assert max_product_tuple([(7, -9)]) == 63",
+    "assert max_product_tuple([(2, 3), (3, 2), (-4, -5)]) == 20",
+    "assert max_product_tuple([(1.5, 2), (-2.5, -4)]) == 10.0",
+    "assert max_product_tuple([(-10, 0), (0, -5)]) == 0",
+    "assert max_product_tuple([(-100, 99), (50, -200)]) == 10000",
+    "assert max_product_tuple([(5, 5), (-5, -5)]) == 25",
+    "assert max_product_tuple([(1, 2), (2, 3), (3, 4), (4, 5), (5, 6)]) == 30",
+    "assert max_product_tuple([(1, -1), (-1, 1), (1, 1), (-1, -1)]) == 1",
+    "assert max_product_tuple([(1e3, -2e3), (-3e3, 4e3)]) == 12000000.0",
+    "assert max_product_tuple([(0, -100), (-1, 0)]) == 0"
+  ],
+  "raw": "```python\nassert max_product_tuple([(2, 7), (2, 6), (1, 8), (4, 9)]) == 36\nassert max_product_tuple([(-3, -5), (-2, -8)]) == 16\nassert max_product_tuple([(-4, 5), (3, -2), (-1, -1)]) == 20\nassert max_product_tuple([(0, 10), (5, 0), (-3, 0)]) == 0\nassert max_product_tuple([(1000, 2000), (-3000, 4000)]) == 12000000\nassert max_product_tuple([(7, -9)]) == 63\nassert max_product_tuple([(2, 3), (3, 2), (-4, -5)]) == 20\nassert max_product_tuple([(1.5, 2), (-2.5, -4)]) == 10.0\nassert max_product_tuple([(-10, 0), (0, -5)]) == 0\nassert max_product_tuple([(-100, 99), (50, -200)]) == 10000\nassert max_product_tuple([(5, 5), (-5, -5)]) == 25\nassert max_product_tuple([(1, 2), (2, 3), (3, 4), (4, 5), (5, 6)]) == 30\nassert max_product_tuple([(1, -1), (-1, 1), (1, 1), (-1, -1)]) == 1\nassert max_product_tuple([(1e3, -2e3), (-3e3, 4e3)]) == 12000000.0\nassert max_product_tuple([(0, -100), (-1, 0)]) == 0\n```",
+  "prompt_tokens": 239,
+  "completion_tokens": 1152
+}

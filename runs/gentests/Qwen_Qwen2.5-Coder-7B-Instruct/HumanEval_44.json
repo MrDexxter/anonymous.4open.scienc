@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/44",
+  "asserts": [
+    "assert change_base(0, 2) == '0'",
+    "assert change_base(1, 5) == '1'",
+    "assert change_base(2, 4) == '2'",
+    "assert change_base(3, 3) == '10'",
+    "assert change_base(4, 2) == '100'",
+    "assert change_base(5, 9) == '5'",
+    "assert change_base(6, 2) == '110'",
+    "assert change_base(7, 2) == '111'",
+    "assert change_base(8, 3) == '22'",
+    "assert change_base(9, 2) == '1001'",
+    "assert change_base(10, 2) == '1010'",
+    "assert change_base(11, 2) == '1011'",
+    "assert change_base(12, 2) == '1100'",
+    "assert change_base(13, 2) == '1101'",
+    "assert change_base(14, 2) == '1110'"
+  ],
+  "raw": "```python\nassert change_base(0, 2) == '0'\nassert change_base(1, 5) == '1'\nassert change_base(2, 4) == '2'\nassert change_base(3, 3) == '10'\nassert change_base(4, 2) == '100'\nassert change_base(5, 9) == '5'\nassert change_base(6, 2) == '110'\nassert change_base(7, 2) == '111'\nassert change_base(8, 3) == '22'\nassert change_base(9, 2) == '1001'\nassert change_base(10, 2) == '1010'\nassert change_base(11, 2) == '1011'\nassert change_base(12, 2) == '1100'\nassert change_base(13, 2) == '1101'\nassert change_base(14, 2) == '1110'\n```",
+  "prompt_tokens": 216,
+  "completion_tokens": 231
+}

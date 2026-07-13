@@ -1,0 +1,23 @@
+{
+  "task_id": "240",
+  "asserts": [
+    "assert replace_list([1, 2, 3], [4, 5]) == [1, 2, 4, 5]",
+    "assert replace_list([1, 2, 3], []) == [1, 2]",
+    "assert replace_list([10], [20, 30]) == [20, 30]",
+    "assert replace_list([], [1, 2]) == [1, 2]",
+    "assert replace_list([], []) == []",
+    "assert replace_list(['a', 'b', 'c'], [True, None]) == ['a', 'b', True, None]",
+    "assert replace_list([[1], [2], [3]], [[4, 5]]) == [[1], [2], [4, 5]]",
+    "assert replace_list([-1, -2, -3], [0]) == [-1, -2, 0]",
+    "assert replace_list(list(range(5)), [99, 100]) == [0, 1, 2, 3, 99, 100]",
+    "assert replace_list([1], [2, 3, 4, 5]) == [2, 3, 4, 5]",
+    "assert replace_list([5, 5, 5], [6]) == [5, 5, 6]",
+    "assert replace_list([1, 'two', 3.0], ['new']) == [1, 'two', 'new']",
+    "assert replace_list([(1, 2), 3], [4, 5]) == [(1, 2), 4, 5]",
+    "assert replace_list([1, [2, 3]], [7, 8]) == [1, 7, 8]",
+    "assert replace_list([1, 2, 3], [[]]) == [1, 2, []]"
+  ],
+  "raw": "```python\nassert replace_list([1, 2, 3], [4, 5]) == [1, 2, 4, 5]\nassert replace_list([1, 2, 3], []) == [1, 2]\nassert replace_list([10], [20, 30]) == [20, 30]\nassert replace_list([], [1, 2]) == [1, 2]\nassert replace_list([], []) == []\nassert replace_list(['a', 'b', 'c'], [True, None]) == ['a', 'b', True, None]\nassert replace_list([[1], [2], [3]], [[4, 5]]) == [[1], [2], [4, 5]]\nassert replace_list([-1, -2, -3], [0]) == [-1, -2, 0]\nassert replace_list(list(range(5)), [99, 100]) == [0, 1, 2, 3, 99, 100]\nassert replace_list([1], [2, 3, 4, 5]) == [2, 3, 4, 5]\nassert replace_list([5, 5, 5], [6]) == [5, 5, 6]\nassert replace_list([1, 'two', 3.0], ['new']) == [1, 'two', 'new']\nassert replace_list([(1, 2), 3], [4, 5]) == [(1, 2), 4, 5]\nassert replace_list([1, [2, 3]], [7, 8]) == [1, 7, 8]\nassert replace_list([1, 2, 3], [[]]) == [1, 2, []]\n```",
+  "prompt_tokens": 270,
+  "completion_tokens": 1655
+}

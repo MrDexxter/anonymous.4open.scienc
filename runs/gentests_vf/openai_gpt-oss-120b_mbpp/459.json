@@ -1,0 +1,23 @@
+{
+  "task_id": "459",
+  "asserts": [
+    "assert remove_uppercase('cAstyoUrFavoRitETVshoWs') == 'cstyoravoitshos'",
+    "assert remove_uppercase('python') == 'python'",
+    "assert remove_uppercase('PYTHON') == ''",
+    "assert remove_uppercase('aB1C2dE3') == 'a12d3'",
+    "assert remove_uppercase('Hello, World!') == 'ello, orld!'",
+    "assert remove_uppercase('abCDEfg') == 'abfg'",
+    "assert remove_uppercase('ABCdef') == 'def'",
+    "assert remove_uppercase('abcXYZ') == 'abc'",
+    "assert remove_uppercase('') == ''",
+    "assert remove_uppercase('1234!@#$') == '1234!@#$'",
+    "assert remove_uppercase('aAaAaA') == 'aaa'",
+    "assert remove_uppercase('\u00e1\u00c9\u00df\u03a9') == '\u00e1\u00df'",
+    "assert remove_uppercase('Line1\\nLINE2\\tLine3') == 'ine1\\n2\\tine3'",
+    "assert remove_uppercase('AAAAaaBBBB') == 'aa'",
+    "assert remove_uppercase('A B C d e') == '   d e'"
+  ],
+  "raw": "```python\nassert remove_uppercase('cAstyoUrFavoRitETVshoWs') == 'cstyoravoitshos'\nassert remove_uppercase('python') == 'python'\nassert remove_uppercase('PYTHON') == ''\nassert remove_uppercase('aB1C2dE3') == 'a12d3'\nassert remove_uppercase('Hello, World!') == 'ello, orld!'\nassert remove_uppercase('abCDEfg') == 'abfg'\nassert remove_uppercase('ABCdef') == 'def'\nassert remove_uppercase('abcXYZ') == 'abc'\nassert remove_uppercase('') == ''\nassert remove_uppercase('1234!@#$') == '1234!@#$'\nassert remove_uppercase('aAaAaA') == 'aaa'\nassert remove_uppercase('\u00e1\u00c9\u00df\u03a9') == '\u00e1\u00df'\nassert remove_uppercase('Line1\\nLINE2\\tLine3') == 'ine1\\n2\\tine3'\nassert remove_uppercase('AAAAaaBBBB') == 'aa'\nassert remove_uppercase('A B C d e') == '   d e'\n```",
+  "prompt_tokens": 227,
+  "completion_tokens": 1412
+}

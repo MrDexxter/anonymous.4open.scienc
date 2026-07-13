@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/161",
+  "asserts": [
+    "assert solve(\"1234\") == \"4321\"",
+    "assert solve(\"ab\") == \"AB\"",
+    "assert solve(\"#a@C\") == \"#A@c\"",
+    "assert solve(\"\") == \"\"",
+    "assert solve(\"123!@#\") == \"#@!321\"",
+    "assert solve(\"HelloWorld\") == \"hELLOwORLD\"",
+    "assert solve(\"123abcXYZ\") == \"123ABCxyz\"",
+    "assert solve(\"Python3.8\") == \"pYTHON3.8\"",
+    "assert solve(\"a1B2c3\") == \"A1b2C3\"",
+    "assert solve(\"!!!\") == \"!!!\"",
+    "assert solve(\"a\") == \"A\"",
+    "assert solve(\"A\") == \"a\"",
+    "assert solve(\"1234567890\") == \"0987654321\"",
+    "assert solve(\"aBcDeFgHiJ\") == \"AbCdEfGhIj\"",
+    "assert solve(\"Zebra-123\") == \"zEBRA-123\""
+  ],
+  "raw": "```python\nassert solve(\"1234\") == \"4321\"\nassert solve(\"ab\") == \"AB\"\nassert solve(\"#a@C\") == \"#A@c\"\nassert solve(\"\") == \"\"\nassert solve(\"123!@#\") == \"#@!321\"\nassert solve(\"HelloWorld\") == \"hELLOwORLD\"\nassert solve(\"123abcXYZ\") == \"123ABCxyz\"\nassert solve(\"Python3.8\") == \"pYTHON3.8\"\nassert solve(\"a1B2c3\") == \"A1b2C3\"\nassert solve(\"!!!\") == \"!!!\"\nassert solve(\"a\") == \"A\"\nassert solve(\"A\") == \"a\"\nassert solve(\"1234567890\") == \"0987654321\"\nassert solve(\"aBcDeFgHiJ\") == \"AbCdEfGhIj\"\nassert solve(\"Zebra-123\") == \"zEBRA-123\"\n```",
+  "prompt_tokens": 228,
+  "completion_tokens": 227
+}

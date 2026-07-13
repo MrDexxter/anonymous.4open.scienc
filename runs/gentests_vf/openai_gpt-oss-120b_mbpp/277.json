@@ -1,0 +1,23 @@
+{
+  "task_id": "277",
+  "asserts": [
+    "assert dict_filter({'Cierra Vega': 175, 'Alden Cantrell': 180, 'Kierra Gentry': 165, 'Pierre Cox': 190}, 170) == {'Cierra Vega': 175, 'Alden Cantrell': 180, 'Pierre Cox': 190}",
+    "assert dict_filter({}, 10) == {}",
+    "assert dict_filter({'a': 1, 'b': 2, 'c': 3}, 5) == {}",
+    "assert dict_filter({'x': 10, 'y': 10}, 10) == {'x': 10, 'y': 10}",
+    "assert dict_filter({'a': 5, 'b': 10, 'c': 15}, 10) == {'b': 10, 'c': 15}",
+    "assert dict_filter({'neg': -5, 'zero': 0, 'pos': 5}, -3) == {'zero': 0, 'pos': 5}",
+    "assert dict_filter({'neg': -2, 'zero': 0, 'pos': 3}, 0) == {'zero': 0, 'pos': 3}",
+    "assert dict_filter({'a': 100, 'b': 200}, 1000) == {}",
+    "assert dict_filter({'a': 99, 'b': 100, 'c': 101}, 100) == {'b': 100, 'c': 101}",
+    "assert dict_filter({1: 10, 2: 20, 3: 5}, 15) == {2: 20}",
+    "assert dict_filter({('a', 1): 5, ('b', 2): 15}, 10) == {('b', 2): 15}",
+    "assert dict_filter({'a': 5, 'b': 10, 'c': 15}, 15) == {'c': 15}",
+    "assert dict_filter({'a': 5, 'b': 10, 'c': 15}, 5) == {'a': 5, 'b': 10, 'c': 15}",
+    "assert dict_filter({'a': 10, 'b': 10, 'c': 5}, 10) == {'a': 10, 'b': 10}",
+    "assert dict_filter({'big': 10**12, 'bigger': 10**13, 'small': 10**6}, 10**12) == {'big': 10**12, 'bigger': 10**13}"
+  ],
+  "raw": "```python\nassert dict_filter({'Cierra Vega': 175, 'Alden Cantrell': 180, 'Kierra Gentry': 165, 'Pierre Cox': 190}, 170) == {'Cierra Vega': 175, 'Alden Cantrell': 180, 'Pierre Cox': 190}\nassert dict_filter({}, 10) == {}\nassert dict_filter({'a': 1, 'b': 2, 'c': 3}, 5) == {}\nassert dict_filter({'x': 10, 'y': 10}, 10) == {'x': 10, 'y': 10}\nassert dict_filter({'a': 5, 'b': 10, 'c': 15}, 10) == {'b': 10, 'c': 15}\nassert dict_filter({'neg': -5, 'zero': 0, 'pos': 5}, -3) == {'zero': 0, 'pos': 5}\nassert dict_filter({'neg': -2, 'zero': 0, 'pos': 3}, 0) == {'zero': 0, 'pos': 3}\nassert dict_filter({'a': 100, 'b': 200}, 1000) == {}\nassert dict_filter({'a': 99, 'b': 100, 'c': 101}, 100) == {'b': 100, 'c': 101}\nassert dict_filter({1: 10, 2: 20, 3: 5}, 15) == {2: 20}\nassert dict_filter({('a', 1): 5, ('b', 2): 15}, 10) == {('b', 2): 15}\nassert dict_filter({'a': 5, 'b': 10, 'c': 15}, 15) == {'c': 15}\nassert dict_filter({'a': 5, 'b': 10, 'c': 15}, 5) == {'a': 5, 'b': 10, 'c': 15}\nassert dict_filter({'a': 10, 'b': 10, 'c': 5}, 10) == {'a': 10, 'b': 10}\nassert dict_filter({'big': 10**12, 'bigger': 10**13, 'small': 10**6}, 10**12) == {'big': 10**12, 'bigger': 10**13}\n```",
+  "prompt_tokens": 275,
+  "completion_tokens": 1436
+}

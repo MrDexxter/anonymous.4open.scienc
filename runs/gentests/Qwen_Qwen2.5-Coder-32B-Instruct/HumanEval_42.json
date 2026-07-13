@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/42",
+  "asserts": [
+    "assert incr_list([1, 2, 3]) == [2, 3, 4]",
+    "assert incr_list([5, 3, 5, 2, 3, 3, 9, 0, 123]) == [6, 4, 6, 3, 4, 4, 10, 1, 124]",
+    "assert incr_list([]) == []",
+    "assert incr_list([-1, -2, -3]) == [0, -1, -2]",
+    "assert incr_list([0]) == [1]",
+    "assert incr_list([100, 200, 300]) == [101, 201, 301]",
+    "assert incr_list([1, -1, 0]) == [2, 0, 1]",
+    "assert incr_list([float('inf')]) == [float('inf')]",
+    "assert incr_list([float('-inf')]) == [float('-inf')]",
+    "assert incr_list([1.5, 2.5, 3.5]) == [2.5, 3.5, 4.5]",
+    "assert incr_list([0.0, -0.1, 0.1]) == [1.0, -0.09999999999999999, 0.10000000000000001]",
+    "assert incr_list([True, False]) == [2, 1]  # True is 1, False is 0 in Python",
+    "assert incr_list([None]) == [None]  # Incrementing None should remain None",
+    "assert incr_list([10**10, 10**10 + 1]) == [10000000001, 10000000002]",
+    "assert incr_list([1, 2, 3, 'a']) == [2, 3, 4, 'a']  # Non-integer elements remain unchanged"
+  ],
+  "raw": "```python\nassert incr_list([1, 2, 3]) == [2, 3, 4]\nassert incr_list([5, 3, 5, 2, 3, 3, 9, 0, 123]) == [6, 4, 6, 3, 4, 4, 10, 1, 124]\nassert incr_list([]) == []\nassert incr_list([-1, -2, -3]) == [0, -1, -2]\nassert incr_list([0]) == [1]\nassert incr_list([100, 200, 300]) == [101, 201, 301]\nassert incr_list([1, -1, 0]) == [2, 0, 1]\nassert incr_list([float('inf')]) == [float('inf')]\nassert incr_list([float('-inf')]) == [float('-inf')]\nassert incr_list([1.5, 2.5, 3.5]) == [2.5, 3.5, 4.5]\nassert incr_list([0.0, -0.1, 0.1]) == [1.0, -0.09999999999999999, 0.10000000000000001]\nassert incr_list([True, False]) == [2, 1]  # True is 1, False is 0 in Python\nassert incr_list([None]) == [None]  # Incrementing None should remain None\nassert incr_list([10**10, 10**10 + 1]) == [10000000001, 10000000002]\nassert incr_list([1, 2, 3, 'a']) == [2, 3, 4, 'a']  # Non-integer elements remain unchanged\n```",
+  "prompt_tokens": 232,
+  "completion_tokens": 447
+}

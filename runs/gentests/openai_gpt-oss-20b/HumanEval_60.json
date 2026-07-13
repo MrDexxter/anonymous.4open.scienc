@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/60",
+  "asserts": [
+    "assert sum_to_n(1) == 1",
+    "assert sum_to_n(2) == 3",
+    "assert sum_to_n(3) == 6",
+    "assert sum_to_n(4) == 10",
+    "assert sum_to_n(5) == 15",
+    "assert sum_to_n(10) == 55",
+    "assert sum_to_n(20) == 210",
+    "assert sum_to_n(30) == 465",
+    "assert sum_to_n(100) == 5050",
+    "assert sum_to_n(0) == 0",
+    "assert sum_to_n(999) == 499500",
+    "assert sum_to_n(1000) == 500500",
+    "assert sum_to_n(1000000) == 500000500000",
+    "assert sum_to_n(12345) == 76205685",
+    "assert sum_to_n(999999) == 499999500000"
+  ],
+  "raw": "```python\nassert sum_to_n(1) == 1\nassert sum_to_n(2) == 3\nassert sum_to_n(3) == 6\nassert sum_to_n(4) == 10\nassert sum_to_n(5) == 15\nassert sum_to_n(10) == 55\nassert sum_to_n(20) == 210\nassert sum_to_n(30) == 465\nassert sum_to_n(100) == 5050\nassert sum_to_n(0) == 0\nassert sum_to_n(999) == 499500\nassert sum_to_n(1000) == 500500\nassert sum_to_n(1000000) == 500000500000\nassert sum_to_n(12345) == 76205685\nassert sum_to_n(999999) == 499999500000\n```",
+  "prompt_tokens": 272,
+  "completion_tokens": 1190
+}

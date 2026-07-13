@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/112",
+  "asserts": [
+    "assert reverse_delete(\"abcde\", \"ae\") == (\"bcd\", False)",
+    "assert reverse_delete(\"abcdef\", \"b\") == (\"acdef\", False)",
+    "assert reverse_delete(\"abcdedcba\", \"ab\") == (\"cdedc\", True)",
+    "assert reverse_delete(\"\", \"any\") == (\"\", True)",
+    "assert reverse_delete(\"racecar\", \"\") == (\"racecar\", True)",
+    "assert reverse_delete(\"\", \"\") == (\"\", True)",
+    "assert reverse_delete(\"aaaa\", \"a\") == (\"\", True)",
+    "assert reverse_delete(\"hello\", \"xyz\") == (\"hello\", False)",
+    "assert reverse_delete(\"abca\", \"b\") == (\"aca\", True)",
+    "assert reverse_delete(\"AaBbAa\", \"a\") == (\"ABbA\", False)",
+    "assert reverse_delete(\"\u00e5\u00df\u00e7\u00e5\", \"\u00e5\") == (\"\u00df\u00e7\", False)",
+    "assert reverse_delete(\"A man, a plan, a canal: Panama\", \" ,:\") == (\"AmanaplanacanalPanama\", False)",
+    "assert reverse_delete(\"mississippi\", \"s\") == (\"miiippi\", False)",
+    "assert reverse_delete(\"abccba\", \"b\") == (\"acca\", True)",
+    "assert reverse_delete(\"xyz\", \"abc\") == (\"xyz\", False)"
+  ],
+  "raw": "```python\nassert reverse_delete(\"abcde\", \"ae\") == (\"bcd\", False)\nassert reverse_delete(\"abcdef\", \"b\") == (\"acdef\", False)\nassert reverse_delete(\"abcdedcba\", \"ab\") == (\"cdedc\", True)\n\nassert reverse_delete(\"\", \"any\") == (\"\", True)\nassert reverse_delete(\"racecar\", \"\") == (\"racecar\", True)\nassert reverse_delete(\"\", \"\") == (\"\", True)\n\nassert reverse_delete(\"aaaa\", \"a\") == (\"\", True)\nassert reverse_delete(\"hello\", \"xyz\") == (\"hello\", False)\nassert reverse_delete(\"abca\", \"b\") == (\"aca\", True)\n\nassert reverse_delete(\"AaBbAa\", \"a\") == (\"ABbA\", False)\nassert reverse_delete(\"\u00e5\u00df\u00e7\u00e5\", \"\u00e5\") == (\"\u00df\u00e7\", False)\nassert reverse_delete(\"A man, a plan, a canal: Panama\", \" ,:\") == (\"AmanaplanacanalPanama\", False)\n\nassert reverse_delete(\"mississippi\", \"s\") == (\"miiippi\", False)\nassert reverse_delete(\"abccba\", \"b\") == (\"acca\", True)\nassert reverse_delete(\"xyz\", \"abc\") == (\"xyz\", False)\n```",
+  "prompt_tokens": 340,
+  "completion_tokens": 1599
+}

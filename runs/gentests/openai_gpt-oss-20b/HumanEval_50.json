@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/50",
+  "asserts": [
+    "assert decode_shift('') == ''",
+    "assert decode_shift('f') == 'a'",
+    "assert decode_shift('a') == 'v'",
+    "assert decode_shift('z') == 'u'",
+    "assert decode_shift('m') == 'h'",
+    "assert decode_shift('fgh') == 'abc'",
+    "assert decode_shift('xyz') == 'uvw'",
+    "assert decode_shift('abc') == 'vwx'",
+    "assert decode_shift('mjqqt') == 'hello'",
+    "assert decode_shift('btwqi') == 'world'",
+    "assert decode_shift('fghijklmnopqrstuvwxyzabcde') == 'abcdefghijklmnopqrstuvwxyz'",
+    "assert decode_shift('fghijklmnopqrstuvwxyzabcde' * 2) == 'abcdefghijklmnopqrstuvwxyz' * 2",
+    "assert decode_shift('fghfgh') == 'abcabc'",
+    "assert decode_shift('fghxyz') == 'abcuvw'",
+    "assert decode_shift('fghabc') == 'abcvwx'"
+  ],
+  "raw": "```python\nassert decode_shift('') == ''\nassert decode_shift('f') == 'a'\nassert decode_shift('a') == 'v'\nassert decode_shift('z') == 'u'\nassert decode_shift('m') == 'h'\nassert decode_shift('fgh') == 'abc'\nassert decode_shift('xyz') == 'uvw'\nassert decode_shift('abc') == 'vwx'\nassert decode_shift('mjqqt') == 'hello'\nassert decode_shift('btwqi') == 'world'\nassert decode_shift('fghijklmnopqrstuvwxyzabcde') == 'abcdefghijklmnopqrstuvwxyz'\nassert decode_shift('fghijklmnopqrstuvwxyzabcde' * 2) == 'abcdefghijklmnopqrstuvwxyz' * 2\nassert decode_shift('fghfgh') == 'abcabc'\nassert decode_shift('fghxyz') == 'abcuvw'\nassert decode_shift('fghabc') == 'abcvwx'\n```",
+  "prompt_tokens": 266,
+  "completion_tokens": 3220
+}

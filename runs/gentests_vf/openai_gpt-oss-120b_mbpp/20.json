@@ -1,0 +1,23 @@
+{
+  "task_id": "20",
+  "asserts": [
+    "assert is_woodall(1) == True",
+    "assert is_woodall(7) == True",
+    "assert is_woodall(23) == True",
+    "assert is_woodall(63) == True",
+    "assert is_woodall(159) == True",
+    "assert is_woodall(383) == True",
+    "assert is_woodall(895) == True",
+    "assert is_woodall(2047) == True",
+    "assert is_woodall(4607) == True",
+    "assert is_woodall(10239) == True",
+    "assert is_woodall(49151) == True",
+    "assert is_woodall(20971519) == True",
+    "assert is_woodall(0) == False",
+    "assert is_woodall(-1) == False",
+    "assert is_woodall(100) == False"
+  ],
+  "raw": "```python\nassert is_woodall(1) == True\nassert is_woodall(7) == True\nassert is_woodall(23) == True\nassert is_woodall(63) == True\nassert is_woodall(159) == True\nassert is_woodall(383) == True\nassert is_woodall(895) == True\nassert is_woodall(2047) == True\nassert is_woodall(4607) == True\nassert is_woodall(10239) == True\nassert is_woodall(49151) == True\nassert is_woodall(20971519) == True\nassert is_woodall(0) == False\nassert is_woodall(-1) == False\nassert is_woodall(100) == False\n```",
+  "prompt_tokens": 215,
+  "completion_tokens": 1207
+}

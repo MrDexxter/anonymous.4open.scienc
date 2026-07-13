@@ -1,0 +1,23 @@
+{
+  "task_id": "101",
+  "asserts": [
+    "assert kth_element([12, 3, 5, 7, 19], 2) == 3",
+    "assert kth_element([1, 2, 3, 4, 5], 1) == 1",
+    "assert kth_element([1, 2, 3, 4, 5], 5) == 5",
+    "assert kth_element([10, 20, 30, 40, 50], 3) == 30",
+    "assert kth_element([5, 5, 5, 5], 2) == 5",
+    "assert kth_element([-10, -20, -30, -40], 4) == -40",
+    "assert kth_element([0], 1) == 0",
+    "assert kth_element([1_000_000, 2_000_000, 3_000_000], 2) == 2_000_000",
+    "assert kth_element([1.5, 2.5, 3.5], 3) == 3.5",
+    "assert kth_element(['a', 'b', 'c', 'd'], 4) == 'd'",
+    "assert kth_element(['first', 'second', 'third'], 2) == 'second'",
+    "assert kth_element([True, False, True], 1) == True",
+    "assert kth_element([9, 8, 7, 6, 5, 4, 3, 2, 1], 9) == 1",
+    "assert kth_element([2, 4, 6, 8, 10, 12, 14, 16, 18, 20], 5) == 10",
+    "assert kth_element([7, 7, 7, 8, 9, 7, 7], 6) == 7"
+  ],
+  "raw": "```python\nassert kth_element([12, 3, 5, 7, 19], 2) == 3\nassert kth_element([1, 2, 3, 4, 5], 1) == 1\nassert kth_element([1, 2, 3, 4, 5], 5) == 5\nassert kth_element([10, 20, 30, 40, 50], 3) == 30\nassert kth_element([5, 5, 5, 5], 2) == 5\nassert kth_element([-10, -20, -30, -40], 4) == -40\nassert kth_element([0], 1) == 0\nassert kth_element([1_000_000, 2_000_000, 3_000_000], 2) == 2_000_000\nassert kth_element([1.5, 2.5, 3.5], 3) == 3.5\nassert kth_element(['a', 'b', 'c', 'd'], 4) == 'd'\nassert kth_element(['first', 'second', 'third'], 2) == 'second'\nassert kth_element([True, False, True], 1) == True\nassert kth_element([9, 8, 7, 6, 5, 4, 3, 2, 1], 9) == 1\nassert kth_element([2, 4, 6, 8, 10, 12, 14, 16, 18, 20], 5) == 10\nassert kth_element([7, 7, 7, 8, 9, 7, 7], 6) == 7\n```",
+  "prompt_tokens": 225,
+  "completion_tokens": 1077
+}

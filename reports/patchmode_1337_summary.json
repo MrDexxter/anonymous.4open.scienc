@@ -1,0 +1,18 @@
+{
+  "seed": 1337,
+  "n": 163,
+  "patch_acc": 0.9447852760736196,
+  "full_acc": 0.9141104294478528,
+  "patch_out_tokens": 116557,
+  "full_out_tokens": 95490,
+  "patch_cost": 0.0659701,
+  "full_cost": 0.061300200000000006,
+  "modes": {
+    "KEEP": 130,
+    "FIX": 33
+  },
+  "fixed_n": 6,
+  "fixed_recovered": 5,
+  "broke_n": 6,
+  "broke_correct": 5
+}

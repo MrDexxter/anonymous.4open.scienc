@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/91",
+  "asserts": [
+    "assert is_bored(\"Hello world\") == 0",
+    "assert is_bored(\"The sky is blue. The sun is shining. I love this weather\") == 1",
+    "assert is_bored(\"I am bored. I am tired. I want to sleep.\") == 3",
+    "assert is_bored(\"Is it raining? No, it's sunny outside. I don't know what to do.\") == 1",
+    "assert is_bored(\"I am so excited! I can't wait to go on vacation.\") == 1",
+    "assert is_bored(\"I am happy. I am sad. I am confused.\") == 1",
+    "assert is_bored(\"I am hungry. I am thirsty. I am tired.\") == 1",
+    "assert is_bored(\"I am bored. I am bored. I am bored.\") == 3",
+    "assert is_bored(\"I am bored. I am not bored. I am bored again.\") == 3",
+    "assert is_bored(\"I am bored. I am bored. I am bored. I am bored.\") == 4",
+    "assert is_bored(\"I am bored. I am bored. I am bored. I am bored. I am bored.\") == 5",
+    "assert is_bored(\"I am bored. I am bored. I am bored. I am bored. I am bored. I am bored.\") == 6",
+    "assert is_bored(\"I am bored. I am bored. I am bored. I am bored. I am bored. I am bored. I am bored.\") == 7",
+    "assert is_bored(\"I am bored. I am bored. I am bored. I am bored. I am bored. I am bored. I am bored. I am bored.\") == 8",
+    "assert is_bored(\"I am bored. I am bored. I am bored. I am bored. I am bored. I am bored. I am bored. I am bored. I am bored.\") == 9"
+  ],
+  "raw": "```python\nassert is_bored(\"Hello world\") == 0\nassert is_bored(\"The sky is blue. The sun is shining. I love this weather\") == 1\nassert is_bored(\"I am bored. I am tired. I want to sleep.\") == 3\nassert is_bored(\"Is it raining? No, it's sunny outside. I don't know what to do.\") == 1\nassert is_bored(\"I am so excited! I can't wait to go on vacation.\") == 1\nassert is_bored(\"I am happy. I am sad. I am confused.\") == 1\nassert is_bored(\"I am hungry. I am thirsty. I am tired.\") == 1\nassert is_bored(\"I am bored. I am bored. I am bored.\") == 3\nassert is_bored(\"I am bored. I am not bored. I am bored again.\") == 3\nassert is_bored(\"I am bored. I am bored. I am bored. I am bored.\") == 4\nassert is_bored(\"I am bored. I am bored. I am bored. I am bored. I am bored.\") == 5\nassert is_bored(\"I am bored. I am bored. I am bored. I am bored. I am bored. I am bored.\") == 6\nassert is_bored(\"I am bored. I am bored. I am bored. I am bored. I am bored. I am bored. I am bored.\") == 7\nassert is_bored(\"I am bored. I am bored. I am bored. I am bored. I am bored. I am bored. I am bored. I am bored.\") == 8\nassert is_bored(\"I am bored. I am bored. I am bored. I am bored. I am bored. I am bored. I am bored. I am bored. I am bored.\") == 9\n```",
+  "prompt_tokens": 228,
+  "completion_tokens": 410
+}

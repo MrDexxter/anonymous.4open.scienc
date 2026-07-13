@@ -1,0 +1,24 @@
+{
+  "task_id": "242",
+  "asserts": [
+    "assert count_charac(\"python programming\") == 18",
+    "assert count_charac(\"\") == 0",
+    "assert count_charac(\"a\") == 1",
+    "assert count_charac(\"   \") == 3",
+    "assert count_charac(\"Hello, World!\") == 13",
+    "assert count_charac(\"1234567890\") == 10",
+    "assert count_charac(\"\\n\\t\") == 2",
+    "assert count_charac(\"\ud83d\ude00\ud83d\udc0d\") == 2",
+    "assert count_charac(\"Caf\u00e9\") == 4",
+    "assert count_charac(\"   leading and trailing   \") == 26",
+    "assert count_charac(\"line1\\nline2\") == 11",
+    "assert count_charac(\"a\"*100) == 100",
+    "assert count_charac(\"mix3d-CASE_123\") == 14",
+    "assert count_charac(\"\ud83d\ude00\"*5) == 5",
+    "assert count_charac(\" \\t \") == 3",
+    "assert count_charac(\"Lorem ipsum dolor sit amet, consectetur.\") == 40"
+  ],
+  "raw": "```python\nassert count_charac(\"python programming\") == 18\nassert count_charac(\"\") == 0\nassert count_charac(\"a\") == 1\nassert count_charac(\"   \") == 3\nassert count_charac(\"Hello, World!\") == 13\nassert count_charac(\"1234567890\") == 10\nassert count_charac(\"\\n\\t\") == 2\nassert count_charac(\"\ud83d\ude00\ud83d\udc0d\") == 2\nassert count_charac(\"Caf\u00e9\") == 4\nassert count_charac(\"   leading and trailing   \") == 26\nassert count_charac(\"line1\\nline2\") == 11\nassert count_charac(\"a\"*100) == 100\nassert count_charac(\"mix3d-CASE_123\") == 14\nassert count_charac(\"\ud83d\ude00\"*5) == 5\nassert count_charac(\" \\t \") == 3\nassert count_charac(\"Lorem ipsum dolor sit amet, consectetur.\") == 40\n```",
+  "prompt_tokens": 211,
+  "completion_tokens": 1080
+}

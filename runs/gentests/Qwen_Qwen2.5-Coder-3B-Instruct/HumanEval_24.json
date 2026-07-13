@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/24",
+  "asserts": [
+    "assert largest_divisor(15) == 5",
+    "assert largest_divisor(28) == 14",
+    "assert largest_divisor(49) == 7",
+    "assert largest_divisor(100) == 50",
+    "assert largest_divisor(37) == 1  # 37 is prime",
+    "assert largest_divisor(1) == 1  # Edge case: 1 has no divisors other than itself",
+    "assert largest_divisor(60) == 30",
+    "assert largest_divisor(101) == 1  # 101 is prime",
+    "assert largest_divisor(1000) == 500",
+    "assert largest_divisor(2048) == 1024",
+    "assert largest_divisor(123456789) == 51728394",
+    "assert largest_divisor(180) == 90",
+    "assert largest_divisor(2) == 1  # Edge case: 2 is the smallest prime number",
+    "assert largest_divisor(3) == 1  # Edge case: 3 is the second smallest prime number"
+  ],
+  "raw": "```python\nassert largest_divisor(15) == 5\nassert largest_divisor(28) == 14\nassert largest_divisor(49) == 7\nassert largest_divisor(100) == 50\nassert largest_divisor(37) == 1  # 37 is prime\nassert largest_divisor(1) == 1  # Edge case: 1 has no divisors other than itself\nassert largest_divisor(60) == 30\nassert largest_divisor(101) == 1  # 101 is prime\nassert largest_divisor(1000) == 500\nassert largest_divisor(2048) == 1024\nassert largest_divisor(123456789) == 51728394\nassert largest_divisor(180) == 90\nassert largest_divisor(2) == 1  # Edge case: 2 is the smallest prime number\nassert largest_divisor(3) == 1  # Edge case: 3 is the second smallest prime number\n```",
+  "prompt_tokens": 175,
+  "completion_tokens": 254
+}

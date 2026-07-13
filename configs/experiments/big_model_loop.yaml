@@ -1,0 +1,17 @@
+_base: configs/default.yaml
+pipeline: big_model_loop
+run:
+  # Result-invariant execution knob: problems are independent and seeds are deterministic
+  # per (seed_base, problem, attempt), so raising concurrency changes only wall-clock, not
+  # outcomes. big_model_loop makes up to 9 big-model calls/problem, so it is the slowest
+  # pipeline; bump parallelism to keep the ablation tractable on a deadline.
+  problems_in_parallel: 12
+# Ablation (the 4th pipeline from the plan): the SAME 8-attempt exploration loop as
+# `pipeline`, with verifier feedback between attempts, but with the BIG model in the
+# explorer slot instead of Qwen-3B. The synthesizer (cfg.selector) is unchanged
+# (gpt-oss-120b), exactly as in `pipeline`. The ONLY changed variable is explorer.model,
+# so the comparison isolates iteration-gain (the loop) from cheap-SLM-explorer-gain.
+# All explorer hyperparameters (temperature 0.8, max_tokens 2048, max_attempts 8) and the
+# strategy rotation are inherited from default.yaml — invariant #3: reuse explore() as-is.
+explorer:
+  model: openai/gpt-oss-120b

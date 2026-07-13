@@ -1,0 +1,64 @@
+{
+  "plus_pass_at_1": {
+    "humaneval::baseline": 0.9038854805725971,
+    "humaneval::big_model_loop": 0.9468302658486708,
+    "humaneval::pipeline": 0.9304703476482618,
+    "humaneval::slm_only": 0.6830265848670757,
+    "mbpp::baseline": 0.8050595238095238,
+    "mbpp::big_model_loop": 0.7857142857142857,
+    "mbpp::pipeline": 0.8244047619047619,
+    "mbpp::pipeline (Qwen2.5-Coder-7B-Instruct explorer)": 0.8273809523809523,
+    "mbpp::slm_only": 0.6071428571428571
+  },
+  "mcnemar_plus": {
+    "humaneval::pipeline__vs__baseline": {
+      "n": 489,
+      "a_only": 23,
+      "b_only": 10,
+      "net": 13,
+      "p": 0.03508203336969018
+    },
+    "humaneval::big_model_loop__vs__baseline": {
+      "n": 489,
+      "a_only": 23,
+      "b_only": 2,
+      "net": 21,
+      "p": 1.9431114196777344e-05
+    },
+    "humaneval::big_model_loop__vs__pipeline": {
+      "n": 489,
+      "a_only": 14,
+      "b_only": 6,
+      "net": 8,
+      "p": 0.11531829833984375
+    },
+    "mbpp::pipeline__vs__baseline": {
+      "n": 672,
+      "a_only": 36,
+      "b_only": 23,
+      "net": 13,
+      "p": 0.11747735024505848
+    },
+    "mbpp::pipeline (Qwen2.5-Coder-7B-Instruct explorer)__vs__baseline": {
+      "n": 672,
+      "a_only": 37,
+      "b_only": 22,
+      "net": 15,
+      "p": 0.06744461190078899
+    },
+    "mbpp::big_model_loop__vs__baseline": {
+      "n": 672,
+      "a_only": 22,
+      "b_only": 35,
+      "net": -13,
+      "p": 0.11116111910399348
+    },
+    "mbpp::big_model_loop__vs__pipeline": {
+      "n": 672,
+      "a_only": 21,
+      "b_only": 47,
+      "net": -26,
+      "p": 0.002186243177686171
+    }
+  }
+}

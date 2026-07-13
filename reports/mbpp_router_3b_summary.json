@@ -1,0 +1,32 @@
+{
+  "label": "Qwen/Qwen2.5-Coder-3B-Instruct",
+  "explorer": "Qwen/Qwen2.5-Coder-3B-Instruct",
+  "n_seeds": 3,
+  "instances": 771,
+  "anchor": 0.9221789883268483,
+  "oracle": 0.6316472114137484,
+  "fixed": 227,
+  "broke": 3,
+  "ceiling": 0.9260700389105059,
+  "signal_precision": 0.9197761194029851,
+  "signal_recall": 0.9899598393574297,
+  "routers": {
+    "any_pub": {
+      "acc": 0.9001297016861219,
+      "cost_run": 0.03238206000000001,
+      "big_frac": 0.32684824902723736
+    },
+    "consensus2": {
+      "acc": 0.9182879377431906,
+      "cost_run": 0.06588472666666667,
+      "big_frac": 0.9792477302204928
+    },
+    "consensus3": {
+      "acc": 0.920881971465629,
+      "cost_run": 0.06710999333333333,
+      "big_frac": 0.9987029831387808
+    }
+  },
+  "baseline_acc": 0.917,
+  "baseline_cost": 0.0568
+}

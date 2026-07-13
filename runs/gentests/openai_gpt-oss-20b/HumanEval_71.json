@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/71",
+  "asserts": [
+    "assert triangle_area(3, 4, 5) == 6.00",
+    "assert triangle_area(5, 12, 13) == 30.00",
+    "assert triangle_area(7, 24, 25) == 84.00",
+    "assert triangle_area(2, 3, 4) == 2.90",
+    "assert triangle_area(10, 10, 10) == 43.30",
+    "assert triangle_area(1, 1, 1) == 0.43",
+    "assert triangle_area(0.1, 0.1, 0.1) == 0.00",
+    "assert triangle_area(300, 400, 500) == 60000.00",
+    "assert triangle_area(5.5, 5.5, 5.5) == 13.10",
+    "assert triangle_area(2.5, 3.5, 4.5) == 4.35",
+    "assert triangle_area(1, 1, 1.9999) == 0.01",
+    "assert triangle_area(1, 2, 3) == -1",
+    "assert triangle_area(2, 3, 5) == -1",
+    "assert triangle_area(0, 0, 0) == -1",
+    "assert triangle_area(-1, -1, -1) == -1"
+  ],
+  "raw": "```python\nassert triangle_area(3, 4, 5) == 6.00\nassert triangle_area(5, 12, 13) == 30.00\nassert triangle_area(7, 24, 25) == 84.00\nassert triangle_area(2, 3, 4) == 2.90\nassert triangle_area(10, 10, 10) == 43.30\nassert triangle_area(1, 1, 1) == 0.43\nassert triangle_area(0.1, 0.1, 0.1) == 0.00\nassert triangle_area(300, 400, 500) == 60000.00\nassert triangle_area(5.5, 5.5, 5.5) == 13.10\nassert triangle_area(2.5, 3.5, 4.5) == 4.35\nassert triangle_area(1, 1, 1.9999) == 0.01\nassert triangle_area(1, 2, 3) == -1\nassert triangle_area(2, 3, 5) == -1\nassert triangle_area(0, 0, 0) == -1\nassert triangle_area(-1, -1, -1) == -1\n```",
+  "prompt_tokens": 297,
+  "completion_tokens": 2116
+}

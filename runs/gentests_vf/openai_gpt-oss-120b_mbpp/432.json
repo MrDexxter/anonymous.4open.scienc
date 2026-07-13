@@ -1,0 +1,24 @@
+{
+  "task_id": "432",
+  "asserts": [
+    "assert median_trapezium(15, 25, 35) == 20",
+    "assert median_trapezium(0, 0, 10) == 0",
+    "assert median_trapezium(10, 0, 5) == 5",
+    "assert median_trapezium(5, 5, 5) == 5",
+    "assert median_trapezium(2, 8, 3) == 5",
+    "assert median_trapezium(7, 13, 20) == 10",
+    "assert median_trapezium(100, 200, 300) == 150",
+    "assert median_trapezium(1, 2, 3) == 1.5",
+    "assert median_trapezium(3, 4, 5) == 3.5",
+    "assert median_trapezium(9.5, 10.5, 0) == 10.0",
+    "assert median_trapezium(0.1, 0.3, 0.5) == 0.2",
+    "assert median_trapezium(-5, 5, 0) == 0",
+    "assert median_trapezium(-10, -2, 4) == -6",
+    "assert median_trapezium(123456789, 987654321, 0) == 555555555.0",
+    "assert median_trapezium(1e6, 2e6, 3e6) == 1500000.0",
+    "assert median_trapezium(50, 30, 20) == 40"
+  ],
+  "raw": "```python\nassert median_trapezium(15, 25, 35) == 20\nassert median_trapezium(0, 0, 10) == 0\nassert median_trapezium(10, 0, 5) == 5\nassert median_trapezium(5, 5, 5) == 5\nassert median_trapezium(2, 8, 3) == 5\nassert median_trapezium(7, 13, 20) == 10\nassert median_trapezium(100, 200, 300) == 150\nassert median_trapezium(1, 2, 3) == 1.5\nassert median_trapezium(3, 4, 5) == 3.5\nassert median_trapezium(9.5, 10.5, 0) == 10.0\nassert median_trapezium(0.1, 0.3, 0.5) == 0.2\nassert median_trapezium(-5, 5, 0) == 0\nassert median_trapezium(-10, -2, 4) == -6\nassert median_trapezium(123456789, 987654321, 0) == 555555555.0\nassert median_trapezium(1e6, 2e6, 3e6) == 1500000.0\nassert median_trapezium(50, 30, 20) == 40\n```",
+  "prompt_tokens": 220,
+  "completion_tokens": 1128
+}

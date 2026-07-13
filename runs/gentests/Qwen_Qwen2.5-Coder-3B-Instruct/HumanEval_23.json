@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/23",
+  "asserts": [
+    "assert strlen('') == 0",
+    "assert strlen('a') == 1",
+    "assert strlen('ab') == 2",
+    "assert strlen('abc') == 3",
+    "assert strlen('abcd') == 4",
+    "assert strlen('abcde') == 5",
+    "assert strlen('abcdef') == 6",
+    "assert strlen('abcdefg') == 7",
+    "assert strlen('abcdefgh') == 8",
+    "assert strlen('abcdefghi') == 9",
+    "assert strlen('abcdefghij') == 10",
+    "assert strlen('abcdefghijk') == 11",
+    "assert strlen('abcdefghijkl') == 12",
+    "assert strlen('abcdefghijklm') == 13"
+  ],
+  "raw": "```python\nassert strlen('') == 0\nassert strlen('a') == 1\nassert strlen('ab') == 2\nassert strlen('abc') == 3\nassert strlen('abcd') == 4\nassert strlen('abcde') == 5\nassert strlen('abcdef') == 6\nassert strlen('abcdefg') == 7\nassert strlen('abcdefgh') == 8\nassert strlen('abcdefghi') == 9\nassert strlen('abcdefghij') == 10\nassert strlen('abcdefghijk') == 11\nassert strlen('abcdefghijkl') == 12\nassert strlen('abcdefghijklm') == 13\n```",
+  "prompt_tokens": 160,
+  "completion_tokens": 140
+}

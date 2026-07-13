@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/34",
+  "asserts": [
+    "assert unique([1, 2, 3, 4, 5]) == [1, 2, 3, 4, 5]",
+    "assert unique([5, 4, 3, 2, 1]) == [1, 2, 3, 4, 5]",
+    "assert unique([1, 2, 3, 3, 2, 1]) == [1, 2, 3]",
+    "assert unique([]) == []",
+    "assert unique([7]) == [7]",
+    "assert unique([-1, -2, -3, -4, -5]) == [-5, -4, -3, -2, -1]",
+    "assert unique([-5, -4, -3, -2, -1, -1, -2, -3, -4, -5]) == [-5, -4, -3, -2, -1]",
+    "assert unique(['a', 'b', 'c', 'd', 'e']) == ['a', 'b', 'c', 'd', 'e']",
+    "assert unique(['d', 'c', 'b', 'a', 'e', 'c', 'b', 'a', 'd', 'e']) == ['a', 'b', 'c', 'd', 'e']",
+    "assert unique(['apple', 'banana', 'cherry', 'date', 'elderberry', 'apple', 'banana']) == ['apple', 'banana', 'cherry', 'date', 'elderberry']",
+    "assert unique(['elderberry', 'date', 'cherry', 'banana', 'apple', 'apple', 'banana', 'cherry', 'date', 'elderberry']) == ['apple', 'banana', 'cherry', 'date', 'elderberry']",
+    "assert unique([True, False, True, False, True]) == [False, True]",
+    "assert unique([False, True, False, True, False]) == [False, True]",
+    "assert unique([None, None, None]) == [None]",
+    "assert unique([None, True, False, 'apple', 3.14, 0, 0, 0]) == [0, 3.14, None, True, False, 'apple']"
+  ],
+  "raw": "```python\nassert unique([1, 2, 3, 4, 5]) == [1, 2, 3, 4, 5]\nassert unique([5, 4, 3, 2, 1]) == [1, 2, 3, 4, 5]\nassert unique([1, 2, 3, 3, 2, 1]) == [1, 2, 3]\nassert unique([]) == []\nassert unique([7]) == [7]\nassert unique([-1, -2, -3, -4, -5]) == [-5, -4, -3, -2, -1]\nassert unique([-5, -4, -3, -2, -1, -1, -2, -3, -4, -5]) == [-5, -4, -3, -2, -1]\nassert unique(['a', 'b', 'c', 'd', 'e']) == ['a', 'b', 'c', 'd', 'e']\nassert unique(['d', 'c', 'b', 'a', 'e', 'c', 'b', 'a', 'd', 'e']) == ['a', 'b', 'c', 'd', 'e']\nassert unique(['apple', 'banana', 'cherry', 'date', 'elderberry', 'apple', 'banana']) == ['apple', 'banana', 'cherry', 'date', 'elderberry']\nassert unique(['elderberry', 'date', 'cherry', 'banana', 'apple', 'apple', 'banana', 'cherry', 'date', 'elderberry']) == ['apple', 'banana', 'cherry', 'date', 'elderberry']\nassert unique([True, False, True, False, True]) == [False, True]\nassert unique([False, True, False, True, False]) == [False, True]\nassert unique([None, None, None]) == [None]\nassert unique([None, True, False, 'apple', 3.14, 0, 0, 0]) == [0, 3.14, None, True, False, 'apple']\n```",
+  "prompt_tokens": 194,
+  "completion_tokens": 472
+}

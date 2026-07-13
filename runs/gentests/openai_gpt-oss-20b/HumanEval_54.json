@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/54",
+  "asserts": [
+    "assert same_chars('', '') == True",
+    "assert same_chars('', 'abc') == False",
+    "assert same_chars('a', 'a') == True",
+    "assert same_chars('a', 'b') == False",
+    "assert same_chars('abc', 'cba') == True",
+    "assert same_chars('aabb', 'ab') == True",
+    "assert same_chars('aabb', 'abcc') == False",
+    "assert same_chars('a!b', '!ba') == True",
+    "assert same_chars('a b', 'ba ') == True",
+    "assert same_chars('Abc', 'abc') == False",
+    "assert same_chars('\u00f1\u00e1', '\u00e1\u00f1') == True",
+    "assert same_chars('123', '321') == True",
+    "assert same_chars('a1b2', '2b1a') == True",
+    "assert same_chars('a'*1000 + 'b', 'b' + 'a'*1000) == True",
+    "assert same_chars('abc', 'abcd') == False"
+  ],
+  "raw": "```python\nassert same_chars('', '') == True\nassert same_chars('', 'abc') == False\nassert same_chars('a', 'a') == True\nassert same_chars('a', 'b') == False\nassert same_chars('abc', 'cba') == True\nassert same_chars('aabb', 'ab') == True\nassert same_chars('aabb', 'abcc') == False\nassert same_chars('a!b', '!ba') == True\nassert same_chars('a b', 'ba ') == True\nassert same_chars('Abc', 'abc') == False\nassert same_chars('\u00f1\u00e1', '\u00e1\u00f1') == True\nassert same_chars('123', '321') == True\nassert same_chars('a1b2', '2b1a') == True\nassert same_chars('a'*1000 + 'b', 'b' + 'a'*1000) == True\nassert same_chars('abc', 'abcd') == False\n```",
+  "prompt_tokens": 314,
+  "completion_tokens": 1546
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/93",
+  "asserts": [
+    "assert encode('test') == 'TGST'",
+    "assert encode('This is a message') == 'tHKS KS C MGSSCGG'",
+    "assert encode('Hello World') == 'jGNNQ yqTNF'",
+    "assert encode('Python Programming') == 'pyTHQN prQGRcMMKNG'",
+    "assert encode('AEIOUaeiou') == 'CGKQWcgkqw'",
+    "assert encode('bcdfghjklmnpqrstvwxyzBCDFGHJKLMNPQRSTVWXYZ') == 'bCDfGhJkLmNpQRsTVwXyZbcdFgHjKlMnOpQrStVwXyz'",
+    "assert encode('abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ') == 'cDEFGHIJKLMNOPQRSTUVWXYZAbCdEfGhIjKlMnOpQrStUvWxYz'",
+    "assert encode('Quick Brown Fox') == 'qWKCrWN fXQ'",
+    "assert encode('Lazy Dog') == 'lZY dG'",
+    "assert encode('1234567890') == '1234567890'",
+    "assert encode('!@#$%^&*()') == '!@#$%^&*()'",
+    "assert encode('AEIOUYaeiouy') == 'CGKQWYcgkqwY'",
+    "assert encode('aAeEiIoOuU') == 'cCgGiIoOwW'",
+    "assert encode('') == ''",
+    "assert encode('XYZxyz') == 'yzaYZA'"
+  ],
+  "raw": "```python\nassert encode('test') == 'TGST'\nassert encode('This is a message') == 'tHKS KS C MGSSCGG'\nassert encode('Hello World') == 'jGNNQ yqTNF'\nassert encode('Python Programming') == 'pyTHQN prQGRcMMKNG'\nassert encode('AEIOUaeiou') == 'CGKQWcgkqw'\nassert encode('bcdfghjklmnpqrstvwxyzBCDFGHJKLMNPQRSTVWXYZ') == 'bCDfGhJkLmNpQRsTVwXyZbcdFgHjKlMnOpQrStVwXyz'\nassert encode('abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ') == 'cDEFGHIJKLMNOPQRSTUVWXYZAbCdEfGhIjKlMnOpQrStUvWxYz'\nassert encode('Quick Brown Fox') == 'qWKCrWN fXQ'\nassert encode('Lazy Dog') == 'lZY dG'\nassert encode('1234567890') == '1234567890'\nassert encode('!@#$%^&*()') == '!@#$%^&*()'\nassert encode('AEIOUYaeiouy') == 'CGKQWYcgkqwY'\nassert encode('aAeEiIoOuU') == 'cCgGiIoOwW'\nassert encode('') == ''\nassert encode('XYZxyz') == 'yzaYZA'\n```",
+  "prompt_tokens": 226,
+  "completion_tokens": 329
+}

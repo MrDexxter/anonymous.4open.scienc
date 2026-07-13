@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/20",
+  "asserts": [
+    "assert find_closest_elements([1.0, 2.0, 3.0, 4.0, 5.0, 2.2]) == (2.0, 2.2)",
+    "assert find_closest_elements([1.0, 2.0, 3.0, 4.0, 5.0, 2.0]) == (2.0, 2.0)",
+    "assert find_closest_elements([5.5, 5.4, 5.3, 5.2, 5.1]) == (5.1, 5.2)",
+    "assert find_closest_elements([-1.0, -2.0, -3.0, -1.1]) == (-1.1, -1.0)",
+    "assert find_closest_elements([0.0, 0.001, 0.002, 0.003]) == (0.0, 0.001)",
+    "assert find_closest_elements([100.0, 100.01, 100.02, 99.99]) == (99.99, 100.0)",
+    "assert find_closest_elements([1.0, 1.0, 1.0, 1.0]) == (1.0, 1.0)",
+    "assert find_closest_elements([1.0, 3.0, 2.0, 5.0, 4.0]) == (2.0, 3.0)",
+    "assert find_closest_elements([1.5, 1.6, 1.7, 1.8, 1.9]) == (1.5, 1.6)",
+    "assert find_closest_elements([10.0, 20.0, 30.0, 10.1]) == (10.0, 10.1)",
+    "assert find_closest_elements([1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0]) == (1.0, 2.0)",
+    "assert find_closest_elements([1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.1]) == (10.0, 10.1)",
+    "assert find_closest_elements([0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0]) == (0.1, 0.2)",
+    "assert find_closest_elements([1000.0, 1000.0001, 1000.0002, 999.9999]) == (999.9999, 1000.0)",
+    "assert find_closest_elements([1.0, 1.0, 2.0, 2.0, 3.0, 3.0]) == (1.0, 1.0)"
+  ],
+  "raw": "```python\nassert find_closest_elements([1.0, 2.0, 3.0, 4.0, 5.0, 2.2]) == (2.0, 2.2)\nassert find_closest_elements([1.0, 2.0, 3.0, 4.0, 5.0, 2.0]) == (2.0, 2.0)\nassert find_closest_elements([5.5, 5.4, 5.3, 5.2, 5.1]) == (5.1, 5.2)\nassert find_closest_elements([-1.0, -2.0, -3.0, -1.1]) == (-1.1, -1.0)\nassert find_closest_elements([0.0, 0.001, 0.002, 0.003]) == (0.0, 0.001)\nassert find_closest_elements([100.0, 100.01, 100.02, 99.99]) == (99.99, 100.0)\nassert find_closest_elements([1.0, 1.0, 1.0, 1.0]) == (1.0, 1.0)\nassert find_closest_elements([1.0, 3.0, 2.0, 5.0, 4.0]) == (2.0, 3.0)\nassert find_closest_elements([1.5, 1.6, 1.7, 1.8, 1.9]) == (1.5, 1.6)\nassert find_closest_elements([10.0, 20.0, 30.0, 10.1]) == (10.0, 10.1)\nassert find_closest_elements([1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0]) == (1.0, 2.0)\nassert find_closest_elements([1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.1]) == (10.0, 10.1)\nassert find_closest_elements([0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0]) == (0.1, 0.2)\nassert find_closest_elements([1000.0, 1000.0001, 1000.0002, 999.9999]) == (999.9999, 1000.0)\nassert find_closest_elements([1.0, 1.0, 2.0, 2.0, 3.0, 3.0]) == (1.0, 1.0)\n```",
+  "prompt_tokens": 289,
+  "completion_tokens": 740
+}

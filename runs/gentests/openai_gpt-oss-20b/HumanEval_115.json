@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/115",
+  "asserts": [
+    "assert max_fill([[0,0,1,0], [0,1,0,0], [1,1,1,1]], 1) == 6",
+    "assert max_fill([[0,0,1,1], [0,0,0,0], [1,1,1,1], [0,1,1,1]], 2) == 5",
+    "assert max_fill([[0,0,0], [0,0,0]], 5) == 0",
+    "assert max_fill([[1]], 1) == 1",
+    "assert max_fill([[1]], 5) == 1",
+    "assert max_fill([[0]], 5) == 0",
+    "assert max_fill([[1]*10], 3) == 4",
+    "assert max_fill([[1], [1], [1], [1], [1]], 2) == 5",
+    "assert max_fill([[1,1], [1,1], [1,1], [1,1], [1,1]], 2) == 5",
+    "assert max_fill([[1,1,1], [1,1,1], [1,1,1], [1,1,1], [1,1,1]], 2) == 10",
+    "assert max_fill([[1,0,1], [0,1,0], [1,1,1]], 2) == 4",
+    "assert max_fill([[1,1,1], [1,1,1]], 10) == 2",
+    "assert max_fill([[1,1], [1,1]], 2) == 2",
+    "assert max_fill([[1]*100 for _ in range(100)], 10) == 1000",
+    "assert max_fill([[0]*100 for _ in range(100)], 1) == 0"
+  ],
+  "raw": "```python\nassert max_fill([[0,0,1,0], [0,1,0,0], [1,1,1,1]], 1) == 6\nassert max_fill([[0,0,1,1], [0,0,0,0], [1,1,1,1], [0,1,1,1]], 2) == 5\nassert max_fill([[0,0,0], [0,0,0]], 5) == 0\nassert max_fill([[1]], 1) == 1\nassert max_fill([[1]], 5) == 1\nassert max_fill([[0]], 5) == 0\nassert max_fill([[1]*10], 3) == 4\nassert max_fill([[1], [1], [1], [1], [1]], 2) == 5\nassert max_fill([[1,1], [1,1], [1,1], [1,1], [1,1]], 2) == 5\nassert max_fill([[1,1,1], [1,1,1], [1,1,1], [1,1,1], [1,1,1]], 2) == 10\nassert max_fill([[1,0,1], [0,1,0], [1,1,1]], 2) == 4\nassert max_fill([[1,1,1], [1,1,1]], 10) == 2\nassert max_fill([[1,1], [1,1]], 2) == 2\nassert max_fill([[1]*100 for _ in range(100)], 10) == 1000\nassert max_fill([[0]*100 for _ in range(100)], 1) == 0\n```",
+  "prompt_tokens": 499,
+  "completion_tokens": 3261
+}

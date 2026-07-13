@@ -1,0 +1,23 @@
+{
+  "task_id": "420",
+  "asserts": [
+    "assert cube_Sum(0) == 0",
+    "assert cube_Sum(1) == 8",
+    "assert cube_Sum(2) == 72",
+    "assert cube_Sum(3) == 288",
+    "assert cube_Sum(4) == 800",
+    "assert cube_Sum(5) == 1800",
+    "assert cube_Sum(6) == 3528",
+    "assert cube_Sum(7) == 6272",
+    "assert cube_Sum(8) == 10368",
+    "assert cube_Sum(9) == 16200",
+    "assert cube_Sum(10) == 24200",
+    "assert cube_Sum(20) == 352800",
+    "assert cube_Sum(50) == 13005000",
+    "assert cube_Sum(100) == 204020000",
+    "assert cube_Sum(123) == 465247008"
+  ],
+  "raw": "```python\nassert cube_Sum(0) == 0\nassert cube_Sum(1) == 8\nassert cube_Sum(2) == 72\nassert cube_Sum(3) == 288\nassert cube_Sum(4) == 800\nassert cube_Sum(5) == 1800\nassert cube_Sum(6) == 3528\nassert cube_Sum(7) == 6272\nassert cube_Sum(8) == 10368\nassert cube_Sum(9) == 16200\nassert cube_Sum(10) == 24200\nassert cube_Sum(20) == 352800\nassert cube_Sum(50) == 13005000\nassert cube_Sum(100) == 204020000\nassert cube_Sum(123) == 465247008\n```",
+  "prompt_tokens": 214,
+  "completion_tokens": 1312
+}

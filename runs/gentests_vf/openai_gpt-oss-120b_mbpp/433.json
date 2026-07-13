@@ -1,0 +1,23 @@
+{
+  "task_id": "433",
+  "asserts": [
+    "assert check_greater([1, 2, 3, 4, 5], 4) == False",
+    "assert check_greater([1, 2, 3], 5) == True",
+    "assert check_greater([2, 4, 6], 6) == False",
+    "assert check_greater([], 0) == True",
+    "assert check_greater([10], 9) == False",
+    "assert check_greater([10], 11) == True",
+    "assert check_greater([-5, -3, -1], -2) == False",
+    "assert check_greater([-5, -3, -1], -0.5) == True",
+    "assert check_greater([-10, 0, 10], 11) == True",
+    "assert check_greater([-10, 0, 10], 10) == False",
+    "assert check_greater([2, 2, 2], 3) == True",
+    "assert check_greater([2, 2, 2], 2) == False",
+    "assert check_greater([10**12, 10**12 + 1], 10**12 + 2) == True",
+    "assert check_greater([10**12, 10**12 + 1], 10**12 + 1) == False",
+    "assert check_greater([1.5, 2.5, 3.5], 3.6) == True"
+  ],
+  "raw": "```python\nassert check_greater([1, 2, 3, 4, 5], 4) == False\nassert check_greater([1, 2, 3], 5) == True\nassert check_greater([2, 4, 6], 6) == False\nassert check_greater([], 0) == True\nassert check_greater([10], 9) == False\nassert check_greater([10], 11) == True\nassert check_greater([-5, -3, -1], -2) == False\nassert check_greater([-5, -3, -1], -0.5) == True\nassert check_greater([-10, 0, 10], 11) == True\nassert check_greater([-10, 0, 10], 10) == False\nassert check_greater([2, 2, 2], 3) == True\nassert check_greater([2, 2, 2], 2) == False\nassert check_greater([10**12, 10**12 + 1], 10**12 + 2) == True\nassert check_greater([10**12, 10**12 + 1], 10**12 + 1) == False\nassert check_greater([1.5, 2.5, 3.5], 3.6) == True\n```",
+  "prompt_tokens": 231,
+  "completion_tokens": 1031
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/74",
+  "asserts": [
+    "assert total_match([], []) == []",
+    "assert total_match(['a', 'bc'], ['d', 'ef']) == ['a', 'bc']",
+    "assert total_match(['hi'], ['hello']) == ['hi']",
+    "assert total_match(['hello'], ['hi']) == ['hi']",
+    "assert total_match(['abc', 'de'], ['f', 'gh', 'i', 'j']) == ['abc', 'de']",
+    "assert total_match(['123', '45'], ['6', '78', '9']) == ['6', '78', '9']",
+    "assert total_match(['!@#', '$%'], ['^&*', '( )']) == ['!@#', '$%']",
+    "assert total_match(['\u3053\u3093\u306b\u3061\u306f'], ['\uc548\ub155']) == ['\uc548\ub155']",
+    "assert total_match([''], ['a']) == ['']",
+    "assert total_match(['a'*10], ['b'*5, 'c'*5]) == ['aaaaaaaaaa']",
+    "assert total_match(['x'*1000], ['y'*999, 'z']) == ['x'*1000]",
+    "assert total_match(['a b', 'c'], ['d', 'e f']) == ['a b', 'c']",
+    "assert total_match(['   '], ['a']) == ['a']",
+    "assert total_match([], ['a']) == []",
+    "assert total_match(['hi', 'hi', 'hi'], ['h', 'i', 'h', 'i']) == ['h', 'i', 'h', 'i']"
+  ],
+  "raw": "```python\nassert total_match([], []) == []\nassert total_match(['a', 'bc'], ['d', 'ef']) == ['a', 'bc']\nassert total_match(['hi'], ['hello']) == ['hi']\nassert total_match(['hello'], ['hi']) == ['hi']\nassert total_match(['abc', 'de'], ['f', 'gh', 'i', 'j']) == ['abc', 'de']\nassert total_match(['123', '45'], ['6', '78', '9']) == ['6', '78', '9']\nassert total_match(['!@#', '$%'], ['^&*', '( )']) == ['!@#', '$%']\nassert total_match(['\u3053\u3093\u306b\u3061\u306f'], ['\uc548\ub155']) == ['\uc548\ub155']\nassert total_match([''], ['a']) == ['']\nassert total_match(['a'*10], ['b'*5, 'c'*5]) == ['aaaaaaaaaa']\nassert total_match(['x'*1000], ['y'*999, 'z']) == ['x'*1000]\nassert total_match(['a b', 'c'], ['d', 'e f']) == ['a b', 'c']\nassert total_match(['   '], ['a']) == ['a']\nassert total_match([], ['a']) == []\nassert total_match(['hi', 'hi', 'hi'], ['h', 'i', 'h', 'i']) == ['h', 'i', 'h', 'i']\n```",
+  "prompt_tokens": 369,
+  "completion_tokens": 2423
+}

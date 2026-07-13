@@ -1,0 +1,20 @@
+{
+  "task_id": "HumanEval/145",
+  "asserts": [
+    "assert order_by_points([]) == []",
+    "assert order_by_points([5]) == [5]",
+    "assert order_by_points([23, 5, 100, 41]) == [100, 5, 23, 41]",
+    "assert order_by_points([-3, -20, -111]) == [-20, -111, -3]",
+    "assert order_by_points([12, 21, -30, 3]) == [-30, 3, 12, 21]",
+    "assert order_by_points([9999, 12345, -54321]) == [-54321, 12345, 9999]",
+    "assert order_by_points([0, 10, -1]) == [0, -1, 10]",
+    "assert order_by_points([11, -11, 11]) == [-11, 11, 11]",
+    "assert order_by_points([1, 2, 3]) == [1, 2, 3]",
+    "assert order_by_points([30, 21, 12]) == [12, 21, 30]",
+    "assert order_by_points([-12, 3, -21, 30]) == [-21, -12, 3, 30]",
+    "assert order_by_points([8, 17, -26, 35]) == [-26, 8, 17, 35]"
+  ],
+  "raw": "```python\nassert order_by_points([]) == []\nassert order_by_points([5]) == [5]\nassert order_by_points([23, 5, 100, 41]) == [100, 5, 23, 41]\nassert order_by_points([-3, -20, -111]) == [-20, -111, -3]\nassert order_by_points([12, 21, -30, 3]) == [-30, 3, 12, 21]\nassert order_by_points([9999, 12345, -54321]) == [-54321, 12345, 9999]\nassert order_by_points([0, 10, -1]) == [0, -1, 10]\nassert order_by_points([11, -11, 11]) == [-11, 11, 11]\nassert order_by_points([1, 2, 3]) == [1, 2, 3]\nassert order_by_points([30, 21, 12]) == [12, 21, 30]\nassert order_by_points([-12, 3, -21, 30]) == [-21, -12, 3, 30]\nassert order_by_points([8, 17, -26, 35]) == [-26, 8, 17, 35]\nassert order_by_points([-999, -1000, -1]) == [-1000, -1,",
+  "prompt_tokens": 293,
+  "completion_tokens": 3072
+}

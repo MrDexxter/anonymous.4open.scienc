@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/127",
+  "asserts": [
+    "assert intersection((1, 5), (4, 8)) == \"NO\"",
+    "assert intersection((0, 10), (3, 7)) == \"NO\"",
+    "assert intersection((0, 10), (5, 12)) == \"YES\"",
+    "assert intersection((-5, -1), (-3, 2)) == \"YES\"",
+    "assert intersection((-10, -5), (-4, -1)) == \"NO\"",
+    "assert intersection((2, 2), (2, 2)) == \"NO\"",
+    "assert intersection((1, 3), (3, 5)) == \"NO\"",
+    "assert intersection((10, 20), (15, 25)) == \"YES\"",
+    "assert intersection((100, 200), (150, 151)) == \"NO\"",
+    "assert intersection((0, 2), (1, 3)) == \"NO\"",
+    "assert intersection((0, 3), (1, 4)) == \"YES\"",
+    "assert intersection((0, 4), (2, 6)) == \"YES\"",
+    "assert intersection((0, 6), (2, 5)) == \"YES\"",
+    "assert intersection((0, 8), (3, 7)) == \"NO\"",
+    "assert intersection((0, 12), (5, 10)) == \"YES\""
+  ],
+  "raw": "```python\nassert intersection((1, 5), (4, 8)) == \"NO\"\nassert intersection((0, 10), (3, 7)) == \"NO\"\nassert intersection((0, 10), (5, 12)) == \"YES\"\nassert intersection((-5, -1), (-3, 2)) == \"YES\"\nassert intersection((-10, -5), (-4, -1)) == \"NO\"\nassert intersection((2, 2), (2, 2)) == \"NO\"\nassert intersection((1, 3), (3, 5)) == \"NO\"\nassert intersection((10, 20), (15, 25)) == \"YES\"\nassert intersection((100, 200), (150, 151)) == \"NO\"\nassert intersection((0, 2), (1, 3)) == \"NO\"\nassert intersection((0, 3), (1, 4)) == \"YES\"\nassert intersection((0, 4), (2, 6)) == \"YES\"\nassert intersection((0, 6), (2, 5)) == \"YES\"\nassert intersection((0, 8), (3, 7)) == \"NO\"\nassert intersection((0, 12), (5, 10)) == \"YES\"\n```",
+  "prompt_tokens": 427,
+  "completion_tokens": 1594
+}

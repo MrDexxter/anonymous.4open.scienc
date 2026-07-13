@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/13",
+  "asserts": [
+    "assert greatest_common_divisor(48, 18) == 6",
+    "assert greatest_common_divisor(-48, 18) == 6",
+    "assert greatest_common_divisor(48, -18) == 6",
+    "assert greatest_common_divisor(-48, -18) == 6",
+    "assert greatest_common_divisor(13, 27) == 1",
+    "assert greatest_common_divisor(1_000_000, 250_000) == 250_000",
+    "assert greatest_common_divisor(7, 7) == 7",
+    "assert greatest_common_divisor(0, 9) == 9",
+    "assert greatest_common_divisor(9, 0) == 9",
+    "assert greatest_common_divisor(1_234_567_890, 987_654_321) == 9",
+    "assert greatest_common_divisor(2**20, 2**15) == 2**15",
+    "assert greatest_common_divisor(2**20, 3 * 2**10) == 2**10",
+    "assert greatest_common_divisor(17, 34) == 17",
+    "assert greatest_common_divisor(121, 11) == 11",
+    "assert greatest_common_divisor(101, 202) == 101"
+  ],
+  "raw": "```python\nassert greatest_common_divisor(48, 18) == 6\nassert greatest_common_divisor(-48, 18) == 6\nassert greatest_common_divisor(48, -18) == 6\nassert greatest_common_divisor(-48, -18) == 6\nassert greatest_common_divisor(13, 27) == 1\nassert greatest_common_divisor(1_000_000, 250_000) == 250_000\nassert greatest_common_divisor(7, 7) == 7\nassert greatest_common_divisor(0, 9) == 9\nassert greatest_common_divisor(9, 0) == 9\nassert greatest_common_divisor(1_234_567_890, 987_654_321) == 9\nassert greatest_common_divisor(2**20, 2**15) == 2**15\nassert greatest_common_divisor(2**20, 3 * 2**10) == 2**10\nassert greatest_common_divisor(17, 34) == 17\nassert greatest_common_divisor(121, 11) == 11\nassert greatest_common_divisor(101, 202) == 101\n```",
+  "prompt_tokens": 251,
+  "completion_tokens": 1018
+}

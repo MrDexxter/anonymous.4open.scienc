@@ -1,0 +1,23 @@
+{
+  "task_id": "418",
+  "asserts": [
+    "assert Find_Max([['A'], ['A', 'B'], ['A', 'B', 'C']]) == ['A', 'B', 'C']",
+    "assert Find_Max([['only']]) == ['only']",
+    "assert Find_Max([[], [1], [1, 2]]) == [1, 2]",
+    "assert Find_Max([[1, 2, 3], [4, 5], []]) == [1, 2, 3]",
+    "assert Find_Max([['a', 'b'], ['c', 'd', 'e'], ['f']]) == ['c', 'd', 'e']",
+    "assert Find_Max([['x', 'y'], ['p', 'q']]) == ['x', 'y']",
+    "assert Find_Max(['a', 'ab', 'abc', 'abcd']) == 'abcd'",
+    "assert Find_Max([('a',), ('b', 'c'), ('d', 'e', 'f', 'g')]) == ('d', 'e', 'f', 'g')",
+    "assert Find_Max([b'hi', b'hello', b'hey']) == b'hello'",
+    "assert Find_Max([{'a': 1}, {'b': 2, 'c': 3}, {}]) == {'b': 2, 'c': 3}",
+    "assert Find_Max([set(), {1, 2}, {3, 4, 5}]) == {3, 4, 5}",
+    "assert Find_Max([[[1]], [[1, 2]], [[1, 2, 3, 4]]]) == [[1, 2, 3, 4]]",
+    "assert Find_Max([['short'], [], ['medium', 'len']]) == ['medium', 'len']",
+    "assert Find_Max([range(5), range(3), range(7)]) == range(7)",
+    "assert Find_Max([list(), list('ab'), list('abcde')]) == list('abcde')"
+  ],
+  "raw": "```python\nassert Find_Max([['A'], ['A', 'B'], ['A', 'B', 'C']]) == ['A', 'B', 'C']\nassert Find_Max([['only']]) == ['only']\nassert Find_Max([[], [1], [1, 2]]) == [1, 2]\nassert Find_Max([[1, 2, 3], [4, 5], []]) == [1, 2, 3]\nassert Find_Max([['a', 'b'], ['c', 'd', 'e'], ['f']]) == ['c', 'd', 'e']\nassert Find_Max([['x', 'y'], ['p', 'q']]) == ['x', 'y']\nassert Find_Max(['a', 'ab', 'abc', 'abcd']) == 'abcd'\nassert Find_Max([('a',), ('b', 'c'), ('d', 'e', 'f', 'g')]) == ('d', 'e', 'f', 'g')\nassert Find_Max([b'hi', b'hello', b'hey']) == b'hello'\nassert Find_Max([{'a': 1}, {'b': 2, 'c': 3}, {}]) == {'b': 2, 'c': 3}\nassert Find_Max([set(), {1, 2}, {3, 4, 5}]) == {3, 4, 5}\nassert Find_Max([[[1]], [[1, 2]], [[1, 2, 3, 4]]]) == [[1, 2, 3, 4]]\nassert Find_Max([['short'], [], ['medium', 'len']]) == ['medium', 'len']\nassert Find_Max([range(5), range(3), range(7)]) == range(7)\nassert Find_Max([list(), list('ab'), list('abcde')]) == list('abcde')\n```",
+  "prompt_tokens": 228,
+  "completion_tokens": 1413
+}

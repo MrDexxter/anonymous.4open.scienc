@@ -1,0 +1,381 @@
+{
+  "conditions": {
+    "humaneval::baseline": {
+      "seeds": [
+        1337,
+        1338,
+        1339
+      ],
+      "per_seed_pass": {
+        "1337": 0.9141104294478528,
+        "1338": 0.901840490797546,
+        "1339": 0.9202453987730062
+      },
+      "pass_mean": 0.9120654396728017,
+      "pass_se": 0.005410534378455199,
+      "cost_mean": 0.03865356666666667,
+      "cost_se": 0.0003669589865063645,
+      "cost_per_problem": 0.00023713844580777095,
+      "n_instances": 489,
+      "oracle": 0.9120654396728016,
+      "fixed": 0,
+      "broke": 0,
+      "verbatim": 0,
+      "signal_precision": NaN,
+      "selectonly_acc": 0.0,
+      "streams": {
+        "explorer_in": 123999,
+        "explorer_out": 258902
+      },
+      "benchmark": "humaneval",
+      "pipeline": "baseline",
+      "explorer": "openai/gpt-oss-120b",
+      "label": "baseline"
+    },
+    "mbpp::baseline": {
+      "seeds": [
+        1337,
+        1338,
+        1339
+      ],
+      "per_seed_pass": {
+        "1337": 0.9182879377431906,
+        "1338": 0.9105058365758755,
+        "1339": 0.9221789883268483
+      },
+      "pass_mean": 0.9169909208819714,
+      "pass_se": 0.0034315840610435835,
+      "cost_mean": 0.0568392,
+      "cost_se": 0.000365492106617913,
+      "cost_per_problem": 0.00022116420233463035,
+      "n_instances": 771,
+      "oracle": 0.9169909208819714,
+      "fixed": 0,
+      "broke": 0,
+      "verbatim": 0,
+      "signal_precision": NaN,
+      "selectonly_acc": 0.0,
+      "streams": {
+        "explorer_in": 133704,
+        "explorer_out": 392868
+      },
+      "benchmark": "mbpp",
+      "pipeline": "baseline",
+      "explorer": "openai/gpt-oss-120b",
+      "label": "baseline"
+    },
+    "humaneval::big_model_loop": {
+      "seeds": [
+        1337,
+        1338,
+        1339
+      ],
+      "per_seed_pass": {
+        "1337": 0.950920245398773,
+        "1338": 0.9447852760736196,
+        "1339": 0.9570552147239264
+      },
+      "pass_mean": 0.950920245398773,
+      "pass_se": 0.003542026191347409,
+      "cost_mean": 0.6500255,
+      "cost_se": 0.0030200351079637104,
+      "cost_per_problem": 0.003987886503067485,
+      "n_instances": 489,
+      "oracle": 0.9631901840490797,
+      "fixed": 0,
+      "broke": 6,
+      "verbatim": 7,
+      "signal_precision": 0.9488636363636364,
+      "selectonly_acc": 0.3987730061349693,
+      "streams": {
+        "explorer_in": 4083843,
+        "explorer_out": 3410115,
+        "selector_in": 725222,
+        "selector_out": 262810
+      },
+      "benchmark": "humaneval",
+      "pipeline": "big_model_loop",
+      "explorer": "openai/gpt-oss-120b",
+      "label": "big_model_loop"
+    },
+    "mbpp::big_model_loop": {
+      "seeds": [
+        1337,
+        1338,
+        1339
+      ],
+      "per_seed_pass": {
+        "1337": 0.9377431906614786,
+        "1338": 0.933852140077821,
+        "1339": 0.933852140077821
+      },
+      "pass_mean": 0.9351491569390401,
+      "pass_se": 0.0012970168612191912,
+      "cost_mean": 0.9283170000000002,
+      "cost_se": 0.00035855084716119315,
+      "cost_per_problem": 0.0036121284046692612,
+      "n_instances": 771,
+      "oracle": 0.9546044098573282,
+      "fixed": 0,
+      "broke": 15,
+      "verbatim": 17,
+      "signal_precision": 0.9485488126649076,
+      "selectonly_acc": 0.9066147859922179,
+      "streams": {
+        "explorer_in": 5167217,
+        "explorer_out": 4880337,
+        "selector_in": 1583217,
+        "selector_out": 394432
+      },
+      "benchmark": "mbpp",
+      "pipeline": "big_model_loop",
+      "explorer": "openai/gpt-oss-120b",
+      "label": "big_model_loop"
+    },
+    "humaneval::pipeline": {
+      "seeds": [
+        1337,
+        1338,
+        1339
+      ],
+      "per_seed_pass": {
+        "1337": 0.9141104294478528,
+        "1338": 0.9386503067484663,
+        "1339": 0.9386503067484663
+      },
+      "pass_mean": 0.9304703476482619,
+      "pass_se": 0.008179959100204488,
+      "cost_mean": 0.07965148666666667,
+      "cost_se": 0.00012279757765435933,
+      "cost_per_problem": 0.000488659427402863,
+      "n_instances": 489,
+      "oracle": 0.8997955010224948,
+      "fixed": 26,
+      "broke": 11,
+      "verbatim": 0,
+      "signal_precision": 0.6874074074074074,
+      "selectonly_acc": 0.3619631901840491,
+      "streams": {
+        "explorer_in": 1959727,
+        "explorer_out": 1147023,
+        "selector_in": 695989,
+        "selector_out": 288369
+      },
+      "benchmark": "humaneval",
+      "pipeline": "pipeline",
+      "explorer": "Qwen/Qwen2.5-Coder-3B-Instruct",
+      "label": "pipeline"
+    },
+    "mbpp::pipeline": {
+      "seeds": [
+        1337,
+        1338,
+        1339
+      ],
+      "per_seed_pass": {
+        "1337": 0.9221789883268483,
+        "1338": 0.9105058365758755,
+        "1339": 0.933852140077821
+      },
+      "pass_mean": 0.9221789883268482,
+      "pass_se": 0.006739497305715484,
+      "cost_mean": 0.06719932666666667,
+      "cost_se": 0.00017193237763079376,
+      "cost_per_problem": 0.0002614759792477302,
+      "n_instances": 771,
+      "oracle": 0.6316472114137484,
+      "fixed": 227,
+      "broke": 3,
+      "verbatim": 1,
+      "signal_precision": 0.9255533199195171,
+      "selectonly_acc": 0.5810635538261998,
+      "streams": {
+        "explorer_in": 172199,
+        "explorer_out": 152683,
+        "selector_in": 324155,
+        "selector_out": 407200
+      },
+      "benchmark": "mbpp",
+      "pipeline": "pipeline",
+      "explorer": "Qwen/Qwen2.5-Coder-3B-Instruct",
+      "label": "pipeline"
+    },
+    "mbpp::pipeline (Qwen2.5-Coder-7B-Instruct explorer)": {
+      "seeds": [
+        1337,
+        1338,
+        1339
+      ],
+      "per_seed_pass": {
+        "1337": 0.9455252918287937,
+        "1338": 0.9299610894941635,
+        "1339": 0.9416342412451362
+      },
+      "pass_mean": 0.9390402075226977,
+      "pass_se": 0.004676460798267155,
+      "cost_mean": 0.06493697333333333,
+      "cost_se": 0.0007253759860084829,
+      "cost_per_problem": 0.00025267304798962386,
+      "n_instances": 771,
+      "oracle": 0.7717250324254216,
+      "fixed": 136,
+      "broke": 7,
+      "verbatim": 0,
+      "signal_precision": 0.9366306027820711,
+      "selectonly_acc": 0.728923476005188,
+      "streams": {
+        "explorer_in": 249688,
+        "explorer_out": 165618,
+        "selector_in": 315523,
+        "selector_out": 389483
+      },
+      "benchmark": "mbpp",
+      "pipeline": "pipeline",
+      "explorer": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "label": "pipeline (Qwen2.5-Coder-7B-Instruct explorer)"
+    },
+    "humaneval::slm_only": {
+      "seeds": [
+        1337,
+        1338,
+        1339
+      ],
+      "per_seed_pass": {
+        "1337": 0.7177914110429447,
+        "1338": 0.7239263803680982,
+        "1339": 0.6625766871165644
+      },
+      "pass_mean": 0.7014314928425357,
+      "pass_se": 0.01950795912918091,
+      "cost_mean": 0.021167046666666665,
+      "cost_se": 0.00010130443661448333,
+      "cost_per_problem": 0.00012985918200408996,
+      "n_instances": 489,
+      "oracle": 0.901840490797546,
+      "fixed": 0,
+      "broke": 98,
+      "verbatim": 405,
+      "signal_precision": 0.701780415430267,
+      "selectonly_acc": 0.35991820040899797,
+      "streams": {
+        "explorer_in": 1960096,
+        "explorer_out": 1150234,
+        "selector_in": 646006,
+        "selector_out": 97770
+      },
+      "benchmark": "humaneval",
+      "pipeline": "slm_only",
+      "explorer": "Qwen/Qwen2.5-Coder-3B-Instruct",
+      "label": "slm_only"
+    },
+    "mbpp::slm_only": {
+      "seeds": [
+        1337,
+        1338,
+        1339
+      ],
+      "per_seed_pass": {
+        "1337": 0.642023346303502,
+        "1338": 0.642023346303502,
+        "1339": 0.6809338521400778
+      },
+      "pass_mean": 0.6549935149156939,
+      "pass_se": 0.01297016861219195,
+      "cost_mean": 0.004182663333333334,
+      "cost_se": 2.9595975139272685e-05,
+      "cost_per_problem": 1.627495460440986e-05,
+      "n_instances": 771,
+      "oracle": 0.6316472114137484,
+      "fixed": 42,
+      "broke": 24,
+      "verbatim": 323,
+      "signal_precision": 0.9191321499013807,
+      "selectonly_acc": 0.5888456549935149,
+      "streams": {
+        "explorer_in": 171256,
+        "explorer_out": 152748,
+        "selector_in": 276696,
+        "selector_out": 116201
+      },
+      "benchmark": "mbpp",
+      "pipeline": "slm_only",
+      "explorer": "Qwen/Qwen2.5-Coder-3B-Instruct",
+      "label": "slm_only"
+    }
+  },
+  "pipeline_humaneval_cost_decomposition": {
+    "tokens": {
+      "explorer_in": 1959727,
+      "explorer_out": 1147023,
+      "selector_in": 695989,
+      "selector_out": 288369
+    },
+    "cost": {
+      "explorer_in": 0.01959727,
+      "explorer_out": 0.03441069,
+      "selector_in": 0.0695989,
+      "selector_out": 0.11534760000000001
+    },
+    "total": 0.23895446,
+    "synthesis_share": 0.7739822056470509,
+    "big_output_share": 0.4827179203937018
+  },
+  "significance": {
+    "humaneval::pipeline vs baseline": {
+      "n_paired": 489,
+      "a_only": 19,
+      "b_only": 10,
+      "net": 9,
+      "p_value": 0.13604594767093658
+    },
+    "humaneval::slm_only vs baseline": {
+      "n_paired": 489,
+      "a_only": 12,
+      "b_only": 115,
+      "net": -103,
+      "p_value": 2.8158175808425007e-22
+    },
+    "humaneval::big_model_loop vs baseline": {
+      "n_paired": 489,
+      "a_only": 23,
+      "b_only": 4,
+      "net": 19,
+      "p_value": 0.000310748815536499
+    },
+    "humaneval::big_model_loop vs pipeline": {
+      "n_paired": 489,
+      "a_only": 13,
+      "b_only": 3,
+      "net": 10,
+      "p_value": 0.021270751953125
+    },
+    "mbpp::pipeline vs baseline": {
+      "n_paired": 771,
+      "a_only": 24,
+      "b_only": 20,
+      "net": 4,
+      "p_value": 0.651587827208914
+    },
+    "mbpp::slm_only vs baseline": {
+      "n_paired": 771,
+      "a_only": 16,
+      "b_only": 218,
+      "net": -202,
+      "p_value": 1.785719262246294e-46
+    },
+    "mbpp::big_model_loop vs baseline": {
+      "n_paired": 771,
+      "a_only": 24,
+      "b_only": 10,
+      "net": 14,
+      "p_value": 0.024306510109454393
+    },
+    "mbpp::big_model_loop vs pipeline": {
+      "n_paired": 771,
+      "a_only": 20,
+      "b_only": 10,
+      "net": 10,
+      "p_value": 0.09873714670538902
+    }
+  }
+}

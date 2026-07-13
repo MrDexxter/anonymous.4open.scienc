@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/11",
+  "asserts": [
+    "assert string_xor('010', '110') == '100'",
+    "assert string_xor('101010', '000000') == '101010'",
+    "assert string_xor('1111', '0000') == '1111'",
+    "assert string_xor('0000', '1111') == '1111'",
+    "assert string_xor('111111', '111111') == '000000'",
+    "assert string_xor('1', '0') == '1'",
+    "assert string_xor('0', '1') == '1'",
+    "assert string_xor('1', '1') == '0'",
+    "assert string_xor('0', '0') == '0'",
+    "assert string_xor('11111111', '00000000') == '11111111'",
+    "assert string_xor('00000000', '11111111') == '11111111'",
+    "assert string_xor('1111111111111111', '0000000000000000') == '1111111111111111'",
+    "assert string_xor('0000000000000000', '1111111111111111') == '1111111111111111'",
+    "assert string_xor('111111111111111111111111', '000000000000000000000000') == '111111111111111111111111'"
+  ],
+  "raw": "```python\nassert string_xor('010', '110') == '100'\nassert string_xor('101010', '000000') == '101010'\nassert string_xor('1111', '0000') == '1111'\nassert string_xor('0000', '1111') == '1111'\nassert string_xor('111111', '111111') == '000000'\nassert string_xor('1', '0') == '1'\nassert string_xor('0', '1') == '1'\nassert string_xor('1', '1') == '0'\nassert string_xor('0', '0') == '0'\nassert string_xor('11111111', '00000000') == '11111111'\nassert string_xor('00000000', '11111111') == '11111111'\nassert string_xor('1111111111111111', '0000000000000000') == '1111111111111111'\nassert string_xor('0000000000000000', '1111111111111111') == '1111111111111111'\nassert string_xor('111111111111111111111111', '000000000000000000000000') == '111111111111111111111111'\n```",
+  "prompt_tokens": 201,
+  "completion_tokens": 442
+}

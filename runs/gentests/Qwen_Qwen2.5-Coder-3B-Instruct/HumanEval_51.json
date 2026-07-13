@@ -1,0 +1,21 @@
+{
+  "task_id": "HumanEval/51",
+  "asserts": [
+    "assert remove_vowels('') == ''",
+    "assert remove_vowels(\"abcdef\\nghijklm\") == 'bcdf\\nghjklm'",
+    "assert remove_vowels('abcdef') == 'bcdf'",
+    "assert remove_vowels('aaaaa') == ''",
+    "assert remove_vowels('aaBAA') == 'B'",
+    "assert remove_vowels('zbcd') == 'zbcd'",
+    "assert remove_vowels('quick brown fox') == 'qck brwn fx'",
+    "assert remove_vowels('AEIOUaeiou') == ''",
+    "assert remove_vowels('Hello, World!') == 'Hll, Wrld!'",
+    "assert remove_vowels('Python Programming') == 'Pythn Prgrmmng'",
+    "assert remove_vowels('1234567890') == '1234567890'",
+    "assert remove_vowels('AeIoUaeIoU') == ''",
+    "assert remove_vowels('BbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUuVvWwXxYyZz') == 'BCDFGHJKLMNPQRSTVWXYZ'"
+  ],
+  "raw": "```python\nassert remove_vowels('') == ''\nassert remove_vowels(\"abcdef\\nghijklm\") == 'bcdf\\nghjklm'\nassert remove_vowels('abcdef') == 'bcdf'\nassert remove_vowels('aaaaa') == ''\nassert remove_vowels('aaBAA') == 'B'\nassert remove_vowels('zbcd') == 'zbcd'\nassert remove_vowels('quick brown fox') == 'qck brwn fx'\nassert remove_vowels('AEIOUaeiou') == ''\nassert remove_vowels('Hello, World!') == 'Hll, Wrld!'\nassert remove_vowels('Python Programming') == 'Pythn Prgrmmng'\nassert remove_vowels('1234567890') == '1234567890'\nassert remove_vowels('AeIoUaeIoU') == ''\nassert remove_vowels('BbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUuVvWwXxYyZz') == 'BCDFGHJKLMNPQRSTVWXYZ'\nassert remove_vowels('') == ''\nassert remove_vowels('1234567890') == '1234567890'\n```",
+  "prompt_tokens": 245,
+  "completion_tokens": 310
+}

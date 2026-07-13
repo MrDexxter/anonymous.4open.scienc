@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/91",
+  "asserts": [
+    "assert is_bored(\"\") == 0",
+    "assert is_bored(\"Hello world\") == 0",
+    "assert is_bored(\"I love coding\") == 1",
+    "assert is_bored(\"We think I love coding\") == 0",
+    "assert is_bored(\"The sky is blue. I enjoy the view\") == 1",
+    "assert is_bored(\"I went home. The night was quiet. I slept well\") == 2",
+    "assert is_bored(\"First sentence.   I am here.Second?I think so!\") == 2",
+    "assert is_bored(\"Wow! I can't believe it? I did it.\") == 2",
+    "assert is_bored(\"I? Are you sure.\") == 1",
+    "assert is_bored(\"i love it. I love it.\") == 1",
+    "assert is_bored(\"Inside the house. I am inside.\") == 1",
+    "assert is_bored(\"   I am late.   I will hurry.\") == 2",
+    "assert is_bored(\"I love it.. What about you?\") == 1",
+    "assert is_bored(\"Hello\\nI am here.\") == 1",
+    "assert is_bored(\"I am happy!   ! I am sad?\") == 2"
+  ],
+  "raw": "```python\nassert is_bored(\"\") == 0\nassert is_bored(\"Hello world\") == 0\nassert is_bored(\"I love coding\") == 1\nassert is_bored(\"We think I love coding\") == 0\nassert is_bored(\"The sky is blue. I enjoy the view\") == 1\nassert is_bored(\"I went home. The night was quiet. I slept well\") == 2\nassert is_bored(\"First sentence.   I am here.Second?I think so!\") == 2\nassert is_bored(\"Wow! I can't believe it? I did it.\") == 2\nassert is_bored(\"I? Are you sure.\") == 1\nassert is_bored(\"i love it. I love it.\") == 1\nassert is_bored(\"Inside the house. I am inside.\") == 1\nassert is_bored(\"   I am late.   I will hurry.\") == 2\nassert is_bored(\"I love it.. What about you?\") == 1\nassert is_bored(\"Hello\\nI am here.\") == 1\nassert is_bored(\"I am happy!   ! I am sad?\") == 2\n```",
+  "prompt_tokens": 285,
+  "completion_tokens": 1461
+}

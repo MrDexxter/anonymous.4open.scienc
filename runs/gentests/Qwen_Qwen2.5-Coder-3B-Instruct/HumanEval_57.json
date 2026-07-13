@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/57",
+  "asserts": [
+    "assert monotonic([1, 2, 4, 20]) == True",
+    "assert monotonic([1, 20, 4, 10]) == False",
+    "assert monotonic([4, 1, 0, -10]) == True",
+    "assert monotonic([10, 10, 10, 10]) == True",
+    "assert monotonic([]) == True",
+    "assert monotonic([7]) == True",
+    "assert monotonic([1, 3, 2]) == False",
+    "assert monotonic([10, 20, 20, 30]) == True",
+    "assert monotonic([30, 20, 20, 10]) == True",
+    "assert monotonic([1, 1, 1, 1, 1]) == True",
+    "assert monotonic([-5, -4, -3, -2, -1]) == True",
+    "assert monotonic([0, 0, 0, 0, 0]) == True",
+    "assert monotonic([1, 2, 3, 2]) == False",
+    "assert monotonic([10, 10, 9, 8, 7]) == True"
+  ],
+  "raw": "```python\nassert monotonic([1, 2, 4, 20]) == True\nassert monotonic([1, 20, 4, 10]) == False\nassert monotonic([4, 1, 0, -10]) == True\nassert monotonic([10, 10, 10, 10]) == True\nassert monotonic([]) == True\nassert monotonic([7]) == True\nassert monotonic([1, 3, 2]) == False\nassert monotonic([10, 20, 20, 30]) == True\nassert monotonic([30, 20, 20, 10]) == True\nassert monotonic([1, 1, 1, 1, 1]) == True\nassert monotonic([-5, -4, -3, -2, -1]) == True\nassert monotonic([0, 0, 0, 0, 0]) == True\nassert monotonic([1, 2, 3, 2]) == False\nassert monotonic([10, 10, 9, 8, 7]) == True\n```",
+  "prompt_tokens": 211,
+  "completion_tokens": 265
+}

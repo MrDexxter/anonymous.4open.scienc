@@ -1,0 +1,23 @@
+{
+  "task_id": "405",
+  "asserts": [
+    "assert check_tuplex((\"w\", 3, \"r\", \"e\", \"s\", \"o\", \"u\", \"r\", \"c\", \"e\"), 'r') == True",
+    "assert check_tuplex((10, 20, 30, 40), 30) == True",
+    "assert check_tuplex((10, 20, 30, 40), 25) == False",
+    "assert check_tuplex(('a', 'b', 'a', 'c'), 'a') == True",
+    "assert check_tuplex((None, 0, False), None) == True",
+    "assert check_tuplex((True, False, 0, 1), True) == True",
+    "assert check_tuplex((3.14, 2.71, 1.0), 2.71) == True",
+    "assert check_tuplex((), 'anything') == False",
+    "assert check_tuplex(((1, 2), (3, 4)), (3, 4)) == True",
+    "assert check_tuplex((1+2j, 3+4j), 3+4j) == True",
+    "assert check_tuplex((\"longstringexample\", \"short\"), \"short\") == True",
+    "assert check_tuplex((b'bytes', b'byte2'), b'byte2') == True",
+    "assert check_tuplex(([1, 2], [3, 4]), [3, 4]) == True",
+    "assert check_tuplex((1, '1', 2), '1') == True",
+    "assert check_tuplex((1, '1', 2), 1) == True"
+  ],
+  "raw": "```python\nassert check_tuplex((\"w\", 3, \"r\", \"e\", \"s\", \"o\", \"u\", \"r\", \"c\", \"e\"), 'r') == True\nassert check_tuplex((10, 20, 30, 40), 30) == True\nassert check_tuplex((10, 20, 30, 40), 25) == False\nassert check_tuplex(('a', 'b', 'a', 'c'), 'a') == True\nassert check_tuplex((None, 0, False), None) == True\nassert check_tuplex((True, False, 0, 1), True) == True\nassert check_tuplex((3.14, 2.71, 1.0), 2.71) == True\nassert check_tuplex((), 'anything') == False\nassert check_tuplex(((1, 2), (3, 4)), (3, 4)) == True\nassert check_tuplex((1+2j, 3+4j), 3+4j) == True\nassert check_tuplex((\"longstringexample\", \"short\"), \"short\") == True\nassert check_tuplex((b'bytes', b'byte2'), b'byte2') == True\nassert check_tuplex(([1, 2], [3, 4]), [3, 4]) == True\nassert check_tuplex((1, '1', 2), '1') == True\nassert check_tuplex((1, '1', 2), 1) == True\n```",
+  "prompt_tokens": 243,
+  "completion_tokens": 664
+}

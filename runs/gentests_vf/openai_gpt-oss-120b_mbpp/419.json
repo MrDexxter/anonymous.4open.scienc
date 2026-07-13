@@ -1,0 +1,23 @@
+{
+  "task_id": "419",
+  "asserts": [
+    "assert round_and_sum([]) == 0",
+    "assert round_and_sum([0.0]) == 0",
+    "assert round_and_sum([2.5]) == 2",
+    "assert round_and_sum([3.5]) == 4",
+    "assert round_and_sum([-2.5]) == -2",
+    "assert round_and_sum([-3.5]) == -4",
+    "assert round_and_sum([1.2, 2.8, -1.6, -2.3]) == 0",
+    "assert round_and_sum([10, 20, 30]) == 180",
+    "assert round_and_sum([0.4, 0.5, 0.6]) == 3",
+    "assert round_and_sum([-0.4, -0.5, -0.6]) == -3",
+    "assert round_and_sum([1000.49, 1000.5, 1000.51]) == 9003",
+    "assert round_and_sum([-1000.49, -1000.5, -1000.51]) == -9003",
+    "assert round_and_sum([0.99, 0.99, 0.99, 0.99, 0.99]) == 25",
+    "assert round_and_sum([-0.99, -0.99, -0.99, -0.99]) == -16",
+    "assert round_and_sum([1.4, -1.4, 1.4, -1.4, 1.4, -1.4, 1.4, -1.4, 1.4, -1.4]) == 0"
+  ],
+  "raw": "```python\nassert round_and_sum([]) == 0\nassert round_and_sum([0.0]) == 0\nassert round_and_sum([2.5]) == 2\nassert round_and_sum([3.5]) == 4\nassert round_and_sum([-2.5]) == -2\nassert round_and_sum([-3.5]) == -4\nassert round_and_sum([1.2, 2.8, -1.6, -2.3]) == 0\nassert round_and_sum([10, 20, 30]) == 180\nassert round_and_sum([0.4, 0.5, 0.6]) == 3\nassert round_and_sum([-0.4, -0.5, -0.6]) == -3\nassert round_and_sum([1000.49, 1000.5, 1000.51]) == 9003\nassert round_and_sum([-1000.49, -1000.5, -1000.51]) == -9003\nassert round_and_sum([0.99, 0.99, 0.99, 0.99, 0.99]) == 25\nassert round_and_sum([-0.99, -0.99, -0.99, -0.99]) == -16\nassert round_and_sum([1.4, -1.4, 1.4, -1.4, 1.4, -1.4, 1.4, -1.4, 1.4, -1.4]) == 0\n```",
+  "prompt_tokens": 265,
+  "completion_tokens": 2101
+}

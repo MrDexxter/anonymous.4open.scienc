@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/27",
+  "asserts": [
+    "assert flip_case('Hello') == 'hELLO'",
+    "assert flip_case('WORLD') == 'world'",
+    "assert flip_case('Python3.8') == 'pYTHON3.8'",
+    "assert flip_case('123abcABC') == '123ABCabc'",
+    "assert flip_case('') == ''",
+    "assert flip_case('aAaAaA') == 'AaAaAa'",
+    "assert flip_case('!@#$%^&*()') == '!@#$%^&*()'",
+    "assert flip_case('MixedCASE123') == 'mIXEDcase123'",
+    "assert flip_case('ALLUPPER') == 'allupper'",
+    "assert flip_case('alllower') == 'ALLLOWER'",
+    "assert flip_case('1234567890') == '1234567890'",
+    "assert flip_case('NoChangeHere') == 'nOCHANGEHERE'",
+    "assert flip_case('CAMELCase') == 'cAMELcase'",
+    "assert flip_case('snake_case') == 'SNAKE_CASE'"
+  ],
+  "raw": "```python\nassert flip_case('Hello') == 'hELLO'\nassert flip_case('WORLD') == 'world'\nassert flip_case('Python3.8') == 'pYTHON3.8'\nassert flip_case('123abcABC') == '123ABCabc'\nassert flip_case('') == ''\nassert flip_case('aAaAaA') == 'AaAaAa'\nassert flip_case('!@#$%^&*()') == '!@#$%^&*()'\nassert flip_case('MixedCASE123') == 'mIXEDcase123'\nassert flip_case('ALLUPPER') == 'allupper'\nassert flip_case('alllower') == 'ALLLOWER'\nassert flip_case('1234567890') == '1234567890'\nassert flip_case('NoChangeHere') == 'nOCHANGEHERE'\nassert flip_case('CAMELCase') == 'cAMELcase'\nassert flip_case('snake_case') == 'SNAKE_CASE'\n```",
+  "prompt_tokens": 167,
+  "completion_tokens": 230
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "17",
+  "asserts": [
+    "assert square_perimeter(10) == 40",
+    "assert square_perimeter(0) == 0",
+    "assert square_perimeter(1) == 4",
+    "assert square_perimeter(2.5) == 10.0",
+    "assert square_perimeter(-3) == -12",
+    "assert square_perimeter(1000000) == 4000000",
+    "assert square_perimeter(7.75) == 31.0",
+    "assert square_perimeter(3.14159) == 12.56636",
+    "assert square_perimeter(0.0001) == 0.0004",
+    "assert square_perimeter(-123456) == -493824",
+    "assert square_perimeter(True) == 4",
+    "assert square_perimeter(False) == 0",
+    "assert square_perimeter(2500) == 10000",
+    "assert square_perimeter(-0.5) == -2.0",
+    "assert square_perimeter(99999) == 399996"
+  ],
+  "raw": "```python\nassert square_perimeter(10) == 40\nassert square_perimeter(0) == 0\nassert square_perimeter(1) == 4\nassert square_perimeter(2.5) == 10.0\nassert square_perimeter(-3) == -12\nassert square_perimeter(1000000) == 4000000\nassert square_perimeter(7.75) == 31.0\nassert square_perimeter(3.14159) == 12.56636\nassert square_perimeter(0.0001) == 0.0004\nassert square_perimeter(-123456) == -493824\nassert square_perimeter(True) == 4\nassert square_perimeter(False) == 0\nassert square_perimeter(2500) == 10000\nassert square_perimeter(-0.5) == -2.0\nassert square_perimeter(99999) == 399996\n```",
+  "prompt_tokens": 213,
+  "completion_tokens": 866
+}

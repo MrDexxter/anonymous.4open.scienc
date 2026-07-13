@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/99",
+  "asserts": [
+    "assert closest_integer(\"0\") == 0",
+    "assert closest_integer(\"0.4\") == 0",
+    "assert closest_integer(\"0.5\") == 1",
+    "assert closest_integer(\"-0.5\") == -1",
+    "assert closest_integer(\"2.3\") == 2",
+    "assert closest_integer(\"2.7\") == 3",
+    "assert closest_integer(\"-2.3\") == -2",
+    "assert closest_integer(\"-2.7\") == -3",
+    "assert closest_integer(\"123456789.5\") == 123456790",
+    "assert closest_integer(\"-123456789.5\") == -123456790",
+    "assert closest_integer(\"1e2\") == 100",
+    "assert closest_integer(\"-1e-1\") == 0",
+    "assert closest_integer(\"+3.5\") == 4",
+    "assert closest_integer(\"004.49\") == 4",
+    "assert closest_integer(\"-004.51\") == -5"
+  ],
+  "raw": "```python\nassert closest_integer(\"0\") == 0\nassert closest_integer(\"0.4\") == 0\nassert closest_integer(\"0.5\") == 1\nassert closest_integer(\"-0.5\") == -1\nassert closest_integer(\"2.3\") == 2\nassert closest_integer(\"2.7\") == 3\nassert closest_integer(\"-2.3\") == -2\nassert closest_integer(\"-2.7\") == -3\nassert closest_integer(\"123456789.5\") == 123456790\nassert closest_integer(\"-123456789.5\") == -123456790\nassert closest_integer(\"1e2\") == 100\nassert closest_integer(\"-1e-1\") == 0\nassert closest_integer(\"+3.5\") == 4\nassert closest_integer(\"004.49\") == 4\nassert closest_integer(\"-004.51\") == -5\n```",
+  "prompt_tokens": 332,
+  "completion_tokens": 977
+}

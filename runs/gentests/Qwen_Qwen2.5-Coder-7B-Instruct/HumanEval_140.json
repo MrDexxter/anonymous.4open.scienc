@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/140",
+  "asserts": [
+    "assert fix_spaces(\"Example\") == \"Example\"",
+    "assert fix_spaces(\"Example 1\") == \"Example_1\"",
+    "assert fix_spaces(\" Example 2\") == \"_Example_2\"",
+    "assert fix_spaces(\" Example   3\") == \"_Example-3\"",
+    "assert fix_spaces(\"NoSpacesHere\") == \"NoSpacesHere\"",
+    "assert fix_spaces(\"  Leading spaces\") == \"__Leading_spaces\"",
+    "assert fix_spaces(\"Trailing spaces  \") == \"Trailing_spaces__\"",
+    "assert fix_spaces(\"  Both  \") == \"__Both__\"",
+    "assert fix_spaces(\"Multiple   spaces\") == \"Multiple-spaces\"",
+    "assert fix_spaces(\"Single  space\") == \"Single_space\"",
+    "assert fix_spaces(\"One     Two\") == \"One-Two\"",
+    "assert fix_spaces(\"  Consecutive   Spaces  \") == \"__Consecutive-Spaces__\"",
+    "assert fix_spaces(\"\") == \"\"",
+    "assert fix_spaces(\" \") == \"_\"",
+    "assert fix_spaces(\"   \") == \"-\""
+  ],
+  "raw": "```python\nassert fix_spaces(\"Example\") == \"Example\"\nassert fix_spaces(\"Example 1\") == \"Example_1\"\nassert fix_spaces(\" Example 2\") == \"_Example_2\"\nassert fix_spaces(\" Example   3\") == \"_Example-3\"\nassert fix_spaces(\"NoSpacesHere\") == \"NoSpacesHere\"\nassert fix_spaces(\"  Leading spaces\") == \"__Leading_spaces\"\nassert fix_spaces(\"Trailing spaces  \") == \"Trailing_spaces__\"\nassert fix_spaces(\"  Both  \") == \"__Both__\"\nassert fix_spaces(\"Multiple   spaces\") == \"Multiple-spaces\"\nassert fix_spaces(\"Single  space\") == \"Single_space\"\nassert fix_spaces(\"One     Two\") == \"One-Two\"\nassert fix_spaces(\"  Consecutive   Spaces  \") == \"__Consecutive-Spaces__\"\nassert fix_spaces(\"\") == \"\"\nassert fix_spaces(\" \") == \"_\"\nassert fix_spaces(\"   \") == \"-\"\n```",
+  "prompt_tokens": 225,
+  "completion_tokens": 196
+}

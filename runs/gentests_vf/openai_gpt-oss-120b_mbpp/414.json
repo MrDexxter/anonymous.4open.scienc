@@ -1,0 +1,23 @@
+{
+  "task_id": "414",
+  "asserts": [
+    "assert overlapping([1,2,3,4,5],[6,7,8,9]) == False",
+    "assert overlapping([1,2,3],[3,4,5]) == True",
+    "assert overlapping([], [1,2,3]) == False",
+    "assert overlapping([1,2,3], []) == False",
+    "assert overlapping([], []) == False",
+    "assert overlapping(['a','b','c'], ['d','e','f']) == False",
+    "assert overlapping(['a','b','c'], ['c','d','e']) == True",
+    "assert overlapping((1,2,3), [3,4]) == True",
+    "assert overlapping([True], [1]) == True",
+    "assert overlapping([None], [None]) == True",
+    "assert overlapping([1,2,3], [4,5,6,7,8,9,10]) == False",
+    "assert overlapping([1,2,2,3], [2]) == True",
+    "assert overlapping(['apple','banana'], ['cherry','banana','date']) == True",
+    "assert overlapping([0], [False]) == True",
+    "assert overlapping([1.0], [1]) == True"
+  ],
+  "raw": "```python\nassert overlapping([1,2,3,4,5],[6,7,8,9]) == False\nassert overlapping([1,2,3],[3,4,5]) == True\nassert overlapping([], [1,2,3]) == False\nassert overlapping([1,2,3], []) == False\nassert overlapping([], []) == False\nassert overlapping(['a','b','c'], ['d','e','f']) == False\nassert overlapping(['a','b','c'], ['c','d','e']) == True\nassert overlapping((1,2,3), [3,4]) == True\nassert overlapping([True], [1]) == True\nassert overlapping([None], [None]) == True\nassert overlapping([1,2,3], [4,5,6,7,8,9,10]) == False\nassert overlapping([1,2,2,3], [2]) == True\nassert overlapping(['apple','banana'], ['cherry','banana','date']) == True\nassert overlapping([0], [False]) == True\nassert overlapping([1.0], [1]) == True\n```",
+  "prompt_tokens": 227,
+  "completion_tokens": 1132
+}

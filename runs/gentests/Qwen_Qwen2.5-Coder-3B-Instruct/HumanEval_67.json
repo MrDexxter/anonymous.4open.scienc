@@ -1,0 +1,20 @@
+{
+  "task_id": "HumanEval/67",
+  "asserts": [
+    "assert fruit_distribution(\"5 apples and 6 oranges\", 19) == 8",
+    "assert fruit_distribution(\"0 apples and 1 oranges\", 3) == 2",
+    "assert fruit_distribution(\"2 apples and 3 oranges\", 100) == 95",
+    "assert fruit_distribution(\"100 apples and 1 oranges\", 120) == 19",
+    "assert fruit_distribution(\"1 apple and 0 oranges\", 4) == 3",
+    "assert fruit_distribution(\"0 apples and 0 oranges\", 0) == 0",
+    "assert fruit_distribution(\"10 apples and 10 oranges\", 20) == 0",
+    "assert fruit_distribution(\"100 apples and 100 oranges\", 300) == 0",
+    "assert fruit_distribution(\"1 apple and 1 orange\", 2) == 0",
+    "assert fruit_distribution(\"10 apples and 100 oranges\", 101) == 0",
+    "assert fruit_distribution(\"100 apples and 100 oranges\", 200) == 0",
+    "assert fruit_distribution(\"1 apple and 100 oranges\", 101) == 0"
+  ],
+  "raw": "```python\nassert fruit_distribution(\"5 apples and 6 oranges\", 19) == 8\nassert fruit_distribution(\"0 apples and 1 oranges\", 3) == 2\nassert fruit_distribution(\"2 apples and 3 oranges\", 100) == 95\nassert fruit_distribution(\"100 apples and 1 oranges\", 120) == 19\nassert fruit_distribution(\"1 apple and 0 oranges\", 4) == 3\nassert fruit_distribution(\"0 apples and 0 oranges\", 0) == 0\nassert fruit_distribution(\"10 apples and 10 oranges\", 20) == 0\nassert fruit_distribution(\"100 apples and 100 oranges\", 300) == 0\nassert fruit_distribution(\"1 apple and 1 orange\", 2) == 0\nassert fruit_distribution(\"10 apples and 100 oranges\", 101) == 0\nassert fruit_distribution(\"100 apples and 100 oranges\", 200) == 0\nassert fruit_distribution(\"1 apple and 100 oranges\", 101) == 0\nassert fruit_distribution(\"100 apples and 100 oranges\", 200) == 0\nassert fruit_distribution(\"1 apple and 100 oranges\", 101) == 0\n```",
+  "prompt_tokens": 345,
+  "completion_tokens": 300
+}

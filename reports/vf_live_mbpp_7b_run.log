@@ -1,0 +1,19 @@
+VF-LIVE [mbpp]: authoring/loading openai/gpt-oss-120b asserts for 257 problems ...
+VF-LIVE [mbpp]: 257 problems × 3 seeds; asserts for 257/257; authoring $0.0577/run
+
+================================================================================
+VERIFICATION-FIRST LIVE PIPELINE [mbpp] — big-model-authored asserts as feedback
+  explorer = Qwen/Qwen2.5-Coder-7B-Instruct   (config configs/experiments/pipeline_7b_explorer.yaml)
+================================================================================
+  pass@1          = 0.9170 ± 0.0052   per-seed [0.9222, 0.9066, 0.9222]
+  explorer ORACLE = 0.7536 ± 0.0153   per-seed [0.7743, 0.7237, 0.7626]
+  big-model calls = 48.9%   accepted 394/771, escalated 377/771
+  cost/run        = $0.0474 (loop+synth) + $0.0577 (authoring) = $0.1052 full
+  acceptance precision = 0.9772  false-accepts=9/394
+
+  per-instance McNemar (exact):
+    VF-live vs baseline                     n=771 vf_only=21 other_only=21 net=+0 p=1.0000 [n.s.]
+    VF-live vs pipeline-3B(always-synth)    n=771 vf_only=15 other_only=19 net=-4 p=0.6076 [n.s.]
+    VF-live vs pipeline-7B(always-synth)    n=771 vf_only=8 other_only=25 net=-17 p=0.0046 [SIGNIFICANT]
+
+wrote reports/vf_live_mbpp_7b_results.json + reports/vf_live_mbpp_7b_instances.jsonl

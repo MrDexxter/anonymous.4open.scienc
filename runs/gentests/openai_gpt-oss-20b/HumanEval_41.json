@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/41",
+  "asserts": [
+    "assert car_race_collision(0) == 0",
+    "assert car_race_collision(1) == 1",
+    "assert car_race_collision(2) == 4",
+    "assert car_race_collision(3) == 9",
+    "assert car_race_collision(4) == 16",
+    "assert car_race_collision(5) == 25",
+    "assert car_race_collision(10) == 100",
+    "assert car_race_collision(11) == 121",
+    "assert car_race_collision(12) == 144",
+    "assert car_race_collision(13) == 169",
+    "assert car_race_collision(14) == 196",
+    "assert car_race_collision(15) == 225",
+    "assert car_race_collision(100) == 10000",
+    "assert car_race_collision(101) == 10201",
+    "assert car_race_collision(999) == 998001"
+  ],
+  "raw": "```python\nassert car_race_collision(0) == 0\nassert car_race_collision(1) == 1\nassert car_race_collision(2) == 4\nassert car_race_collision(3) == 9\nassert car_race_collision(4) == 16\nassert car_race_collision(5) == 25\nassert car_race_collision(10) == 100\nassert car_race_collision(11) == 121\nassert car_race_collision(12) == 144\nassert car_race_collision(13) == 169\nassert car_race_collision(14) == 196\nassert car_race_collision(15) == 225\nassert car_race_collision(100) == 10000\nassert car_race_collision(101) == 10201\nassert car_race_collision(999) == 998001\n```",
+  "prompt_tokens": 329,
+  "completion_tokens": 1144
+}

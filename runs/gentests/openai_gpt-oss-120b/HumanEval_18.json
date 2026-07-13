@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/18",
+  "asserts": [
+    "assert how_many_times('', 'a') == 0",
+    "assert how_many_times('a', 'a') == 1",
+    "assert how_many_times('abc', 'd') == 0",
+    "assert how_many_times('aaaa', 'aa') == 3",
+    "assert how_many_times('aaaaa', 'aa') == 4",
+    "assert how_many_times('ababab', 'aba') == 2",
+    "assert how_many_times('ababab', 'ab') == 3",
+    "assert how_many_times('abcabcabc', 'abc') == 3",
+    "assert how_many_times('abcabcabc', 'bca') == 2",
+    "assert how_many_times('aaaa', 'a') == 4",
+    "assert how_many_times('aaaa', 'aaa') == 2",
+    "assert how_many_times('xyz', 'xyz') == 1",
+    "assert how_many_times('xyz', 'xyzz') == 0",
+    "assert how_many_times('\ud83d\ude00\ud83d\ude00\ud83d\ude00', '\ud83d\ude00') == 3",
+    "assert how_many_times('\ud83d\ude00\ud83d\ude00\ud83d\ude00', '\ud83d\ude00\ud83d\ude00') == 2"
+  ],
+  "raw": "```python\nassert how_many_times('', 'a') == 0\nassert how_many_times('a', 'a') == 1\nassert how_many_times('abc', 'd') == 0\nassert how_many_times('aaaa', 'aa') == 3\nassert how_many_times('aaaaa', 'aa') == 4\nassert how_many_times('ababab', 'aba') == 2\nassert how_many_times('ababab', 'ab') == 3\nassert how_many_times('abcabcabc', 'abc') == 3\nassert how_many_times('abcabcabc', 'bca') == 2\nassert how_many_times('aaaa', 'a') == 4\nassert how_many_times('aaaa', 'aaa') == 2\nassert how_many_times('xyz', 'xyz') == 1\nassert how_many_times('xyz', 'xyzz') == 0\nassert how_many_times('\ud83d\ude00\ud83d\ude00\ud83d\ude00', '\ud83d\ude00') == 3\nassert how_many_times('\ud83d\ude00\ud83d\ude00\ud83d\ude00', '\ud83d\ude00\ud83d\ude00') == 2\n```",
+  "prompt_tokens": 266,
+  "completion_tokens": 1164
+}

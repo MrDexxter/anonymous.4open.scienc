@@ -1,0 +1,23 @@
+{
+  "task_id": "476",
+  "asserts": [
+    "assert big_sum([1, 2, 3]) == 4",
+    "assert big_sum([5]) == 10",
+    "assert big_sum([-2, -5, -1]) == -6",
+    "assert big_sum([0, 0, 0]) == 0",
+    "assert big_sum([100, 200, 300, 400]) == 500",
+    "assert big_sum([-10, 0, 10, 20]) == 10",
+    "assert big_sum([7, 7, 7, 7]) == 14",
+    "assert big_sum([3, -3, 2, -2]) == 0",
+    "assert big_sum([1.5, 2.5, 3.5]) == 5.0",
+    "assert big_sum([-1.2, -3.4]) == -4.6",
+    "assert big_sum([999999999, -999999999]) == 0",
+    "assert big_sum([2, 4, 6, 8, 10]) == 12",
+    "assert big_sum([-100, 50, 150]) == 50",
+    "assert big_sum([0]) == 0",
+    "assert big_sum([-5, 5, -5, 5]) == 0"
+  ],
+  "raw": "```python\nassert big_sum([1, 2, 3]) == 4\nassert big_sum([5]) == 10\nassert big_sum([-2, -5, -1]) == -6\nassert big_sum([0, 0, 0]) == 0\nassert big_sum([100, 200, 300, 400]) == 500\nassert big_sum([-10, 0, 10, 20]) == 10\nassert big_sum([7, 7, 7, 7]) == 14\nassert big_sum([3, -3, 2, -2]) == 0\nassert big_sum([1.5, 2.5, 3.5]) == 5.0\nassert big_sum([-1.2, -3.4]) == -4.6\nassert big_sum([999999999, -999999999]) == 0\nassert big_sum([2, 4, 6, 8, 10]) == 12\nassert big_sum([-100, 50, 150]) == 50\nassert big_sum([0]) == 0\nassert big_sum([-5, 5, -5, 5]) == 0\n```",
+  "prompt_tokens": 218,
+  "completion_tokens": 1271
+}

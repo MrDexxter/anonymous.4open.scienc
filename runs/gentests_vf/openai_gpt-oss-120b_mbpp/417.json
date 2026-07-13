@@ -1,0 +1,24 @@
+{
+  "task_id": "417",
+  "asserts": [
+    "assert group_tuples([('x', 'y'), ('x', 'z'), ('w', 't')]) == [('x', 'y', 'z'), ('w', 't')]",
+    "assert group_tuples([]) == []",
+    "assert group_tuples([('a', 1)]) == [('a', 1)]",
+    "assert group_tuples([('b', 2), ('b', 3), ('b', 4)]) == [('b', 2, 3, 4)]",
+    "assert group_tuples([('c', 'd'), ('e', 'f'), ('g', 'h')]) == [('c', 'd'), ('e', 'f'), ('g', 'h')]",
+    "assert group_tuples([('i', 10), ('j', 20), ('i', 30), ('k', 40), ('j', 50)]) == [('i', 10, 30), ('j', 20, 50), ('k', 40)]",
+    "assert group_tuples([(1, 'one'), (2, 'two'), (1, 'uno'), (3, 'three'), (2, 'dos')]) == [(1, 'one', 'uno'), (2, 'two', 'dos'), (3, 'three')]",
+    "assert group_tuples([('m', 'first'), ('n', 'solo'), ('m', 'second'), ('m', 'third')]) == [('m', 'first', 'second', 'third'), ('n', 'solo')]",
+    "assert group_tuples([('p', 'x'), ('p', 'x'), ('q', 'y')]) == [('p', 'x', 'x'), ('q', 'y')]",
+    "assert group_tuples([(None, 'null'), ('a', 1), (None, 'none')]) == [(None, 'null', 'none'), ('a', 1)]",
+    "assert group_tuples([('r', 0), ('s', -1), ('r', -2), ('s', -3), ('t', -4)]) == [('r', 0, -2), ('s', -1, -3), ('t', -4)]",
+    "assert group_tuples([('bool', True), ('bool', False), ('flag', True)]) == [('bool', True, False), ('flag', True)]",
+    "assert group_tuples([('space', 'a b'), ('space', 'c d'), ('other', 'e f')]) == [('space', 'a b', 'c d'), ('other', 'e f')]",
+    "assert group_tuples([('x', 1), ('y', 2), ('x', 3), ('y', 4), ('z', 5), ('x', 6)]) == [('x', 1, 3, 6), ('y', 2, 4), ('z', 5)]",
+    "assert group_tuples([('dup', 'a'), ('dup', 'a'), ('dup', 'b'), ('unique', 'c')]) == [('dup', 'a', 'a', 'b'), ('unique', 'c')]",
+    "assert group_tuples([('mix', 1), ('mix', 'two'), ('mix', 3.0), ('alone', None)]) == [('mix', 1, 'two', 3.0), ('alone', None)]"
+  ],
+  "raw": "```python\nassert group_tuples([('x', 'y'), ('x', 'z'), ('w', 't')]) == [('x', 'y', 'z'), ('w', 't')]\nassert group_tuples([]) == []\nassert group_tuples([('a', 1)]) == [('a', 1)]\nassert group_tuples([('b', 2), ('b', 3), ('b', 4)]) == [('b', 2, 3, 4)]\nassert group_tuples([('c', 'd'), ('e', 'f'), ('g', 'h')]) == [('c', 'd'), ('e', 'f'), ('g', 'h')]\nassert group_tuples([('i', 10), ('j', 20), ('i', 30), ('k', 40), ('j', 50)]) == [('i', 10, 30), ('j', 20, 50), ('k', 40)]\nassert group_tuples([(1, 'one'), (2, 'two'), (1, 'uno'), (3, 'three'), (2, 'dos')]) == [(1, 'one', 'uno'), (2, 'two', 'dos'), (3, 'three')]\nassert group_tuples([('m', 'first'), ('n', 'solo'), ('m', 'second'), ('m', 'third')]) == [('m', 'first', 'second', 'third'), ('n', 'solo')]\nassert group_tuples([('p', 'x'), ('p', 'x'), ('q', 'y')]) == [('p', 'x', 'x'), ('q', 'y')]\nassert group_tuples([(None, 'null'), ('a', 1), (None, 'none')]) == [(None, 'null', 'none'), ('a', 1)]\nassert group_tuples([('r', 0), ('s', -1), ('r', -2), ('s', -3), ('t', -4)]) == [('r', 0, -2), ('s', -1, -3), ('t', -4)]\nassert group_tuples([('bool', True), ('bool', False), ('flag', True)]) == [('bool', True, False), ('flag', True)]\nassert group_tuples([('space', 'a b'), ('space', 'c d'), ('other', 'e f')]) == [('space', 'a b', 'c d'), ('other', 'e f')]\nassert group_tuples([('x', 1), ('y', 2), ('x', 3), ('y', 4), ('z', 5), ('x', 6)]) == [('x', 1, 3, 6), ('y', 2, 4), ('z', 5)]\nassert group_tuples([('dup', 'a'), ('dup', 'a'), ('dup', 'b'), ('unique', 'c')]) == [('dup', 'a', 'a', 'b'), ('unique', 'c')]\nassert group_tuples([('mix', 1), ('mix', 'two'), ('mix', 3.0), ('alone', None)]) == [('mix', 1, 'two', 3.0), ('alone', None)]\n```",
+  "prompt_tokens": 242,
+  "completion_tokens": 1252
+}

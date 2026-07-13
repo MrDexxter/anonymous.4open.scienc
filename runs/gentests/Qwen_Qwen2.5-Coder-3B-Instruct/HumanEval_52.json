@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/52",
+  "asserts": [
+    "assert below_threshold([1, 2, 4, 10], 100) == True",
+    "assert below_threshold([1, 20, 4, 10], 5) == False",
+    "assert below_threshold([], 10) == True",
+    "assert below_threshold([0], 0) == True",
+    "assert below_threshold([-1, -2, -3], 0) == True",
+    "assert below_threshold([-1, -2, -3], -1) == True",
+    "assert below_threshold([1, 2, 3], 3) == True",
+    "assert below_threshold([1, 2, 3], 2) == False",
+    "assert below_threshold([10, 20, 30], 25) == False",
+    "assert below_threshold([10, 20, 30], 30) == False",
+    "assert below_threshold([10, 20, 30], 31) == False",
+    "assert below_threshold([10, 20, 30], 10) == True",
+    "assert below_threshold([10, 20, 30], 20) == True",
+    "assert below_threshold([10, 20, 30], 30) == True"
+  ],
+  "raw": "```python\nassert below_threshold([1, 2, 4, 10], 100) == True\nassert below_threshold([1, 20, 4, 10], 5) == False\nassert below_threshold([], 10) == True\nassert below_threshold([0], 0) == True\nassert below_threshold([-1, -2, -3], 0) == True\nassert below_threshold([-1, -2, -3], -1) == True\nassert below_threshold([1, 2, 3], 3) == True\nassert below_threshold([1, 2, 3], 2) == False\nassert below_threshold([10, 20, 30], 25) == False\nassert below_threshold([10, 20, 30], 30) == False\nassert below_threshold([10, 20, 30], 31) == False\nassert below_threshold([10, 20, 30], 10) == True\nassert below_threshold([10, 20, 30], 20) == True\nassert below_threshold([10, 20, 30], 30) == True\n```",
+  "prompt_tokens": 203,
+  "completion_tokens": 279
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "89",
+  "asserts": [
+    "assert closest_num(11) == 10",
+    "assert closest_num(0) == -1",
+    "assert closest_num(1) == 0",
+    "assert closest_num(-3) == -4",
+    "assert closest_num(1000000) == 999999",
+    "assert closest_num(2.5) == 2",
+    "assert closest_num(-2.5) == -3",
+    "assert closest_num(3.0) == 2",
+    "assert closest_num(-0.1) == -1",
+    "assert closest_num(5.999999) == 5",
+    "assert closest_num(-5.000001) == -6",
+    "assert closest_num(1e-9) == 0",
+    "assert closest_num(-1e-9) == -1",
+    "assert closest_num(12345678901234567890) == 12345678901234567889",
+    "assert closest_num(-12345678901234567890) == -12345678901234567891"
+  ],
+  "raw": "```python\nassert closest_num(11) == 10\nassert closest_num(0) == -1\nassert closest_num(1) == 0\nassert closest_num(-3) == -4\nassert closest_num(1000000) == 999999\nassert closest_num(2.5) == 2\nassert closest_num(-2.5) == -3\nassert closest_num(3.0) == 2\nassert closest_num(-0.1) == -1\nassert closest_num(5.999999) == 5\nassert closest_num(-5.000001) == -6\nassert closest_num(1e-9) == 0\nassert closest_num(-1e-9) == -1\nassert closest_num(12345678901234567890) == 12345678901234567889\nassert closest_num(-12345678901234567890) == -12345678901234567891\n```",
+  "prompt_tokens": 207,
+  "completion_tokens": 848
+}

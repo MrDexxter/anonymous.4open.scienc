@@ -1,0 +1,128 @@
+{
+  "humaneval": {
+    "sources": {
+      "hidden": {
+        "n_mutants": 822,
+        "mutation_score_valid": 0.8819951338199513,
+        "mutation_score_raw": 0.8819951338199513,
+        "asserts_total": 1033,
+        "asserts_wrong": 0,
+        "wrong_assert_rate": 0.0,
+        "redundancy": 0.9390125847047435,
+        "greedy_minimal_fraction": 0.22037218413320275,
+        "mean_unique_failure_signatures": 3.5185185185185186
+      },
+      "public": {
+        "n_mutants": 226,
+        "mutation_score_valid": 0.11061946902654868,
+        "mutation_score_raw": 0.11061946902654868,
+        "asserts_total": 115,
+        "asserts_wrong": 0,
+        "wrong_assert_rate": 0.0,
+        "redundancy": 0.9391304347826087,
+        "greedy_minimal_fraction": 0.4375,
+        "mean_unique_failure_signatures": 0.3
+      },
+      "vf_32b": {
+        "n_mutants": 822,
+        "mutation_score_valid": 0.889294403892944,
+        "mutation_score_raw": 0.9659367396593674,
+        "asserts_total": 2045,
+        "asserts_wrong": 338,
+        "wrong_assert_rate": 0.16528117359413202,
+        "redundancy": 0.9689513766842414,
+        "greedy_minimal_fraction": 0.13526284701712935,
+        "mean_unique_failure_signatures": 4.029629629629629
+      },
+      "vf_3b": {
+        "n_mutants": 822,
+        "mutation_score_valid": 0.8722627737226277,
+        "mutation_score_raw": 0.9720194647201946,
+        "asserts_total": 1861,
+        "asserts_wrong": 488,
+        "wrong_assert_rate": 0.26222461042450296,
+        "redundancy": 0.9461034231609614,
+        "greedy_minimal_fraction": 0.16666666666666666,
+        "mean_unique_failure_signatures": 3.5481481481481483
+      },
+      "vf_7b": {
+        "n_mutants": 822,
+        "mutation_score_valid": 0.8418491484184915,
+        "mutation_score_raw": 0.9805352798053528,
+        "asserts_total": 1953,
+        "asserts_wrong": 508,
+        "wrong_assert_rate": 0.2601126472094214,
+        "redundancy": 0.9640138408304498,
+        "greedy_minimal_fraction": 0.15352407536636428,
+        "mean_unique_failure_signatures": 3.5037037037037035
+      },
+      "vf_oss120b": {
+        "n_mutants": 817,
+        "mutation_score_valid": 0.8910648714810282,
+        "mutation_score_raw": 0.9253365973072215,
+        "asserts_total": 1980,
+        "asserts_wrong": 70,
+        "wrong_assert_rate": 0.03535353535353535,
+        "redundancy": 0.9769633507853404,
+        "greedy_minimal_fraction": 0.11926121372031662,
+        "mean_unique_failure_signatures": 4.119402985074627
+      },
+      "vf_oss20b": {
+        "n_mutants": 817,
+        "mutation_score_valid": 0.9045287637698899,
+        "mutation_score_raw": 0.9290085679314566,
+        "asserts_total": 1922,
+        "asserts_wrong": 65,
+        "wrong_assert_rate": 0.033818938605619145,
+        "redundancy": 0.9773828756058158,
+        "greedy_minimal_fraction": 0.12689804772234273,
+        "mean_unique_failure_signatures": 4.141791044776119
+      }
+    },
+    "mutant_timeouts": 2,
+    "mutant_driver_crashes": 11,
+    "skipped_bad_canonical": 15,
+    "n_problems_used": 135
+  },
+  "mbpp": {
+    "sources": {
+      "hidden": {
+        "n_mutants": 985,
+        "mutation_score_valid": 0.7928934010152284,
+        "mutation_score_raw": 0.7928934010152284,
+        "asserts_total": 401,
+        "asserts_wrong": 0,
+        "wrong_assert_rate": 0.0,
+        "redundancy": 0.7581047381546134,
+        "greedy_minimal_fraction": 0.5643044619422573,
+        "mean_unique_failure_signatures": 1.3737373737373737
+      },
+      "public": {
+        "n_mutants": 985,
+        "mutation_score_valid": 0.7025380710659899,
+        "mutation_score_raw": 0.7025380710659899,
+        "asserts_total": 198,
+        "asserts_wrong": 0,
+        "wrong_assert_rate": 0.0,
+        "redundancy": 0.06565656565656566,
+        "greedy_minimal_fraction": 1.0,
+        "mean_unique_failure_signatures": 0.9343434343434344
+      },
+      "vf_oss120b": {
+        "n_mutants": 985,
+        "mutation_score_valid": 0.8507614213197969,
+        "mutation_score_raw": 0.9553299492385787,
+        "asserts_total": 2940,
+        "asserts_wrong": 445,
+        "wrong_assert_rate": 0.15136054421768708,
+        "redundancy": 0.9867735470941884,
+        "greedy_minimal_fraction": 0.10215053763440861,
+        "mean_unique_failure_signatures": 2.909090909090909
+      }
+    },
+    "mutant_timeouts": 0,
+    "mutant_driver_crashes": 16,
+    "skipped_bad_canonical": 6,
+    "n_problems_used": 198
+  }
+}

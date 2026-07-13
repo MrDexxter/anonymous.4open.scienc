@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/59",
+  "asserts": [
+    "assert largest_prime_factor(4) == 2",
+    "assert largest_prime_factor(6) == 3",
+    "assert largest_prime_factor(8) == 2",
+    "assert largest_prime_factor(9) == 3",
+    "assert largest_prime_factor(10) == 5",
+    "assert largest_prime_factor(12) == 3",
+    "assert largest_prime_factor(18) == 3",
+    "assert largest_prime_factor(20) == 5",
+    "assert largest_prime_factor(49) == 7",
+    "assert largest_prime_factor(121) == 11",
+    "assert largest_prime_factor(13195) == 29",
+    "assert largest_prime_factor(2048) == 2",
+    "assert largest_prime_factor(600851475143) == 6857",
+    "assert largest_prime_factor(1999966) == 999983",
+    "assert largest_prime_factor(510510) == 17"
+  ],
+  "raw": "```python\nassert largest_prime_factor(4) == 2\nassert largest_prime_factor(6) == 3\nassert largest_prime_factor(8) == 2\nassert largest_prime_factor(9) == 3\nassert largest_prime_factor(10) == 5\nassert largest_prime_factor(12) == 3\nassert largest_prime_factor(18) == 3\nassert largest_prime_factor(20) == 5\nassert largest_prime_factor(49) == 7\nassert largest_prime_factor(121) == 11\nassert largest_prime_factor(13195) == 29\nassert largest_prime_factor(2048) == 2\nassert largest_prime_factor(600851475143) == 6857\nassert largest_prime_factor(1999966) == 999983\nassert largest_prime_factor(510510) == 17\n```",
+  "prompt_tokens": 241,
+  "completion_tokens": 2773
+}

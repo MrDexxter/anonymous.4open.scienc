@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/86",
+  "asserts": [
+    "assert anti_shuffle('Hi') == 'Hi'",
+    "assert anti_shuffle('hello') == 'ehllo'",
+    "assert anti_shuffle('Hello World!!!') == 'Hello !!!Wdlor'",
+    "assert anti_shuffle('a b c') == 'a b c'",
+    "assert anti_shuffle('Programming is fun') == 'Pamgimnogr is fnu'",
+    "assert anti_shuffle('123 456') == '123 456'",
+    "assert anti_shuffle('abc XYZ') == 'abc XYZ'",
+    "assert anti_shuffle('') == ''",
+    "assert anti_shuffle(' ') == ' '",
+    "assert anti_shuffle('!@# $%^') == '!#@ $%^'",
+    "assert anti_shuffle('Keep calm and code on') == 'Keep aclm adn cdeo no'",
+    "assert anti_shuffle('Python 3.8') == 'Phnoty 3.8'",
+    "assert anti_shuffle('zYxWvUtSrQpOnMlKjIhGfEdCbA') == 'AbCdeFgHiJkLmNoPqRsTuVwXyZ'",
+    "assert anti_shuffle('multiple   spaces') == 'elimmptu   acepss'",
+    "assert anti_shuffle('singleword') == 'adegilnorsw'"
+  ],
+  "raw": "```python\nassert anti_shuffle('Hi') == 'Hi'\nassert anti_shuffle('hello') == 'ehllo'\nassert anti_shuffle('Hello World!!!') == 'Hello !!!Wdlor'\nassert anti_shuffle('a b c') == 'a b c'\nassert anti_shuffle('Programming is fun') == 'Pamgimnogr is fnu'\nassert anti_shuffle('123 456') == '123 456'\nassert anti_shuffle('abc XYZ') == 'abc XYZ'\nassert anti_shuffle('') == ''\nassert anti_shuffle(' ') == ' '\nassert anti_shuffle('!@# $%^') == '!#@ $%^'\nassert anti_shuffle('Keep calm and code on') == 'Keep aclm adn cdeo no'\nassert anti_shuffle('Python 3.8') == 'Phnoty 3.8'\nassert anti_shuffle('zYxWvUtSrQpOnMlKjIhGfEdCbA') == 'AbCdeFgHiJkLmNoPqRsTuVwXyZ'\nassert anti_shuffle('multiple   spaces') == 'elimmptu   acepss'\nassert anti_shuffle('singleword') == 'adegilnorsw'\n```",
+  "prompt_tokens": 249,
+  "completion_tokens": 267
+}

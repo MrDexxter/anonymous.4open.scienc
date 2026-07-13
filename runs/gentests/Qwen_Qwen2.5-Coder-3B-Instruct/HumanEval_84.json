@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/84",
+  "asserts": [
+    "assert solve(1000) == \"1\"",
+    "assert solve(150) == \"110\"",
+    "assert solve(147) == \"1100\"",
+    "assert solve(9999) == \"1111111111\"",
+    "assert solve(0) == \"0\"",
+    "assert solve(1) == \"1\"",
+    "assert solve(2) == \"10\"",
+    "assert solve(3) == \"11\"",
+    "assert solve(4) == \"100\"",
+    "assert solve(5) == \"101\"",
+    "assert solve(6) == \"110\"",
+    "assert solve(7) == \"111\"",
+    "assert solve(8) == \"1000\"",
+    "assert solve(9) == \"1001\""
+  ],
+  "raw": "```python\nassert solve(1000) == \"1\"\nassert solve(150) == \"110\"\nassert solve(147) == \"1100\"\nassert solve(9999) == \"1111111111\"\nassert solve(0) == \"0\"\nassert solve(1) == \"1\"\nassert solve(2) == \"10\"\nassert solve(3) == \"11\"\nassert solve(4) == \"100\"\nassert solve(5) == \"101\"\nassert solve(6) == \"110\"\nassert solve(7) == \"111\"\nassert solve(8) == \"1000\"\nassert solve(9) == \"1001\"\n```",
+  "prompt_tokens": 264,
+  "completion_tokens": 171
+}

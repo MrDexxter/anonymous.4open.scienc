@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/79",
+  "asserts": [
+    "assert decimal_to_binary(0) == \"db0db\"",
+    "assert decimal_to_binary(1) == \"db1db\"",
+    "assert decimal_to_binary(2) == \"db10db\"",
+    "assert decimal_to_binary(3) == \"db11db\"",
+    "assert decimal_to_binary(4) == \"db100db\"",
+    "assert decimal_to_binary(5) == \"db101db\"",
+    "assert decimal_to_binary(6) == \"db110db\"",
+    "assert decimal_to_binary(7) == \"db111db\"",
+    "assert decimal_to_binary(8) == \"db1000db\"",
+    "assert decimal_to_binary(15) == \"db1111db\"",
+    "assert decimal_to_binary(32) == \"db100000db\"",
+    "assert decimal_to_binary(255) == \"db11111111db\"",
+    "assert decimal_to_binary(256) == \"db100000000db\"",
+    "assert decimal_to_binary(1023) == \"db1111111111db\"",
+    "assert decimal_to_binary(1048575) == \"db11111111111111111111db\""
+  ],
+  "raw": "```python\nassert decimal_to_binary(0) == \"db0db\"\nassert decimal_to_binary(1) == \"db1db\"\nassert decimal_to_binary(2) == \"db10db\"\nassert decimal_to_binary(3) == \"db11db\"\nassert decimal_to_binary(4) == \"db100db\"\nassert decimal_to_binary(5) == \"db101db\"\nassert decimal_to_binary(6) == \"db110db\"\nassert decimal_to_binary(7) == \"db111db\"\nassert decimal_to_binary(8) == \"db1000db\"\nassert decimal_to_binary(15) == \"db1111db\"\nassert decimal_to_binary(32) == \"db100000db\"\nassert decimal_to_binary(255) == \"db11111111db\"\nassert decimal_to_binary(256) == \"db100000000db\"\nassert decimal_to_binary(1023) == \"db1111111111db\"\nassert decimal_to_binary(1048575) == \"db11111111111111111111db\"\n```",
+  "prompt_tokens": 317,
+  "completion_tokens": 1006
+}

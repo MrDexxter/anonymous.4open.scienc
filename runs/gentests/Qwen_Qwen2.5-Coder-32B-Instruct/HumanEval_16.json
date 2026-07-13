@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/16",
+  "asserts": [
+    "assert count_distinct_characters('xyzXYZ') == 3",
+    "assert count_distinct_characters('Jerry') == 4",
+    "assert count_distinct_characters('HelloWorld') == 7",
+    "assert count_distinct_characters('AaBbCc') == 3",
+    "assert count_distinct_characters('') == 0",
+    "assert count_distinct_characters('1234567890') == 10",
+    "assert count_distinct_characters('!@#$%^&*()') == 10",
+    "assert count_distinct_characters('A quick brown fox jumps over the lazy dog') == 27",
+    "assert count_distinct_characters('Mississippi') == 4",
+    "assert count_distinct_characters('1122334455') == 5",
+    "assert count_distinct_characters('Python3.8') == 9",
+    "assert count_distinct_characters('UPPERlower') == 10",
+    "assert count_distinct_characters('Spaces   ') == 7",
+    "assert count_distinct_characters('\\t\\n\\r') == 0",
+    "assert count_distinct_characters('MixedCASE123') == 10"
+  ],
+  "raw": "```python\nassert count_distinct_characters('xyzXYZ') == 3\nassert count_distinct_characters('Jerry') == 4\nassert count_distinct_characters('HelloWorld') == 7\nassert count_distinct_characters('AaBbCc') == 3\nassert count_distinct_characters('') == 0\nassert count_distinct_characters('1234567890') == 10\nassert count_distinct_characters('!@#$%^&*()') == 10\nassert count_distinct_characters('A quick brown fox jumps over the lazy dog') == 27\nassert count_distinct_characters('Mississippi') == 4\nassert count_distinct_characters('1122334455') == 5\nassert count_distinct_characters('Python3.8') == 9\nassert count_distinct_characters('UPPERlower') == 10\nassert count_distinct_characters('Spaces   ') == 7\nassert count_distinct_characters('\\t\\n\\r') == 0\nassert count_distinct_characters('MixedCASE123') == 10\n```",
+  "prompt_tokens": 193,
+  "completion_tokens": 240
+}

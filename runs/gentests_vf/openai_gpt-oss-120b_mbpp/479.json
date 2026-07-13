@@ -1,0 +1,23 @@
+{
+  "task_id": "479",
+  "asserts": [
+    "assert first_Digit(123) == 1",
+    "assert first_Digit(5) == 5",
+    "assert first_Digit(987654321) == 9",
+    "assert first_Digit(1000) == 1",
+    "assert first_Digit(0) == 0",
+    "assert first_Digit(-456) == 4",
+    "assert first_Digit(-9) == 9",
+    "assert first_Digit(10) == 1",
+    "assert first_Digit(999999999999999999) == 9",
+    "assert first_Digit(100000000000000001) == 1",
+    "assert first_Digit(2147483647) == 2",
+    "assert first_Digit(-2147483648) == 2",
+    "assert first_Digit(12345678901234567890) == 1",
+    "assert first_Digit(-12345678901234567890) == 1",
+    "assert first_Digit(300) == 3"
+  ],
+  "raw": "```python\nassert first_Digit(123) == 1\nassert first_Digit(5) == 5\nassert first_Digit(987654321) == 9\nassert first_Digit(1000) == 1\nassert first_Digit(0) == 0\nassert first_Digit(-456) == 4\nassert first_Digit(-9) == 9\nassert first_Digit(10) == 1\nassert first_Digit(999999999999999999) == 9\nassert first_Digit(100000000000000001) == 1\nassert first_Digit(2147483647) == 2\nassert first_Digit(-2147483648) == 2\nassert first_Digit(12345678901234567890) == 1\nassert first_Digit(-12345678901234567890) == 1\nassert first_Digit(300) == 3\n```",
+  "prompt_tokens": 212,
+  "completion_tokens": 658
+}

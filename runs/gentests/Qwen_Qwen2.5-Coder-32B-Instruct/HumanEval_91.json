@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/91",
+  "asserts": [
+    "assert is_bored(\"Hello world\") == 0",
+    "assert is_bored(\"The sky is blue. The sun is shining. I love this weather\") == 1",
+    "assert is_bored(\"I am bored. I want to play!\") == 2",
+    "assert is_bored(\"I. I? I!\") == 3",
+    "assert is_bored(\"I am so bored today. Are you?\") == 1",
+    "assert is_bored(\"This is a test. I hope it works.\") == 1",
+    "assert is_bored(\"No sentences start with I here.\") == 0",
+    "assert is_bored(\"I. I. I. I. I.\") == 5",
+    "assert is_bored(\"I am happy! I am sad? I am indifferent.\") == 3",
+    "assert is_bored(\"I am the first sentence. This is not. I am the last!\") == 2",
+    "assert is_bored(\"I\") == 1",
+    "assert is_bored(\"\") == 0",
+    "assert is_bored(\"I am excited about the new project. I think it will be fun. But I also feel a bit nervous.\") == 3",
+    "assert is_bored(\"Sometimes I wonder. What if I fail? I should try my best!\") == 3",
+    "assert is_bored(\"I am writing a letter. To whom it may concern, I am... I don't know who.\") == 3"
+  ],
+  "raw": "```python\nassert is_bored(\"Hello world\") == 0\nassert is_bored(\"The sky is blue. The sun is shining. I love this weather\") == 1\nassert is_bored(\"I am bored. I want to play!\") == 2\nassert is_bored(\"I. I? I!\") == 3\nassert is_bored(\"I am so bored today. Are you?\") == 1\nassert is_bored(\"This is a test. I hope it works.\") == 1\nassert is_bored(\"No sentences start with I here.\") == 0\nassert is_bored(\"I. I. I. I. I.\") == 5\nassert is_bored(\"I am happy! I am sad? I am indifferent.\") == 3\nassert is_bored(\"I am the first sentence. This is not. I am the last!\") == 2\nassert is_bored(\"I\") == 1\nassert is_bored(\"\") == 0\nassert is_bored(\"I am excited about the new project. I think it will be fun. But I also feel a bit nervous.\") == 3\nassert is_bored(\"Sometimes I wonder. What if I fail? I should try my best!\") == 3\nassert is_bored(\"I am writing a letter. To whom it may concern, I am... I don't know who.\") == 3\n```",
+  "prompt_tokens": 228,
+  "completion_tokens": 298
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "266",
+  "asserts": [
+    "assert lateralsurface_cube(5) == 100",
+    "assert lateralsurface_cube(0) == 0",
+    "assert lateralsurface_cube(1) == 4",
+    "assert lateralsurface_cube(2) == 16",
+    "assert lateralsurface_cube(3) == 36",
+    "assert lateralsurface_cube(10) == 400",
+    "assert lateralsurface_cube(7) == 196",
+    "assert lateralsurface_cube(12) == 576",
+    "assert lateralsurface_cube(0.5) == 1.0",
+    "assert lateralsurface_cube(2.5) == 25.0",
+    "assert lateralsurface_cube(100) == 40000",
+    "assert lateralsurface_cube(123) == 60516",
+    "assert lateralsurface_cube(1e-3) == 4e-6",
+    "assert lateralsurface_cube(-3) == 36",
+    "assert lateralsurface_cube(9.8) == 384.16"
+  ],
+  "raw": "```python\nassert lateralsurface_cube(5) == 100\nassert lateralsurface_cube(0) == 0\nassert lateralsurface_cube(1) == 4\nassert lateralsurface_cube(2) == 16\nassert lateralsurface_cube(3) == 36\nassert lateralsurface_cube(10) == 400\nassert lateralsurface_cube(7) == 196\nassert lateralsurface_cube(12) == 576\nassert lateralsurface_cube(0.5) == 1.0\nassert lateralsurface_cube(2.5) == 25.0\nassert lateralsurface_cube(100) == 40000\nassert lateralsurface_cube(123) == 60516\nassert lateralsurface_cube(1e-3) == 4e-6\nassert lateralsurface_cube(-3) == 36\nassert lateralsurface_cube(9.8) == 384.16\n```",
+  "prompt_tokens": 216,
+  "completion_tokens": 921
+}

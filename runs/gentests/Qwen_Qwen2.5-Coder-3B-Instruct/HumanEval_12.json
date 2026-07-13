@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/12",
+  "asserts": [
+    "assert longest([]) == None",
+    "assert longest(['a']) == 'a'",
+    "assert longest(['aa', 'a']) == 'aa'",
+    "assert longest(['a', 'ab']) == 'ab'",
+    "assert longest(['abc', 'ab', 'a']) == 'abc'",
+    "assert longest(['a', 'bb', 'ccc', 'dddd']) == 'dddd'",
+    "assert longest(['a', 'bb', 'ccc', 'dd', 'ee']) == 'dddd'",
+    "assert longest(['a', 'bb', 'ccc', 'dd', 'ee', 'fff']) == 'fff'",
+    "assert longest(['a', 'bb', 'ccc', 'dd', 'ee', 'ff', 'ggg']) == 'ggg'",
+    "assert longest(['a', 'bb', 'ccc', 'dd', 'ee', 'ff', 'gg', 'hhh']) == 'hhh'",
+    "assert longest(['a', 'bb', 'ccc', 'dd', 'ee', 'ff', 'gg', 'hh', 'iii']) == 'iii'",
+    "assert longest(['a', 'bb', 'ccc', 'dd', 'ee', 'ff', 'gg', 'hh', 'ii', 'jjj']) == 'jjj'",
+    "assert longest(['a', 'bb', 'ccc', 'dd', 'ee', 'ff', 'gg', 'hh', 'ii', 'jj', 'kkkk']) == 'kkkk'",
+    "assert longest(['a', 'bb', 'ccc', 'dd', 'ee', 'ff', 'gg', 'hh', 'ii', 'jj', 'kk', 'llll']) == 'llll'"
+  ],
+  "raw": "```python\nassert longest([]) == None\nassert longest(['a']) == 'a'\nassert longest(['aa', 'a']) == 'aa'\nassert longest(['a', 'ab']) == 'ab'\nassert longest(['abc', 'ab', 'a']) == 'abc'\nassert longest(['a', 'bb', 'ccc', 'dddd']) == 'dddd'\nassert longest(['a', 'bb', 'ccc', 'dd', 'ee']) == 'dddd'\nassert longest(['a', 'bb', 'ccc', 'dd', 'ee', 'fff']) == 'fff'\nassert longest(['a', 'bb', 'ccc', 'dd', 'ee', 'ff', 'ggg']) == 'ggg'\nassert longest(['a', 'bb', 'ccc', 'dd', 'ee', 'ff', 'gg', 'hhh']) == 'hhh'\nassert longest(['a', 'bb', 'ccc', 'dd', 'ee', 'ff', 'gg', 'hh', 'iii']) == 'iii'\nassert longest(['a', 'bb', 'ccc', 'dd', 'ee', 'ff', 'gg', 'hh', 'ii', 'jjj']) == 'jjj'\nassert longest(['a', 'bb', 'ccc', 'dd', 'ee', 'ff', 'gg', 'hh', 'ii', 'jj', 'kkkk']) == 'kkkk'\nassert longest(['a', 'bb', 'ccc', 'dd', 'ee', 'ff', 'gg', 'hh', 'ii', 'jj', 'kk', 'llll']) == 'llll'\n```",
+  "prompt_tokens": 220,
+  "completion_tokens": 338
+}

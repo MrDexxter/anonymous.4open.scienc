@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/145",
+  "asserts": [
+    "assert order_by_points([1, 11, -1, -11, -12]) == [-1, -11, 1, -12, 11]",
+    "assert order_by_points([56, 34, 78, 12, 0]) == [0, 12, 34, 56, 78]",
+    "assert order_by_points([-5, -12, -100, 99, 101]) == [-5, -12, -100, 101, 99]",
+    "assert order_by_points([111, 11, 1, 10, 100]) == [1, 11, 10, 111, 100]",
+    "assert order_by_points([123, 321, 213]) == [123, 213, 321]",
+    "assert order_by_points([-123, 321, -213]) == [-123, -213, 321]",
+    "assert order_by_points([1000, 100, 10, 1]) == [1, 10, 100, 1000]",
+    "assert order_by_points([-1000, -100, -10, -1]) == [-1, -10, -100, -1000]",
+    "assert order_by_points([1111, 111, 11, 1, 10]) == [1, 10, 11, 111, 1111]",
+    "assert order_by_points([-1111, -111, -11, -1, -10]) == [-1, -10, -11, -111, -1111]",
+    "assert order_by_points([12, 21, 10, 100, 1000]) == [10, 12, 21, 100, 1000]",
+    "assert order_by_points([-12, -21, -10, -100, -1000]) == [-10, -12, -21, -100, -1000]",
+    "assert order_by_points([1234, 4321, 2143, 3214]) == [1234, 2143, 3214, 4321]",
+    "assert order_by_points([-1234, -4321, -2143, -3214]) == [-1234, -2143, -3214, -4321]",
+    "assert order_by_points([]) == []"
+  ],
+  "raw": "```python\nassert order_by_points([1, 11, -1, -11, -12]) == [-1, -11, 1, -12, 11]\nassert order_by_points([56, 34, 78, 12, 0]) == [0, 12, 34, 56, 78]\nassert order_by_points([-5, -12, -100, 99, 101]) == [-5, -12, -100, 101, 99]\nassert order_by_points([111, 11, 1, 10, 100]) == [1, 11, 10, 111, 100]\nassert order_by_points([123, 321, 213]) == [123, 213, 321]\nassert order_by_points([-123, 321, -213]) == [-123, -213, 321]\nassert order_by_points([1000, 100, 10, 1]) == [1, 10, 100, 1000]\nassert order_by_points([-1000, -100, -10, -1]) == [-1, -10, -100, -1000]\nassert order_by_points([1111, 111, 11, 1, 10]) == [1, 10, 11, 111, 1111]\nassert order_by_points([-1111, -111, -11, -1, -10]) == [-1, -10, -11, -111, -1111]\nassert order_by_points([12, 21, 10, 100, 1000]) == [10, 12, 21, 100, 1000]\nassert order_by_points([-12, -21, -10, -100, -1000]) == [-10, -12, -21, -100, -1000]\nassert order_by_points([1234, 4321, 2143, 3214]) == [1234, 2143, 3214, 4321]\nassert order_by_points([-1234, -4321, -2143, -3214]) == [-1234, -2143, -3214, -4321]\nassert order_by_points([]) == []\n```",
+  "prompt_tokens": 242,
+  "completion_tokens": 649
+}

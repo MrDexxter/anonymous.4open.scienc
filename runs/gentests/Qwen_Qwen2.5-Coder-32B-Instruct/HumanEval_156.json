@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/156",
+  "asserts": [
+    "assert int_to_mini_roman(1) == 'i'",
+    "assert int_to_mini_roman(4) == 'iv'",
+    "assert int_to_mini_roman(9) == 'ix'",
+    "assert int_to_mini_roman(10) == 'x'",
+    "assert int_to_mini_roman(40) == 'xl'",
+    "assert int_to_mini_roman(44) == 'xliv'",
+    "assert int_to_mini_roman(50) == 'l'",
+    "assert int_to_mini_roman(90) == 'xc'",
+    "assert int_to_mini_roman(100) == 'c'",
+    "assert int_to_mini_roman(400) == 'cd'",
+    "assert int_to_mini_roman(500) == 'd'",
+    "assert int_to_mini_roman(900) == 'cm'",
+    "assert int_to_mini_roman(1000) == 'm'",
+    "assert int_to_mini_roman(399) == 'cccxcix'",
+    "assert int_to_mini_roman(58) == 'lviii'"
+  ],
+  "raw": "```python\nassert int_to_mini_roman(1) == 'i'\nassert int_to_mini_roman(4) == 'iv'\nassert int_to_mini_roman(9) == 'ix'\nassert int_to_mini_roman(10) == 'x'\nassert int_to_mini_roman(40) == 'xl'\nassert int_to_mini_roman(44) == 'xliv'\nassert int_to_mini_roman(50) == 'l'\nassert int_to_mini_roman(90) == 'xc'\nassert int_to_mini_roman(100) == 'c'\nassert int_to_mini_roman(400) == 'cd'\nassert int_to_mini_roman(500) == 'd'\nassert int_to_mini_roman(900) == 'cm'\nassert int_to_mini_roman(1000) == 'm'\nassert int_to_mini_roman(399) == 'cccxcix'\nassert int_to_mini_roman(58) == 'lviii'\n```",
+  "prompt_tokens": 233,
+  "completion_tokens": 223
+}

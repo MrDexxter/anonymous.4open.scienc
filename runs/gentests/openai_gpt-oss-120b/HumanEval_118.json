@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/118",
+  "asserts": [
+    "assert get_closest_vowel(\"yogurt\") == \"u\"",
+    "assert get_closest_vowel(\"FULL\") == \"U\"",
+    "assert get_closest_vowel(\"quick\") == \"\"",
+    "assert get_closest_vowel(\"ab\") == \"\"",
+    "assert get_closest_vowel(\"strength\") == \"e\"",
+    "assert get_closest_vowel(\"bAcIdE\") == \"I\"",
+    "assert get_closest_vowel(\"bacon\") == \"o\"",
+    "assert get_closest_vowel(\"crypt\") == \"\"",
+    "assert get_closest_vowel(\"apple\") == \"\"",
+    "assert get_closest_vowel(\"A\") == \"\"",
+    "assert get_closest_vowel(\"BArd\") == \"A\"",
+    "assert get_closest_vowel(\"civic\") == \"i\"",
+    "assert get_closest_vowel(\"strengthen\") == \"e\"",
+    "assert get_closest_vowel(\"beauteous\") == \"\"",
+    "assert get_closest_vowel(\"blandish\") == \"i\""
+  ],
+  "raw": "```python\nassert get_closest_vowel(\"yogurt\") == \"u\"\nassert get_closest_vowel(\"FULL\") == \"U\"\nassert get_closest_vowel(\"quick\") == \"\"\nassert get_closest_vowel(\"ab\") == \"\"\nassert get_closest_vowel(\"strength\") == \"e\"\nassert get_closest_vowel(\"bAcIdE\") == \"I\"\nassert get_closest_vowel(\"bacon\") == \"o\"\nassert get_closest_vowel(\"crypt\") == \"\"\nassert get_closest_vowel(\"apple\") == \"\"\nassert get_closest_vowel(\"A\") == \"\"\nassert get_closest_vowel(\"BArd\") == \"A\"\nassert get_closest_vowel(\"civic\") == \"i\"\nassert get_closest_vowel(\"strengthen\") == \"e\"\nassert get_closest_vowel(\"beauteous\") == \"\"\nassert get_closest_vowel(\"blandish\") == \"i\"\n```",
+  "prompt_tokens": 328,
+  "completion_tokens": 2284
+}

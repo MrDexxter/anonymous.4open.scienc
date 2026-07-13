@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/104",
+  "asserts": [
+    "assert unique_digits([15, 33, 1422, 1]) == [1, 15, 33]",
+    "assert unique_digits([152, 323, 1422, 10]) == []",
+    "assert unique_digits([135, 579, 357, 111]) == [111, 135, 357, 579]",
+    "assert unique_digits([2468, 13579, 123456789, 97531]) == [13579, 123456789, 97531]",
+    "assert unique_digits([1, 3, 5, 7, 9]) == [1, 3, 5, 7, 9]",
+    "assert unique_digits([2, 4, 6, 8, 10]) == []",
+    "assert unique_digits([]) == []",
+    "assert unique_digits([1111, 2222, 3333, 4444]) == [1111, 3333]",
+    "assert unique_digits([123, 321, 213, 132]) == []",
+    "assert unique_digits([1357, 2468, 11335577, 8642]) == [1357, 11335577]",
+    "assert unique_digits([101, 110, 111, 1001]) == [111]",
+    "assert unique_digits([12, 21, 13, 31, 14, 41]) == [13, 31]",
+    "assert unique_digits([11, 22, 33, 44, 55]) == [11, 33, 55]",
+    "assert unique_digits([987654321, 13579, 2468, 111111111]) == [111111111, 13579, 987654321]",
+    "assert unique_digits([1, 11, 111, 1111, 11111]) == [1, 11, 111, 1111, 11111]"
+  ],
+  "raw": "```python\nassert unique_digits([15, 33, 1422, 1]) == [1, 15, 33]\nassert unique_digits([152, 323, 1422, 10]) == []\nassert unique_digits([135, 579, 357, 111]) == [111, 135, 357, 579]\nassert unique_digits([2468, 13579, 123456789, 97531]) == [13579, 123456789, 97531]\nassert unique_digits([1, 3, 5, 7, 9]) == [1, 3, 5, 7, 9]\nassert unique_digits([2, 4, 6, 8, 10]) == []\nassert unique_digits([]) == []\nassert unique_digits([1111, 2222, 3333, 4444]) == [1111, 3333]\nassert unique_digits([123, 321, 213, 132]) == []\nassert unique_digits([1357, 2468, 11335577, 8642]) == [1357, 11335577]\nassert unique_digits([101, 110, 111, 1001]) == [111]\nassert unique_digits([12, 21, 13, 31, 14, 41]) == [13, 31]\nassert unique_digits([11, 22, 33, 44, 55]) == [11, 33, 55]\nassert unique_digits([987654321, 13579, 2468, 111111111]) == [111111111, 13579, 987654321]\nassert unique_digits([1, 11, 111, 1111, 11111]) == [1, 11, 111, 1111, 11111]\n```",
+  "prompt_tokens": 234,
+  "completion_tokens": 565
+}

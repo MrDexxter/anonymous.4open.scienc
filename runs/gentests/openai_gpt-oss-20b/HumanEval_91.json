@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/91",
+  "asserts": [
+    "assert is_bored(\"\") == 0",
+    "assert is_bored(\"Hello world\") == 0",
+    "assert is_bored(\"I love this.\") == 1",
+    "assert is_bored(\"Hello! I love it. I hate it? I am fine.\") == 3",
+    "assert is_bored(\"I love this\") == 0",
+    "assert is_bored(\"Hello!I love it.\") == 1",
+    "assert is_bored(\"Hello!   I love it.\") == 1",
+    "assert is_bored(\"Hello!\\nI love it.\") == 1",
+    "assert is_bored(\"Hello: I love it.\") == 0",
+    "assert is_bored(\"Hello; I love it.\") == 0",
+    "assert is_bored(\"Hello I love it.\") == 0",
+    "assert is_bored(\"Hello?I love it?I don't know.\") == 2",
+    "assert is_bored(\"Hello?   I love it?   I don't know.\") == 2",
+    "assert is_bored(\"I love it!!\") == 1",
+    "assert is_bored(\"I love it...\") == 1"
+  ],
+  "raw": "```python\nassert is_bored(\"\") == 0\nassert is_bored(\"Hello world\") == 0\nassert is_bored(\"I love this.\") == 1\nassert is_bored(\"Hello! I love it. I hate it? I am fine.\") == 3\nassert is_bored(\"I love this\") == 0\nassert is_bored(\"Hello!I love it.\") == 1\nassert is_bored(\"Hello!   I love it.\") == 1\nassert is_bored(\"Hello!\\nI love it.\") == 1\nassert is_bored(\"Hello: I love it.\") == 0\nassert is_bored(\"Hello; I love it.\") == 0\nassert is_bored(\"Hello I love it.\") == 0\nassert is_bored(\"Hello?I love it?I don't know.\") == 2\nassert is_bored(\"Hello?   I love it?   I don't know.\") == 2\nassert is_bored(\"I love it!!\") == 1\nassert is_bored(\"I love it...\") == 1\n```",
+  "prompt_tokens": 285,
+  "completion_tokens": 2097
+}

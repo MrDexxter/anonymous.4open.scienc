@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/93",
+  "asserts": [
+    "assert encode('') == ''",
+    "assert encode('b') == 'B'",
+    "assert encode('B') == 'b'",
+    "assert encode('a') == 'C'",
+    "assert encode('A') == 'c'",
+    "assert encode('aeiou') == 'CGKQW'",
+    "assert encode('AEIOU') == 'cgkqw'",
+    "assert encode('Hello World') == 'hGLLQ wQRLD'",
+    "assert encode('beautiful') == 'BGCWTKFWL'",
+    "assert encode('bcdfg') == 'BCDFG'",
+    "assert encode('u') == 'W'",
+    "assert encode('o') == 'Q'",
+    "assert encode('i') == 'K'",
+    "assert encode('e') == 'G'",
+    "assert encode('y') == 'Y'"
+  ],
+  "raw": "```python\nassert encode('') == ''\nassert encode('b') == 'B'\nassert encode('B') == 'b'\nassert encode('a') == 'C'\nassert encode('A') == 'c'\nassert encode('aeiou') == 'CGKQW'\nassert encode('AEIOU') == 'cgkqw'\nassert encode('Hello World') == 'hGLLQ wQRLD'\nassert encode('beautiful') == 'BGCWTKFWL'\nassert encode('bcdfg') == 'BCDFG'\nassert encode('u') == 'W'\nassert encode('o') == 'Q'\nassert encode('i') == 'K'\nassert encode('e') == 'G'\nassert encode('y') == 'Y'\n```",
+  "prompt_tokens": 283,
+  "completion_tokens": 4589
+}

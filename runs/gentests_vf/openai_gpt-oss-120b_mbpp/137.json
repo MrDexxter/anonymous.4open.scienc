@@ -1,0 +1,23 @@
+{
+  "task_id": "137",
+  "asserts": [
+    "assert isclose(5, 5) == True",
+    "assert isclose(1.000000001, 1.0) == True",
+    "assert isclose(1.000001, 1.0) == False",
+    "assert isclose(0.0, 1e-9, abs_tol=1e-8) == True",
+    "assert isclose(0.0, 1e-9) == False",
+    "assert isclose(1e12, 1.000001e12, rel_tol=1e-5) == True",
+    "assert isclose(1e12, 1.01e12, rel_tol=1e-5) == False",
+    "assert isclose(-100.0, -100.5, rel_tol=0.01) == True",
+    "assert isclose(-100.0, -101.5, rel_tol=0.01) == False",
+    "assert isclose(float('inf'), float('inf')) == True",
+    "assert isclose(float('inf'), float('-inf')) == False",
+    "assert isclose(float('nan'), float('nan')) == False",
+    "assert isclose(42, 42.0) == True",
+    "assert isclose(1e-12, 1.1e-12, rel_tol=0.2) == True",
+    "assert isclose(0.0, -0.0) == True"
+  ],
+  "raw": "```python\n# Basic exact equality\nassert isclose(5, 5) == True\n\n# Within default relative tolerance\nassert isclose(1.000000001, 1.0) == True\n\n# Just outside default relative tolerance\nassert isclose(1.000001, 1.0) == False\n\n# Zero vs small number with an absolute tolerance\nassert isclose(0.0, 1e-9, abs_tol=1e-8) == True\n\n# Zero vs small number without sufficient absolute tolerance\nassert isclose(0.0, 1e-9) == False\n\n# Large numbers within relative tolerance\nassert isclose(1e12, 1.000001e12, rel_tol=1e-5) == True\n\n# Large numbers outside relative tolerance\nassert isclose(1e12, 1.01e12, rel_tol=1e-5) == False\n\n# Negative numbers within tolerance\nassert isclose(-100.0, -100.5, rel_tol=0.01) == True\n\n# Negative numbers outside tolerance\nassert isclose(-100.0, -101.5, rel_tol=0.01) == False\n\n# Both infinities of same sign\nassert isclose(float('inf'), float('inf')) == True\n\n# Infinities of opposite sign\nassert isclose(float('inf'), float('-inf')) == False\n\n# NaN compared to NaN (should be False)\nassert isclose(float('nan'), float('nan')) == False\n\n# Integer and float that are exactly equal\nassert isclose(42, 42.0) == True\n\n# Very small numbers within relative tolerance\nassert isclose(1e-12, 1.1e-12, rel_tol=0.2) == True\n\n# Both zeros (including negative zero) are considered close\nassert isclose(0.0, -0.0) == True\n```",
+  "prompt_tokens": 264,
+  "completion_tokens": 890
+}

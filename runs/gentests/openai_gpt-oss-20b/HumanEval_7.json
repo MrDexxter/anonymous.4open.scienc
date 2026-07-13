@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/7",
+  "asserts": [
+    "assert filter_by_substring([], 'a') == []",
+    "assert filter_by_substring(['b', 'c'], 'a') == []",
+    "assert filter_by_substring(['apple', 'banana'], 'app') == ['apple']",
+    "assert filter_by_substring(['hello', 'world'], 'ld') == ['world']",
+    "assert filter_by_substring(['abcd', 'bcde'], 'cd') == ['abcd', 'bcde']",
+    "assert filter_by_substring(['aaa', 'aab', 'baa'], 'aa') == ['aaa', 'aab', 'baa']",
+    "assert filter_by_substring(['Apple', 'apples'], 'app') == ['apples']",
+    "assert filter_by_substring(['a', ''], '') == ['a', '']",
+    "assert filter_by_substring(['short', 'tiny'], 'longer') == []",
+    "assert filter_by_substring(['test', 'testing'], 'test') == ['test', 'testing']",
+    "assert filter_by_substring(['c++', 'c#', 'java'], '++') == ['c++']",
+    "assert filter_by_substring(['caf\u00e9', 'cafeteria'], '\u00e9') == ['caf\u00e9']",
+    "assert filter_by_substring(['123', 'abc123', '321'], '123') == ['123', 'abc123']",
+    "assert filter_by_substring(['a', 'a', 'b'], 'a') == ['a', 'a']",
+    "assert filter_by_substring([''], 'a') == []"
+  ],
+  "raw": "```python\nassert filter_by_substring([], 'a') == []\nassert filter_by_substring(['b', 'c'], 'a') == []\nassert filter_by_substring(['apple', 'banana'], 'app') == ['apple']\nassert filter_by_substring(['hello', 'world'], 'ld') == ['world']\nassert filter_by_substring(['abcd', 'bcde'], 'cd') == ['abcd', 'bcde']\nassert filter_by_substring(['aaa', 'aab', 'baa'], 'aa') == ['aaa', 'aab', 'baa']\nassert filter_by_substring(['Apple', 'apples'], 'app') == ['apples']\nassert filter_by_substring(['a', ''], '') == ['a', '']\nassert filter_by_substring(['short', 'tiny'], 'longer') == []\nassert filter_by_substring(['test', 'testing'], 'test') == ['test', 'testing']\nassert filter_by_substring(['c++', 'c#', 'java'], '++') == ['c++']\nassert filter_by_substring(['caf\u00e9', 'cafeteria'], '\u00e9') == ['caf\u00e9']\nassert filter_by_substring(['123', 'abc123', '321'], '123') == ['123', 'abc123']\nassert filter_by_substring(['a', 'a', 'b'], 'a') == ['a', 'a']\nassert filter_by_substring([''], 'a') == []\n```",
+  "prompt_tokens": 272,
+  "completion_tokens": 1827
+}

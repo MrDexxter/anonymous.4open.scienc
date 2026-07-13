@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/23",
+  "asserts": [
+    "assert strlen('') == 0",
+    "assert strlen('a') == 1",
+    "assert strlen('hello') == 5",
+    "assert strlen(' ') == 1",
+    "assert strlen('   ') == 3",
+    "assert strlen('\\n') == 1",
+    "assert strlen('abc\\nxyz') == 7",
+    "assert strlen('\ud83d\ude00') == 1",
+    "assert strlen('caf\u00e9') == 4",
+    "assert strlen('\ud835\udd18\ud835\udd2b\ud835\udd26\ud835\udd20\ud835\udd2c\ud835\udd21\ud835\udd22') == 7",
+    "assert strlen('a' * 100) == 100",
+    "assert strlen('1234567890' * 10) == 100",
+    "assert strlen('null\\x00char') == 9",
+    "assert strlen('mixED CaSe 123!') == 15",
+    "assert strlen('\ud800\udf48') == 1"
+  ],
+  "raw": "```python\nassert strlen('') == 0\nassert strlen('a') == 1\nassert strlen('hello') == 5\nassert strlen(' ') == 1\nassert strlen('   ') == 3\nassert strlen('\\n') == 1\nassert strlen('abc\\nxyz') == 7\nassert strlen('\ud83d\ude00') == 1\nassert strlen('caf\u00e9') == 4\nassert strlen('\ud835\udd18\ud835\udd2b\ud835\udd26\ud835\udd20\ud835\udd2c\ud835\udd21\ud835\udd22') == 7\nassert strlen('a' * 100) == 100\nassert strlen('1234567890' * 10) == 100\nassert strlen('null\\x00char') == 9\nassert strlen('mixED CaSe 123!') == 15\nassert strlen('\ud800\udf48') == 1\n```",
+  "prompt_tokens": 217,
+  "completion_tokens": 690
+}

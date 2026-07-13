@@ -1,0 +1,21 @@
+{
+  "task_id": "HumanEval/117",
+  "asserts": [
+    "assert select_words(\"Mary had a little lamb\", 4) == [\"little\"]",
+    "assert select_words(\"Mary had a little lamb\", 3) == [\"Mary\", \"lamb\"]",
+    "assert select_words(\"simple white space\", 2) == []",
+    "assert select_words(\"Hello world\", 4) == [\"world\"]",
+    "assert select_words(\"Uncle sam\", 3) == [\"Uncle\"]",
+    "assert select_words(\"\", 3) == []",
+    "assert select_words(\"a e i o u\", 0) == [\"a\", \"e\", \"i\", \"o\", \"u\"]",
+    "assert select_words(\"a b c d e f g h i j k l m n o p q r s t u v w x y z\", 1) == [\"a\", \"b\", \"c\", \"d\", \"e\", \"f\", \"g\", \"h\", \"i\", \"j\", \"k\", \"l\", \"m\", \"n\", \"o\", \"p\", \"q\", \"r\", \"s\", \"t\", \"u\", \"v\", \"w\", \"x\", \"y\", \"z\"]",
+    "assert select_words(\"aeiou\", 1) == []",
+    "assert select_words(\"AEIOU\", 1) == []",
+    "assert select_words(\"aeiouAEIOU\", 1) == []",
+    "assert select_words(\"a b c d e f g h i j k l m n o p q r s t u v w x y z\", 26) == [\"a\", \"b\", \"c\", \"d\", \"e\", \"f\", \"g\", \"h\", \"i\", \"j\", \"k\", \"l\", \"m\", \"n\", \"o\", \"p\", \"q\", \"r\", \"s\", \"t\", \"u\", \"v\", \"w\", \"x\", \"y\", \"z\"]",
+    "assert select_words(\"a b c d e f g h i j k l m n o p q r s t u v w x y z\", 0) == [\"a\", \"b\", \"c\", \"d\", \"e\", \"f\", \"g\", \"h\", \"i\", \"j\", \"k\", \"l\", \"m\", \"n\", \"o\", \"p\", \"q\", \"r\", \"s\", \"t\", \"u\", \"v\", \"w\", \"x\", \"y\", \"z\"]"
+  ],
+  "raw": "```python\nassert select_words(\"Mary had a little lamb\", 4) == [\"little\"]\nassert select_words(\"Mary had a little lamb\", 3) == [\"Mary\", \"lamb\"]\nassert select_words(\"simple white space\", 2) == []\nassert select_words(\"Hello world\", 4) == [\"world\"]\nassert select_words(\"Uncle sam\", 3) == [\"Uncle\"]\nassert select_words(\"\", 3) == []\nassert select_words(\"a e i o u\", 0) == [\"a\", \"e\", \"i\", \"o\", \"u\"]\nassert select_words(\"a b c d e f g h i j k l m n o p q r s t u v w x y z\", 1) == [\"a\", \"b\", \"c\", \"d\", \"e\", \"f\", \"g\", \"h\", \"i\", \"j\", \"k\", \"l\", \"m\", \"n\", \"o\", \"p\", \"q\", \"r\", \"s\", \"t\", \"u\", \"v\", \"w\", \"x\", \"y\", \"z\"]\nassert select_words(\"aeiou\", 1) == []\nassert select_words(\"AEIOU\", 1) == []\nassert select_words(\"aeiouAEIOU\", 1) == []\nassert select_words(\"a b c d e f g h i j k l m n o p q r s t u v w x y z\", 26) == [\"a\", \"b\", \"c\", \"d\", \"e\", \"f\", \"g\", \"h\", \"i\", \"j\", \"k\", \"l\", \"m\", \"n\", \"o\", \"p\", \"q\", \"r\", \"s\", \"t\", \"u\", \"v\", \"w\", \"x\", \"y\", \"z\"]\nassert select_words(\"a b c d e f g h i j k l m n o p q r s t u v w x y z\", 0) == [\"a\", \"b\", \"c\", \"d\", \"e\", \"f\", \"g\", \"h\", \"i\", \"j\", \"k\", \"l\", \"m\", \"n\", \"o\", \"p\", \"q\", \"r\", \"s\", \"t\", \"u\", \"v\", \"w\", \"x\", \"y\", \"z\"]\nassert select_words(\"a b c d e f g h i j k l m n o p q r s t u v w x y z\", 1) == [\"a\", \"b\", \"c\", \"d\", \"e\", \"f\", \"g\", \"h\", \"i\", \"j\", \"k\", \"l\", \"m\", \"n\", \"o\", \"p\", \"q\", \"r\", \"s\", \"t\", \"u\", \"v\", \"w\", \"x\", \"y\", \"z\"]\n```",
+  "prompt_tokens": 300,
+  "completion_tokens": 617
+}

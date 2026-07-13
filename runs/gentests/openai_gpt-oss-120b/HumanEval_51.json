@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/51",
+  "asserts": [
+    "assert remove_vowels('') == ''",
+    "assert remove_vowels('aeiou') == ''",
+    "assert remove_vowels('AEIOU') == ''",
+    "assert remove_vowels('Hello World!') == 'Hll Wrld!'",
+    "assert remove_vowels('Python3.8') == 'Pythn3.8'",
+    "assert remove_vowels('bcdfg') == 'bcdfg'",
+    "assert remove_vowels('   ') == '   '",
+    "assert remove_vowels('\\n\\tAEIOUaeiou') == '\\n\\t'",
+    "assert remove_vowels('The quick brown fox jumps over the lazy dog') == 'Th qck brwn fx jmps vr th lzy dg'",
+    "assert remove_vowels('1234567890') == '1234567890'",
+    "assert remove_vowels('!@#$%^&*()_+') == '!@#$%^&*()_+'",
+    "assert remove_vowels('baaab') == 'bb'",
+    "assert remove_vowels('Eunoia') == 'n'",
+    "assert remove_vowels('Co-operate') == 'C-prt'",
+    "assert remove_vowels('a\\nb') == '\\nb'"
+  ],
+  "raw": "```python\nassert remove_vowels('') == ''\nassert remove_vowels('aeiou') == ''\nassert remove_vowels('AEIOU') == ''\nassert remove_vowels('Hello World!') == 'Hll Wrld!'\nassert remove_vowels('Python3.8') == 'Pythn3.8'\nassert remove_vowels('bcdfg') == 'bcdfg'\nassert remove_vowels('   ') == '   '\nassert remove_vowels('\\n\\tAEIOUaeiou') == '\\n\\t'\nassert remove_vowels('The quick brown fox jumps over the lazy dog') == 'Th qck brwn fx jmps vr th lzy dg'\nassert remove_vowels('1234567890') == '1234567890'\nassert remove_vowels('!@#$%^&*()_+') == '!@#$%^&*()_+'\nassert remove_vowels('baaab') == 'bb'\nassert remove_vowels('Eunoia') == 'n'\nassert remove_vowels('Co-operate') == 'C-prt'\nassert remove_vowels('a\\nb') == '\\nb'\n```",
+  "prompt_tokens": 293,
+  "completion_tokens": 1312
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "138",
+  "asserts": [
+    "assert is_Sum_Of_Powers_Of_Two(10) == True",
+    "assert is_Sum_Of_Powers_Of_Two(2) == True",
+    "assert is_Sum_Of_Powers_Of_Two(4) == True",
+    "assert is_Sum_Of_Powers_Of_Two(6) == True",
+    "assert is_Sum_Of_Powers_Of_Two(12) == True",
+    "assert is_Sum_Of_Powers_Of_Two(14) == True",
+    "assert is_Sum_Of_Powers_Of_Two(18) == True",
+    "assert is_Sum_Of_Powers_Of_Two(20) == True",
+    "assert is_Sum_Of_Powers_Of_Two(1024) == True",
+    "assert is_Sum_Of_Powers_Of_Two(2048) == True",
+    "assert is_Sum_Of_Powers_Of_Two(3) == False",
+    "assert is_Sum_Of_Powers_Of_Two(1) == False",
+    "assert is_Sum_Of_Powers_Of_Two(7) == False",
+    "assert is_Sum_Of_Powers_Of_Two(33) == False",
+    "assert is_Sum_Of_Powers_Of_Two(0) == False"
+  ],
+  "raw": "```python\nassert is_Sum_Of_Powers_Of_Two(10) == True\nassert is_Sum_Of_Powers_Of_Two(2) == True\nassert is_Sum_Of_Powers_Of_Two(4) == True\nassert is_Sum_Of_Powers_Of_Two(6) == True\nassert is_Sum_Of_Powers_Of_Two(12) == True\nassert is_Sum_Of_Powers_Of_Two(14) == True\nassert is_Sum_Of_Powers_Of_Two(18) == True\nassert is_Sum_Of_Powers_Of_Two(20) == True\nassert is_Sum_Of_Powers_Of_Two(1024) == True\nassert is_Sum_Of_Powers_Of_Two(2048) == True\nassert is_Sum_Of_Powers_Of_Two(3) == False\nassert is_Sum_Of_Powers_Of_Two(1) == False\nassert is_Sum_Of_Powers_Of_Two(7) == False\nassert is_Sum_Of_Powers_Of_Two(33) == False\nassert is_Sum_Of_Powers_Of_Two(0) == False\n```",
+  "prompt_tokens": 246,
+  "completion_tokens": 1757
+}

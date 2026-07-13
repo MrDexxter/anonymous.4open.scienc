@@ -1,0 +1,23 @@
+{
+  "task_id": "80",
+  "asserts": [
+    "assert tetrahedral_number(0) == 0",
+    "assert tetrahedral_number(1) == 1",
+    "assert tetrahedral_number(2) == 4",
+    "assert tetrahedral_number(3) == 10",
+    "assert tetrahedral_number(4) == 20",
+    "assert tetrahedral_number(5) == 35",
+    "assert tetrahedral_number(6) == 56",
+    "assert tetrahedral_number(7) == 84",
+    "assert tetrahedral_number(8) == 120",
+    "assert tetrahedral_number(9) == 165",
+    "assert tetrahedral_number(10) == 220",
+    "assert tetrahedral_number(15) == 680",
+    "assert tetrahedral_number(20) == 1540",
+    "assert tetrahedral_number(50) == 22100",
+    "assert tetrahedral_number(1000) == 167167000"
+  ],
+  "raw": "```python\nassert tetrahedral_number(0) == 0\nassert tetrahedral_number(1) == 1\nassert tetrahedral_number(2) == 4\nassert tetrahedral_number(3) == 10\nassert tetrahedral_number(4) == 20\nassert tetrahedral_number(5) == 35\nassert tetrahedral_number(6) == 56\nassert tetrahedral_number(7) == 84\nassert tetrahedral_number(8) == 120\nassert tetrahedral_number(9) == 165\nassert tetrahedral_number(10) == 220\nassert tetrahedral_number(15) == 680\nassert tetrahedral_number(20) == 1540\nassert tetrahedral_number(50) == 22100\nassert tetrahedral_number(1000) == 167167000\n```",
+  "prompt_tokens": 210,
+  "completion_tokens": 1200
+}

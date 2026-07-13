@@ -1,0 +1,22 @@
+{
+  "task_id": "465",
+  "asserts": [
+    "assert drop_empty({'c1': 'Red', 'c2': 'Green', 'c3': None}) == {'c1': 'Red', 'c2': 'Green'}",
+    "assert drop_empty({'a': 1, 'b': 0, 'c': False}) == {'a': 1, 'b': 0, 'c': False}",
+    "assert drop_empty({'x': '', 'y': [], 'z': {}}) == {}",
+    "assert drop_empty({'k1': 'hello', 'k2': ''}) == {'k1': 'hello'}",
+    "assert drop_empty({'list': [1, 2], 'emptylist': []}) == {'list': [1, 2]}",
+    "assert drop_empty({'dict': {'inner': 1}, 'emptydict': {}}) == {'dict': {'inner': 1}}",
+    "assert drop_empty({'tup': (1, 2), 'emptytup': ()}) == {'tup': (1, 2)}",
+    "assert drop_empty({'set': {1, 2}, 'emptyset': set()}) == {'set': {1, 2}}",
+    "assert drop_empty({'none': None, 'zero': 0, 'false': False, 'emptystr': ''}) == {'zero': 0, 'false': False}",
+    "assert drop_empty({'a': None, 'b': '', 'c': 'nonempty'}) == {'c': 'nonempty'}",
+    "assert drop_empty({'space': ' ', 'tab': '\\t'}) == {'space': ' ', 'tab': '\\t'}",
+    "assert drop_empty({}) == {}",
+    "assert drop_empty({'boolTrue': True, 'boolFalse': False}) == {'boolTrue': True, 'boolFalse': False}",
+    "assert drop_empty({'nested': {'inner': None}, 'emptynested': {}}) == {'nested': {'inner': None}}"
+  ],
+  "raw": "```python\nassert drop_empty({'c1': 'Red', 'c2': 'Green', 'c3': None}) == {'c1': 'Red', 'c2': 'Green'}\nassert drop_empty({'a': 1, 'b': 0, 'c': False}) == {'a': 1, 'b': 0, 'c': False}\nassert drop_empty({'x': '', 'y': [], 'z': {}}) == {}\nassert drop_empty({'k1': 'hello', 'k2': ''}) == {'k1': 'hello'}\nassert drop_empty({'list': [1, 2], 'emptylist': []}) == {'list': [1, 2]}\nassert drop_empty({'dict': {'inner': 1}, 'emptydict': {}}) == {'dict': {'inner': 1}}\nassert drop_empty({'tup': (1, 2), 'emptytup': ()}) == {'tup': (1, 2)}\nassert drop_empty({'set': {1, 2}, 'emptyset': set()}) == {'set': {1, 2}}\nassert drop_empty({'none': None, 'zero': 0, 'false': False, 'emptystr': ''}) == {'zero': 0, 'false': False}\nassert drop_empty({'a': None, 'b': '', 'c': 'nonempty'}) == {'c': 'nonempty'}\nassert drop_empty({'space': ' ', 'tab': '\\t'}) == {'space': ' ', 'tab': '\\t'}\nassert drop_empty({\n    'num': 42,\n    'none': None,\n    'emptylist': [],\n    'text': 'data',\n    'emptydict': {},\n    'flag': True\n}) == {'num': 42, 'text': 'data', 'flag': True}\nassert drop_empty({}) == {}\nassert drop_empty({'boolTrue': True, 'boolFalse': False}) == {'boolTrue': True, 'boolFalse': False}\nassert drop_empty({'nested': {'inner': None}, 'emptynested': {}}) == {'nested': {'inner': None}}\n```",
+  "prompt_tokens": 236,
+  "completion_tokens": 1355
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "164",
+  "asserts": [
+    "assert are_equivalent(1, 1) == True",
+    "assert are_equivalent(2, 3) == False",
+    "assert are_equivalent(6, 12) == False",
+    "assert are_equivalent(28, 496) == False",
+    "assert are_equivalent(15, 14) == True",
+    "assert are_equivalent(8, 9) == False",
+    "assert are_equivalent(20, 18) == False",
+    "assert are_equivalent(24, 30) == False",
+    "assert are_equivalent(25, 16) == True",
+    "assert are_equivalent(7, 13) == False",
+    "assert are_equivalent(100, 99) == False",
+    "assert are_equivalent(101, 103) == False",
+    "assert are_equivalent(21, 22) == False",
+    "assert are_equivalent(36, 57) == False",
+    "assert are_equivalent(6, 11) == True"
+  ],
+  "raw": "```python\nassert are_equivalent(1, 1) == True\nassert are_equivalent(2, 3) == False\nassert are_equivalent(6, 12) == False\nassert are_equivalent(28, 496) == False\nassert are_equivalent(15, 14) == True\nassert are_equivalent(8, 9) == False\nassert are_equivalent(20, 18) == False\nassert are_equivalent(24, 30) == False\nassert are_equivalent(25, 16) == True\nassert are_equivalent(7, 13) == False\nassert are_equivalent(100, 99) == False\nassert are_equivalent(101, 103) == False\nassert are_equivalent(21, 22) == False\nassert are_equivalent(36, 57) == False\nassert are_equivalent(6, 11) == True\n```",
+  "prompt_tokens": 219,
+  "completion_tokens": 2429
+}

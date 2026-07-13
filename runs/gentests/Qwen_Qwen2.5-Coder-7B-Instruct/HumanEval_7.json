@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/7",
+  "asserts": [
+    "assert filter_by_substring([], 'a') == []",
+    "assert filter_by_substring(['apple', 'banana', 'cherry'], 'a') == ['apple', 'banana']",
+    "assert filter_by_substring(['hello', 'world', 'python'], 'o') == ['hello', 'world', 'python']",
+    "assert filter_by_substring(['test', 'contest', 'best'], 'est') == ['test', 'contest', 'best']",
+    "assert filter_by_substring(['one', 'two', 'three'], 'four') == []",
+    "assert filter_by_substring(['abc', 'bacd', 'cde', 'array'], 'a') == ['abc', 'bacd', 'array']",
+    "assert filter_by_substring(['foo', 'bar', 'baz'], 'qux') == []",
+    "assert filter_by_substring(['hello', 'world', 'python'], '') == ['hello', 'world', 'python']",
+    "assert filter_by_substring(['a', 'ab', 'abc', 'abcd'], 'a') == ['a', 'ab', 'abc', 'abcd']",
+    "assert filter_by_substring(['apple', 'application', 'banana'], 'app') == ['apple', 'application']",
+    "assert filter_by_substring(['xyz', 'zyx', 'xyx'], 'yz') == ['zyx']",
+    "assert filter_by_substring(['single'], 'single') == ['single']",
+    "assert filter_by_substring(['multiple', 'words', 'in', 'list'], ' ') == ['multiple', 'words', 'in', 'list']",
+    "assert filter_by_substring(['case', 'CASE', 'Case'], 'caSe') == ['case', 'CASE', 'Case']",
+    "assert filter_by_substring(['lower', 'UPPER', 'Mixed'], 'er') == ['lower', 'UPPER', 'Mixed']"
+  ],
+  "raw": "```python\nassert filter_by_substring([], 'a') == []\nassert filter_by_substring(['apple', 'banana', 'cherry'], 'a') == ['apple', 'banana']\nassert filter_by_substring(['hello', 'world', 'python'], 'o') == ['hello', 'world', 'python']\nassert filter_by_substring(['test', 'contest', 'best'], 'est') == ['test', 'contest', 'best']\nassert filter_by_substring(['one', 'two', 'three'], 'four') == []\nassert filter_by_substring(['abc', 'bacd', 'cde', 'array'], 'a') == ['abc', 'bacd', 'array']\nassert filter_by_substring(['foo', 'bar', 'baz'], 'qux') == []\nassert filter_by_substring(['hello', 'world', 'python'], '') == ['hello', 'world', 'python']\nassert filter_by_substring(['a', 'ab', 'abc', 'abcd'], 'a') == ['a', 'ab', 'abc', 'abcd']\nassert filter_by_substring(['apple', 'application', 'banana'], 'app') == ['apple', 'application']\nassert filter_by_substring(['xyz', 'zyx', 'xyx'], 'yz') == ['zyx']\nassert filter_by_substring(['single'], 'single') == ['single']\nassert filter_by_substring(['multiple', 'words', 'in', 'list'], ' ') == ['multiple', 'words', 'in', 'list']\nassert filter_by_substring(['case', 'CASE', 'Case'], 'caSe') == ['case', 'CASE', 'Case']\nassert filter_by_substring(['lower', 'UPPER', 'Mixed'], 'er') == ['lower', 'UPPER', 'Mixed']\n```",
+  "prompt_tokens": 216,
+  "completion_tokens": 377
+}

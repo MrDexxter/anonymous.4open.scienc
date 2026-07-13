@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/162",
+  "asserts": [
+    "assert string_to_md5('') == None",
+    "assert string_to_md5('Hello world') == '3e25960a79dbc69b674cd4ec67a72c62'",
+    "assert string_to_md5('hello') == '5d41402abc4b2a76b9719d911017c592'",
+    "assert string_to_md5('Hello') == '8b1a9953c4611296a827abf8c47804d7'",
+    "assert string_to_md5('1234567890') == 'e807f1fcf82d132f9bb018ca6738a19f'",
+    "assert string_to_md5('The quick brown fox jumps over the lazy dog') == '9e107d9d372bb6826bd81d3542a419d6'",
+    "assert string_to_md5('The quick brown fox jumps over the lazy dog.') == 'e4d909c290d0fb1ca068ffaddf22cbd0'",
+    "assert string_to_md5('abc') == '900150983cd24fb0d6963f7d28e17f72'",
+    "assert string_to_md5('ABC') == '902fbdd2b1df0c4f70b4a5d23525e932'",
+    "assert string_to_md5('a') == '0cc175b9c0f1b6a831c399e269772661'",
+    "assert string_to_md5('A') == '7fc56270e7a70fa81a5935b72eacbe29'",
+    "assert string_to_md5(' ') == '7215ee9c7d9dc229d2921a40e899ec5f'",
+    "assert string_to_md5('\\n') == '68b329da9893e34099c7d8ad5cb9c940'",
+    "assert string_to_md5('caf\u00e9') == 'e0c9035898dd52fc65c41454cec9c4d4'",
+    "assert string_to_md5('foobar') == '3858f62230ac3c915f300c664312c63f'"
+  ],
+  "raw": "```python\nassert string_to_md5('') == None\nassert string_to_md5('Hello world') == '3e25960a79dbc69b674cd4ec67a72c62'\nassert string_to_md5('hello') == '5d41402abc4b2a76b9719d911017c592'\nassert string_to_md5('Hello') == '8b1a9953c4611296a827abf8c47804d7'\nassert string_to_md5('1234567890') == 'e807f1fcf82d132f9bb018ca6738a19f'\nassert string_to_md5('The quick brown fox jumps over the lazy dog') == '9e107d9d372bb6826bd81d3542a419d6'\nassert string_to_md5('The quick brown fox jumps over the lazy dog.') == 'e4d909c290d0fb1ca068ffaddf22cbd0'\nassert string_to_md5('abc') == '900150983cd24fb0d6963f7d28e17f72'\nassert string_to_md5('ABC') == '902fbdd2b1df0c4f70b4a5d23525e932'\nassert string_to_md5('a') == '0cc175b9c0f1b6a831c399e269772661'\nassert string_to_md5('A') == '7fc56270e7a70fa81a5935b72eacbe29'\nassert string_to_md5(' ') == '7215ee9c7d9dc229d2921a40e899ec5f'\nassert string_to_md5('\\n') == '68b329da9893e34099c7d8ad5cb9c940'\nassert string_to_md5('caf\u00e9') == 'e0c9035898dd52fc65c41454cec9c4d4'\nassert string_to_md5('foobar') == '3858f62230ac3c915f300c664312c63f'\n```",
+  "prompt_tokens": 256,
+  "completion_tokens": 2504
+}

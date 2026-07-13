@@ -1,0 +1,23 @@
+{
+  "task_id": "436",
+  "asserts": [
+    "assert neg_nos([]) == []",
+    "assert neg_nos([0, 1, 2, 3]) == []",
+    "assert neg_nos([-5]) == [-5]",
+    "assert neg_nos([10, -2, 3, -4, 5]) == [-2, -4]",
+    "assert neg_nos([-1, -2, -3]) == [-1, -2, -3]",
+    "assert neg_nos([7, -8, 0, -9, 10]) == [-8, -9]",
+    "assert neg_nos([100, 200, -300, -400, 500]) == [-300, -400]",
+    "assert neg_nos([-1, 0, 1, -2, 0, 2]) == [-1, -2]",
+    "assert neg_nos([-10, -10, 5, -10]) == [-10, -10, -10]",
+    "assert neg_nos([3.5, -2.7, 0, -0.0, -1.1]) == [-2.7, -1.1]",
+    "assert neg_nos([-999999999, 0, 999999999]) == [-999999999]",
+    "assert neg_nos([1, 2, 3, 4, 5]) == []",
+    "assert neg_nos([-1, 4, 5, -6]) == [-1, -6]",
+    "assert neg_nos([-0, -0, 0]) == []",
+    "assert neg_nos([-123, 456, -789, 0, 101112]) == [-123, -789]"
+  ],
+  "raw": "```python\nassert neg_nos([]) == []\nassert neg_nos([0, 1, 2, 3]) == []\nassert neg_nos([-5]) == [-5]\nassert neg_nos([10, -2, 3, -4, 5]) == [-2, -4]\nassert neg_nos([-1, -2, -3]) == [-1, -2, -3]\nassert neg_nos([7, -8, 0, -9, 10]) == [-8, -9]\nassert neg_nos([100, 200, -300, -400, 500]) == [-300, -400]\nassert neg_nos([-1, 0, 1, -2, 0, 2]) == [-1, -2]\nassert neg_nos([-10, -10, 5, -10]) == [-10, -10, -10]\nassert neg_nos([3.5, -2.7, 0, -0.0, -1.1]) == [-2.7, -1.1]\nassert neg_nos([-999999999, 0, 999999999]) == [-999999999]\nassert neg_nos([1, 2, 3, 4, 5]) == []\nassert neg_nos([-1, 4, 5, -6]) == [-1, -6]\nassert neg_nos([-0, -0, 0]) == []\nassert neg_nos([-123, 456, -789, 0, 101112]) == [-123, -789]\n```",
+  "prompt_tokens": 219,
+  "completion_tokens": 1063
+}

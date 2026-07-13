@@ -1,0 +1,23 @@
+{
+  "task_id": "477",
+  "asserts": [
+    "assert is_lower(\"InValid\") == \"invalid\"",
+    "assert is_lower(\"\") == \"\"",
+    "assert is_lower(\"already\") == \"already\"",
+    "assert is_lower(\"UPPERCASE\") == \"uppercase\"",
+    "assert is_lower(\"MiXeD CaSe\") == \"mixed case\"",
+    "assert is_lower(\"123ABC\") == \"123abc\"",
+    "assert is_lower(\"Hello, World!\") == \"hello, world!\"",
+    "assert is_lower(\"  LeadingSpace\") == \"  leadingspace\"",
+    "assert is_lower(\"TrailingSpace  \") == \"trailingspace  \"",
+    "assert is_lower(\"\\tTab\\t\") == \"\\ttab\\t\"",
+    "assert is_lower(\"Line\\nBreak\") == \"line\\nbreak\"",
+    "assert is_lower(\"\u00c4\u00d6\u00dc\u00df\") == \"\u00e4\u00f6\u00fc\u00df\"",
+    "assert is_lower(\"PyThOn-3.8\") == \"python-3.8\"",
+    "assert is_lower(\"emoji \ud83d\ude0a\") == \"emoji \ud83d\ude0a\"",
+    "assert is_lower(\"   MIXED   \") == \"   mixed   \""
+  ],
+  "raw": "```python\nassert is_lower(\"InValid\") == \"invalid\"\nassert is_lower(\"\") == \"\"\nassert is_lower(\"already\") == \"already\"\nassert is_lower(\"UPPERCASE\") == \"uppercase\"\nassert is_lower(\"MiXeD CaSe\") == \"mixed case\"\nassert is_lower(\"123ABC\") == \"123abc\"\nassert is_lower(\"Hello, World!\") == \"hello, world!\"\nassert is_lower(\"  LeadingSpace\") == \"  leadingspace\"\nassert is_lower(\"TrailingSpace  \") == \"trailingspace  \"\nassert is_lower(\"\\tTab\\t\") == \"\\ttab\\t\"\nassert is_lower(\"Line\\nBreak\") == \"line\\nbreak\"\nassert is_lower(\"\u00c4\u00d6\u00dc\u00df\") == \"\u00e4\u00f6\u00fc\u00df\"\nassert is_lower(\"PyThOn-3.8\") == \"python-3.8\"\nassert is_lower(\"emoji \ud83d\ude0a\") == \"emoji \ud83d\ude0a\"\nassert is_lower(\"   MIXED   \") == \"   mixed   \"\n```",
+  "prompt_tokens": 209,
+  "completion_tokens": 815
+}

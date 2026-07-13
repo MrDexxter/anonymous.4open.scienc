@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/80",
+  "asserts": [
+    "assert is_happy('a') == False",
+    "assert is_happy('aa') == False",
+    "assert is_happy('abcd') == True",
+    "assert is_happy('aabb') == False",
+    "assert is_happy('adb') == True",
+    "assert is_happy('xyy') == False",
+    "assert is_happy('abcde') == True",
+    "assert is_happy('abca') == False",
+    "assert is_happy('xyz') == True",
+    "assert is_happy('xyx') == False",
+    "assert is_happy('abba') == False",
+    "assert is_happy('aaa') == False",
+    "assert is_happy('aabbcc') == True",
+    "assert is_happy('aabbccdd') == False"
+  ],
+  "raw": "```python\nassert is_happy('a') == False\nassert is_happy('aa') == False\nassert is_happy('abcd') == True\nassert is_happy('aabb') == False\nassert is_happy('adb') == True\nassert is_happy('xyy') == False\nassert is_happy('abcde') == True\nassert is_happy('abca') == False\nassert is_happy('xyz') == True\nassert is_happy('xyx') == False\nassert is_happy('abba') == False\nassert is_happy('aaa') == False\nassert is_happy('aabbcc') == True\nassert is_happy('aabbccdd') == False\n```",
+  "prompt_tokens": 242,
+  "completion_tokens": 156
+}

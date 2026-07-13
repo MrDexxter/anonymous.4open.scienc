@@ -1,0 +1,23 @@
+{
+  "task_id": "424",
+  "asserts": [
+    "assert extract_rear(('Mers', 'for', 'Vers')) == ['s', 'r', 's']",
+    "assert extract_rear(('Hello',)) == ['o']",
+    "assert extract_rear(('A', 'b', 'C')) == ['A', 'b', 'C']",
+    "assert extract_rear(('Python', 'JAVA', 'cSharp')) == ['n', 'A', 'h']",
+    "assert extract_rear(('!@#$', 'test.', 'end!')) == ['$', '.', '!']",
+    "assert extract_rear(('space ', 'tab\\t', 'newline\\n')) == [' ', '\\t', '\\n']",
+    "assert extract_rear(('\ud83d\ude00\ud83d\ude03', '\ud83d\udc4d', '\ud83d\udca1')) == ['\ud83d\ude03', '\ud83d\udc4d', '\ud83d\udca1']",
+    "assert extract_rear(('12345', '678', '0')) == ['5', '8', '0']",
+    "assert extract_rear(('abcdefghijklmnopqrstuvwxyz', 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', '0123456789')) == ['z', 'Z', '9']",
+    "assert extract_rear(('repeat', 'repeat', 'repeat')) == ['t', 't', 't']",
+    "assert extract_rear(()) == []",
+    "assert extract_rear(('line1\\n', 'line2\\r\\n', 'line3\\r')) == ['\\n', '\\n', '\\r']",
+    "assert extract_rear(('tab\\t', 'space ', 'dash-', 'underscore_')) == ['\\t', ' ', '-', '_']",
+    "assert extract_rear(('caf\u00e9', 'na\u00efve', '\u00e9l\u00e8ve')) == ['\u00e9', 'e', 'e']",
+    "assert extract_rear(('   ', '\\t\\t', '\\n\\n')) == [' ', '\\t', '\\n']"
+  ],
+  "raw": "```python\nassert extract_rear(('Mers', 'for', 'Vers')) == ['s', 'r', 's']\nassert extract_rear(('Hello',)) == ['o']\nassert extract_rear(('A', 'b', 'C')) == ['A', 'b', 'C']\nassert extract_rear(('Python', 'JAVA', 'cSharp')) == ['n', 'A', 'h']\nassert extract_rear(('!@#$', 'test.', 'end!')) == ['$', '.', '!']\nassert extract_rear(('space ', 'tab\\t', 'newline\\n')) == [' ', '\\t', '\\n']\nassert extract_rear(('\ud83d\ude00\ud83d\ude03', '\ud83d\udc4d', '\ud83d\udca1')) == ['\ud83d\ude03', '\ud83d\udc4d', '\ud83d\udca1']\nassert extract_rear(('12345', '678', '0')) == ['5', '8', '0']\nassert extract_rear(('abcdefghijklmnopqrstuvwxyz', 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', '0123456789')) == ['z', 'Z', '9']\nassert extract_rear(('repeat', 'repeat', 'repeat')) == ['t', 't', 't']\nassert extract_rear(()) == []\nassert extract_rear(('line1\\n', 'line2\\r\\n', 'line3\\r')) == ['\\n', '\\n', '\\r']\nassert extract_rear(('tab\\t', 'space ', 'dash-', 'underscore_')) == ['\\t', ' ', '-', '_']\nassert extract_rear(('caf\u00e9', 'na\u00efve', '\u00e9l\u00e8ve')) == ['\u00e9', 'e', 'e']\nassert extract_rear(('   ', '\\t\\t', '\\n\\n')) == [' ', '\\t', '\\n']\n```",
+  "prompt_tokens": 230,
+  "completion_tokens": 1189
+}

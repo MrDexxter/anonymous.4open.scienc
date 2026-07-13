@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/126",
+  "asserts": [
+    "assert is_sorted([]) == True",
+    "assert is_sorted([0]) == True",
+    "assert is_sorted([5, 5]) == True",
+    "assert is_sorted([5, 5, 5]) == False",
+    "assert is_sorted([1, 2, 3, 4, 5]) == True",
+    "assert is_sorted([1, 2, 3, 5, 4]) == False",
+    "assert is_sorted([1, 1, 2, 2, 3, 3, 4, 4]) == True",
+    "assert is_sorted([1, 1, 1, 2, 3]) == False",
+    "assert is_sorted([0, 0, 1, 2, 3, 4, 5]) == True",
+    "assert is_sorted([0, 1, 2, 2, 3, 4, 5, 5]) == True",
+    "assert is_sorted([0, 1, 2, 2, 2, 3, 4]) == False",
+    "assert is_sorted([10, 20, 30, 40, 50]) == True",
+    "assert is_sorted([10, 20, 30, 25, 40]) == False",
+    "assert is_sorted([1, 2, 2, 3, 4, 3, 5]) == False",
+    "assert is_sorted([1000000, 1000000]) == True"
+  ],
+  "raw": "```python\nassert is_sorted([]) == True\nassert is_sorted([0]) == True\nassert is_sorted([5, 5]) == True\nassert is_sorted([5, 5, 5]) == False\nassert is_sorted([1, 2, 3, 4, 5]) == True\nassert is_sorted([1, 2, 3, 5, 4]) == False\nassert is_sorted([1, 1, 2, 2, 3, 3, 4, 4]) == True\nassert is_sorted([1, 1, 1, 2, 3]) == False\nassert is_sorted([0, 0, 1, 2, 3, 4, 5]) == True\nassert is_sorted([0, 1, 2, 2, 3, 4, 5, 5]) == True\nassert is_sorted([0, 1, 2, 2, 2, 3, 4]) == False\nassert is_sorted([10, 20, 30, 40, 50]) == True\nassert is_sorted([10, 20, 30, 25, 40]) == False\nassert is_sorted([1, 2, 2, 3, 4, 3, 5]) == False\nassert is_sorted([1000000, 1000000]) == True\n```",
+  "prompt_tokens": 425,
+  "completion_tokens": 1246
+}

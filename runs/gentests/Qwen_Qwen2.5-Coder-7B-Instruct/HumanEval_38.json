@@ -1,0 +1,24 @@
+{
+  "task_id": "HumanEval/38",
+  "asserts": [
+    "assert decode_cyclic(\"abc\") == \"abc\"",
+    "assert decode_cyclic(\"cab\") == \"abc\"",
+    "assert decode_cyclic(\"xyz\") == \"xyz\"",
+    "assert decode_cyclic(\"zyx\") == \"xyz\"",
+    "assert decode_cyclic(\"ab\") == \"ab\"",
+    "assert decode_cyclic(\"ba\") == \"ab\"",
+    "assert decode_cyclic(\"a\") == \"a\"",
+    "assert decode_cyclic(\"\") == \"\"",
+    "assert decode_cyclic(\"abcdefg\") == \"bcaefgd\"",
+    "assert decode_cyclic(\"gfedcba\") == \"bcaefgd\"",
+    "assert decode_cyclic(\"hello world\") == \"elhlo orwld\"",
+    "assert decode_cyclic(\"dlrow olleh\") == \"elhlo orwld\"",
+    "assert decode_cyclic(\"Python is fun!\") == \"ython Py si nuf!\"",
+    "assert decode_cyclic(\"!nuf si nohtyP\") == \"Python is fun!\"",
+    "assert decode_cyclic(\"1234567890\") == \"2315648901\"",
+    "assert decode_cyclic(\"0123456789\") == \"1203456789\""
+  ],
+  "raw": "```python\nassert decode_cyclic(\"abc\") == \"abc\"\nassert decode_cyclic(\"cab\") == \"abc\"\nassert decode_cyclic(\"xyz\") == \"xyz\"\nassert decode_cyclic(\"zyx\") == \"xyz\"\nassert decode_cyclic(\"ab\") == \"ab\"\nassert decode_cyclic(\"ba\") == \"ab\"\nassert decode_cyclic(\"a\") == \"a\"\nassert decode_cyclic(\"\") == \"\"\nassert decode_cyclic(\"abcdefg\") == \"bcaefgd\"\nassert decode_cyclic(\"gfedcba\") == \"bcaefgd\"\nassert decode_cyclic(\"hello world\") == \"elhlo orwld\"\nassert decode_cyclic(\"dlrow olleh\") == \"elhlo orwld\"\nassert decode_cyclic(\"Python is fun!\") == \"ython Py si nuf!\"\nassert decode_cyclic(\"!nuf si nohtyP\") == \"Python is fun!\"\nassert decode_cyclic(\"1234567890\") == \"2315648901\"\nassert decode_cyclic(\"0123456789\") == \"1203456789\"\n```",
+  "prompt_tokens": 279,
+  "completion_tokens": 251
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/12",
+  "asserts": [
+    "assert longest([]) == None",
+    "assert longest(['a']) == 'a'",
+    "assert longest(['', 'a', 'ab']) == 'ab'",
+    "assert longest(['abc', 'def', 'ghi']) == 'abc'",
+    "assert longest(['short', 'longer', 'longest']) == 'longest'",
+    "assert longest(['same', 'size', 'test']) == 'same'",
+    "assert longest(['\u03b1\u03b2\u03b3', '\u03b4', '\u03b5\u03b6\u03b7\u03b8']) == '\u03b5\u03b6\u03b7\u03b8'",
+    "assert longest(['   ', '  ', ' ']) == '   '",
+    "assert longest(['line1\\nline2', 'short']) == 'line1\\nline2'",
+    "assert longest(['!@#$', 'abcd', 'xyz']) == '!@#$'",
+    "assert longest(['a' * 100, 'b' * 99]) == 'a' * 100",
+    "assert longest(['mix', 'mixing', 'mix']) == 'mixing'",
+    "assert longest(['duplicate', 'duplicate', 'dup']) == 'duplicate'",
+    "assert longest(['ends', 'endswith', 'end']) == 'endswith'",
+    "assert longest(['12345', '1234', '1234567', '123456']) == '1234567'"
+  ],
+  "raw": "```python\nassert longest([]) == None\nassert longest(['a']) == 'a'\nassert longest(['', 'a', 'ab']) == 'ab'\nassert longest(['abc', 'def', 'ghi']) == 'abc'\nassert longest(['short', 'longer', 'longest']) == 'longest'\nassert longest(['same', 'size', 'test']) == 'same'\nassert longest(['\u03b1\u03b2\u03b3', '\u03b4', '\u03b5\u03b6\u03b7\u03b8']) == '\u03b5\u03b6\u03b7\u03b8'\nassert longest(['   ', '  ', ' ']) == '   '\nassert longest(['line1\\nline2', 'short']) == 'line1\\nline2'\nassert longest(['!@#$', 'abcd', 'xyz']) == '!@#$'\nassert longest(['a' * 100, 'b' * 99]) == 'a' * 100\nassert longest(['mix', 'mixing', 'mix']) == 'mixing'\nassert longest(['duplicate', 'duplicate', 'dup']) == 'duplicate'\nassert longest(['ends', 'endswith', 'end']) == 'endswith'\nassert longest(['12345', '1234', '1234567', '123456']) == '1234567'\n```",
+  "prompt_tokens": 276,
+  "completion_tokens": 956
+}

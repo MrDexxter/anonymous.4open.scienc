@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/140",
+  "asserts": [
+    "assert fix_spaces(\"Hello\") == \"Hello\"",
+    "assert fix_spaces(\"Hello World\") == \"Hello_World\"",
+    "assert fix_spaces(\"Hello  World\") == \"Hello__World\"",
+    "assert fix_spaces(\"Hello   World\") == \"Hello-World\"",
+    "assert fix_spaces(\"Hello    World\") == \"Hello-World\"",
+    "assert fix_spaces(\" Hello\") == \"_Hello\"",
+    "assert fix_spaces(\"  Hello\") == \"__Hello\"",
+    "assert fix_spaces(\"   Hello\") == \"-Hello\"",
+    "assert fix_spaces(\"Hello \") == \"Hello_\"",
+    "assert fix_spaces(\"Hello   \") == \"Hello-\"",
+    "assert fix_spaces(\"A  B   C    D\") == \"A__B-C-D\"",
+    "assert fix_spaces(\" \") == \"_\"",
+    "assert fix_spaces(\"  \") == \"__\"",
+    "assert fix_spaces(\"     \") == \"-\"",
+    "assert fix_spaces(\"A\\t B\") == \"A\\t_B\""
+  ],
+  "raw": "```python\nassert fix_spaces(\"Hello\") == \"Hello\"\nassert fix_spaces(\"Hello World\") == \"Hello_World\"\nassert fix_spaces(\"Hello  World\") == \"Hello__World\"\nassert fix_spaces(\"Hello   World\") == \"Hello-World\"\nassert fix_spaces(\"Hello    World\") == \"Hello-World\"\nassert fix_spaces(\" Hello\") == \"_Hello\"\nassert fix_spaces(\"  Hello\") == \"__Hello\"\nassert fix_spaces(\"   Hello\") == \"-Hello\"\nassert fix_spaces(\"Hello \") == \"Hello_\"\nassert fix_spaces(\"Hello   \") == \"Hello-\"\nassert fix_spaces(\"A  B   C    D\") == \"A__B-C-D\"\nassert fix_spaces(\" \") == \"_\"\nassert fix_spaces(\"  \") == \"__\"\nassert fix_spaces(\"     \") == \"-\"\nassert fix_spaces(\"A\\t B\") == \"A\\t_B\"\n```",
+  "prompt_tokens": 282,
+  "completion_tokens": 1167
+}

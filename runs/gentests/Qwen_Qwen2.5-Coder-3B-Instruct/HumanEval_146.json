@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/146",
+  "asserts": [
+    "assert specialFilter([15, -73, 14, -15]) == 1",
+    "assert specialFilter([33, -2, -3, 45, 21, 109]) == 2",
+    "assert specialFilter([11, 13, 15, 17, 19]) == 5",
+    "assert specialFilter([10, 20, 30, 40, 50]) == 0",
+    "assert specialFilter([1, 3, 5, 7, 9]) == 5",
+    "assert specialFilter([-11, -13, -15, -17, -19]) == 5",
+    "assert specialFilter([111, 133, 155, 177, 199]) == 5",
+    "assert specialFilter([1111, 1333, 1555, 1777, 1999]) == 5",
+    "assert specialFilter([11111, 13333, 15555, 17777, 19999]) == 5",
+    "assert specialFilter([111111, 133333, 155555, 177777, 199999]) == 5",
+    "assert specialFilter([]) == 0",
+    "assert specialFilter([101, 202, 303, 404, 505]) == 5",
+    "assert specialFilter([1111111, 1333333, 1555555, 1777777, 1999999]) == 5",
+    "assert specialFilter([1000000, 2000000, 3000000, 4000000, 5000000]) == 0"
+  ],
+  "raw": "```python\nassert specialFilter([15, -73, 14, -15]) == 1\nassert specialFilter([33, -2, -3, 45, 21, 109]) == 2\nassert specialFilter([11, 13, 15, 17, 19]) == 5\nassert specialFilter([10, 20, 30, 40, 50]) == 0\nassert specialFilter([1, 3, 5, 7, 9]) == 5\nassert specialFilter([-11, -13, -15, -17, -19]) == 5\nassert specialFilter([111, 133, 155, 177, 199]) == 5\nassert specialFilter([1111, 1333, 1555, 1777, 1999]) == 5\nassert specialFilter([11111, 13333, 15555, 17777, 19999]) == 5\nassert specialFilter([111111, 133333, 155555, 177777, 199999]) == 5\nassert specialFilter([]) == 0\nassert specialFilter([101, 202, 303, 404, 505]) == 5\nassert specialFilter([1111111, 1333333, 1555555, 1777777, 1999999]) == 5\nassert specialFilter([1000000, 2000000, 3000000, 4000000, 5000000]) == 0\n```",
+  "prompt_tokens": 248,
+  "completion_tokens": 464
+}

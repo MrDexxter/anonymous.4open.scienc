@@ -1,0 +1,23 @@
+{
+  "task_id": "226",
+  "asserts": [
+    "assert odd_values_string('abcdef') == 'ace'",
+    "assert odd_values_string('') == ''",
+    "assert odd_values_string('x') == 'x'",
+    "assert odd_values_string('xy') == 'x'",
+    "assert odd_values_string('xyz') == 'xz'",
+    "assert odd_values_string('a b c d') == 'abcd'",
+    "assert odd_values_string('\u00e1\u00df\u00e7\u0111\u00e9') == '\u00e1\u00e7\u00e9'",
+    "assert odd_values_string('\ud83d\ude00\ud83d\ude01\ud83d\ude02\ud83e\udd23\ud83d\ude03') == '\ud83d\ude00\ud83d\ude02\ud83d\ude03'",
+    "assert odd_values_string('!@#$%^&*()') == '!#%&('",
+    "assert odd_values_string('1234567890') == '13579'",
+    "assert odd_values_string('aaaaaa') == 'aaa'",
+    "assert odd_values_string('AbCdEfGh') == 'ACEG'",
+    "assert odd_values_string('a\\nb\\nc\\n') == 'abc'",
+    "assert odd_values_string('a\\tb\\tc') == 'abc'",
+    "assert odd_values_string('  abc  ') == ' ac '"
+  ],
+  "raw": "```python\nassert odd_values_string('abcdef') == 'ace'\nassert odd_values_string('') == ''\nassert odd_values_string('x') == 'x'\nassert odd_values_string('xy') == 'x'\nassert odd_values_string('xyz') == 'xz'\nassert odd_values_string('a b c d') == 'abcd'\nassert odd_values_string('\u00e1\u00df\u00e7\u0111\u00e9') == '\u00e1\u00e7\u00e9'\nassert odd_values_string('\ud83d\ude00\ud83d\ude01\ud83d\ude02\ud83e\udd23\ud83d\ude03') == '\ud83d\ude00\ud83d\ude02\ud83d\ude03'\nassert odd_values_string('!@#$%^&*()') == '!#%&('\nassert odd_values_string('1234567890') == '13579'\nassert odd_values_string('aaaaaa') == 'aaa'\nassert odd_values_string('AbCdEfGh') == 'ACEG'\nassert odd_values_string('a\\nb\\nc\\n') == 'abc'\nassert odd_values_string('a\\tb\\tc') == 'abc'\nassert odd_values_string('  abc  ') == ' ac '\n```",
+  "prompt_tokens": 216,
+  "completion_tokens": 2050
+}

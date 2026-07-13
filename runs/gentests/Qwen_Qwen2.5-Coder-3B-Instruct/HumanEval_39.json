@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/39",
+  "asserts": [
+    "assert prime_fib(1) == 2",
+    "assert prime_fib(2) == 3",
+    "assert prime_fib(3) == 5",
+    "assert prime_fib(4) == 13",
+    "assert prime_fib(5) == 89",
+    "assert prime_fib(6) == 233",
+    "assert prime_fib(7) == 1597",
+    "assert prime_fib(8) == 28657",
+    "assert prime_fib(9) == 514229",
+    "assert prime_fib(10) == 433494437",
+    "assert prime_fib(11) == 83204098917",
+    "assert prime_fib(12) == 14930352049",
+    "assert prime_fib(13) == 241578174369",
+    "assert prime_fib(14) == 4400752650025"
+  ],
+  "raw": "```python\nassert prime_fib(1) == 2\nassert prime_fib(2) == 3\nassert prime_fib(3) == 5\nassert prime_fib(4) == 13\nassert prime_fib(5) == 89\nassert prime_fib(6) == 233\nassert prime_fib(7) == 1597\nassert prime_fib(8) == 28657\nassert prime_fib(9) == 514229\nassert prime_fib(10) == 433494437\nassert prime_fib(11) == 83204098917\nassert prime_fib(12) == 14930352049\nassert prime_fib(13) == 241578174369\nassert prime_fib(14) == 4400752650025\n```",
+  "prompt_tokens": 220,
+  "completion_tokens": 231
+}

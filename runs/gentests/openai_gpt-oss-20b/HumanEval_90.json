@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/90",
+  "asserts": [
+    "assert next_smallest([1, 2, 3]) == 2",
+    "assert next_smallest([3, 2, 1]) == 2",
+    "assert next_smallest([5, 1, 4, 3, 2]) == 2",
+    "assert next_smallest([]) == None",
+    "assert next_smallest([1, 1]) == None",
+    "assert next_smallest([1, 2]) == 2",
+    "assert next_smallest([1, 1, 2, 3]) == 2",
+    "assert next_smallest([1, 2, 2, 3]) == 2",
+    "assert next_smallest([5, 5, 5]) == None",
+    "assert next_smallest([-3, -1, -2]) == -2",
+    "assert next_smallest([-5, 0, 5]) == 0",
+    "assert next_smallest([10**12, 10**12 + 1, 10**12 + 2]) == 10**12 + 1",
+    "assert next_smallest([0, 0, 1]) == 1",
+    "assert next_smallest([2, 2, 2, 3, 3, 4]) == 3",
+    "assert next_smallest([7, 3, 5, 3, 2, 4, 2]) == 3"
+  ],
+  "raw": "```python\nassert next_smallest([1, 2, 3]) == 2\nassert next_smallest([3, 2, 1]) == 2\nassert next_smallest([5, 1, 4, 3, 2]) == 2\nassert next_smallest([]) == None\nassert next_smallest([1, 1]) == None\nassert next_smallest([1, 2]) == 2\nassert next_smallest([1, 1, 2, 3]) == 2\nassert next_smallest([1, 2, 2, 3]) == 2\nassert next_smallest([5, 5, 5]) == None\nassert next_smallest([-3, -1, -2]) == -2\nassert next_smallest([-5, 0, 5]) == 0\nassert next_smallest([10**12, 10**12 + 1, 10**12 + 2]) == 10**12 + 1\nassert next_smallest([0, 0, 1]) == 1\nassert next_smallest([2, 2, 2, 3, 3, 4]) == 3\nassert next_smallest([7, 3, 5, 3, 2, 4, 2]) == 3\n```",
+  "prompt_tokens": 302,
+  "completion_tokens": 931
+}

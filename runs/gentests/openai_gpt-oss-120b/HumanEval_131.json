@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/131",
+  "asserts": [
+    "assert digits(1) == 1",
+    "assert digits(2) == 0",
+    "assert digits(4) == 0",
+    "assert digits(5) == 5",
+    "assert digits(10) == 1",
+    "assert digits(20) == 0",
+    "assert digits(101) == 1",
+    "assert digits(111) == 1",
+    "assert digits(135) == 15",
+    "assert digits(2468) == 0",
+    "assert digits(123456789) == 945",
+    "assert digits(999999) == 531441",
+    "assert digits(8001) == 1",
+    "assert digits(707) == 49",
+    "assert digits(3030303) == 81"
+  ],
+  "raw": "```python\nassert digits(1) == 1\nassert digits(2) == 0\nassert digits(4) == 0\nassert digits(5) == 5\nassert digits(10) == 1\nassert digits(20) == 0\nassert digits(101) == 1\nassert digits(111) == 1\nassert digits(135) == 15\nassert digits(2468) == 0\nassert digits(123456789) == 945\nassert digits(999999) == 531441\nassert digits(8001) == 1\nassert digits(707) == 49\nassert digits(3030303) == 81\n```",
+  "prompt_tokens": 245,
+  "completion_tokens": 1164
+}

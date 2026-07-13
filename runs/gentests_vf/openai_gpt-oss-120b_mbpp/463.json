@@ -1,0 +1,23 @@
+{
+  "task_id": "463",
+  "asserts": [
+    "assert max_subarray_product([1, -2, -3, 0, 7, -8, -2]) == 112",
+    "assert max_subarray_product([2, 3, 4]) == 24",
+    "assert max_subarray_product([-5]) == -5",
+    "assert max_subarray_product([0]) == 0",
+    "assert max_subarray_product([-2, 0, -3, -4]) == 12",
+    "assert max_subarray_product([-1, -2, -3, -4]) == 24",
+    "assert max_subarray_product([-1, -2, -3]) == 6",
+    "assert max_subarray_product([10, -2, -3, 5]) == 300",
+    "assert max_subarray_product([0, -2, -3, 4]) == 24",
+    "assert max_subarray_product([-2, -3, 4, 0]) == 24",
+    "assert max_subarray_product([1, 2, 0, 3, -1, -1, 0, -2, -2]) == 4",
+    "assert max_subarray_product([7]) == 7",
+    "assert max_subarray_product([-2, -3, 0, -2, -2, -2]) == 6",
+    "assert max_subarray_product([2, -5, -2, -4, 3]) == 24",
+    "assert max_subarray_product([1000, -1000, -1000, 1000]) == 1000000000000"
+  ],
+  "raw": "```python\nassert max_subarray_product([1, -2, -3, 0, 7, -8, -2]) == 112\nassert max_subarray_product([2, 3, 4]) == 24\nassert max_subarray_product([-5]) == -5\nassert max_subarray_product([0]) == 0\nassert max_subarray_product([-2, 0, -3, -4]) == 12\nassert max_subarray_product([-1, -2, -3, -4]) == 24\nassert max_subarray_product([-1, -2, -3]) == 6\nassert max_subarray_product([10, -2, -3, 5]) == 300\nassert max_subarray_product([0, -2, -3, 4]) == 24\nassert max_subarray_product([-2, -3, 4, 0]) == 24\nassert max_subarray_product([1, 2, 0, 3, -1, -1, 0, -2, -2]) == 4\nassert max_subarray_product([7]) == 7\nassert max_subarray_product([-2, -3, 0, -2, -2, -2]) == 6\nassert max_subarray_product([2, -5, -2, -4, 3]) == 24\nassert max_subarray_product([1000, -1000, -1000, 1000]) == 1000000000000\n```",
+  "prompt_tokens": 234,
+  "completion_tokens": 2350
+}

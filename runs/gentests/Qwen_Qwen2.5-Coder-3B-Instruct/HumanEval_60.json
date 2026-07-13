@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/60",
+  "asserts": [
+    "assert sum_to_n(30) == 465",
+    "assert sum_to_n(100) == 5050",
+    "assert sum_to_n(5) == 15",
+    "assert sum_to_n(10) == 55",
+    "assert sum_to_n(1) == 1",
+    "assert sum_to_n(0) == 0  # Edge case: summing from 0 to 0",
+    "assert sum_to_n(-1) == 0  # Edge case: summing from -1 to 0",
+    "assert sum_to_n(1000) == 500500  # Large positive number",
+    "assert sum_to_n(10000) == 50005000  # Even larger positive number",
+    "assert sum_to_n(-100) == -5050  # Negative number",
+    "assert sum_to_n(-1000) == -500500  # Even more negative number",
+    "assert sum_to_n(-10000) == -50005000  # Largest negative number",
+    "assert sum_to_n(1.5) == 1.5  # Non-integer input",
+    "assert sum_to_n(2.5) == 2.5  # Another non-integer input"
+  ],
+  "raw": "```python\nassert sum_to_n(30) == 465\nassert sum_to_n(100) == 5050\nassert sum_to_n(5) == 15\nassert sum_to_n(10) == 55\nassert sum_to_n(1) == 1\nassert sum_to_n(0) == 0  # Edge case: summing from 0 to 0\nassert sum_to_n(-1) == 0  # Edge case: summing from -1 to 0\nassert sum_to_n(1000) == 500500  # Large positive number\nassert sum_to_n(10000) == 50005000  # Even larger positive number\nassert sum_to_n(-100) == -5050  # Negative number\nassert sum_to_n(-1000) == -500500  # Even more negative number\nassert sum_to_n(-10000) == -50005000  # Largest negative number\nassert sum_to_n(1.5) == 1.5  # Non-integer input\nassert sum_to_n(2.5) == 2.5  # Another non-integer input\n```",
+  "prompt_tokens": 225,
+  "completion_tokens": 286
+}

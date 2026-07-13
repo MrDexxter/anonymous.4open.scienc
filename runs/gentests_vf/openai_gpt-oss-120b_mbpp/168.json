@@ -1,0 +1,23 @@
+{
+  "task_id": "168",
+  "asserts": [
+    "assert frequency([], 5) == 0",
+    "assert frequency([2, 2, 2, 2], 2) == 4",
+    "assert frequency([2, 2, 2, 2], 3) == 0",
+    "assert frequency([1, 2, 3, 2, 4, 2], 2) == 3",
+    "assert frequency([-1, -2, -1, -3, -1], -1) == 3",
+    "assert frequency([0, 0, 0, 1, 2], 0) == 3",
+    "assert frequency([1.0, 2.5, 1, 3.0, 1.0], 1.0) == 3",
+    "assert frequency([1000000, 1000000, 2], 1000000) == 2",
+    "assert frequency([5, 6, 7, 8, 9], 7) == 1",
+    "assert frequency([1, 2, 3, 4, 5], 6) == 0",
+    "assert frequency([9, 9, 9, 9, 9], 9) == 5",
+    "assert frequency([1, 2, 3, 4, 5, 1], 1) == 2",
+    "assert frequency([3, 3, 3, 2, 3, 3], 2) == 1",
+    "assert frequency([1, 2, 3], 4) == 0",
+    "assert frequency([7], 7) == 1"
+  ],
+  "raw": "```python\nassert frequency([], 5) == 0\nassert frequency([2, 2, 2, 2], 2) == 4\nassert frequency([2, 2, 2, 2], 3) == 0\nassert frequency([1, 2, 3, 2, 4, 2], 2) == 3\nassert frequency([-1, -2, -1, -3, -1], -1) == 3\nassert frequency([0, 0, 0, 1, 2], 0) == 3\nassert frequency([1.0, 2.5, 1, 3.0, 1.0], 1.0) == 3\nassert frequency([1000000, 1000000, 2], 1000000) == 2\nassert frequency([5, 6, 7, 8, 9], 7) == 1\nassert frequency([1, 2, 3, 4, 5], 6) == 0\nassert frequency([9, 9, 9, 9, 9], 9) == 5\nassert frequency([1, 2, 3, 4, 5, 1], 1) == 2\nassert frequency([3, 3, 3, 2, 3, 3], 2) == 1\nassert frequency([1, 2, 3], 4) == 0\nassert frequency([7], 7) == 1\n```",
+  "prompt_tokens": 216,
+  "completion_tokens": 1090
+}

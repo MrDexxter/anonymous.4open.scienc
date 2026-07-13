@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/18",
+  "asserts": [
+    "assert how_many_times('hello world', 'o') == 2",
+    "assert how_many_times('abcde', 'f') == 0",
+    "assert how_many_times('ababa', 'aba') == 2",
+    "assert how_many_times('testtesttest', 'test') == 3",
+    "assert how_many_times('aaaaa', 'aa') == 4",
+    "assert how_many_times('abcdefg', '') == 0",
+    "assert how_many_times('abcabcabc', 'abc') == 3",
+    "assert how_many_times('xyxxyxxxyx', 'xyx') == 4",
+    "assert how_many_times('123456789', '123') == 1",
+    "assert how_many_times('1111111', '111') == 7",
+    "assert how_many_times('mississippi', 'issi') == 2",
+    "assert how_many_times('zzzzz', 'zzz') == 3",
+    "assert how_many_times('abcde', 'abcd') == 1",
+    "assert how_many_times('abcde', 'abcde') == 1"
+  ],
+  "raw": "```python\nassert how_many_times('hello world', 'o') == 2\nassert how_many_times('abcde', 'f') == 0\nassert how_many_times('ababa', 'aba') == 2\nassert how_many_times('testtesttest', 'test') == 3\nassert how_many_times('aaaaa', 'aa') == 4\nassert how_many_times('abcdefg', '') == 0\nassert how_many_times('abcabcabc', 'abc') == 3\nassert how_many_times('xyxxyxxxyx', 'xyx') == 4\nassert how_many_times('123456789', '123') == 1\nassert how_many_times('1111111', '111') == 7\nassert how_many_times('mississippi', 'issi') == 2\nassert how_many_times('zzzzz', 'zzz') == 3\nassert how_many_times('abcde', 'abcd') == 1\nassert how_many_times('abcde', 'abcde') == 1\n```",
+  "prompt_tokens": 209,
+  "completion_tokens": 240
+}

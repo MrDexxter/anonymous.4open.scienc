@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/10",
+  "asserts": [
+    "assert make_palindrome('') == ''",
+    "assert make_palindrome('a') == 'a'",
+    "assert make_palindrome('ab') == 'aba'",
+    "assert make_palindrome('abc') == 'abccba'",
+    "assert make_palindrome('abcd') == 'abcdcba'",
+    "assert make_palindrome('abcde') == 'abcddcba'",
+    "assert make_palindrome('race') == 'racecar'",
+    "assert make_palindrome('level') == 'level'",
+    "assert make_palindrome('noon') == 'noon'",
+    "assert make_palindrome('palindrome') == 'palindromemordnilap'",
+    "assert make_palindrome('step on no pets') == 'steponnopetsno petsonep tset'",
+    "assert make_palindrome('Was it a car or a cat I saw?') == 'Was it a car or a cat I saw? ?was I saw a rof r a car ti saW'",
+    "assert make_palindrome('Able , was I saw elba?') == 'Able , was I saw elba? ?abal eS aw si , elbA'",
+    "assert make_palindrome('No lemon , no melon') == 'No lemon , no melon ?nolem , eno melon emon , olleN'"
+  ],
+  "raw": "```python\nassert make_palindrome('') == ''\nassert make_palindrome('a') == 'a'\nassert make_palindrome('ab') == 'aba'\nassert make_palindrome('abc') == 'abccba'\nassert make_palindrome('abcd') == 'abcdcba'\nassert make_palindrome('abcde') == 'abcddcba'\nassert make_palindrome('race') == 'racecar'\nassert make_palindrome('level') == 'level'\nassert make_palindrome('noon') == 'noon'\nassert make_palindrome('palindrome') == 'palindromemordnilap'\nassert make_palindrome('step on no pets') == 'steponnopetsno petsonep tset'\nassert make_palindrome('Was it a car or a cat I saw?') == 'Was it a car or a cat I saw? ?was I saw a rof r a car ti saW'\nassert make_palindrome('Able , was I saw elba?') == 'Able , was I saw elba? ?abal eS aw si , elbA'\nassert make_palindrome('No lemon , no melon') == 'No lemon , no melon ?nolem , eno melon emon , olleN'\n```",
+  "prompt_tokens": 263,
+  "completion_tokens": 263
+}

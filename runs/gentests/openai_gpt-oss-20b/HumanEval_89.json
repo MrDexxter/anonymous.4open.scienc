@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/89",
+  "asserts": [
+    "assert encrypt('') == ''",
+    "assert encrypt('a') == 'e'",
+    "assert encrypt('z') == 'd'",
+    "assert encrypt('xyz') == 'bcd'",
+    "assert encrypt('hello') == 'lipps'",
+    "assert encrypt('world') == 'asvph'",
+    "assert encrypt('abcdefghijklmnopqrstuvwxyz') == 'efghijklmnopqrstuvwxyzabcd'",
+    "assert encrypt('aaaa') == 'eeee'",
+    "assert encrypt('zzzz') == 'dddd'",
+    "assert encrypt('qwertyuiop') == 'uaivxcymst'",
+    "assert encrypt('the quick brown fox jumps over the lazy dog') == 'xli uymgo fvsar jsb nyqtw sziv xli pedc hsk'",
+    "assert encrypt('abcabc') == 'efgefg'",
+    "assert encrypt('aaaaaa') == 'eeeeee'",
+    "assert encrypt('zzzzzz') == 'dddddd'",
+    "assert encrypt('abcd') == 'efgh'"
+  ],
+  "raw": "```python\nassert encrypt('') == ''\nassert encrypt('a') == 'e'\nassert encrypt('z') == 'd'\nassert encrypt('xyz') == 'bcd'\nassert encrypt('hello') == 'lipps'\nassert encrypt('world') == 'asvph'\nassert encrypt('abcdefghijklmnopqrstuvwxyz') == 'efghijklmnopqrstuvwxyzabcd'\nassert encrypt('aaaa') == 'eeee'\nassert encrypt('zzzz') == 'dddd'\nassert encrypt('qwertyuiop') == 'uaivxcymst'\nassert encrypt('the quick brown fox jumps over the lazy dog') == 'xli uymgo fvsar jsb nyqtw sziv xli pedc hsk'\nassert encrypt('abcabc') == 'efgefg'\nassert encrypt('aaaaaa') == 'eeeeee'\nassert encrypt('zzzzzz') == 'dddddd'\nassert encrypt('abcd') == 'efgh'\n```",
+  "prompt_tokens": 284,
+  "completion_tokens": 3615
+}

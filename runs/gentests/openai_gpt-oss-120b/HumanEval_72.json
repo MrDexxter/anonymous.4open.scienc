@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/72",
+  "asserts": [
+    "assert will_it_fly([1, 2], 5) == False",
+    "assert will_it_fly([3, 2, 3], 1) == False",
+    "assert will_it_fly([3, 2, 3], 9) == True",
+    "assert will_it_fly([3], 5) == True",
+    "assert will_it_fly([], 0) == True",
+    "assert will_it_fly([], -1) == False",
+    "assert will_it_fly([2, 4, 2], 8) == True",
+    "assert will_it_fly([2, 4, 2], 7) == False",
+    "assert will_it_fly([-1, -2, -1], -3) == True",
+    "assert will_it_fly([-1, -2, -1], -5) == False",
+    "assert will_it_fly([0, 0, 0], 0) == True",
+    "assert will_it_fly([1, 2, 3], 10) == False",
+    "assert will_it_fly([-5], -5) == True",
+    "assert will_it_fly([0], 0) == True",
+    "assert will_it_fly(list(range(1000)) + list(range(999, -1, -1)), 1_000_000) == True"
+  ],
+  "raw": "```python\nassert will_it_fly([1, 2], 5) == False\nassert will_it_fly([3, 2, 3], 1) == False\nassert will_it_fly([3, 2, 3], 9) == True\nassert will_it_fly([3], 5) == True\nassert will_it_fly([], 0) == True\nassert will_it_fly([], -1) == False\nassert will_it_fly([2, 4, 2], 8) == True\nassert will_it_fly([2, 4, 2], 7) == False\nassert will_it_fly([-1, -2, -1], -3) == True\nassert will_it_fly([-1, -2, -1], -5) == False\nassert will_it_fly([0, 0, 0], 0) == True\nassert will_it_fly([1, 2, 3], 10) == False\nassert will_it_fly([-5], -5) == True\nassert will_it_fly([0], 0) == True\nassert will_it_fly(list(range(1000)) + list(range(999, -1, -1)), 1_000_000) == True\n```",
+  "prompt_tokens": 405,
+  "completion_tokens": 1794
+}

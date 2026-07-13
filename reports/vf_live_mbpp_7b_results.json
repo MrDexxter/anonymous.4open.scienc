@@ -1,0 +1,52 @@
+{
+  "benchmark": "mbpp",
+  "explorer_model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+  "n_instances": 771,
+  "seeds": [
+    1337,
+    1338,
+    1339
+  ],
+  "pass_at_1": 0.9169909208819714,
+  "pass_at_1_se": 0.005188067444876802,
+  "per_seed_acc": [
+    0.9221789883268483,
+    0.9066147859922179,
+    0.9221789883268483
+  ],
+  "oracle": 0.7535667963683528,
+  "oracle_se": 0.015291603271791961,
+  "per_seed_oracle": [
+    0.77431906614786,
+    0.7237354085603113,
+    0.7626459143968871
+  ],
+  "big_call_frac": 0.4889753566796368,
+  "cost_run_loop_synth": 0.04744917666666667,
+  "authoring_cost_run": 0.05773013333333337,
+  "cost_run_full": 0.10517931000000004,
+  "n_accept": 394,
+  "false_accepts": 9,
+  "acceptance_precision": 0.9771573604060914,
+  "mcnemar_vs_baseline": {
+    "n": 771,
+    "a_only": 21,
+    "b_only": 21,
+    "net": 0,
+    "p": 1.0
+  },
+  "mcnemar_vs_pipeline_3b": {
+    "n": 771,
+    "a_only": 15,
+    "b_only": 19,
+    "net": -4,
+    "p": 0.6075913612730801
+  },
+  "mcnemar_vs_pipeline_7b": {
+    "n": 771,
+    "a_only": 8,
+    "b_only": 25,
+    "net": -17,
+    "p": 0.004551384132355452
+  }
+}

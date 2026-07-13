@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/125",
+  "asserts": [
+    "assert split_words(\"Python programming!\") == [\"Python\", \"programming!\"]",
+    "assert split_words(\"Split,this,text\") == [\"Split\", \"this\", \"text\"]",
+    "assert split_words(\"NoCommasHere\") == 13",
+    "assert split_words(\"lowercaselettersodd\") == 14",
+    "assert split_words(\"UPPERCASELETTERSODD\") == 0",
+    "assert split_words(\"mixeDCase,withOdds\") == [\"mixeDCase\", \"withOdds\"]",
+    "assert split_words(\"singleword\") == [\"singleword\"]",
+    "assert split_words(\"\") == []",
+    "assert split_words(\",\") == [\"\"]",
+    "assert split_words(\"a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,t,u,v,w,x,y,z\") == [\"a\", \"b\", \"c\", \"d\", \"e\", \"f\", \"g\", \"h\", \"i\", \"j\", \"k\", \"l\", \"m\", \"n\", \"o\", \"p\", \"q\", \"r\", \"s\", \"t\", \"u\", \"v\", \"w\", \"x\", \"y\", \"z\"]",
+    "assert split_words(\"OneWordOnly\") == [\"OneWordOnly\"]",
+    "assert split_words(\"  multiple   spaces \") == [\"multiple\", \"spaces\"]",
+    "assert split_words(\"commas,are,here\") == [\"commas\", \"are\", \"here\"]",
+    "assert split_words(\"mixed,whitespace and,commas\") == [\"mixed\", \"whitespace and\", \"commas\"]"
+  ],
+  "raw": "```python\nassert split_words(\"Python programming!\") == [\"Python\", \"programming!\"]\nassert split_words(\"Split,this,text\") == [\"Split\", \"this\", \"text\"]\nassert split_words(\"NoCommasHere\") == 13\nassert split_words(\"lowercaselettersodd\") == 14\nassert split_words(\"UPPERCASELETTERSODD\") == 0\nassert split_words(\"mixeDCase,withOdds\") == [\"mixeDCase\", \"withOdds\"]\nassert split_words(\"singleword\") == [\"singleword\"]\nassert split_words(\"\") == []\nassert split_words(\",\") == [\"\"]\nassert split_words(\"a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,t,u,v,w,x,y,z\") == [\"a\", \"b\", \"c\", \"d\", \"e\", \"f\", \"g\", \"h\", \"i\", \"j\", \"k\", \"l\", \"m\", \"n\", \"o\", \"p\", \"q\", \"r\", \"s\", \"t\", \"u\", \"v\", \"w\", \"x\", \"y\", \"z\"]\nassert split_words(\"OneWordOnly\") == [\"OneWordOnly\"]\nassert split_words(\"  multiple   spaces \") == [\"multiple\", \"spaces\"]\nassert split_words(\"commas,are,here\") == [\"commas\", \"are\", \"here\"]\nassert split_words(\"mixed,whitespace and,commas\") == [\"mixed\", \"whitespace and\", \"commas\"]\n```",
+  "prompt_tokens": 260,
+  "completion_tokens": 322
+}

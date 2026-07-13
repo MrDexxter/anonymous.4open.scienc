@@ -1,0 +1,23 @@
+{
+  "task_id": "59",
+  "asserts": [
+    "assert is_octagonal(0) == 0",
+    "assert is_octagonal(1) == 1",
+    "assert is_octagonal(2) == 8",
+    "assert is_octagonal(3) == 21",
+    "assert is_octagonal(4) == 40",
+    "assert is_octagonal(5) == 65",
+    "assert is_octagonal(6) == 96",
+    "assert is_octagonal(7) == 133",
+    "assert is_octagonal(10) == 280",
+    "assert is_octagonal(15) == 645",
+    "assert is_octagonal(20) == 1160",
+    "assert is_octagonal(100) == 29800",
+    "assert is_octagonal(1000) == 2998000",
+    "assert is_octagonal(12345) == 457172385",
+    "assert is_octagonal(10**6) == 2999998000000"
+  ],
+  "raw": "```python\nassert is_octagonal(0) == 0\nassert is_octagonal(1) == 1\nassert is_octagonal(2) == 8\nassert is_octagonal(3) == 21\nassert is_octagonal(4) == 40\nassert is_octagonal(5) == 65\nassert is_octagonal(6) == 96\nassert is_octagonal(7) == 133\nassert is_octagonal(10) == 280\nassert is_octagonal(15) == 645\nassert is_octagonal(20) == 1160\nassert is_octagonal(100) == 29800\nassert is_octagonal(1000) == 2998000\nassert is_octagonal(12345) == 457172385\nassert is_octagonal(10**6) == 2999998000000\n```",
+  "prompt_tokens": 209,
+  "completion_tokens": 1337
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/150",
+  "asserts": [
+    "assert x_or_y(7, 34, 12) == 34",
+    "assert x_or_y(15, 8, 5) == 5",
+    "assert x_or_y(2, 1, 0) == 1",
+    "assert x_or_y(1, 5, 10) == 10",
+    "assert x_or_y(0, 7, 9) == 9",
+    "assert x_or_y(-5, 3, 4) == 4",
+    "assert x_or_y(13, 100, 200) == 100",
+    "assert x_or_y(16, 100, 200) == 200",
+    "assert x_or_y(17, 0, -1) == 0",
+    "assert x_or_y(18, -5, -10) == -10",
+    "assert x_or_y(19, 123456, 654321) == 123456",
+    "assert x_or_y(20, 123456, 654321) == 654321",
+    "assert x_or_y(23, 2, 3) == 2",
+    "assert x_or_y(24, 2, 3) == 3",
+    "assert x_or_y(9973, 5, 6) == 5"
+  ],
+  "raw": "```python\nassert x_or_y(7, 34, 12) == 34\nassert x_or_y(15, 8, 5) == 5\nassert x_or_y(2, 1, 0) == 1\nassert x_or_y(1, 5, 10) == 10\nassert x_or_y(0, 7, 9) == 9\nassert x_or_y(-5, 3, 4) == 4\nassert x_or_y(13, 100, 200) == 100\nassert x_or_y(16, 100, 200) == 200\nassert x_or_y(17, 0, -1) == 0\nassert x_or_y(18, -5, -10) == -10\nassert x_or_y(19, 123456, 654321) == 123456\nassert x_or_y(20, 123456, 654321) == 654321\nassert x_or_y(23, 2, 3) == 2\nassert x_or_y(24, 2, 3) == 3\nassert x_or_y(9973, 5, 6) == 5\n```",
+  "prompt_tokens": 264,
+  "completion_tokens": 879
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/158",
+  "asserts": [
+    "assert find_max([\"hello\", \"world\", \"python\"]) == \"python\"",
+    "assert find_max([\"abc\", \"acb\", \"bac\"]) == \"abc\"",
+    "assert find_max([\"zzz\", \"zzzz\", \"zzzzz\"]) == \"\"",
+    "assert find_max([\"a\", \"b\", \"c\", \"d\"]) == \"a\"",
+    "assert find_max([\"aa\", \"bb\", \"cc\", \"dd\"]) == \"\"",
+    "assert find_max([\"abcde\", \"edcba\", \"fghij\", \"jihgf\"]) == \"abcde\"",
+    "assert find_max([\"single\", \"uniques\", \"characters\"]) == \"characters\"",
+    "assert find_max([\"one\", \"two\", \"three\", \"four\"]) == \"three\"",
+    "assert find_max([\"aaa\", \"bbb\", \"ccc\", \"ddd\"]) == \"\"",
+    "assert find_max([\"repeat\", \"test\", \"case\"]) == \"case\"",
+    "assert find_max([\"unique\", \"chars\", \"here\"]) == \"unique\"",
+    "assert find_max([\"same\", \"size\", \"words\"]) == \"chars\"",
+    "assert find_max([\"longestwordwithmaxuniques\", \"shorterword\", \"anotherlongword\"]) == \"longestwordwithmaxuniques\"",
+    "assert find_max([\"singlechar\", \"doublechar\", \"triplechar\"]) == \"singlechar\"",
+    "assert find_max([\"\", \"\", \"\"]) == \"\""
+  ],
+  "raw": "```python\nassert find_max([\"hello\", \"world\", \"python\"]) == \"python\"\nassert find_max([\"abc\", \"acb\", \"bac\"]) == \"abc\"\nassert find_max([\"zzz\", \"zzzz\", \"zzzzz\"]) == \"\"\nassert find_max([\"a\", \"b\", \"c\", \"d\"]) == \"a\"\nassert find_max([\"aa\", \"bb\", \"cc\", \"dd\"]) == \"\"\nassert find_max([\"abcde\", \"edcba\", \"fghij\", \"jihgf\"]) == \"abcde\"\nassert find_max([\"single\", \"uniques\", \"characters\"]) == \"characters\"\nassert find_max([\"one\", \"two\", \"three\", \"four\"]) == \"three\"\nassert find_max([\"aaa\", \"bbb\", \"ccc\", \"ddd\"]) == \"\"\nassert find_max([\"repeat\", \"test\", \"case\"]) == \"case\"\nassert find_max([\"unique\", \"chars\", \"here\"]) == \"unique\"\nassert find_max([\"same\", \"size\", \"words\"]) == \"chars\"\nassert find_max([\"longestwordwithmaxuniques\", \"shorterword\", \"anotherlongword\"]) == \"longestwordwithmaxuniques\"\nassert find_max([\"singlechar\", \"doublechar\", \"triplechar\"]) == \"singlechar\"\nassert find_max([\"\", \"\", \"\"]) == \"\"\n```",
+  "prompt_tokens": 239,
+  "completion_tokens": 281
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/83",
+  "asserts": [
+    "assert starts_one_ends(1) == 2",
+    "assert starts_one_ends(2) == 38",
+    "assert starts_one_ends(3) == 494",
+    "assert starts_one_ends(4) == 6062",
+    "assert starts_one_ends(5) == 72722",
+    "assert starts_one_ends(6) == 858582",
+    "assert starts_one_ends(7) == 9999982",
+    "assert starts_one_ends(8) == 114999982",
+    "assert starts_one_ends(9) == 1314999982",
+    "assert starts_one_ends(10) == 14999999982",
+    "assert starts_one_ends(11) == 169999999982",
+    "assert starts_one_ends(12) == 1914999999982",
+    "assert starts_one_ends(13) == 21499999999982",
+    "assert starts_one_ends(14) == 240149999999982",
+    "assert starts_one_ends(15) == 267272727272722"
+  ],
+  "raw": "```python\nassert starts_one_ends(1) == 2\nassert starts_one_ends(2) == 38\nassert starts_one_ends(3) == 494\nassert starts_one_ends(4) == 6062\nassert starts_one_ends(5) == 72722\nassert starts_one_ends(6) == 858582\nassert starts_one_ends(7) == 9999982\nassert starts_one_ends(8) == 114999982\nassert starts_one_ends(9) == 1314999982\nassert starts_one_ends(10) == 14999999982\nassert starts_one_ends(11) == 169999999982\nassert starts_one_ends(12) == 1914999999982\nassert starts_one_ends(13) == 21499999999982\nassert starts_one_ends(14) == 240149999999982\nassert starts_one_ends(15) == 267272727272722\n```",
+  "prompt_tokens": 165,
+  "completion_tokens": 288
+}

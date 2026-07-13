@@ -1,0 +1,23 @@
+{
+  "task_id": "407",
+  "asserts": [
+    "assert rearrange_bigger(12) == 21",
+    "assert rearrange_bigger(21) == -1",
+    "assert rearrange_bigger(111) == -1",
+    "assert rearrange_bigger(115) == 151",
+    "assert rearrange_bigger(1234) == 1243",
+    "assert rearrange_bigger(1234321) == 1241233",
+    "assert rearrange_bigger(1020) == 1200",
+    "assert rearrange_bigger(1010) == 1100",
+    "assert rearrange_bigger(1200) == 2001",
+    "assert rearrange_bigger(10) == -1",
+    "assert rearrange_bigger(1000) == -1",
+    "assert rearrange_bigger(1999999999) == 9199999999",
+    "assert rearrange_bigger(9876543210) == -1",
+    "assert rearrange_bigger(59876) == 65789",
+    "assert rearrange_bigger(1234567890) == 1234567908"
+  ],
+  "raw": "```python\nassert rearrange_bigger(12) == 21\nassert rearrange_bigger(21) == -1\nassert rearrange_bigger(111) == -1\nassert rearrange_bigger(115) == 151\nassert rearrange_bigger(1234) == 1243\nassert rearrange_bigger(1234321) == 1241233\nassert rearrange_bigger(1020) == 1200\nassert rearrange_bigger(1010) == 1100\nassert rearrange_bigger(1200) == 2001\nassert rearrange_bigger(10) == -1\nassert rearrange_bigger(1000) == -1\nassert rearrange_bigger(1999999999) == 9199999999\nassert rearrange_bigger(9876543210) == -1\nassert rearrange_bigger(59876) == 65789\nassert rearrange_bigger(1234567890) == 1234567908\n```",
+  "prompt_tokens": 219,
+  "completion_tokens": 2259
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/67",
+  "asserts": [
+    "assert fruit_distribution(\"5 apples and 6 oranges\", 19) == 8",
+    "assert fruit_distribution(\"0 apples and 1 oranges\", 3) == 2",
+    "assert fruit_distribution(\"2 apples and 3 oranges\", 100) == 95",
+    "assert fruit_distribution(\"100 apples and 1 oranges\", 120) == 19",
+    "assert fruit_distribution(\"10 apples and 10 oranges\", 30) == 10",
+    "assert fruit_distribution(\"1 apple and 1 orange\", 5) == 3",
+    "assert fruit_distribution(\"50 apples and 0 oranges\", 100) == 50",
+    "assert fruit_distribution(\"0 apples and 0 oranges\", 10) == 10",
+    "assert fruit_distribution(\"99 apples and 99 oranges\", 200) == 2",
+    "assert fruit_distribution(\"3 apples and 7 oranges\", 15) == 5",
+    "assert fruit_distribution(\"15 apples and 5 oranges\", 25) == 5",
+    "assert fruit_distribution(\"1 apples and 2 oranges\", 10) == 7",
+    "assert fruit_distribution(\"20 apples and 30 oranges\", 60) == 10",
+    "assert fruit_distribution(\"10 apples and 20 oranges\", 40) == 10",
+    "assert fruit_distribution(\"5 apples and 5 oranges\", 15) == 5"
+  ],
+  "raw": "```python\nassert fruit_distribution(\"5 apples and 6 oranges\", 19) == 8\nassert fruit_distribution(\"0 apples and 1 oranges\", 3) == 2\nassert fruit_distribution(\"2 apples and 3 oranges\", 100) == 95\nassert fruit_distribution(\"100 apples and 1 oranges\", 120) == 19\nassert fruit_distribution(\"10 apples and 10 oranges\", 30) == 10\nassert fruit_distribution(\"1 apple and 1 orange\", 5) == 3\nassert fruit_distribution(\"50 apples and 0 oranges\", 100) == 50\nassert fruit_distribution(\"0 apples and 0 oranges\", 10) == 10\nassert fruit_distribution(\"99 apples and 99 oranges\", 200) == 2\nassert fruit_distribution(\"3 apples and 7 oranges\", 15) == 5\nassert fruit_distribution(\"15 apples and 5 oranges\", 25) == 5\nassert fruit_distribution(\"1 apples and 2 oranges\", 10) == 7\nassert fruit_distribution(\"20 apples and 30 oranges\", 60) == 10\nassert fruit_distribution(\"10 apples and 20 oranges\", 40) == 10\nassert fruit_distribution(\"5 apples and 5 oranges\", 15) == 5\n```",
+  "prompt_tokens": 345,
+  "completion_tokens": 311
+}

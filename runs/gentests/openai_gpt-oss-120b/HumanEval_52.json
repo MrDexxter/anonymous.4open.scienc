@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/52",
+  "asserts": [
+    "assert below_threshold([1, 2, 4, 10], 100) == True",
+    "assert below_threshold([1, 20, 4, 10], 5) == False",
+    "assert below_threshold([3], 5) == True",
+    "assert below_threshold([5], 5) == False   # equal to threshold \u2192 not below",
+    "assert below_threshold([-2], 0) == True",
+    "assert below_threshold([], 10) == True",
+    "assert below_threshold([], -1) == True",
+    "assert below_threshold([-10, -5, -1], 0) == True",
+    "assert below_threshold([-10, 0, -1], 0) == False  # 0 is not below 0",
+    "assert below_threshold([-3, 2, 4], 5) == True",
+    "assert below_threshold([-3, 2, 5], 5) == False  # 5 equals threshold",
+    "assert below_threshold([0.1, 0.2, 0.3], 0.5) == True",
+    "assert below_threshold([0.1, 0.5, 0.3], 0.5) == False  # 0.5 is not below 0.5",
+    "assert below_threshold(large_list, 2000) == True",
+    "assert below_threshold(large_list, 500) == False"
+  ],
+  "raw": "```python\n# Basic functionality\nassert below_threshold([1, 2, 4, 10], 100) == True\nassert below_threshold([1, 20, 4, 10], 5) == False\n\n# Single\u2011element lists\nassert below_threshold([3], 5) == True\nassert below_threshold([5], 5) == False   # equal to threshold \u2192 not below\nassert below_threshold([-2], 0) == True\n\n# Empty list (vacuously true)\nassert below_threshold([], 10) == True\nassert below_threshold([], -1) == True\n\n# Negative thresholds\nassert below_threshold([-10, -5, -1], 0) == True\nassert below_threshold([-10, 0, -1], 0) == False  # 0 is not below 0\n\n# Mixed positive and negative numbers\nassert below_threshold([-3, 2, 4], 5) == True\nassert below_threshold([-3, 2, 5], 5) == False  # 5 equals threshold\n\n# Float values\nassert below_threshold([0.1, 0.2, 0.3], 0.5) == True\nassert below_threshold([0.1, 0.5, 0.3], 0.5) == False  # 0.5 is not below 0.5\n\n# Large list\nlarge_list = list(range(1000))          # 0 \u2026 999\nassert below_threshold(large_list, 2000) == True\nassert below_threshold(large_list, 500) == False\n```",
+  "prompt_tokens": 255,
+  "completion_tokens": 543
+}

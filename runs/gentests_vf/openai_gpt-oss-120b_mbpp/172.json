@@ -1,0 +1,23 @@
+{
+  "task_id": "172",
+  "asserts": [
+    "assert count_occurance(\"letstdlenstdporstd\") == 3",
+    "assert count_occurance(\"\") == 0",
+    "assert count_occurance(\"standard\") == 0",
+    "assert count_occurance(\"std\") == 1",
+    "assert count_occurance(\"stdstd\") == 2",
+    "assert count_occurance(\"stdstdstd\") == 3",
+    "assert count_occurance(\"abstdcdstdef\") == 2",
+    "assert count_occurance(\"STDstdStD\") == 1",
+    "assert count_occurance(\"ststd\") == 1",
+    "assert count_occurance(\"sstdt\") == 1",
+    "assert count_occurance(\"ssssstdtttstd\") == 2",
+    "assert count_occurance(\"abcstd\") == 1",
+    "assert count_occurance(\"stdabc\") == 1",
+    "assert count_occurance(\"mystdlibstd\") == 2",
+    "assert count_occurance(\"!!std##std!!\") == 2"
+  ],
+  "raw": "```python\nassert count_occurance(\"letstdlenstdporstd\") == 3\nassert count_occurance(\"\") == 0\nassert count_occurance(\"standard\") == 0\nassert count_occurance(\"std\") == 1\nassert count_occurance(\"stdstd\") == 2\nassert count_occurance(\"stdstdstd\") == 3\nassert count_occurance(\"abstdcdstdef\") == 2\nassert count_occurance(\"STDstdStD\") == 1\nassert count_occurance(\"ststd\") == 1\nassert count_occurance(\"sstdt\") == 1\nassert count_occurance(\"ssssstdtttstd\") == 2\nassert count_occurance(\"abcstd\") == 1\nassert count_occurance(\"stdabc\") == 1\nassert count_occurance(\"mystdlibstd\") == 2\nassert count_occurance(\"!!std##std!!\") == 2\n```",
+  "prompt_tokens": 227,
+  "completion_tokens": 1538
+}

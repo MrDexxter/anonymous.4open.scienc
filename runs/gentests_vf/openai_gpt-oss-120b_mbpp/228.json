@@ -1,0 +1,23 @@
+{
+  "task_id": "228",
+  "asserts": [
+    "assert all_Bits_Set_In_The_Given_Range(4, 1, 2) == True      # bits 0\u20111 are 0",
+    "assert all_Bits_Set_In_The_Given_Range(4, 3, 3) == False     # bit 2 is 1",
+    "assert all_Bits_Set_In_The_Given_Range(0, 1, 5) == True      # all bits are 0",
+    "assert all_Bits_Set_In_The_Given_Range(7, 1, 3) == False     # bits 0\u20112 are all 1",
+    "assert all_Bits_Set_In_The_Given_Range(8, 1, 3) == True      # bits 0\u20112 are 0",
+    "assert all_Bits_Set_In_The_Given_Range(15, 4, 4) == False    # bit 3 is 1",
+    "assert all_Bits_Set_In_The_Given_Range(16, 5, 8) == False    # bit 4 is 1",
+    "assert all_Bits_Set_In_The_Given_Range(32, 1, 5) == True      # bits 0\u20114 are 0",
+    "assert all_Bits_Set_In_The_Given_Range(255, 5, 8) == False    # bits 4\u20117 are all 1",
+    "assert all_Bits_Set_In_The_Given_Range(255, 9, 12) == True    # beyond length \u2192 all 0",
+    "assert all_Bits_Set_In_The_Given_Range(1, 1, 1) == False      # LSB is 1",
+    "assert all_Bits_Set_In_The_Given_Range(2, 2, 2) == False      # second bit is 1",
+    "assert all_Bits_Set_In_The_Given_Range(2, 1, 1) == True       # LSB is 0",
+    "assert all_Bits_Set_In_The_Given_Range(1023, 10, 10) == False # 10th bit is 1",
+    "assert all_Bits_Set_In_The_Given_Range(1024, 11, 15) == False # 11th bit is 1"
+  ],
+  "raw": "```python\nassert all_Bits_Set_In_The_Given_Range(4, 1, 2) == True      # bits 0\u20111 are 0\nassert all_Bits_Set_In_The_Given_Range(4, 3, 3) == False     # bit 2 is 1\nassert all_Bits_Set_In_The_Given_Range(0, 1, 5) == True      # all bits are 0\nassert all_Bits_Set_In_The_Given_Range(7, 1, 3) == False     # bits 0\u20112 are all 1\nassert all_Bits_Set_In_The_Given_Range(8, 1, 3) == True      # bits 0\u20112 are 0\nassert all_Bits_Set_In_The_Given_Range(15, 4, 4) == False    # bit 3 is 1\nassert all_Bits_Set_In_The_Given_Range(16, 5, 8) == False    # bit 4 is 1\nassert all_Bits_Set_In_The_Given_Range(32, 1, 5) == True      # bits 0\u20114 are 0\nassert all_Bits_Set_In_The_Given_Range(255, 5, 8) == False    # bits 4\u20117 are all 1\nassert all_Bits_Set_In_The_Given_Range(255, 9, 12) == True    # beyond length \u2192 all 0\nassert all_Bits_Set_In_The_Given_Range(1, 1, 1) == False      # LSB is 1\nassert all_Bits_Set_In_The_Given_Range(2, 2, 2) == False      # second bit is 1\nassert all_Bits_Set_In_The_Given_Range(2, 1, 1) == True       # LSB is 0\nassert all_Bits_Set_In_The_Given_Range(1023, 10, 10) == False # 10th bit is 1\nassert all_Bits_Set_In_The_Given_Range(1024, 11, 15) == False # 11th bit is 1\n```",
+  "prompt_tokens": 244,
+  "completion_tokens": 2078
+}

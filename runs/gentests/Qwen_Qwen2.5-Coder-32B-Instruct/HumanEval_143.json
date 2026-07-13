@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/143",
+  "asserts": [
+    "assert words_in_sentence(\"This is a test\") == \"is\"",
+    "assert words_in_sentence(\"lets go for swimming\") == \"go for\"",
+    "assert words_in_sentence(\"a\") == \"\"",
+    "assert words_in_sentence(\"b c d e f g h i j k l m n o p q r s t u v w x y z\") == \"b d f g i l n p r t v x z\"",
+    "assert words_in_sentence(\"prime numbers are interesting\") == \"are\"",
+    "assert words_in_sentence(\"I love python programming\") == \"I love\"",
+    "assert words_in_sentence(\"hello world\") == \"world\"",
+    "assert words_in_sentence(\"one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty\") == \"two three five seven eleven thirteen seventeen nineteen\"",
+    "assert words_in_sentence(\"ABCDEFGHIJKLMNOPQRSTUVWXYZ\") == \"\"",
+    "assert words_in_sentence(\"A quick brown fox jumps over the lazy dog\") == \"A fox the dog\"",
+    "assert words_in_sentence(\"Python is fun\") == \"is\"",
+    "assert words_in_sentence(\"Testing one two three\") == \"two three\"",
+    "assert words_in_sentence(\"To be or not to be that is the question\") == \"To be or to be is\"",
+    "assert words_in_sentence(\"The rain in Spain stays mainly in the plain\") == \"The in Spain in the\"",
+    "assert words_in_sentence(\"Do or do not there is no try\") == \"Do or do not is no\""
+  ],
+  "raw": "```python\nassert words_in_sentence(\"This is a test\") == \"is\"\nassert words_in_sentence(\"lets go for swimming\") == \"go for\"\nassert words_in_sentence(\"a\") == \"\"\nassert words_in_sentence(\"b c d e f g h i j k l m n o p q r s t u v w x y z\") == \"b d f g i l n p r t v x z\"\nassert words_in_sentence(\"prime numbers are interesting\") == \"are\"\nassert words_in_sentence(\"I love python programming\") == \"I love\"\nassert words_in_sentence(\"hello world\") == \"world\"\nassert words_in_sentence(\"one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty\") == \"two three five seven eleven thirteen seventeen nineteen\"\nassert words_in_sentence(\"ABCDEFGHIJKLMNOPQRSTUVWXYZ\") == \"\"\nassert words_in_sentence(\"A quick brown fox jumps over the lazy dog\") == \"A fox the dog\"\nassert words_in_sentence(\"Python is fun\") == \"is\"\nassert words_in_sentence(\"Testing one two three\") == \"two three\"\nassert words_in_sentence(\"To be or not to be that is the question\") == \"To be or to be is\"\nassert words_in_sentence(\"The rain in Spain stays mainly in the plain\") == \"The in Spain in the\"\nassert words_in_sentence(\"Do or do not there is no try\") == \"Do or do not is no\"\n```",
+  "prompt_tokens": 270,
+  "completion_tokens": 298
+}

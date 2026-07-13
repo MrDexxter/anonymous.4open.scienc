@@ -1,0 +1,23 @@
+{
+  "task_id": "79",
+  "asserts": [
+    "assert word_len(\"Hadoop\") == False",
+    "assert word_len(\"\") == False",
+    "assert word_len(\"A\") == True",
+    "assert word_len(\"ab\") == False",
+    "assert word_len(\"cat\") == True",
+    "assert word_len(\"test!\") == True",
+    "assert word_len(\"hello\") == True",
+    "assert word_len(\"world!\") == False",
+    "assert word_len(\"hi there\") == False",
+    "assert word_len(\"hi there!\") == True",
+    "assert word_len(\"\u00f1\") == True",
+    "assert word_len(\"caf\u00e9\") == False",
+    "assert word_len(\"\ud83d\ude00\") == True",
+    "assert word_len(\"\ud83d\ude00\ud83d\ude00\") == False",
+    "assert word_len(\"a\\nb\") == True"
+  ],
+  "raw": "```python\nassert word_len(\"Hadoop\") == False\nassert word_len(\"\") == False\nassert word_len(\"A\") == True\nassert word_len(\"ab\") == False\nassert word_len(\"cat\") == True\nassert word_len(\"test!\") == True\nassert word_len(\"hello\") == True\nassert word_len(\"world!\") == False\nassert word_len(\"hi there\") == False\nassert word_len(\"hi there!\") == True\nassert word_len(\"\u00f1\") == True\nassert word_len(\"caf\u00e9\") == False\nassert word_len(\"\ud83d\ude00\") == True\nassert word_len(\"\ud83d\ude00\ud83d\ude00\") == False\nassert word_len(\"a\\nb\") == True\n```",
+  "prompt_tokens": 212,
+  "completion_tokens": 1092
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/105",
+  "asserts": [
+    "assert by_length([]) == []",
+    "assert by_length([3, 1, 4, 2]) == [\"Four\", \"Three\", \"Two\", \"One\"]",
+    "assert by_length([9, 8, 7, 6, 5, 4, 3, 2, 1]) == [\"Nine\", \"Eight\", \"Seven\", \"Six\", \"Five\", \"Four\", \"Three\", \"Two\", \"One\"]",
+    "assert by_length([10, 2, 3, 0, 5]) == [\"Five\", \"Three\", \"Two\"]",
+    "assert by_length([1, 20, 4, 8, 12]) == [\"Eight\", \"Four\", \"One\"]",
+    "assert by_length([7, 9, 15, 6]) == [\"Nine\", \"Seven\", \"Six\"]",
+    "assert by_length([2, 2, 2, 2]) == [\"Two\", \"Two\", \"Two\", \"Two\"]",
+    "assert by_length([5]) == [\"Five\"]",
+    "assert by_length([0]) == []",
+    "assert by_length([-5, 0, 10, 100]) == []",
+    "assert by_length([1, 9]) == [\"Nine\", \"One\"]",
+    "assert by_length([4, 1, 9, 3, 2, 6, 7, 8, 5]) == [\"Nine\", \"Eight\", \"Seven\", \"Six\", \"Five\", \"Four\", \"Three\", \"Two\", \"One\"]",
+    "assert by_length([0, 1, 2, 0, 3]) == [\"Three\", \"Two\", \"One\"]",
+    "assert by_length([-1, -2, 3, 4]) == [\"Four\", \"Three\"]",
+    "assert by_length([999, 5, 8, 1000]) == [\"Eight\", \"Five\"]"
+  ],
+  "raw": "```python\nassert by_length([]) == []\n\nassert by_length([3, 1, 4, 2]) == [\"Four\", \"Three\", \"Two\", \"One\"]\n\nassert by_length([9, 8, 7, 6, 5, 4, 3, 2, 1]) == [\"Nine\", \"Eight\", \"Seven\", \"Six\", \"Five\", \"Four\", \"Three\", \"Two\", \"One\"]\n\nassert by_length([10, 2, 3, 0, 5]) == [\"Five\", \"Three\", \"Two\"]\n\nassert by_length([1, 20, 4, 8, 12]) == [\"Eight\", \"Four\", \"One\"]\n\nassert by_length([7, 9, 15, 6]) == [\"Nine\", \"Seven\", \"Six\"]\n\nassert by_length([2, 2, 2, 2]) == [\"Two\", \"Two\", \"Two\", \"Two\"]\n\nassert by_length([5]) == [\"Five\"]\n\nassert by_length([0]) == []\n\nassert by_length([-5, 0, 10, 100]) == []\n\nassert by_length([1, 9]) == [\"Nine\", \"One\"]\n\nassert by_length([4, 1, 9, 3, 2, 6, 7, 8, 5]) == [\"Nine\", \"Eight\", \"Seven\", \"Six\", \"Five\", \"Four\", \"Three\", \"Two\", \"One\"]\n\nassert by_length([0, 1, 2, 0, 3]) == [\"Three\", \"Two\", \"One\"]\n\nassert by_length([-1, -2, 3, 4]) == [\"Four\", \"Three\"]\n\nassert by_length([999, 5, 8, 1000]) == [\"Eight\", \"Five\"]\n```",
+  "prompt_tokens": 452,
+  "completion_tokens": 1941
+}

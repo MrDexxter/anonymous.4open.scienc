@@ -1,0 +1,23 @@
+{
+  "task_id": "247",
+  "asserts": [
+    "assert lps(\"\") == 0",
+    "assert lps(\"A\") == 1",
+    "assert lps(\"AA\") == 2",
+    "assert lps(\"Aa\") == 1",
+    "assert lps(\"ABA\") == 3",
+    "assert lps(\"ABCA\") == 3",
+    "assert lps(\"character\") == 5",
+    "assert lps(\"racecar\") == 7",
+    "assert lps(\"agbdba\") == 5",
+    "assert lps(\"abcde\") == 1",
+    "assert lps(\"abca\") == 3",
+    "assert lps(\"abccba\") == 6",
+    "assert lps(\"aaaaaaaaaa\") == 10",
+    "assert lps(\"abacdfgdcaba\") == 7",
+    "assert lps(\"TENS FOR TENS\") == 5"
+  ],
+  "raw": "```python\nassert lps(\"\") == 0\nassert lps(\"A\") == 1\nassert lps(\"AA\") == 2\nassert lps(\"Aa\") == 1\nassert lps(\"ABA\") == 3\nassert lps(\"ABCA\") == 3\nassert lps(\"character\") == 5\nassert lps(\"racecar\") == 7\nassert lps(\"agbdba\") == 5\nassert lps(\"abcde\") == 1\nassert lps(\"abca\") == 3\nassert lps(\"abccba\") == 6\nassert lps(\"aaaaaaaaaa\") == 10\nassert lps(\"abacdfgdcaba\") == 7\nassert lps(\"TENS FOR TENS\") == 5\n```",
+  "prompt_tokens": 220,
+  "completion_tokens": 4254
+}

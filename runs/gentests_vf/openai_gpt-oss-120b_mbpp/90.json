@@ -1,0 +1,23 @@
+{
+  "task_id": "90",
+  "asserts": [
+    "assert len_log([\"python\",\"PHP\",\"bigdata\"]) == 7",
+    "assert len_log([]) == 0",
+    "assert len_log([\"a\",\"ab\",\"abc\",\"abcd\"]) == 4",
+    "assert len_log([\"\", \" \", \"  \"]) == 2",
+    "assert len_log([\"hello-world\", \"foo_bar\", \"baz\"]) == 11",
+    "assert len_log([\"12345\", \"678\", \"90\"]) == 5",
+    "assert len_log([\"\ud83d\ude00\", \"\ud83d\ude01\ud83d\ude01\", \"\ud83d\ude02\ud83d\ude02\ud83d\ude02\"]) == 3",
+    "assert len_log([\"mixED\", \"CaSe\", \"TeSt\"]) == 5",
+    "assert len_log([\"   leading\", \"trailing   \", \"  both  \"]) == 10",
+    "assert len_log([\"a\"*1000, \"b\"*999]) == 1000",
+    "assert len_log([\"same\",\"size\",\"test\"]) == 4",
+    "assert len_log([\"newline\\n\", \"tab\\t\", \"space \"]) == 8",
+    "assert len_log([\"Caf\u00e9\", \"na\u00efve\", \"r\u00e9sum\u00e9\"]) == 6",
+    "assert len_log([\"duplicate\", \"duplicate\"]) == 9",
+    "assert len_log([\"mixed123\", \"123mixed\", \"mix123ed\"]) == 8"
+  ],
+  "raw": "```python\nassert len_log([\"python\",\"PHP\",\"bigdata\"]) == 7\nassert len_log([]) == 0\nassert len_log([\"a\",\"ab\",\"abc\",\"abcd\"]) == 4\nassert len_log([\"\", \" \", \"  \"]) == 2\nassert len_log([\"hello-world\", \"foo_bar\", \"baz\"]) == 11\nassert len_log([\"12345\", \"678\", \"90\"]) == 5\nassert len_log([\"\ud83d\ude00\", \"\ud83d\ude01\ud83d\ude01\", \"\ud83d\ude02\ud83d\ude02\ud83d\ude02\"]) == 3\nassert len_log([\"mixED\", \"CaSe\", \"TeSt\"]) == 5\nassert len_log([\"   leading\", \"trailing   \", \"  both  \"]) == 10\nassert len_log([\"a\"*1000, \"b\"*999]) == 1000\nassert len_log([\"same\",\"size\",\"test\"]) == 4\nassert len_log([\"newline\\n\", \"tab\\t\", \"space \"]) == 8\nassert len_log([\"Caf\u00e9\", \"na\u00efve\", \"r\u00e9sum\u00e9\"]) == 6\nassert len_log([\"duplicate\", \"duplicate\"]) == 9\nassert len_log([\"mixed123\", \"123mixed\", \"mix123ed\"]) == 8\n```",
+  "prompt_tokens": 213,
+  "completion_tokens": 919
+}

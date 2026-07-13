@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/48",
+  "asserts": [
+    "assert is_palindrome('') == True",
+    "assert is_palindrome('aba') == True",
+    "assert is_palindrome('aaaaa') == True",
+    "assert is_palindrome('zbcd') == False",
+    "assert is_palindrome('abcba') == True",
+    "assert is_palindrome('racecar') == True",
+    "assert is_palindrome('noon') == True",
+    "assert is_palindrome('level') == True",
+    "assert is_palindrome('madam') == True",
+    "assert is_palindrome('rotor') == True",
+    "assert is_palindrome('palindrome') == False",
+    "assert is_palindrome('A man a plan a canal Panama') == True",
+    "assert is_palindrome('No lemon no melon') == True",
+    "assert is_palindrome('Was it a car or a cat I saw?') == True"
+  ],
+  "raw": "```python\nassert is_palindrome('') == True\nassert is_palindrome('aba') == True\nassert is_palindrome('aaaaa') == True\nassert is_palindrome('zbcd') == False\nassert is_palindrome('abcba') == True\nassert is_palindrome('racecar') == True\nassert is_palindrome('noon') == True\nassert is_palindrome('level') == True\nassert is_palindrome('madam') == True\nassert is_palindrome('rotor') == True\nassert is_palindrome('palindrome') == False\nassert is_palindrome('A man a plan a canal Panama') == True\nassert is_palindrome('No lemon no melon') == True\nassert is_palindrome('Was it a car or a cat I saw?') == True\n```",
+  "prompt_tokens": 192,
+  "completion_tokens": 170
+}

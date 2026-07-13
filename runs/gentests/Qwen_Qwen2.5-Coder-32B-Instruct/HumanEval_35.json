@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/35",
+  "asserts": [
+    "assert max_element([1, 2, 3]) == 3",
+    "assert max_element([5, 3, -5, 2, -3, 3, 9, 0, 123, 1, -10]) == 123",
+    "assert max_element([-1, -2, -3, -4]) == -1",
+    "assert max_element([0, 0, 0, 0]) == 0",
+    "assert max_element([100]) == 100",
+    "assert max_element([1.5, 2.5, 0.5, -1.5]) == 2.5",
+    "assert max_element(['a', 'b', 'c']) == 'c'",
+    "assert max_element(['apple', 'banana', 'cherry']) == 'cherry'",
+    "assert max_element([True, False]) == True",
+    "assert max_element([False, False, False]) == False",
+    "assert max_element([None, 0, 1]) == 1",
+    "assert max_element([1, 2, 3, 3, 2, 1]) == 3",
+    "assert max_element([10**6, 10**7, 10**8]) == 10**8",
+    "assert max_element([float('-inf'), float('inf'), 0]) == float('inf')",
+    "assert max_element([float('nan'), 1, 2]) == 2  # Note: nan is not considered in max, so it should return the next highest"
+  ],
+  "raw": "```python\nassert max_element([1, 2, 3]) == 3\nassert max_element([5, 3, -5, 2, -3, 3, 9, 0, 123, 1, -10]) == 123\nassert max_element([-1, -2, -3, -4]) == -1\nassert max_element([0, 0, 0, 0]) == 0\nassert max_element([100]) == 100\nassert max_element([1.5, 2.5, 0.5, -1.5]) == 2.5\nassert max_element(['a', 'b', 'c']) == 'c'\nassert max_element(['apple', 'banana', 'cherry']) == 'cherry'\nassert max_element([True, False]) == True\nassert max_element([False, False, False]) == False\nassert max_element([None, 0, 1]) == 1\nassert max_element([1, 2, 3, 3, 2, 1]) == 3\nassert max_element([10**6, 10**7, 10**8]) == 10**8\nassert max_element([float('-inf'), float('inf'), 0]) == float('inf')\nassert max_element([float('nan'), 1, 2]) == 2  # Note: nan is not considered in max, so it should return the next highest\n```",
+  "prompt_tokens": 206,
+  "completion_tokens": 330
+}

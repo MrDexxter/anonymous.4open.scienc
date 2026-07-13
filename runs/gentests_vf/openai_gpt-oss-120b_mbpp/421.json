@@ -1,0 +1,23 @@
+{
+  "task_id": "421",
+  "asserts": [
+    "assert concatenate_tuple((\"ID\", \"is\", 4, \"UTS\")) == 'ID-is-4-UTS'",
+    "assert concatenate_tuple(()) == ''",
+    "assert concatenate_tuple((\"Hello\",)) == 'Hello'",
+    "assert concatenate_tuple((42,)) == '42'",
+    "assert concatenate_tuple((True, None, 3.14)) == 'True-None-3.14'",
+    "assert concatenate_tuple((\"\", \" \", \"test\")) == '- -test'",
+    "assert concatenate_tuple((\"\u03b1\", \"\u03b2\", \"\u03b3\")) == '\u03b1-\u03b2-\u03b3'",
+    "assert concatenate_tuple((\"!@#\", \"$%^\", \"&*()\")) == '!@#-$%^-&*()'",
+    "assert concatenate_tuple((\"a\", \"b\", \"c\"), \",\") == 'a,b,c'",
+    "assert concatenate_tuple((\"a\", \"b\", \"c\"), \" \") == 'a b c'",
+    "assert concatenate_tuple((\"a\", \"b\", \"c\"), \"\") == 'abc'",
+    "assert concatenate_tuple((\"x\", \"y\"), \"--\") == 'x--y'",
+    "assert concatenate_tuple((12345678901234567890, 98765432109876543210)) == '12345678901234567890-98765432109876543210'",
+    "assert concatenate_tuple((-1, -2.5, -0)) == '-1--2.5-0'",
+    "assert concatenate_tuple(((1, 2), (3, 4))) == '(1, 2)-(3, 4)'"
+  ],
+  "raw": "```python\nassert concatenate_tuple((\"ID\", \"is\", 4, \"UTS\")) == 'ID-is-4-UTS'\nassert concatenate_tuple(()) == ''\nassert concatenate_tuple((\"Hello\",)) == 'Hello'\nassert concatenate_tuple((42,)) == '42'\nassert concatenate_tuple((True, None, 3.14)) == 'True-None-3.14'\nassert concatenate_tuple((\"\", \" \", \"test\")) == '- -test'\nassert concatenate_tuple((\"\u03b1\", \"\u03b2\", \"\u03b3\")) == '\u03b1-\u03b2-\u03b3'\nassert concatenate_tuple((\"!@#\", \"$%^\", \"&*()\")) == '!@#-$%^-&*()'\nassert concatenate_tuple((\"a\", \"b\", \"c\"), \",\") == 'a,b,c'\nassert concatenate_tuple((\"a\", \"b\", \"c\"), \" \") == 'a b c'\nassert concatenate_tuple((\"a\", \"b\", \"c\"), \"\") == 'abc'\nassert concatenate_tuple((\"x\", \"y\"), \"--\") == 'x--y'\nassert concatenate_tuple((12345678901234567890, 98765432109876543210)) == '12345678901234567890-98765432109876543210'\nassert concatenate_tuple((-1, -2.5, -0)) == '-1--2.5-0'\nassert concatenate_tuple(((1, 2), (3, 4))) == '(1, 2)-(3, 4)'\n```",
+  "prompt_tokens": 226,
+  "completion_tokens": 1286
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "441",
+  "asserts": [
+    "assert surfacearea_cube(5) == 150",
+    "assert surfacearea_cube(0) == 0",
+    "assert surfacearea_cube(1) == 6",
+    "assert surfacearea_cube(2) == 24",
+    "assert surfacearea_cube(3) == 54",
+    "assert surfacearea_cube(10) == 600",
+    "assert surfacearea_cube(7) == 294",
+    "assert surfacearea_cube(12.5) == 937.5",
+    "assert surfacearea_cube(0.5) == 1.5",
+    "assert surfacearea_cube(-4) == 96",
+    "assert surfacearea_cube(100) == 60000",
+    "assert surfacearea_cube(0.25) == 0.375",
+    "assert surfacearea_cube(8) == 384",
+    "assert surfacearea_cube(15) == 1350",
+    "assert surfacearea_cube(2.75) == 45.375"
+  ],
+  "raw": "```python\nassert surfacearea_cube(5) == 150\nassert surfacearea_cube(0) == 0\nassert surfacearea_cube(1) == 6\nassert surfacearea_cube(2) == 24\nassert surfacearea_cube(3) == 54\nassert surfacearea_cube(10) == 600\nassert surfacearea_cube(7) == 294\nassert surfacearea_cube(12.5) == 937.5\nassert surfacearea_cube(0.5) == 1.5\nassert surfacearea_cube(-4) == 96\nassert surfacearea_cube(100) == 60000\nassert surfacearea_cube(0.25) == 0.375\nassert surfacearea_cube(8) == 384\nassert surfacearea_cube(15) == 1350\nassert surfacearea_cube(2.75) == 45.375\n```",
+  "prompt_tokens": 212,
+  "completion_tokens": 1155
+}

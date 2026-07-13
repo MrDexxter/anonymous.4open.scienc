@@ -1,0 +1,20 @@
+{
+  "task_id": "462",
+  "asserts": [
+    "assert combinations_list([]) == [[]]",
+    "assert combinations_list([1]) == [[], [1]]",
+    "assert combinations_list(['a', 'b']) == [[], ['a'], ['b'], ['b', 'a']]",
+    "assert combinations_list([1, 2, 3]) == [[], [1], [2], [2, 1], [3], [3, 1], [3, 2], [3, 2, 1]]",
+    "assert combinations_list([1, 1]) == [[], [1], [1], [1, 1]]",
+    "assert combinations_list([None, True]) == [[], [None], [True], [True, None]]",
+    "assert combinations_list(['ab', 'c']) == [[], ['ab'], ['c'], ['c', 'ab']]",
+    "assert combinations_list([False, 0]) == [[], [False], [0], [0, False]]",
+    "assert combinations_list([[1], [2, 3]]) == [[], [[1]], [[2, 3]], [[2, 3], [1]]]",
+    "assert combinations_list(['', ' ']) == [[], [''], [' '], [' ', '']]",
+    "assert combinations_list([(1, 2), (3, 4)]) == [[], [(1, 2)], [(3, 4)], [(3, 4), (1, 2)]]",
+    "assert combinations_list([1000000, -1]) == [[], [1000000], [-1], [-1, 1000000]]"
+  ],
+  "raw": "```python\nassert combinations_list([]) == [[]]\n\nassert combinations_list([1]) == [[], [1]]\n\nassert combinations_list(['a', 'b']) == [[], ['a'], ['b'], ['b', 'a']]\n\nassert combinations_list([1, 2, 3]) == [[], [1], [2], [2, 1], [3], [3, 1], [3, 2], [3, 2, 1]]\n\nassert combinations_list(['x', 'y', 'z', 'w']) == [\n    [], ['x'], ['y'], ['y', 'x'], ['z'], ['z', 'x'], ['z', 'y'], ['z', 'y', 'x'],\n    ['w'], ['w', 'x'], ['w', 'y'], ['w', 'y', 'x'], ['w', 'z'], ['w', 'z', 'x'],\n    ['w', 'z', 'y'], ['w', 'z', 'y', 'x']\n]\n\nassert combinations_list([1, 1]) == [[], [1], [1], [1, 1]]\n\nassert combinations_list(['a', 2, (3,)]) == [\n    [], ['a'], [2], [2, 'a'], [(3,)], [(3,), 'a'], [(3,), 2], [(3,), 2, 'a']\n]\n\nassert combinations_list([None, True]) == [[], [None], [True], [True, None]]\n\nassert combinations_list(['ab', 'c']) == [[], ['ab'], ['c'], ['c', 'ab']]\n\nassert combinations_list([False, 0]) == [[], [False], [0], [0, False]]\n\nassert combinations_list([[1], [2, 3]]) == [[], [[1]], [[2, 3]], [[2, 3], [1]]]\n\nassert combinations_list(['', ' ']) == [[], [''], [' '], [' ', '']]\n\nassert combinations_list([(1, 2), (3, 4)]) == [[], [(1, 2)], [(3, 4)], [(3, 4), (1, 2)]]\n\nassert combinations_list([1000000, -1]) == [[], [1000000], [-1], [-1, 1000000]]\n\nassert combinations_list([True, None, False]) == [\n    [], [True], [None], [None, True], [False], [False, True], [False, None],\n    [False, None, True]\n]\n```",
+  "prompt_tokens": 317,
+  "completion_tokens": 4178
+}

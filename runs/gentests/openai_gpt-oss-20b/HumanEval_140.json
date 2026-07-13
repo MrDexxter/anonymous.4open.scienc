@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/140",
+  "asserts": [
+    "assert fix_spaces(\"\") == \"\"",
+    "assert fix_spaces(\"NoSpaces\") == \"NoSpaces\"",
+    "assert fix_spaces(\" \") == \"_\"",
+    "assert fix_spaces(\"  \") == \"__\"",
+    "assert fix_spaces(\"   \") == \"-\"",
+    "assert fix_spaces(\"    \") == \"-\"",
+    "assert fix_spaces(\"Example 1\") == \"Example_1\"",
+    "assert fix_spaces(\"Example   3\") == \"Example-3\"",
+    "assert fix_spaces(\"  abc\") == \"__abc\"",
+    "assert fix_spaces(\"abc  \") == \"abc__\"",
+    "assert fix_spaces(\"abc   \") == \"abc-\"",
+    "assert fix_spaces(\"a  b   c  d\") == \"a__b-c__d\"",
+    "assert fix_spaces(\"Hello,  world!\") == \"Hello,__world!\"",
+    "assert fix_spaces(\"a_b\") == \"a_b\"",
+    "assert fix_spaces(\"a\\tb\") == \"a\\tb\""
+  ],
+  "raw": "```python\nassert fix_spaces(\"\") == \"\"\nassert fix_spaces(\"NoSpaces\") == \"NoSpaces\"\nassert fix_spaces(\" \") == \"_\"\nassert fix_spaces(\"  \") == \"__\"\nassert fix_spaces(\"   \") == \"-\"\nassert fix_spaces(\"    \") == \"-\"\nassert fix_spaces(\"Example 1\") == \"Example_1\"\nassert fix_spaces(\"Example   3\") == \"Example-3\"\nassert fix_spaces(\"  abc\") == \"__abc\"\nassert fix_spaces(\"abc  \") == \"abc__\"\nassert fix_spaces(\"abc   \") == \"abc-\"\nassert fix_spaces(\"a  b   c  d\") == \"a__b-c__d\"\nassert fix_spaces(\"Hello,  world!\") == \"Hello,__world!\"\nassert fix_spaces(\"a_b\") == \"a_b\"\nassert fix_spaces(\"a\\tb\") == \"a\\tb\"\n```\n",
+  "prompt_tokens": 282,
+  "completion_tokens": 1760
+}

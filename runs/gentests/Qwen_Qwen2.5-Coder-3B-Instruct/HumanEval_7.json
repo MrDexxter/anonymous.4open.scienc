@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/7",
+  "asserts": [
+    "assert filter_by_substring([], 'a') == []",
+    "assert filter_by_substring(['abc', 'bacd', 'cde', 'array'], 'a') == ['abc', 'bacd', 'array']",
+    "assert filter_by_substring(['hello', 'world', 'python', 'programming'], 'o') == ['hello', 'world', 'programming']",
+    "assert filter_by_substring(['apple', 'banana', 'cherry', 'date'], 'e') == ['apple', 'cherry']",
+    "assert filter_by_substring(['test', 'contest', 'best', 'bestest'], 'best') == ['best', 'bestest']",
+    "assert filter_by_substring(['one', 'two', 'three', 'four'], 'five') == []",
+    "assert filter_by_substring(['a', 'aa', 'aaa', 'aaaa'], 'a') == ['a', 'aa', 'aaa', 'aaaa']",
+    "assert filter_by_substring(['123', '456', '789', '0'], '1') == ['123']",
+    "assert filter_by_substring(['abc', 'def', 'ghi', 'jkl'], 'm') == []",
+    "assert filter_by_substring(['python', 'java', 'c++', 'ruby'], 'java') == ['java']",
+    "assert filter_by_substring(['hello', 'world', 'python', 'programming'], '') == ['hello', 'world', 'python', 'programming']",
+    "assert filter_by_substring(['a', 'b', 'c', 'd'], '') == ['a', 'b', 'c', 'd']",
+    "assert filter_by_substring(['1', '2', '3', '4'], '') == ['1', '2', '3', '4']",
+    "assert filter_by_substring(['hello', 'world', 'python', 'programming'], 'xyz') == []"
+  ],
+  "raw": "```python\nassert filter_by_substring([], 'a') == []\nassert filter_by_substring(['abc', 'bacd', 'cde', 'array'], 'a') == ['abc', 'bacd', 'array']\nassert filter_by_substring(['hello', 'world', 'python', 'programming'], 'o') == ['hello', 'world', 'programming']\nassert filter_by_substring(['apple', 'banana', 'cherry', 'date'], 'e') == ['apple', 'cherry']\nassert filter_by_substring(['test', 'contest', 'best', 'bestest'], 'best') == ['best', 'bestest']\nassert filter_by_substring(['one', 'two', 'three', 'four'], 'five') == []\nassert filter_by_substring(['a', 'aa', 'aaa', 'aaaa'], 'a') == ['a', 'aa', 'aaa', 'aaaa']\nassert filter_by_substring(['123', '456', '789', '0'], '1') == ['123']\nassert filter_by_substring(['abc', 'def', 'ghi', 'jkl'], 'm') == []\nassert filter_by_substring(['python', 'java', 'c++', 'ruby'], 'java') == ['java']\nassert filter_by_substring(['hello', 'world', 'python', 'programming'], '') == ['hello', 'world', 'python', 'programming']\nassert filter_by_substring(['a', 'b', 'c', 'd'], '') == ['a', 'b', 'c', 'd']\nassert filter_by_substring(['1', '2', '3', '4'], '') == ['1', '2', '3', '4']\nassert filter_by_substring(['hello', 'world', 'python', 'programming'], 'xyz') == []\n```",
+  "prompt_tokens": 216,
+  "completion_tokens": 387
+}

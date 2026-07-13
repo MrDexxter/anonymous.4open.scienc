@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/103",
+  "asserts": [
+    "assert rounded_avg(1, 5) == \"0b11\"",
+    "assert rounded_avg(7, 5) == -1",
+    "assert rounded_avg(10, 20) == \"0b1111\"",
+    "assert rounded_avg(20, 33) == \"0b11010\"",
+    "assert rounded_avg(1, 1) == \"0b1\"",
+    "assert rounded_avg(2, 8) == \"0b100\"",
+    "assert rounded_avg(5, 9) == \"0b110\"",
+    "assert rounded_avg(15, 15) == \"0b1111\"",
+    "assert rounded_avg(4, 16) == \"0b1110\"",
+    "assert rounded_avg(1, 100) == \"0b1100011\"",
+    "assert rounded_avg(50, 100) == \"0b1100100\"",
+    "assert rounded_avg(100, 50) == -1",
+    "assert rounded_avg(0, 0) == -1  # Edge case: n and m are not positive integers",
+    "assert rounded_avg(-5, 5) == -1   # Edge case: n and m are not positive integers",
+    "assert rounded_avg(1, 1000000) == \"0b1\"  # Large range, result should be 1"
+  ],
+  "raw": "```python\nassert rounded_avg(1, 5) == \"0b11\"\nassert rounded_avg(7, 5) == -1\nassert rounded_avg(10, 20) == \"0b1111\"\nassert rounded_avg(20, 33) == \"0b11010\"\nassert rounded_avg(1, 1) == \"0b1\"\nassert rounded_avg(2, 8) == \"0b100\"\nassert rounded_avg(5, 9) == \"0b110\"\nassert rounded_avg(15, 15) == \"0b1111\"\nassert rounded_avg(4, 16) == \"0b1110\"\nassert rounded_avg(1, 100) == \"0b1100011\"\nassert rounded_avg(50, 100) == \"0b1100100\"\nassert rounded_avg(100, 50) == -1\nassert rounded_avg(0, 0) == -1  # Edge case: n and m are not positive integers\nassert rounded_avg(-5, 5) == -1   # Edge case: n and m are not positive integers\nassert rounded_avg(1, 1000000) == \"0b1\"  # Large range, result should be 1\n```",
+  "prompt_tokens": 269,
+  "completion_tokens": 308
+}

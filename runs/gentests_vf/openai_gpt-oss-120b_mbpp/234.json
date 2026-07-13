@@ -1,0 +1,23 @@
+{
+  "task_id": "234",
+  "asserts": [
+    "assert volume_cube(3) == 27",
+    "assert volume_cube(0) == 0",
+    "assert volume_cube(1) == 1",
+    "assert volume_cube(-1) == -1",
+    "assert volume_cube(-3) == -27",
+    "assert volume_cube(2) == 8",
+    "assert volume_cube(5) == 125",
+    "assert volume_cube(10) == 1000",
+    "assert volume_cube(1000) == 1000000000",
+    "assert volume_cube(2.5) == 15.625",
+    "assert volume_cube(0.1) == 0.001",
+    "assert volume_cube(1e-3) == 1e-9",
+    "assert volume_cube(123456) == 1881640295202816",
+    "assert volume_cube(-0.5) == -0.125",
+    "assert volume_cube(999999) == 999997000002999999"
+  ],
+  "raw": "```python\nassert volume_cube(3) == 27\nassert volume_cube(0) == 0\nassert volume_cube(1) == 1\nassert volume_cube(-1) == -1\nassert volume_cube(-3) == -27\nassert volume_cube(2) == 8\nassert volume_cube(5) == 125\nassert volume_cube(10) == 1000\nassert volume_cube(1000) == 1000000000\nassert volume_cube(2.5) == 15.625\nassert volume_cube(0.1) == 0.001\nassert volume_cube(1e-3) == 1e-9\nassert volume_cube(123456) == 1881640295202816\nassert volume_cube(-0.5) == -0.125\nassert volume_cube(999999) == 999997000002999999\n```",
+  "prompt_tokens": 208,
+  "completion_tokens": 2451
+}

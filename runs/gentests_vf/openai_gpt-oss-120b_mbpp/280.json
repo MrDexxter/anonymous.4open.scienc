@@ -1,0 +1,23 @@
+{
+  "task_id": "280",
+  "asserts": [
+    "assert sequential_search([11,23,58,31,56,77,43,12,65,19], 31) == (True, 3)",
+    "assert sequential_search([5, 2, 9, 4], 5) == (True, 0)",
+    "assert sequential_search(['a', 'b', 'c', 'd'], 'd') == (True, 3)",
+    "assert sequential_search([1, 2, 3, 4], 5) == (False, -1)",
+    "assert sequential_search([], 10) == (False, -1)",
+    "assert sequential_search([42], 42) == (True, 0)",
+    "assert sequential_search([42], 7) == (False, -1)",
+    "assert sequential_search([7, 7, 7, 8, 9], 7) == (True, 0)",
+    "assert sequential_search([-3, -1, -4, -2], -4) == (True, 2)",
+    "assert sequential_search(['apple', 'banana', 'cherry'], 'banana') == (True, 1)",
+    "assert sequential_search([None, 0, False], None) == (True, 0)",
+    "assert sequential_search(list(range(0, 1000, 5)), 995) == (True, 199)",
+    "assert sequential_search(list(range(0, 1000, 5)), 997) == (False, -1)",
+    "assert sequential_search([False, True, False], True) == (True, 1)",
+    "assert sequential_search([[1, 2], [3, 4]], [3, 4]) == (True, 1)"
+  ],
+  "raw": "```python\nassert sequential_search([11,23,58,31,56,77,43,12,65,19], 31) == (True, 3)\nassert sequential_search([5, 2, 9, 4], 5) == (True, 0)\nassert sequential_search(['a', 'b', 'c', 'd'], 'd') == (True, 3)\nassert sequential_search([1, 2, 3, 4], 5) == (False, -1)\nassert sequential_search([], 10) == (False, -1)\nassert sequential_search([42], 42) == (True, 0)\nassert sequential_search([42], 7) == (False, -1)\nassert sequential_search([7, 7, 7, 8, 9], 7) == (True, 0)\nassert sequential_search([-3, -1, -4, -2], -4) == (True, 2)\nassert sequential_search(['apple', 'banana', 'cherry'], 'banana') == (True, 1)\nassert sequential_search([None, 0, False], None) == (True, 0)\nassert sequential_search(list(range(0, 1000, 5)), 995) == (True, 199)\nassert sequential_search(list(range(0, 1000, 5)), 997) == (False, -1)\nassert sequential_search([False, True, False], True) == (True, 1)\nassert sequential_search([[1, 2], [3, 4]], [3, 4]) == (True, 1)\n```",
+  "prompt_tokens": 263,
+  "completion_tokens": 1108
+}

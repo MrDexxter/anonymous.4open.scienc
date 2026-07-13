@@ -1,0 +1,23 @@
+{
+  "task_id": "395",
+  "asserts": [
+    "assert first_non_repeating_character(\"\") == None",
+    "assert first_non_repeating_character(\"a\") == 'a'",
+    "assert first_non_repeating_character(\"aa\") == None",
+    "assert first_non_repeating_character(\"ab\") == 'a'",
+    "assert first_non_repeating_character(\"aab\") == 'b'",
+    "assert first_non_repeating_character(\"abcabc\") == None",
+    "assert first_non_repeating_character(\"abacabad\") == 'c'",
+    "assert first_non_repeating_character(\"aabbccdde\") == 'e'",
+    "assert first_non_repeating_character(\"  a  b\") == 'a'",
+    "assert first_non_repeating_character(\"!@#!!@#\") == None",
+    "assert first_non_repeating_character(\"!@#a!@#\") == 'a'",
+    "assert first_non_repeating_character(\"\u00df\u00e1\u00df\u00e7\u00e1\") == '\u00e7'",
+    "assert first_non_repeating_character(\"AaAaBb\") == 'B'",
+    "assert first_non_repeating_character(\"abcdeffedcba\") == None",
+    "assert first_non_repeating_character(\"xyzxy\") == 'z'"
+  ],
+  "raw": "```python\nassert first_non_repeating_character(\"\") == None\nassert first_non_repeating_character(\"a\") == 'a'\nassert first_non_repeating_character(\"aa\") == None\nassert first_non_repeating_character(\"ab\") == 'a'\nassert first_non_repeating_character(\"aab\") == 'b'\nassert first_non_repeating_character(\"abcabc\") == None\nassert first_non_repeating_character(\"abacabad\") == 'c'\nassert first_non_repeating_character(\"aabbccdde\") == 'e'\nassert first_non_repeating_character(\"  a  b\") == 'a'\nassert first_non_repeating_character(\"!@#!!@#\") == None\nassert first_non_repeating_character(\"!@#a!@#\") == 'a'\nassert first_non_repeating_character(\"\u00df\u00e1\u00df\u00e7\u00e1\") == '\u00e7'\nassert first_non_repeating_character(\"AaAaBb\") == 'B'\nassert first_non_repeating_character(\"abcdeffedcba\") == None\nassert first_non_repeating_character(\"xyzxy\") == 'z'\n```",
+  "prompt_tokens": 221,
+  "completion_tokens": 736
+}

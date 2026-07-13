@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/17",
+  "asserts": [
+    "assert parse_music('') == []",
+    "assert parse_music('o') == [4]",
+    "assert parse_music('o|') == [2]",
+    "assert parse_music('.|') == [1]",
+    "assert parse_music('o o| .|') == [4, 2, 1]",
+    "assert parse_music('o| o| o|') == [2, 2, 2]",
+    "assert parse_music('.| .| .| .|') == [1, 1, 1, 1]",
+    "assert parse_music('o o o o') == [4, 4, 4, 4]",
+    "assert parse_music('o| .| o| .|') == [2, 1, 2, 1]",
+    "assert parse_music('o| o| .| o| o| .| .| .| .| o o') == [2, 2, 1, 2, 2, 1, 1, 1, 1, 4, 4]",
+    "assert parse_music('  o  o|  .|  ') == [4, 2, 1]",
+    "assert parse_music('o   o|   .|') == [4, 2, 1]",
+    "assert parse_music(('o| ' * 10).strip()) == [2] * 10",
+    "assert parse_music('   ') == []",
+    "assert parse_music('o| o| o| o| o| o| o| o| o| o|') == [2] * 10"
+  ],
+  "raw": "```python\nassert parse_music('') == []\nassert parse_music('o') == [4]\nassert parse_music('o|') == [2]\nassert parse_music('.|') == [1]\nassert parse_music('o o| .|') == [4, 2, 1]\nassert parse_music('o| o| o|') == [2, 2, 2]\nassert parse_music('.| .| .| .|') == [1, 1, 1, 1]\nassert parse_music('o o o o') == [4, 4, 4, 4]\nassert parse_music('o| .| o| .|') == [2, 1, 2, 1]\nassert parse_music('o| o| .| o| o| .| .| .| .| o o') == [2, 2, 1, 2, 2, 1, 1, 1, 1, 4, 4]\nassert parse_music('  o  o|  .|  ') == [4, 2, 1]\nassert parse_music('o   o|   .|') == [4, 2, 1]\nassert parse_music(('o| ' * 10).strip()) == [2] * 10\nassert parse_music('   ') == []\nassert parse_music('o| o| o| o| o| o| o| o| o| o|') == [2] * 10\n```",
+  "prompt_tokens": 345,
+  "completion_tokens": 1603
+}

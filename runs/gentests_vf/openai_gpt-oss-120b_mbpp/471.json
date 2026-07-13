@@ -1,0 +1,22 @@
+{
+  "task_id": "471",
+  "asserts": [
+    "assert find_remainder([100, 10, 5, 25, 35, 14], 11) == 9",
+    "assert find_remainder([2, 3, 4], 5) == 4",
+    "assert find_remainder([7], 3) == 1",
+    "assert find_remainder([0, 5, 9], 13) == 0",
+    "assert find_remainder([123456789, 987654321], 1000) == 269",
+    "assert find_remainder([-2, 5, -3], 7) == 2",
+    "assert find_remainder([4, 5], 100) == 20",
+    "assert find_remainder([9, 8, 7], 1) == 0",
+    "assert find_remainder([11, 13, 17], 19) == 18",
+    "assert find_remainder([2, 2, 2, 2, 2, 2, 2, 2, 2, 2], 1024) == 0",
+    "assert find_remainder([-5, 4, -3], 6) == 0",
+    "assert find_remainder([1, 2, 0, 3, 4, 5], 9) == 0",
+    "assert find_remainder([6, 10, 15], 12) == 0",
+    "assert find_remainder([25], 25) == 0"
+  ],
+  "raw": "```python\nassert find_remainder([100, 10, 5, 25, 35, 14], 11) == 9\nassert find_remainder([2, 3, 4], 5) == 4\nassert find_remainder([7], 3) == 1\nassert find_remainder([0, 5, 9], 13) == 0\nassert find_remainder([123456789, 987654321], 1000) == 269\nassert find_remainder([-2, 5, -3], 7) == 2\nassert find_remainder([4, 5], 100) == 20\nassert find_remainder([9, 8, 7], 1) == 0\nassert find_remainder([11, 13, 17], 19) == 18\nassert find_remainder([2, 2, 2, 2, 2, 2, 2, 2, 2, 2], 1024) == 0\nassert find_remainder([-5, 4, -3], 6) == 0\nassert find_remainder([1, 2, 0, 3, 4, 5], 9) == 0\nassert find_remainder([6, 10, 15], 12) == 0\nassert find_remainder([25], 25) == 0\nassert find_remainder([3, 3, 3, 3, 3, 3, 3, 3, 3, 3,\n                       3, 3, 3, 3, 3, 3, 3, 3, 3, 3], 1000003) == 773943\n```",
+  "prompt_tokens": 230,
+  "completion_tokens": 1619
+}

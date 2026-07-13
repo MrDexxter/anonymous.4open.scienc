@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/153",
+  "asserts": [
+    "assert Strongest_Extension('DataModel', ['JSONParser', 'xmlEncoder', 'YamlHandler']) == 'DataModel.JSONParser'",
+    "assert Strongest_Extension('ImageRenderer', ['SVGRenderer', 'pngConverter', 'jpegCompressor']) == 'ImageRenderer.SVGRenderer'",
+    "assert Strongest_Extension('AudioPlayer', ['MP3Decoder', 'wavEncoder', 'FLACExtractor']) == 'AudioPlayer.MP3Decoder'",
+    "assert Strongest_Extension('VideoStream', ['H264Encoder', 'hevcDecompressor', 'vp9Compressor']) == 'VideoStream.H264Encoder'",
+    "assert Strongest_Extension('NetworkClient', ['TCPConnector', 'udpListener', 'SSLWrapper']) == 'NetworkClient.TCPConnector'",
+    "assert Strongest_Extension('FileHandler', ['txtReader', 'CSVWriter', 'XMLParser']) == 'FileHandler.CSVWriter'",
+    "assert Strongest_Extension('DatabaseConnection', ['MySQLDriver', 'PostgreSQLAdapter', 'SQLiteManager']) == 'DatabaseConnection.MySQLDriver'",
+    "assert Strongest_Extension('WebFramework', ['DjangoCore', 'FlaskWeb', 'FastAPIHandler']) == 'WebFramework.DjangoCore'",
+    "assert Strongest_Extension('GameEngine', ['Unity3DPlugin', 'UnrealEngineModule', 'GodotScriptAddOn']) == 'GameEngine.Unity3DPlugin'",
+    "assert Strongest_Extension('RobotControl', ['ROSInterface', 'VREPController', 'GazeboSimulator']) == 'RobotControl.VREPController'",
+    "assert Strongest_Extension('AIModel', ['TensorFlowBackend', 'PyTorchFrontend', 'KerasLayer']) == 'AIModel.TensorFlowBackend'",
+    "assert Strongest_Extension('CloudService', ['AWSLambda', 'AzureFunctions', 'GoogleCloudRun']) == 'CloudService.AWSLambda'",
+    "assert Strongest_Extension('SecuritySuite', ['FirewallModule', 'AntivirusSoftware', 'VPNPlugin']) == 'SecuritySuite.FirewallModule'",
+    "assert Strongest_Extension('CompressionTool', ['LZ77Archiver', 'BrotliCompressor', 'DeflateReducer']) == 'CompressionTool.LZ77Archiver'",
+    "assert Strongest_Extension('EncryptionLibrary', ['RSAEncryption', 'AESDecryption', 'DESKeyDerivation']) == 'EncryptionLibrary.RSAEncryption'"
+  ],
+  "raw": "```python\nassert Strongest_Extension('DataModel', ['JSONParser', 'xmlEncoder', 'YamlHandler']) == 'DataModel.JSONParser'\nassert Strongest_Extension('ImageRenderer', ['SVGRenderer', 'pngConverter', 'jpegCompressor']) == 'ImageRenderer.SVGRenderer'\nassert Strongest_Extension('AudioPlayer', ['MP3Decoder', 'wavEncoder', 'FLACExtractor']) == 'AudioPlayer.MP3Decoder'\nassert Strongest_Extension('VideoStream', ['H264Encoder', 'hevcDecompressor', 'vp9Compressor']) == 'VideoStream.H264Encoder'\nassert Strongest_Extension('NetworkClient', ['TCPConnector', 'udpListener', 'SSLWrapper']) == 'NetworkClient.TCPConnector'\nassert Strongest_Extension('FileHandler', ['txtReader', 'CSVWriter', 'XMLParser']) == 'FileHandler.CSVWriter'\nassert Strongest_Extension('DatabaseConnection', ['MySQLDriver', 'PostgreSQLAdapter', 'SQLiteManager']) == 'DatabaseConnection.MySQLDriver'\nassert Strongest_Extension('WebFramework', ['DjangoCore', 'FlaskWeb', 'FastAPIHandler']) == 'WebFramework.DjangoCore'\nassert Strongest_Extension('GameEngine', ['Unity3DPlugin', 'UnrealEngineModule', 'GodotScriptAddOn']) == 'GameEngine.Unity3DPlugin'\nassert Strongest_Extension('RobotControl', ['ROSInterface', 'VREPController', 'GazeboSimulator']) == 'RobotControl.VREPController'\nassert Strongest_Extension('AIModel', ['TensorFlowBackend', 'PyTorchFrontend', 'KerasLayer']) == 'AIModel.TensorFlowBackend'\nassert Strongest_Extension('CloudService', ['AWSLambda', 'AzureFunctions', 'GoogleCloudRun']) == 'CloudService.AWSLambda'\nassert Strongest_Extension('SecuritySuite', ['FirewallModule', 'AntivirusSoftware', 'VPNPlugin']) == 'SecuritySuite.FirewallModule'\nassert Strongest_Extension('CompressionTool', ['LZ77Archiver', 'BrotliCompressor', 'DeflateReducer']) == 'CompressionTool.LZ77Archiver'\nassert Strongest_Extension('EncryptionLibrary', ['RSAEncryption', 'AESDecryption', 'DESKeyDerivation']) == 'EncryptionLibrary.RSAEncryption'\n```",
+  "prompt_tokens": 400,
+  "completion_tokens": 491
+}

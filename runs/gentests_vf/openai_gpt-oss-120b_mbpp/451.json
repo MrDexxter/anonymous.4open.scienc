@@ -1,0 +1,23 @@
+{
+  "task_id": "451",
+  "asserts": [
+    "assert remove_whitespaces(' Google    Flutter ') == 'GoogleFlutter'",
+    "assert remove_whitespaces('') == ''",
+    "assert remove_whitespaces('    ') == ''",
+    "assert remove_whitespaces('\\t\\n ') == ''",
+    "assert remove_whitespaces('HelloWorld') == 'HelloWorld'",
+    "assert remove_whitespaces('  Leading') == 'Leading'",
+    "assert remove_whitespaces('Trailing   ') == 'Trailing'",
+    "assert remove_whitespaces('In  between') == 'Inbetween'",
+    "assert remove_whitespaces('a\\tb\\nc\\r d') == 'abcd'",
+    "assert remove_whitespaces('Unicode\\u00A0Space') == 'UnicodeSpace'",
+    "assert remove_whitespaces('Em\\u2003Space') == 'EmSpace'",
+    "assert remove_whitespaces('123 456 789') == '123456789'",
+    "assert remove_whitespaces('! @ # $ % ^ & * ( )') == '!@#$%^&*()'",
+    "assert remove_whitespaces('\ud83d\ude00  \ud83d\ude03  \ud83d\ude04') == '\ud83d\ude00\ud83d\ude03\ud83d\ude04'",
+    "assert remove_whitespaces('Line1\\nLine2\\r\\nLine3') == 'Line1Line2Line3'"
+  ],
+  "raw": "```python\nassert remove_whitespaces(' Google    Flutter ') == 'GoogleFlutter'\nassert remove_whitespaces('') == ''\nassert remove_whitespaces('    ') == ''\nassert remove_whitespaces('\\t\\n ') == ''\nassert remove_whitespaces('HelloWorld') == 'HelloWorld'\nassert remove_whitespaces('  Leading') == 'Leading'\nassert remove_whitespaces('Trailing   ') == 'Trailing'\nassert remove_whitespaces('In  between') == 'Inbetween'\nassert remove_whitespaces('a\\tb\\nc\\r d') == 'abcd'\nassert remove_whitespaces('Unicode\\u00A0Space') == 'UnicodeSpace'\nassert remove_whitespaces('Em\\u2003Space') == 'EmSpace'\nassert remove_whitespaces('123 456 789') == '123456789'\nassert remove_whitespaces('! @ # $ % ^ & * ( )') == '!@#$%^&*()'\nassert remove_whitespaces('\ud83d\ude00  \ud83d\ude03  \ud83d\ude04') == '\ud83d\ude00\ud83d\ude03\ud83d\ude04'\nassert remove_whitespaces('Line1\\nLine2\\r\\nLine3') == 'Line1Line2Line3'\n```",
+  "prompt_tokens": 217,
+  "completion_tokens": 981
+}

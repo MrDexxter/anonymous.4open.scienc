@@ -1,0 +1,23 @@
+{
+  "task_id": "145",
+  "asserts": [
+    "assert max_Abs_Diff((2, 1, 5, 3)) == 4",
+    "assert max_Abs_Diff((10, -10)) == 20",
+    "assert max_Abs_Diff((0, 0, 0)) == 0",
+    "assert max_Abs_Diff((5,)) == 0",
+    "assert max_Abs_Diff((-5, -1, -9)) == 8",
+    "assert max_Abs_Diff((100, 200, 300, 400)) == 300",
+    "assert max_Abs_Diff((7, 7, 7, 7)) == 0",
+    "assert max_Abs_Diff((-1000, 500, 0)) == 1500",
+    "assert max_Abs_Diff((3, -2, 8, -7)) == 15",
+    "assert max_Abs_Diff((1, 2, 3, 4, 5)) == 4",
+    "assert max_Abs_Diff((-1, 0, 1)) == 2",
+    "assert max_Abs_Diff((999999, -999999)) == 1999998",
+    "assert max_Abs_Diff((-3, -2, -1)) == 2",
+    "assert max_Abs_Diff((0, 1000, -1000, 500)) == 2000",
+    "assert max_Abs_Diff((42, 42, 43)) == 1"
+  ],
+  "raw": "```python\nassert max_Abs_Diff((2, 1, 5, 3)) == 4\nassert max_Abs_Diff((10, -10)) == 20\nassert max_Abs_Diff((0, 0, 0)) == 0\nassert max_Abs_Diff((5,)) == 0\nassert max_Abs_Diff((-5, -1, -9)) == 8\nassert max_Abs_Diff((100, 200, 300, 400)) == 300\nassert max_Abs_Diff((7, 7, 7, 7)) == 0\nassert max_Abs_Diff((-1000, 500, 0)) == 1500\nassert max_Abs_Diff((3, -2, 8, -7)) == 15\nassert max_Abs_Diff((1, 2, 3, 4, 5)) == 4\nassert max_Abs_Diff((-1, 0, 1)) == 2\nassert max_Abs_Diff((999999, -999999)) == 1999998\nassert max_Abs_Diff((-3, -2, -1)) == 2\nassert max_Abs_Diff((0, 1000, -1000, 500)) == 2000\nassert max_Abs_Diff((42, 42, 43)) == 1\n```",
+  "prompt_tokens": 228,
+  "completion_tokens": 820
+}

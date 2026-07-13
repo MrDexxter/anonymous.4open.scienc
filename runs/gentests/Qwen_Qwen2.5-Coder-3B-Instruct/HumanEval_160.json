@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/160",
+  "asserts": [
+    "assert do_algebra(['+', '*', '+'], [1, 2, 3, 4, 5]) == 18",
+    "assert do_algebra(['-', '//', '**'], [10, 2, 3, 4]) == 2",
+    "assert do_algebra(['*', '+', '-', '//'], [5, 6, 7, 8, 9]) == 10",
+    "assert do_algebra(['+', '+', '+'], [1, 2, 3, 4]) == 10",
+    "assert do_algebra(['**', '*', '+'], [2, 3, 4, 5]) == 125",
+    "assert do_algebra(['//', '-', '+'], [10, 2, 3, 4]) == 1",
+    "assert do_algebra(['+', '+', '+'], [0, 0, 0, 0]) == 0",
+    "assert do_algebra(['-', '+', '+'], [10, 2, 3, 4]) == 15",
+    "assert do_algebra(['*', '*', '*'], [1, 2, 3, 4]) == 24",
+    "assert do_algebra(['//', '//', '//'], [10, 2, 3, 4]) == 1",
+    "assert do_algebra(['+', '+', '+'], [100, 200, 300, 400]) == 1000",
+    "assert do_algebra(['-', '-', '-'], [10, 2, 3, 4]) == 3",
+    "assert do_algebra(['**', '**', '**'], [2, 3, 4, 5]) == 1024",
+    "assert do_algebra(['//', '//', '//'], [100, 20, 30, 40]) == 1"
+  ],
+  "raw": "```python\nassert do_algebra(['+', '*', '+'], [1, 2, 3, 4, 5]) == 18\nassert do_algebra(['-', '//', '**'], [10, 2, 3, 4]) == 2\nassert do_algebra(['*', '+', '-', '//'], [5, 6, 7, 8, 9]) == 10\nassert do_algebra(['+', '+', '+'], [1, 2, 3, 4]) == 10\nassert do_algebra(['**', '*', '+'], [2, 3, 4, 5]) == 125\nassert do_algebra(['//', '-', '+'], [10, 2, 3, 4]) == 1\nassert do_algebra(['+', '+', '+'], [0, 0, 0, 0]) == 0\nassert do_algebra(['-', '+', '+'], [10, 2, 3, 4]) == 15\nassert do_algebra(['*', '*', '*'], [1, 2, 3, 4]) == 24\nassert do_algebra(['//', '//', '//'], [10, 2, 3, 4]) == 1\nassert do_algebra(['+', '+', '+'], [100, 200, 300, 400]) == 1000\nassert do_algebra(['-', '-', '-'], [10, 2, 3, 4]) == 3\nassert do_algebra(['**', '**', '**'], [2, 3, 4, 5]) == 1024\nassert do_algebra(['//', '//', '//'], [100, 20, 30, 40]) == 1\n```",
+  "prompt_tokens": 328,
+  "completion_tokens": 407
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/23",
+  "asserts": [
+    "assert strlen('') == 0",
+    "assert strlen('a') == 1",
+    "assert strlen('abc') == 3",
+    "assert strlen('hello world') == 11",
+    "assert strlen('Python') == 6",
+    "assert strlen('1234567890') == 10",
+    "assert strlen('!@#$%^&*()') == 10",
+    "assert strlen(' ') == 1",
+    "assert strlen('   ') == 3",
+    "assert strlen('\\n') == 1",
+    "assert strlen('\\t') == 1",
+    "assert strlen('a\\nb\\tc') == 5",
+    "assert strlen('\ud83d\ude0a') == 2  # Emoji character, typically takes 2 bytes in UTF-8",
+    "assert strlen('\ud83d\ude0a\ud83d\ude0a\ud83d\ude0a') == 6  # Three emoji characters",
+    "assert strlen('a\ud83d\ude0ab\ud83d\ude0ac\ud83d\ude0a') == 8  # Alternating characters and emojis"
+  ],
+  "raw": "```python\nassert strlen('') == 0\nassert strlen('a') == 1\nassert strlen('abc') == 3\nassert strlen('hello world') == 11\nassert strlen('Python') == 6\nassert strlen('1234567890') == 10\nassert strlen('!@#$%^&*()') == 10\nassert strlen(' ') == 1\nassert strlen('   ') == 3\nassert strlen('\\n') == 1\nassert strlen('\\t') == 1\nassert strlen('a\\nb\\tc') == 5\nassert strlen('\ud83d\ude0a') == 2  # Emoji character, typically takes 2 bytes in UTF-8\nassert strlen('\ud83d\ude0a\ud83d\ude0a\ud83d\ude0a') == 6  # Three emoji characters\nassert strlen('a\ud83d\ude0ab\ud83d\ude0ac\ud83d\ude0a') == 8  # Alternating characters and emojis\n```",
+  "prompt_tokens": 160,
+  "completion_tokens": 194
+}

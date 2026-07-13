@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/136",
+  "asserts": [
+    "assert largest_smallest_integers([2, 4, 1, 3, 5, 7]) == (None, 1)",
+    "assert largest_smallest_integers([]) == (None, None)",
+    "assert largest_smallest_integers([0]) == (None, None)",
+    "assert largest_smallest_integers([-1, -2, -3, -4]) == (-1, None)",
+    "assert largest_smallest_integers([1, 2, 3, 4]) == (None, 1)",
+    "assert largest_smallest_integers([-5, -1, 0, 1, 5]) == (-1, 1)",
+    "assert largest_smallest_integers([-10, -20, 5, 15]) == (-10, 5)",
+    "assert largest_smallest_integers([0, 0, 0, 0]) == (None, None)",
+    "assert largest_smallest_integers([-1, 0, 1]) == (-1, 1)",
+    "assert largest_smallest_integers([-100, -200, 300, 200]) == (-100, 200)",
+    "assert largest_smallest_integers([-1, -2, -3, 0, 3, 2, 1]) == (-1, 1)",
+    "assert largest_smallest_integers([10, 20, 30, -10, -20, -30]) == (-10, 10)",
+    "assert largest_smallest_integers([-1, -1, -1, 1, 1, 1]) == (-1, 1)",
+    "assert largest_smallest_integers([-999, 999]) == (-999, 999)",
+    "assert largest_smallest_integers([-5, -4, -3, -2, -1]) == (-1, None)"
+  ],
+  "raw": "```python\nassert largest_smallest_integers([2, 4, 1, 3, 5, 7]) == (None, 1)\nassert largest_smallest_integers([]) == (None, None)\nassert largest_smallest_integers([0]) == (None, None)\nassert largest_smallest_integers([-1, -2, -3, -4]) == (-1, None)\nassert largest_smallest_integers([1, 2, 3, 4]) == (None, 1)\nassert largest_smallest_integers([-5, -1, 0, 1, 5]) == (-1, 1)\nassert largest_smallest_integers([-10, -20, 5, 15]) == (-10, 5)\nassert largest_smallest_integers([0, 0, 0, 0]) == (None, None)\nassert largest_smallest_integers([-1, 0, 1]) == (-1, 1)\nassert largest_smallest_integers([-100, -200, 300, 200]) == (-100, 200)\nassert largest_smallest_integers([-1, -2, -3, 0, 3, 2, 1]) == (-1, 1)\nassert largest_smallest_integers([10, 20, 30, -10, -20, -30]) == (-10, 10)\nassert largest_smallest_integers([-1, -1, -1, 1, 1, 1]) == (-1, 1)\nassert largest_smallest_integers([-999, 999]) == (-999, 999)\nassert largest_smallest_integers([-5, -4, -3, -2, -1]) == (-1, None)\n```",
+  "prompt_tokens": 264,
+  "completion_tokens": 412
+}

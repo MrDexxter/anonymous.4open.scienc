@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/159",
+  "asserts": [
+    "assert eat(5, 6, 10) == [11, 4]",
+    "assert eat(4, 8, 9) == [12, 1]",
+    "assert eat(1, 10, 10) == [11, 0]",
+    "assert eat(2, 11, 5) == [7, 0]",
+    "assert eat(3, 0, 5) == [3, 5]",
+    "assert eat(3, 5, 0) == [3, 0]",
+    "assert eat(0, 5, 10) == [5, 5]",
+    "assert eat(0, 0, 0) == [0, 0]",
+    "assert eat(1000, 1000, 1000) == [2000, 0]",
+    "assert eat(10, 100, 5) == [15, 0]",
+    "assert eat(10, 5, 100) == [15, 95]",
+    "assert eat(900, 200, 50) == [950, 0]",
+    "assert eat(900, 0, 200) == [900, 200]",
+    "assert eat(0, 200, 200) == [200, 0]",
+    "assert eat(7, 3, 2) == [9, 0]"
+  ],
+  "raw": "```python\nassert eat(5, 6, 10) == [11, 4]\nassert eat(4, 8, 9) == [12, 1]\nassert eat(1, 10, 10) == [11, 0]\nassert eat(2, 11, 5) == [7, 0]\nassert eat(3, 0, 5) == [3, 5]\nassert eat(3, 5, 0) == [3, 0]\nassert eat(0, 5, 10) == [5, 5]\nassert eat(0, 0, 0) == [0, 0]\nassert eat(1000, 1000, 1000) == [2000, 0]\nassert eat(10, 100, 5) == [15, 0]\nassert eat(10, 5, 100) == [15, 95]\nassert eat(900, 200, 50) == [950, 0]\nassert eat(900, 0, 200) == [900, 200]\nassert eat(0, 200, 200) == [200, 0]\nassert eat(7, 3, 2) == [9, 0]\n```",
+  "prompt_tokens": 449,
+  "completion_tokens": 1222
+}

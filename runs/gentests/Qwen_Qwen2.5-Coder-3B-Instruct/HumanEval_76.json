@@ -1,0 +1,21 @@
+{
+  "task_id": "HumanEval/76",
+  "asserts": [
+    "assert is_simple_power(1, 4) == True",
+    "assert is_simple_power(2, 2) == True",
+    "assert is_simple_power(8, 2) == True",
+    "assert is_simple_power(3, 2) == False",
+    "assert is_simple_power(3, 1) == False",
+    "assert is_simple_power(5, 3) == False",
+    "assert is_simple_power(16, 4) == True",
+    "assert is_simple_power(1, 1) == True",
+    "assert is_simple_power(27, 3) == True",
+    "assert is_simple_power(2, 1) == False",
+    "assert is_simple_power(0, 2) == False",
+    "assert is_simple_power(1, 0) == False",
+    "assert is_simple_power(1, 2) == False"
+  ],
+  "raw": "```python\nassert is_simple_power(1, 4) == True\nassert is_simple_power(2, 2) == True\nassert is_simple_power(8, 2) == True\nassert is_simple_power(3, 2) == False\nassert is_simple_power(3, 1) == False\nassert is_simple_power(5, 3) == False\nassert is_simple_power(16, 4) == True\nassert is_simple_power(1, 1) == True\nassert is_simple_power(27, 3) == True\nassert is_simple_power(2, 1) == False\nassert is_simple_power(0, 2) == False\nassert is_simple_power(1, 0) == False\nassert is_simple_power(1, 1) == True\nassert is_simple_power(1, 2) == False\n```",
+  "prompt_tokens": 263,
+  "completion_tokens": 189
+}

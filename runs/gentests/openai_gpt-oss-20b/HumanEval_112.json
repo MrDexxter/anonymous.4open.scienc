@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/112",
+  "asserts": [
+    "assert reverse_delete(\"abcde\", \"ae\") == (\"bcd\", False)",
+    "assert reverse_delete(\"abcdef\", \"b\") == (\"acdef\", False)",
+    "assert reverse_delete(\"abcdedcba\", \"ab\") == (\"cdedc\", True)",
+    "assert reverse_delete(\"\", \"abc\") == (\"\", True)",
+    "assert reverse_delete(\"hello\", \"\") == (\"hello\", False)",
+    "assert reverse_delete(\"abc\", \"abc\") == (\"\", True)",
+    "assert reverse_delete(\"abca\", \"a\") == (\"bc\", False)",
+    "assert reverse_delete(\"aaaaaa\", \"a\") == (\"\", True)",
+    "assert reverse_delete(\"12321\", \"3\") == (\"1221\", True)",
+    "assert reverse_delete(\"12345\", \"3\") == (\"1245\", False)",
+    "assert reverse_delete(\"AbBa\", \"b\") == (\"Aba\", False)",
+    "assert reverse_delete(\"AbBa\", \"AbBa\") == (\"\", True)",
+    "assert reverse_delete(\"a b a\", \" \") == (\"aba\", True)",
+    "assert reverse_delete(\"a,b,a\", \",\") == (\"aba\", True)",
+    "assert reverse_delete(\"\ud835\udd1e\ud835\udd1f\ud835\udd20\ud835\udd1e\", \"\ud835\udd1f\") == (\"\ud835\udd1e\ud835\udd20\ud835\udd1e\", True)"
+  ],
+  "raw": "```python\nassert reverse_delete(\"abcde\", \"ae\") == (\"bcd\", False)\nassert reverse_delete(\"abcdef\", \"b\") == (\"acdef\", False)\nassert reverse_delete(\"abcdedcba\", \"ab\") == (\"cdedc\", True)\nassert reverse_delete(\"\", \"abc\") == (\"\", True)\nassert reverse_delete(\"hello\", \"\") == (\"hello\", False)\nassert reverse_delete(\"abc\", \"abc\") == (\"\", True)\nassert reverse_delete(\"abca\", \"a\") == (\"bc\", False)\nassert reverse_delete(\"aaaaaa\", \"a\") == (\"\", True)\nassert reverse_delete(\"12321\", \"3\") == (\"1221\", True)\nassert reverse_delete(\"12345\", \"3\") == (\"1245\", False)\nassert reverse_delete(\"AbBa\", \"b\") == (\"Aba\", False)\nassert reverse_delete(\"AbBa\", \"AbBa\") == (\"\", True)\nassert reverse_delete(\"a b a\", \" \") == (\"aba\", True)\nassert reverse_delete(\"a,b,a\", \",\") == (\"aba\", True)\nassert reverse_delete(\"\ud835\udd1e\ud835\udd1f\ud835\udd20\ud835\udd1e\", \"\ud835\udd1f\") == (\"\ud835\udd1e\ud835\udd20\ud835\udd1e\", True)\n```",
+  "prompt_tokens": 340,
+  "completion_tokens": 2488
+}

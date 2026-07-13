@@ -1,0 +1,23 @@
+{
+  "task_id": "415",
+  "asserts": [
+    "assert max_Product([1, 2, 3, 4, 7, 0, 8, 4]) == (7, 8)",
+    "assert max_Product([5, 4, 3, 2, 1]) == (4, 5)",
+    "assert max_Product([-10, -10, 5, 2]) == (-10, -10)",
+    "assert max_Product([-5, -4, -3, -2, -1]) == (-5, -4)",
+    "assert max_Product([0, -1, -2, -3]) == (-3, -2)",
+    "assert max_Product([2, 2, 2]) == (2, 2)",
+    "assert max_Product([1, -1, 1, -1]) == (1, 1)",
+    "assert max_Product([-100, -99, 1, 2, 3]) == (-100, -99)",
+    "assert max_Product([0, 0, 0]) == (0, 0)",
+    "assert max_Product([-5, 0]) == (-5, 0)",
+    "assert max_Product([-1000, 1, 2]) == (1, 2)",
+    "assert max_Product([3, 4]) == (3, 4)",
+    "assert max_Product([10, -20, -30, 5]) == (-30, -20)",
+    "assert max_Product([7, 7, 7, 7]) == (7, 7)",
+    "assert max_Product([100, -1, -2, -3, -4]) == (-4, -3)"
+  ],
+  "raw": "```python\nassert max_Product([1, 2, 3, 4, 7, 0, 8, 4]) == (7, 8)\nassert max_Product([5, 4, 3, 2, 1]) == (4, 5)\nassert max_Product([-10, -10, 5, 2]) == (-10, -10)\nassert max_Product([-5, -4, -3, -2, -1]) == (-5, -4)\nassert max_Product([0, -1, -2, -3]) == (-3, -2)\nassert max_Product([2, 2, 2]) == (2, 2)\nassert max_Product([1, -1, 1, -1]) == (1, 1)\nassert max_Product([-100, -99, 1, 2, 3]) == (-100, -99)\nassert max_Product([0, 0, 0]) == (0, 0)\nassert max_Product([-5, 0]) == (-5, 0)\nassert max_Product([-1000, 1, 2]) == (1, 2)\nassert max_Product([3, 4]) == (3, 4)\nassert max_Product([10, -20, -30, 5]) == (-30, -20)\nassert max_Product([7, 7, 7, 7]) == (7, 7)\nassert max_Product([100, -1, -2, -3, -4]) == (-4, -3)\n```",
+  "prompt_tokens": 229,
+  "completion_tokens": 2423
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/66",
+  "asserts": [
+    "assert digitSum(\"\") == 0",
+    "assert digitSum(\"abAB\") == 131",
+    "assert digitSum(\"abcCd\") == 67",
+    "assert digitSum(\"helloE\") == 69",
+    "assert digitSum(\"woArBld\") == 131",
+    "assert digitSum(\"aAaaaXa\") == 153",
+    "assert digitSum(\"12345\") == 0",
+    "assert digitSum(\"ABCDE\") == 325",
+    "assert digitSum(\"abcde\") == 0",
+    "assert digitSum(\"1a2b3c\") == 0",
+    "assert digitSum(\"XYZxyz\") == 888",
+    "assert digitSum(\"Python3.8\") == 155",
+    "assert digitSum(\"1234!@#$\") == 0",
+    "assert digitSum(\"UPPERlower\") == 365",
+    "assert digitSum(\"1234567890\") == 0"
+  ],
+  "raw": "```python\nassert digitSum(\"\") == 0\nassert digitSum(\"abAB\") == 131\nassert digitSum(\"abcCd\") == 67\nassert digitSum(\"helloE\") == 69\nassert digitSum(\"woArBld\") == 131\nassert digitSum(\"aAaaaXa\") == 153\nassert digitSum(\"12345\") == 0\nassert digitSum(\"ABCDE\") == 325\nassert digitSum(\"abcde\") == 0\nassert digitSum(\"1a2b3c\") == 0\nassert digitSum(\"XYZxyz\") == 888\nassert digitSum(\"Python3.8\") == 155\nassert digitSum(\"1234!@#$\") == 0\nassert digitSum(\"UPPERlower\") == 365\nassert digitSum(\"1234567890\") == 0\n```",
+  "prompt_tokens": 239,
+  "completion_tokens": 210
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "116",
+  "asserts": [
+    "assert tuple_to_int((1, 2, 3)) == 123",
+    "assert tuple_to_int((9,)) == 9",
+    "assert tuple_to_int((10, 20, 30)) == 102030",
+    "assert tuple_to_int((5, 0, 7)) == 507",
+    "assert tuple_to_int((123, 456)) == 123456",
+    "assert tuple_to_int((0, 0, 0)) == 0",
+    "assert tuple_to_int((99, 1, 2)) == 9912",
+    "assert tuple_to_int((7, 8, 9, 0, 1)) == 78901",
+    "assert tuple_to_int((1, 23, 4)) == 1234",
+    "assert tuple_to_int((100,)) == 100",
+    "assert tuple_to_int((1, 2, 3, 4, 5, 6, 7, 8, 9)) == 123456789",
+    "assert tuple_to_int((999, 999)) == 999999",
+    "assert tuple_to_int((1, 2, 34, 5)) == 12345",
+    "assert tuple_to_int((12345,)) == 12345",
+    "assert tuple_to_int((8, 76, 5)) == 8765"
+  ],
+  "raw": "```python\nassert tuple_to_int((1, 2, 3)) == 123\nassert tuple_to_int((9,)) == 9\nassert tuple_to_int((10, 20, 30)) == 102030\nassert tuple_to_int((5, 0, 7)) == 507\nassert tuple_to_int((123, 456)) == 123456\nassert tuple_to_int((0, 0, 0)) == 0\nassert tuple_to_int((99, 1, 2)) == 9912\nassert tuple_to_int((7, 8, 9, 0, 1)) == 78901\nassert tuple_to_int((1, 23, 4)) == 1234\nassert tuple_to_int((100,)) == 100\nassert tuple_to_int((1, 2, 3, 4, 5, 6, 7, 8, 9)) == 123456789\nassert tuple_to_int((999, 999)) == 999999\nassert tuple_to_int((1, 2, 34, 5)) == 12345\nassert tuple_to_int((12345,)) == 12345\nassert tuple_to_int((8, 76, 5)) == 8765\n```",
+  "prompt_tokens": 217,
+  "completion_tokens": 809
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/62",
+  "asserts": [
+    "assert derivative([]) == []",
+    "assert derivative([5]) == []",
+    "assert derivative([3, 1, 2, 4, 5]) == [1, 4, 12, 20]",
+    "assert derivative([1, 2, 3]) == [2, 6]",
+    "assert derivative([0, 0, 0]) == [0, 0]",
+    "assert derivative([-1, -2, -3]) == [-2, -6]",
+    "assert derivative([1, 1000000]) == [1000000]",
+    "assert derivative([1,1,1,1,1,1]) == [1,2,3,4,5]",
+    "assert derivative([1.5, 2.5]) == [2.5]",
+    "assert derivative([5,0,3]) == [0,6]",
+    "assert derivative([0,-1,0,2]) == [-1,0,6]",
+    "assert derivative([7,0]) == [0]",
+    "assert derivative([1,0,0,0]) == [0,0,0]",
+    "assert derivative([0,0,0,0,0]) == [0,0,0,0]",
+    "assert derivative([2,-3,0,4]) == [-3,0,12]"
+  ],
+  "raw": "```python\nassert derivative([]) == []\nassert derivative([5]) == []\nassert derivative([3, 1, 2, 4, 5]) == [1, 4, 12, 20]\nassert derivative([1, 2, 3]) == [2, 6]\nassert derivative([0, 0, 0]) == [0, 0]\nassert derivative([-1, -2, -3]) == [-2, -6]\nassert derivative([1, 1000000]) == [1000000]\nassert derivative([1,1,1,1,1,1]) == [1,2,3,4,5]\nassert derivative([1.5, 2.5]) == [2.5]\nassert derivative([5,0,3]) == [0,6]\nassert derivative([0,-1,0,2]) == [-1,0,6]\nassert derivative([7,0]) == [0]\nassert derivative([1,0,0,0]) == [0,0,0]\nassert derivative([0,0,0,0,0]) == [0,0,0,0]\nassert derivative([2,-3,0,4]) == [-3,0,12]\n```",
+  "prompt_tokens": 282,
+  "completion_tokens": 1732
+}

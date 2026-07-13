@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/94",
+  "asserts": [
+    "assert skjkasdkd([0,3,2,1,3,5,7,4,5,5,5,2,181,32,4,32,3,2,32,324,4,3]) == 10",
+    "assert skjkasdkd([1,0,1,8,2,4597,2,1,3,40,1,2,1,2,4,2,5,1]) == 25",
+    "assert skjkasdkd([1,3,1,32,5107,34,83278,109,163,23,2323,32,30,1,9,3]) == 13",
+    "assert skjkasdkd([0,724,32,71,99,32,6,0,5,91,83,0,5,6]) == 11",
+    "assert skjkasdkd([0,81,12,3,1,21]) == 3",
+    "assert skjkasdkd([0,8,1,2,1,7]) == 7",
+    "assert skjkasdkd([2, 3, 5, 7, 11, 13, 17, 19, 23, 29]) == 11",
+    "assert skjkasdkd([4, 6, 8, 9, 10, 12, 14, 15, 16, 18]) == 0",
+    "assert skjkasdkd([101, 103, 107, 109, 113]) == 5",
+    "assert skjkasdkd([29, 29, 29, 29]) == 11",
+    "assert skjkasdkd([1]) == 0",
+    "assert skjkasdkd([]) == 0",
+    "assert skjkasdkd([2]) == 2",
+    "assert skjkasdkd([17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97]) == 16",
+    "assert skjkasdkd([104729]) == 28"
+  ],
+  "raw": "```python\nassert skjkasdkd([0,3,2,1,3,5,7,4,5,5,5,2,181,32,4,32,3,2,32,324,4,3]) == 10\nassert skjkasdkd([1,0,1,8,2,4597,2,1,3,40,1,2,1,2,4,2,5,1]) == 25\nassert skjkasdkd([1,3,1,32,5107,34,83278,109,163,23,2323,32,30,1,9,3]) == 13\nassert skjkasdkd([0,724,32,71,99,32,6,0,5,91,83,0,5,6]) == 11\nassert skjkasdkd([0,81,12,3,1,21]) == 3\nassert skjkasdkd([0,8,1,2,1,7]) == 7\nassert skjkasdkd([2, 3, 5, 7, 11, 13, 17, 19, 23, 29]) == 11\nassert skjkasdkd([4, 6, 8, 9, 10, 12, 14, 15, 16, 18]) == 0\nassert skjkasdkd([101, 103, 107, 109, 113]) == 5\nassert skjkasdkd([29, 29, 29, 29]) == 11\nassert skjkasdkd([1]) == 0\nassert skjkasdkd([]) == 0\nassert skjkasdkd([2]) == 2\nassert skjkasdkd([17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97]) == 16\nassert skjkasdkd([104729]) == 28\n```",
+  "prompt_tokens": 452,
+  "completion_tokens": 579
+}

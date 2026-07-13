@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/124",
+  "asserts": [
+    "assert valid_date('01-01-2000') == True",
+    "assert valid_date('02-29-2000') == True  # Leap year",
+    "assert valid_date('02-29-2001') == False # Not a leap year",
+    "assert valid_date('03-31-2001') == True",
+    "assert valid_date('04-30-2001') == True",
+    "assert valid_date('04-31-2001') == False # April has 30 days",
+    "assert valid_date('06-04-2020') == True",
+    "assert valid_date('11-30-2020') == True",
+    "assert valid_date('11-31-2020') == False # November has 30 days",
+    "assert valid_date('12-31-2020') == True",
+    "assert valid_date('02-28-2021') == True",
+    "assert valid_date('00-10-2021') == False # Invalid month",
+    "assert valid_date('13-10-2021') == False # Invalid month",
+    "assert valid_date('03-00-2021') == False # Invalid day",
+    "assert valid_date('') == False           # Empty string"
+  ],
+  "raw": "```python\nassert valid_date('01-01-2000') == True\nassert valid_date('02-29-2000') == True  # Leap year\nassert valid_date('02-29-2001') == False # Not a leap year\nassert valid_date('03-31-2001') == True\nassert valid_date('04-30-2001') == True\nassert valid_date('04-31-2001') == False # April has 30 days\nassert valid_date('06-04-2020') == True\nassert valid_date('11-30-2020') == True\nassert valid_date('11-31-2020') == False # November has 30 days\nassert valid_date('12-31-2020') == True\nassert valid_date('02-28-2021') == True\nassert valid_date('00-10-2021') == False # Invalid month\nassert valid_date('13-10-2021') == False # Invalid month\nassert valid_date('03-00-2021') == False # Invalid day\nassert valid_date('') == False           # Empty string\n```",
+  "prompt_tokens": 408,
+  "completion_tokens": 301
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "66",
+  "asserts": [
+    "assert pos_count([1, -2, 3, -4]) == 2",
+    "assert pos_count([]) == 0",
+    "assert pos_count([-1, -2, -3]) == 0",
+    "assert pos_count([0, 0, 0]) == 0",
+    "assert pos_count([5]) == 1",
+    "assert pos_count([-5]) == 0",
+    "assert pos_count([10, 20, 30]) == 3",
+    "assert pos_count([1, 2, 0, -1, -2]) == 2",
+    "assert pos_count([0.1, -0.2, 3.5, -4.6]) == 2",
+    "assert pos_count([1000000, -1000000, 0]) == 1",
+    "assert pos_count([1, 1, 1, 1]) == 4",
+    "assert pos_count([-1, -1, 2, 2, 0]) == 2",
+    "assert pos_count([0, -0, 0]) == 0",
+    "assert pos_count([-3, 0, 4, 5, -6, 7]) == 3",
+    "assert pos_count(list(range(-5, 6))) == 5"
+  ],
+  "raw": "```python\nassert pos_count([1, -2, 3, -4]) == 2\nassert pos_count([]) == 0\nassert pos_count([-1, -2, -3]) == 0\nassert pos_count([0, 0, 0]) == 0\nassert pos_count([5]) == 1\nassert pos_count([-5]) == 0\nassert pos_count([10, 20, 30]) == 3\nassert pos_count([1, 2, 0, -1, -2]) == 2\nassert pos_count([0.1, -0.2, 3.5, -4.6]) == 2\nassert pos_count([1000000, -1000000, 0]) == 1\nassert pos_count([1, 1, 1, 1]) == 4\nassert pos_count([-1, -1, 2, 2, 0]) == 2\nassert pos_count([0, -0, 0]) == 0\nassert pos_count([-3, 0, 4, 5, -6, 7]) == 3\nassert pos_count(list(range(-5, 6))) == 5\n```",
+  "prompt_tokens": 216,
+  "completion_tokens": 814
+}

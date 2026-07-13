@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/42",
+  "asserts": [
+    "assert incr_list([]) == []",
+    "assert incr_list([0]) == [1]",
+    "assert incr_list([-1, -5, -10]) == [0, -4, -9]",
+    "assert incr_list([10, -10, 0]) == [11, -9, 1]",
+    "assert incr_list([1.5, 2.5, -0.5]) == [2.5, 3.5, 0.5]",
+    "assert incr_list([True, False]) == [2, 1]",
+    "assert incr_list([1000000, -1000000]) == [1000001, -999999]",
+    "assert incr_list([3, 3, 3]) == [4, 4, 4]",
+    "assert incr_list([9, 8, 7, 6, 5, 4, 3, 2, 1, 0]) == [10, 9, 8, 7, 6, 5, 4, 3, 2, 1]",
+    "assert incr_list([1, 2.5, -3]) == [2, 3.5, -2]",
+    "assert incr_list(list(range(5))) == [1, 2, 3, 4, 5]",
+    "assert incr_list([5, 5, 5, 2, 2, 9]) == [6, 6, 6, 3, 3, 10]",
+    "assert incr_list([999999999]) == [1000000000]",
+    "assert incr_list([-999999999]) == [-999999998]",
+    "assert incr_list([0, 0, 1, 1]) == [1, 1, 2, 2]"
+  ],
+  "raw": "```python\nassert incr_list([]) == []\nassert incr_list([0]) == [1]\nassert incr_list([-1, -5, -10]) == [0, -4, -9]\nassert incr_list([10, -10, 0]) == [11, -9, 1]\nassert incr_list([1.5, 2.5, -0.5]) == [2.5, 3.5, 0.5]\nassert incr_list([True, False]) == [2, 1]\nassert incr_list([1000000, -1000000]) == [1000001, -999999]\nassert incr_list([3, 3, 3]) == [4, 4, 4]\nassert incr_list([9, 8, 7, 6, 5, 4, 3, 2, 1, 0]) == [10, 9, 8, 7, 6, 5, 4, 3, 2, 1]\nassert incr_list([1, 2.5, -3]) == [2, 3.5, -2]\nassert incr_list(list(range(5))) == [1, 2, 3, 4, 5]\nassert incr_list([5, 5, 5, 2, 2, 9]) == [6, 6, 6, 3, 3, 10]\nassert incr_list([999999999]) == [1000000000]\nassert incr_list([-999999999]) == [-999999998]\nassert incr_list([0, 0, 1, 1]) == [1, 1, 2, 2]\n```",
+  "prompt_tokens": 286,
+  "completion_tokens": 1402
+}

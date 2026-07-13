@@ -1,0 +1,21 @@
+{
+  "task_id": "HumanEval/16",
+  "asserts": [
+    "assert count_distinct_characters('xyzXYZ') == 3",
+    "assert count_distinct_characters('Jerry') == 4",
+    "assert count_distinct_characters('') == 0",
+    "assert count_distinct_characters('aAaA') == 1",
+    "assert count_distinct_characters('1234567890') == 10",
+    "assert count_distinct_characters('!@#$%^&*()') == 10",
+    "assert count_distinct_characters('HelloWorld') == 7",
+    "assert count_distinct_characters('Python3.8') == 8",
+    "assert count_distinct_characters('12345678901234567890') == 10",
+    "assert count_distinct_characters('aBcDeFgHiJkLmNoPqRsTuVwXyZ') == 26",
+    "assert count_distinct_characters('AaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUuVvWwXxYyZz') == 26",
+    "assert count_distinct_characters('11223344556677889900') == 1",
+    "assert count_distinct_characters('1234567890123456789012345678901234567890') == 10"
+  ],
+  "raw": "```python\nassert count_distinct_characters('xyzXYZ') == 3\nassert count_distinct_characters('Jerry') == 4\nassert count_distinct_characters('') == 0\nassert count_distinct_characters('aAaA') == 1\nassert count_distinct_characters('1234567890') == 10\nassert count_distinct_characters('!@#$%^&*()') == 10\nassert count_distinct_characters('HelloWorld') == 7\nassert count_distinct_characters('Python3.8') == 8\nassert count_distinct_characters('12345678901234567890') == 10\nassert count_distinct_characters('aBcDeFgHiJkLmNoPqRsTuVwXyZ') == 26\nassert count_distinct_characters('AaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUuVvWwXxYyZz') == 26\nassert count_distinct_characters('11223344556677889900') == 1\nassert count_distinct_characters('1234567890123456789012345678901234567890') == 10\nassert count_distinct_characters('aAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaA",
+  "prompt_tokens": 193,
+  "completion_tokens": 1024
+}

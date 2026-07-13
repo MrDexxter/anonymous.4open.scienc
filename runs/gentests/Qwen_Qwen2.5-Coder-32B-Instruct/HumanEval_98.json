@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/98",
+  "asserts": [
+    "assert count_upper('aBCdEf') == 1",
+    "assert count_upper('abcdefg') == 0",
+    "assert count_upper('dBBE') == 0",
+    "assert count_upper('AEIOU') == 3",
+    "assert count_upper('aeiou') == 0",
+    "assert count_upper('') == 0",
+    "assert count_upper('A') == 1",
+    "assert count_upper('a') == 0",
+    "assert count_upper('AbEcIdOf') == 4",
+    "assert count_upper('BcDfGh') == 0",
+    "assert count_upper('HELLOworld') == 2",
+    "assert count_upper('PythonProgramming') == 0",
+    "assert count_upper('UPPERlowerCASE') == 2",
+    "assert count_upper('1234A678E90') == 2",
+    "assert count_upper('!@#A$%^E&*()I') == 3"
+  ],
+  "raw": "```python\nassert count_upper('aBCdEf') == 1\nassert count_upper('abcdefg') == 0\nassert count_upper('dBBE') == 0\nassert count_upper('AEIOU') == 3\nassert count_upper('aeiou') == 0\nassert count_upper('') == 0\nassert count_upper('A') == 1\nassert count_upper('a') == 0\nassert count_upper('AbEcIdOf') == 4\nassert count_upper('BcDfGh') == 0\nassert count_upper('HELLOworld') == 2\nassert count_upper('PythonProgramming') == 0\nassert count_upper('UPPERlowerCASE') == 2\nassert count_upper('1234A678E90') == 2\nassert count_upper('!@#A$%^E&*()I') == 3\n```",
+  "prompt_tokens": 191,
+  "completion_tokens": 197
+}

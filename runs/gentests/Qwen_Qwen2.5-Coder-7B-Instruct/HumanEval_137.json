@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/137",
+  "asserts": [
+    "assert compare_one(1, 2.5) == 2.5",
+    "assert compare_one(1, \"2,3\") == \"2,3\"",
+    "assert compare_one(\"5,1\", \"6\") == \"6\"",
+    "assert compare_one(\"1\", 1) == None",
+    "assert compare_one(0.99, \"1\") == \"1\"",
+    "assert compare_one(\"3.14\", 3) == \"3.14\"",
+    "assert compare_one(-1, \"-2.5\") == -1",
+    "assert compare_one(\"0,0\", 0) == \"0,0\"",
+    "assert compare_one(\"100\", \"100\") == None",
+    "assert compare_one(123, \"123.0\") == \"123.0\"",
+    "assert compare_one(\"9.8\", \"10\") == \"10\"",
+    "assert compare_one(7, \"7,0\") == \"7,0\"",
+    "assert compare_one(\"-5\", \"-5,0\") == None",
+    "assert compare_one(\"3.14159\", \"3,14159\") == \"3.14159\""
+  ],
+  "raw": "```python\nassert compare_one(1, 2.5) == 2.5\nassert compare_one(1, \"2,3\") == \"2,3\"\nassert compare_one(\"5,1\", \"6\") == \"6\"\nassert compare_one(\"1\", 1) == None\nassert compare_one(0.99, \"1\") == \"1\"\nassert compare_one(\"3.14\", 3) == \"3.14\"\nassert compare_one(-1, \"-2.5\") == -1\nassert compare_one(\"0,0\", 0) == \"0,0\"\nassert compare_one(\"100\", \"100\") == None\nassert compare_one(123, \"123.0\") == \"123.0\"\nassert compare_one(\"9.8\", \"10\") == \"10\"\nassert compare_one(7, \"7,0\") == \"7,0\"\nassert compare_one(\"-5\", \"-5,0\") == None\nassert compare_one(\"3.14159\", \"3,14159\") == \"3.14159\"\n```",
+  "prompt_tokens": 260,
+  "completion_tokens": 251
+}

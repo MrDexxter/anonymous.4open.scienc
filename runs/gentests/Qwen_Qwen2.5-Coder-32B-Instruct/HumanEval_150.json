@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/150",
+  "asserts": [
+    "assert x_or_y(2, 10, 20) == 10",
+    "assert x_or_y(3, 15, 25) == 15",
+    "assert x_or_y(4, 30, 40) == 40",
+    "assert x_or_y(5, 50, 60) == 50",
+    "assert x_or_y(6, 65, 75) == 75",
+    "assert x_or_y(7, 70, 80) == 70",
+    "assert x_or_y(8, 85, 95) == 95",
+    "assert x_or_y(9, 100, 110) == 110",
+    "assert x_or_y(10, 115, 125) == 125",
+    "assert x_or_y(11, 130, 140) == 130",
+    "assert x_or_y(12, 145, 155) == 155",
+    "assert x_or_y(13, 160, 170) == 160",
+    "assert x_or_y(14, 175, 185) == 185",
+    "assert x_or_y(1, 200, 210) == 210",
+    "assert x_or_y(0, 215, 225) == 225"
+  ],
+  "raw": "```python\nassert x_or_y(2, 10, 20) == 10\nassert x_or_y(3, 15, 25) == 15\nassert x_or_y(4, 30, 40) == 40\nassert x_or_y(5, 50, 60) == 50\nassert x_or_y(6, 65, 75) == 75\nassert x_or_y(7, 70, 80) == 70\nassert x_or_y(8, 85, 95) == 95\nassert x_or_y(9, 100, 110) == 110\nassert x_or_y(10, 115, 125) == 125\nassert x_or_y(11, 130, 140) == 130\nassert x_or_y(12, 145, 155) == 155\nassert x_or_y(13, 160, 170) == 160\nassert x_or_y(14, 175, 185) == 185\nassert x_or_y(1, 200, 210) == 210\nassert x_or_y(0, 215, 225) == 225\n```",
+  "prompt_tokens": 211,
+  "completion_tokens": 334
+}

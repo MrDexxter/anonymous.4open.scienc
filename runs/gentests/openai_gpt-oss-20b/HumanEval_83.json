@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/83",
+  "asserts": [
+    "assert starts_one_ends(1) == 1",
+    "assert starts_one_ends(2) == 18",
+    "assert starts_one_ends(3) == 180",
+    "assert starts_one_ends(4) == 1800",
+    "assert starts_one_ends(5) == 18000",
+    "assert starts_one_ends(6) == 180000",
+    "assert starts_one_ends(7) == 1800000",
+    "assert starts_one_ends(8) == 18000000",
+    "assert starts_one_ends(9) == 180000000",
+    "assert starts_one_ends(10) == 1800000000",
+    "assert starts_one_ends(11) == 18000000000",
+    "assert starts_one_ends(12) == 180000000000",
+    "assert starts_one_ends(13) == 1800000000000",
+    "assert starts_one_ends(14) == 18000000000000",
+    "assert starts_one_ends(15) == 180000000000000"
+  ],
+  "raw": "```python\nassert starts_one_ends(1) == 1\nassert starts_one_ends(2) == 18\nassert starts_one_ends(3) == 180\nassert starts_one_ends(4) == 1800\nassert starts_one_ends(5) == 18000\nassert starts_one_ends(6) == 180000\nassert starts_one_ends(7) == 1800000\nassert starts_one_ends(8) == 18000000\nassert starts_one_ends(9) == 180000000\nassert starts_one_ends(10) == 1800000000\nassert starts_one_ends(11) == 18000000000\nassert starts_one_ends(12) == 180000000000\nassert starts_one_ends(13) == 1800000000000\nassert starts_one_ends(14) == 18000000000000\nassert starts_one_ends(15) == 180000000000000\n```",
+  "prompt_tokens": 225,
+  "completion_tokens": 2165
+}

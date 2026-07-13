@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/141",
+  "asserts": [
+    "assert file_name_check(\"example.txt\") == 'Yes'",
+    "assert file_name_check(\"example.exe\") == 'Yes'",
+    "assert file_name_check(\"example.dll\") == 'Yes'",
+    "assert file_name_check(\"example123.txt\") == 'Yes'",
+    "assert file_name_check(\"example1234.txt\") == 'No'",
+    "assert file_name_check(\"1example.txt\") == 'No'",
+    "assert file_name_check(\"example..txt\") == 'No'",
+    "assert file_name_check(\"example.txt.\") == 'No'",
+    "assert file_name_check(\".example.txt\") == 'No'",
+    "assert file_name_check(\"example.txtx\") == 'No'",
+    "assert file_name_check(\"example.tx\") == 'No'",
+    "assert file_name_check(\"example.txtt\") == 'No'",
+    "assert file_name_check(\"example.txttt\") == 'No'",
+    "assert file_name_check(\"example.txtttt\") == 'No'"
+  ],
+  "raw": "```python\nassert file_name_check(\"example.txt\") == 'Yes'\nassert file_name_check(\"example.exe\") == 'Yes'\nassert file_name_check(\"example.dll\") == 'Yes'\nassert file_name_check(\"example123.txt\") == 'Yes'\nassert file_name_check(\"example1234.txt\") == 'No'\nassert file_name_check(\"1example.txt\") == 'No'\nassert file_name_check(\"example..txt\") == 'No'\nassert file_name_check(\"example.txt.\") == 'No'\nassert file_name_check(\".example.txt\") == 'No'\nassert file_name_check(\"example.txtx\") == 'No'\nassert file_name_check(\"example.tx\") == 'No'\nassert file_name_check(\"example.txtt\") == 'No'\nassert file_name_check(\"example.txttt\") == 'No'\nassert file_name_check(\"example.txtttt\") == 'No'\n```",
+  "prompt_tokens": 335,
+  "completion_tokens": 187
+}

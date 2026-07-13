@@ -1,0 +1,23 @@
+{
+  "task_id": "272",
+  "asserts": [
+    "assert rear_extract([(1, 'Rash', 21), (2, 'Varsha', 20), (3, 'Kil', 19)]) == [21, 20, 19]",
+    "assert rear_extract([]) == []",
+    "assert rear_extract([(42,)]) == [42]",
+    "assert rear_extract([(1, 2), (3, 4, 5), (6,)]) == [2, 5, 6]",
+    "assert rear_extract([(None, 'a'), ('b', None)]) == ['a', None]",
+    "assert rear_extract([(True, False), (False,)]) == [False, False]",
+    "assert rear_extract([((1, 2), (3, 4)), ((5, 6, 7),)]) == [(3, 4), (5, 6, 7)]",
+    "assert rear_extract([([1, 2, 3], 'x'), ('y', [4, 5])]) == ['x', [4, 5]]",
+    "assert rear_extract([({'key': 1}, 2), (3, {'a': 'b'})]) == [2, {'a': 'b'}]",
+    "assert rear_extract([(-1, -2, -3), (-4,)]) == [-3, -4]",
+    "assert rear_extract([(1.5, 2.5), (3.0,)]) == [2.5, 3.0]",
+    "assert rear_extract([('hello', 'world'), ('foo',)]) == ['world', 'foo']",
+    "assert rear_extract([(1, 'a', True), (None, 3.14, (5,))]) == [True, (5,)]",
+    "assert rear_extract([(10**10, 10**12), (2**64,)]) == [10**12, 2**64]",
+    "assert rear_extract([('\u03b1', '\u03b2'), ('\ud83d\ude00',)]) == ['\u03b2', '\ud83d\ude00']"
+  ],
+  "raw": "```python\nassert rear_extract([(1, 'Rash', 21), (2, 'Varsha', 20), (3, 'Kil', 19)]) == [21, 20, 19]\nassert rear_extract([]) == []\nassert rear_extract([(42,)]) == [42]\nassert rear_extract([(1, 2), (3, 4, 5), (6,)]) == [2, 5, 6]\nassert rear_extract([(None, 'a'), ('b', None)]) == ['a', None]\nassert rear_extract([(True, False), (False,)]) == [False, False]\nassert rear_extract([((1, 2), (3, 4)), ((5, 6, 7),)]) == [(3, 4), (5, 6, 7)]\nassert rear_extract([([1, 2, 3], 'x'), ('y', [4, 5])]) == ['x', [4, 5]]\nassert rear_extract([({'key': 1}, 2), (3, {'a': 'b'})]) == [2, {'a': 'b'}]\nassert rear_extract([(-1, -2, -3), (-4,)]) == [-3, -4]\nassert rear_extract([(1.5, 2.5), (3.0,)]) == [2.5, 3.0]\nassert rear_extract([('hello', 'world'), ('foo',)]) == ['world', 'foo']\nassert rear_extract([(1, 'a', True), (None, 3.14, (5,))]) == [True, (5,)]\nassert rear_extract([(10**10, 10**12), (2**64,)]) == [10**12, 2**64]\nassert rear_extract([('\u03b1', '\u03b2'), ('\ud83d\ude00',)]) == ['\u03b2', '\ud83d\ude00']\n```",
+  "prompt_tokens": 249,
+  "completion_tokens": 1244
+}

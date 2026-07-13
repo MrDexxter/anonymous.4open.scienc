@@ -1,0 +1,10 @@
+{
+  "task_id": "HumanEval/120",
+  "asserts": [
+    "assert maximum([1, 2, 3], 2) == [2, 3]",
+    "assert maximum([-5, -1, -3], 2) == [-3, -1]"
+  ],
+  "raw": "```python\nassert maximum([1, 2, 3], 2) == [2, 3]\nassert maximum([-5, -1, -3], 2) == [-3, -1]\nassert maximum([0, -1, 5, 3],",
+  "prompt_tokens": 391,
+  "completion_tokens": 1024
+}

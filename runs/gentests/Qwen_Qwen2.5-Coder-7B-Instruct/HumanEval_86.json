@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/86",
+  "asserts": [
+    "assert anti_shuffle('Hi') == 'Hi'",
+    "assert anti_shuffle('hello') == 'ehllo'",
+    "assert anti_shuffle('Hello World!!!') == 'Hello !!!Wdlor'",
+    "assert anti_shuffle('Python Programming!') == 'Phnoty !aggimmnoprr'",
+    "assert anti_shuffle('123 abc XYZ') == '123 abc XYZ'",
+    "assert anti_shuffle('aA bB cC') == 'Aa Bb Cc'",
+    "assert anti_shuffle('') == ''",
+    "assert anti_shuffle(' ') == ' '",
+    "assert anti_shuffle('abc def ghi') == 'abc def ghi'",
+    "assert anti_shuffle('The quick brown fox jumps over the lazy dog.') == 'The ciqku borwn fox jmpsu eorv the alyz dg.'",
+    "assert anti_shuffle('Zebra Zulu Alpha Hotel') == 'Zebra Zulu Aahlmopt'",
+    "assert anti_shuffle('No changes needed here') == 'No cghainen deddne ehir'",
+    "assert anti_shuffle('Special characters like @#$%^&*()_+ are not affected') == 'Special carachters elike @#$%^&*()_+ ae nort affected'",
+    "assert anti_shuffle('Numbers 1234567890 remain unchanged') == 'Numbers 1234567890 remain unchanged'",
+    "assert anti_shuffle('Mixed 123 ABC xyz') == 'Mixed 123 ABC xyz'"
+  ],
+  "raw": "```python\nassert anti_shuffle('Hi') == 'Hi'\nassert anti_shuffle('hello') == 'ehllo'\nassert anti_shuffle('Hello World!!!') == 'Hello !!!Wdlor'\nassert anti_shuffle('Python Programming!') == 'Phnoty !aggimmnoprr'\nassert anti_shuffle('123 abc XYZ') == '123 abc XYZ'\nassert anti_shuffle('aA bB cC') == 'Aa Bb Cc'\nassert anti_shuffle('') == ''\nassert anti_shuffle(' ') == ' '\nassert anti_shuffle('abc def ghi') == 'abc def ghi'\nassert anti_shuffle('The quick brown fox jumps over the lazy dog.') == 'The ciqku borwn fox jmpsu eorv the alyz dg.'\nassert anti_shuffle('Zebra Zulu Alpha Hotel') == 'Zebra Zulu Aahlmopt'\nassert anti_shuffle('No changes needed here') == 'No cghainen deddne ehir'\nassert anti_shuffle('Special characters like @#$%^&*()_+ are not affected') == 'Special carachters elike @#$%^&*()_+ ae nort affected'\nassert anti_shuffle('Numbers 1234567890 remain unchanged') == 'Numbers 1234567890 remain unchanged'\nassert anti_shuffle('Mixed 123 ABC xyz') == 'Mixed 123 ABC xyz'\n```",
+  "prompt_tokens": 249,
+  "completion_tokens": 307
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/153",
+  "asserts": [
+    "assert Strongest_Extension('Slices', ['SErviNGSliCes', 'Cheese', 'StuFfed']) == 'Slices.SErviNGSliCes'",
+    "assert Strongest_Extension('my_class', ['AA', 'Be', 'CC']) == 'my_class.AA'",
+    "assert Strongest_Extension('Alpha', ['beta', 'Gamma', 'delta']) == 'Alpha.Gamma'",
+    "assert Strongest_Extension('X', ['a', 'B', 'cD']) == 'X.B'",
+    "assert Strongest_Extension('Test', ['123', '!@#', 'AbC']) == 'Test.AbC'",
+    "assert Strongest_Extension('Case', ['lowercase', 'UPPERCASE', 'MiXeD']) == 'Case.UPPERCASE'",
+    "assert Strongest_Extension('Tie', ['Aa', 'Bb', 'Cc']) == 'Tie.Aa'",
+    "assert Strongest_Extension('', ['A', 'b']) == '.A'",
+    "assert Strongest_Extension('Numbers', ['A1B2', 'C3', 'd4e5']) == 'Numbers.A1B2'",
+    "assert Strongest_Extension('Symbols', ['_A_', '__b__', 'C!']) == 'Symbols._A_'",
+    "assert Strongest_Extension('Long', ['aaaaaaaaaabbbbb']) == 'Long.aaaaaaaaaabbbbb'",
+    "assert Strongest_Extension('Mixed', ['AbcDefG', 'HIjkl', 'MNop']) == 'Mixed.MNop'",
+    "assert Strongest_Extension('Single', ['Z']) == 'Single.Z'",
+    "assert Strongest_Extension('AllLower', ['abc', 'defg', 'hij']) == 'AllLower.abc'",
+    "assert Strongest_Extension('AllUpper', ['XYZ', 'AB', 'CDEFG']) == 'AllUpper.CDEFG'"
+  ],
+  "raw": "```python\nassert Strongest_Extension('Slices', ['SErviNGSliCes', 'Cheese', 'StuFfed']) == 'Slices.SErviNGSliCes'\nassert Strongest_Extension('my_class', ['AA', 'Be', 'CC']) == 'my_class.AA'\nassert Strongest_Extension('Alpha', ['beta', 'Gamma', 'delta']) == 'Alpha.Gamma'\nassert Strongest_Extension('X', ['a', 'B', 'cD']) == 'X.B'\nassert Strongest_Extension('Test', ['123', '!@#', 'AbC']) == 'Test.AbC'\nassert Strongest_Extension('Case', ['lowercase', 'UPPERCASE', 'MiXeD']) == 'Case.UPPERCASE'\nassert Strongest_Extension('Tie', ['Aa', 'Bb', 'Cc']) == 'Tie.Aa'\nassert Strongest_Extension('', ['A', 'b']) == '.A'\nassert Strongest_Extension('Numbers', ['A1B2', 'C3', 'd4e5']) == 'Numbers.A1B2'\nassert Strongest_Extension('Symbols', ['_A_', '__b__', 'C!']) == 'Symbols._A_'\nassert Strongest_Extension('Long', ['aaaaaaaaaabbbbb']) == 'Long.aaaaaaaaaabbbbb'\nassert Strongest_Extension('Mixed', ['AbcDefG', 'HIjkl', 'MNop']) == 'Mixed.MNop'\nassert Strongest_Extension('Single', ['Z']) == 'Single.Z'\nassert Strongest_Extension('AllLower', ['abc', 'defg', 'hij']) == 'AllLower.abc'\nassert Strongest_Extension('AllUpper', ['XYZ', 'AB', 'CDEFG']) == 'AllUpper.CDEFG'\n```",
+  "prompt_tokens": 452,
+  "completion_tokens": 1941
+}

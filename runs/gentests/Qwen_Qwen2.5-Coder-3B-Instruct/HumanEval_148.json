@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/148",
+  "asserts": [
+    "assert bf(\"Jupiter\", \"Neptune\") == (\"Saturn\", \"Uranus\")",
+    "assert bf(\"Earth\", \"Mercury\") == (\"Venus\")",
+    "assert bf(\"Mercury\", \"Uranus\") == (\"Venus\", \"Earth\", \"Mars\", \"Jupiter\", \"Saturn\")",
+    "assert bf(\"Neptune\", \"Venus\") == (\"Earth\", \"Mars\", \"Jupiter\", \"Saturn\", \"Uranus\")",
+    "assert bf(\"Pluto\", \"Mars\") == ()",
+    "assert bf(\"Mars\", \"Pluto\") == ()",
+    "assert bf(\"Mars\", \"Mars\") == ()",
+    "assert bf(\"Saturn\", \"Saturn\") == ()",
+    "assert bf(\"Venus\", \"Venus\") == ()",
+    "assert bf(\"Neptune\", \"Neptune\") == ()",
+    "assert bf(\"Earth\", \"Earth\") == ()",
+    "assert bf(\"Mercury\", \"Mercury\") == ()",
+    "assert bf(\"Uranus\", \"Uranus\") == ()",
+    "assert bf(\"Jupiter\", \"Jupiter\") == ()"
+  ],
+  "raw": "```python\nassert bf(\"Jupiter\", \"Neptune\") == (\"Saturn\", \"Uranus\")\nassert bf(\"Earth\", \"Mercury\") == (\"Venus\")\nassert bf(\"Mercury\", \"Uranus\") == (\"Venus\", \"Earth\", \"Mars\", \"Jupiter\", \"Saturn\")\nassert bf(\"Neptune\", \"Venus\") == (\"Earth\", \"Mars\", \"Jupiter\", \"Saturn\", \"Uranus\")\nassert bf(\"Pluto\", \"Mars\") == ()\nassert bf(\"Mars\", \"Pluto\") == ()\nassert bf(\"Mars\", \"Mars\") == ()\nassert bf(\"Saturn\", \"Saturn\") == ()\nassert bf(\"Venus\", \"Venus\") == ()\nassert bf(\"Neptune\", \"Neptune\") == ()\nassert bf(\"Earth\", \"Earth\") == ()\nassert bf(\"Mercury\", \"Mercury\") == ()\nassert bf(\"Uranus\", \"Uranus\") == ()\nassert bf(\"Jupiter\", \"Jupiter\") == ()\n```",
+  "prompt_tokens": 328,
+  "completion_tokens": 221
+}

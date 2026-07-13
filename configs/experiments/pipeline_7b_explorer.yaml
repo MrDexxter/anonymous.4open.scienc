@@ -1,0 +1,7 @@
+_base: configs/default.yaml
+pipeline: pipeline
+# Milestone experiment: does a STRONGER explorer (7B vs 3B) raise the MBPP oracle
+# enough to make cheap public-assert routing dominate baseline? Synthesizer unchanged
+# (gpt-oss-120b) to isolate the explorer change.
+explorer:
+  model: Qwen/Qwen2.5-Coder-7B-Instruct

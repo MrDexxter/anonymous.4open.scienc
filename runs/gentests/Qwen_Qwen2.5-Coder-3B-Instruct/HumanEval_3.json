@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/3",
+  "asserts": [
+    "assert below_zero([1, 2, 3]) == False",
+    "assert below_zero([1, 2, -4, 5]) == True",
+    "assert below_zero([-1, 1, -2, 2]) == True",
+    "assert below_zero([0, 0, 0, 0]) == False",
+    "assert below_zero([-1, -2, -3]) == True",
+    "assert below_zero([5, -10, 15]) == True",
+    "assert below_zero([10, -5, -5, 10]) == True",
+    "assert below_zero([1, 2, 3, -6, 7]) == True",
+    "assert below_zero([10, 20, 30, -40, 50]) == True",
+    "assert below_zero([-10, -20, -30]) == True",
+    "assert below_zero([0, 0, 0]) == False",
+    "assert below_zero([1, -1, 1, -1]) == True",
+    "assert below_zero([2, 2, 2, 2]) == False",
+    "assert below_zero([-1, 1, -1, 1]) == True"
+  ],
+  "raw": "```python\nassert below_zero([1, 2, 3]) == False\nassert below_zero([1, 2, -4, 5]) == True\nassert below_zero([-1, 1, -2, 2]) == True\nassert below_zero([0, 0, 0, 0]) == False\nassert below_zero([-1, -2, -3]) == True\nassert below_zero([5, -10, 15]) == True\nassert below_zero([10, -5, -5, 10]) == True\nassert below_zero([1, 2, 3, -6, 7]) == True\nassert below_zero([10, 20, 30, -40, 50]) == True\nassert below_zero([-10, -20, -30]) == True\nassert below_zero([0, 0, 0]) == False\nassert below_zero([1, -1, 1, -1]) == True\nassert below_zero([2, 2, 2, 2]) == False\nassert below_zero([-1, 1, -1, 1]) == True\n```",
+  "prompt_tokens": 238,
+  "completion_tokens": 260
+}

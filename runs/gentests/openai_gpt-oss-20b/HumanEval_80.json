@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/80",
+  "asserts": [
+    "assert is_happy('') == False",
+    "assert is_happy('a') == False",
+    "assert is_happy('ab') == False",
+    "assert is_happy('abc') == True",
+    "assert is_happy('aba') == False",
+    "assert is_happy('abcd') == True",
+    "assert is_happy('abca') == True",
+    "assert is_happy('abcb') == False",
+    "assert is_happy('abcab') == True",
+    "assert is_happy('ababa') == False",
+    "assert is_happy('abcabc') == True",
+    "assert is_happy('abcaba') == False",
+    "assert is_happy('123') == True",
+    "assert is_happy('112') == False",
+    "assert is_happy('!@#$%') == True"
+  ],
+  "raw": "```python\nassert is_happy('') == False\nassert is_happy('a') == False\nassert is_happy('ab') == False\nassert is_happy('abc') == True\nassert is_happy('aba') == False\nassert is_happy('abcd') == True\nassert is_happy('abca') == True\nassert is_happy('abcb') == False\nassert is_happy('abcab') == True\nassert is_happy('ababa') == False\nassert is_happy('abcabc') == True\nassert is_happy('abcaba') == False\nassert is_happy('123') == True\nassert is_happy('112') == False\nassert is_happy('!@#$%') == True\n```",
+  "prompt_tokens": 300,
+  "completion_tokens": 2973
+}

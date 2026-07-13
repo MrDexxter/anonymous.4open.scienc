@@ -1,0 +1,23 @@
+{
+  "task_id": "72",
+  "asserts": [
+    "assert dif_Square(0) == True",
+    "assert dif_Square(1) == True",
+    "assert dif_Square(2) == False",
+    "assert dif_Square(3) == True",
+    "assert dif_Square(4) == True",
+    "assert dif_Square(5) == True",
+    "assert dif_Square(6) == False",
+    "assert dif_Square(7) == True",
+    "assert dif_Square(8) == True",
+    "assert dif_Square(9) == True",
+    "assert dif_Square(10) == False",
+    "assert dif_Square(12) == True",
+    "assert dif_Square(14) == False",
+    "assert dif_Square(15) == True",
+    "assert dif_Square(16) == True"
+  ],
+  "raw": "```python\nassert dif_Square(0) == True\nassert dif_Square(1) == True\nassert dif_Square(2) == False\nassert dif_Square(3) == True\nassert dif_Square(4) == True\nassert dif_Square(5) == True\nassert dif_Square(6) == False\nassert dif_Square(7) == True\nassert dif_Square(8) == True\nassert dif_Square(9) == True\nassert dif_Square(10) == False\nassert dif_Square(12) == True\nassert dif_Square(14) == False\nassert dif_Square(15) == True\nassert dif_Square(16) == True\n```",
+  "prompt_tokens": 219,
+  "completion_tokens": 1254
+}

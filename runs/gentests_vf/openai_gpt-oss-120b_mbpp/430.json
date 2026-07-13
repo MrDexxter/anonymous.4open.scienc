@@ -1,0 +1,23 @@
+{
+  "task_id": "430",
+  "asserts": [
+    "assert parabola_directrix(5, 3, 2) == -198",
+    "assert parabola_directrix(1, 0, 0) == 0",
+    "assert parabola_directrix(2, 4, 1) == 128",
+    "assert parabola_directrix(4, 0, -1) == 128",
+    "assert parabola_directrix(3, 6, 2) == 128",
+    "assert parabola_directrix(5, 0, 0) == 0",
+    "assert parabola_directrix(5, 10, 0) == 640",
+    "assert parabola_directrix(-1, 0, 0) == 0",
+    "assert parabola_directrix(-2, 4, 1) == -384",
+    "assert parabola_directrix(10, 5, 5) == -560",
+    "assert parabola_directrix(7, -14, 3) == 512",
+    "assert parabola_directrix(8, -4, -2) == 320",
+    "assert parabola_directrix(9, 9, -1) == 416",
+    "assert parabola_directrix(6, -12, 4) == 256",
+    "assert parabola_directrix(3, -9, 0) == 864"
+  ],
+  "raw": "```python\nassert parabola_directrix(5, 3, 2) == -198\nassert parabola_directrix(1, 0, 0) == 0\nassert parabola_directrix(2, 4, 1) == 128\nassert parabola_directrix(4, 0, -1) == 128\nassert parabola_directrix(3, 6, 2) == 128\nassert parabola_directrix(5, 0, 0) == 0\nassert parabola_directrix(5, 10, 0) == 640\nassert parabola_directrix(-1, 0, 0) == 0\nassert parabola_directrix(-2, 4, 1) == -384\nassert parabola_directrix(10, 5, 5) == -560\nassert parabola_directrix(7, -14, 3) == 512\nassert parabola_directrix(8, -4, -2) == 320\nassert parabola_directrix(9, 9, -1) == 416\nassert parabola_directrix(6, -12, 4) == 256\nassert parabola_directrix(3, -9, 0) == 864\n```",
+  "prompt_tokens": 218,
+  "completion_tokens": 7768
+}

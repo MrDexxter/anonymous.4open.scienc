@@ -1,0 +1,23 @@
+{
+  "task_id": "450",
+  "asserts": [
+    "assert extract_string(['Python', 'list', 'exercises', 'practice', 'solution'], 8) == ['practice', 'solution']",
+    "assert extract_string([], 5) == []",
+    "assert extract_string(['a', 'bb', 'ccc'], 4) == []",
+    "assert extract_string(['', 'a', '', 'bc'], 0) == ['', '']",
+    "assert extract_string(['test', 'demo', 'test', 'example', 'test'], 4) == ['test', 'demo', 'test', 'test']",
+    "assert extract_string(['one', 'two', 'six'], 3) == ['one', 'two', 'six']",
+    "assert extract_string(['Python', 'PYTHON', 'java', 'C++'], 6) == ['Python', 'PYTHON']",
+    "assert extract_string(['hello world', 'hi there', 'goodbye'], 11) == ['hello world']",
+    "assert extract_string(['short', 'medium', 'longer'], 20) == []",
+    "assert extract_string(['negative', 'size'], -3) == []",
+    "assert extract_string(['', 'non', '', 'empty'], 0) == ['', '']",
+    "assert extract_string(['123', '12345', '67890', '12'], 5) == ['12345', '67890']",
+    "assert extract_string(['\ud83d\ude00', '\ud83d\udc4d\ud83d\udc4d', 'test'], 1) == ['\ud83d\ude00']",
+    "assert extract_string(['alpha', 'bravo', 'charl', 'delta', 'epsilon'], 5) == ['alpha', 'bravo', 'charl', 'delta']",
+    "assert extract_string(['short', 'medium', 'longeststring', 'tiny'], 13) == ['longeststring']"
+  ],
+  "raw": "```python\nassert extract_string(['Python', 'list', 'exercises', 'practice', 'solution'], 8) == ['practice', 'solution']\nassert extract_string([], 5) == []\nassert extract_string(['a', 'bb', 'ccc'], 4) == []\nassert extract_string(['', 'a', '', 'bc'], 0) == ['', '']\nassert extract_string(['test', 'demo', 'test', 'example', 'test'], 4) == ['test', 'demo', 'test', 'test']\nassert extract_string(['one', 'two', 'six'], 3) == ['one', 'two', 'six']\nassert extract_string(['Python', 'PYTHON', 'java', 'C++'], 6) == ['Python', 'PYTHON']\nassert extract_string(['hello world', 'hi there', 'goodbye'], 11) == ['hello world']\nassert extract_string(['short', 'medium', 'longer'], 20) == []\nassert extract_string(['negative', 'size'], -3) == []\nassert extract_string(['', 'non', '', 'empty'], 0) == ['', '']\nassert extract_string(['123', '12345', '67890', '12'], 5) == ['12345', '67890']\nassert extract_string(['\ud83d\ude00', '\ud83d\udc4d\ud83d\udc4d', 'test'], 1) == ['\ud83d\ude00']\nassert extract_string(['alpha', 'bravo', 'charl', 'delta', 'epsilon'], 5) == ['alpha', 'bravo', 'charl', 'delta']\nassert extract_string(['short', 'medium', 'longeststring', 'tiny'], 13) == ['longeststring']\n```",
+  "prompt_tokens": 230,
+  "completion_tokens": 1686
+}

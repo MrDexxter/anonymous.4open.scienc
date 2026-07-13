@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/16",
+  "asserts": [
+    "assert count_distinct_characters(\"\") == 0",
+    "assert count_distinct_characters(\"aaaa\") == 1",
+    "assert count_distinct_characters(\"aAaA\") == 1",
+    "assert count_distinct_characters(\"a1b2c3\") == 6",
+    "assert count_distinct_characters(\"Hello, World!\") == 10",
+    "assert count_distinct_characters(\"112233!!??\") == 5",
+    "assert count_distinct_characters(\"\u00e1\u00c1\u00df\") == 2",
+    "assert count_distinct_characters(\"\ud83d\ude00\ud83d\ude03\ud83d\ude00\") == 2",
+    "assert count_distinct_characters(\"Line1\\nLine2\\tEnd\") == 9",
+    "assert count_distinct_characters(\"abcABCabcABC\") == 3",
+    "assert count_distinct_characters(\"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ\") == 26",
+    "assert count_distinct_characters(\"01234567890123456789\") == 10",
+    "assert count_distinct_characters(\"aA1!bB2@\") == 6",
+    "assert count_distinct_characters(\"   \") == 1",
+    "assert count_distinct_characters(\" \\t \\t\") == 2"
+  ],
+  "raw": "```python\nassert count_distinct_characters(\"\") == 0\nassert count_distinct_characters(\"aaaa\") == 1\nassert count_distinct_characters(\"aAaA\") == 1\nassert count_distinct_characters(\"a1b2c3\") == 6\nassert count_distinct_characters(\"Hello, World!\") == 10\nassert count_distinct_characters(\"112233!!??\") == 5\nassert count_distinct_characters(\"\u00e1\u00c1\u00df\") == 2\nassert count_distinct_characters(\"\ud83d\ude00\ud83d\ude03\ud83d\ude00\") == 2\nassert count_distinct_characters(\"Line1\\nLine2\\tEnd\") == 9\nassert count_distinct_characters(\"abcABCabcABC\") == 3\nassert count_distinct_characters(\"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ\") == 26\nassert count_distinct_characters(\"01234567890123456789\") == 10\nassert count_distinct_characters(\"aA1!bB2@\") == 6\nassert count_distinct_characters(\"   \") == 1\nassert count_distinct_characters(\" \\t \\t\") == 2\n```",
+  "prompt_tokens": 255,
+  "completion_tokens": 1607
+}

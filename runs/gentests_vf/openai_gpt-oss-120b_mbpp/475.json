@@ -1,0 +1,20 @@
+{
+  "task_id": "475",
+  "asserts": [
+    "assert sort_counter({'Math': 81, 'Physics': 83, 'Chemistry': 87}) == [('Chemistry', 87), ('Physics', 83), ('Math', 81)]",
+    "assert sort_counter({}) == []",
+    "assert sort_counter({'only': 42}) == [('only', 42)]",
+    "assert sort_counter({'a': 5, 'b': 5, 'c': 3}) == [('a', 5), ('b', 5), ('c', 3)]",
+    "assert sort_counter({'x': -10, 'y': 0, 'z': -5}) == [('y', 0), ('z', -5), ('x', -10)]",
+    "assert sort_counter({'i': 2, 'f': 2.5, 'd': 2.0}) == [('f', 2.5), ('i', 2), ('d', 2.0)]",
+    "assert sort_counter({'big': 10**12, 'mid': 10**6, 'small': 10}) == [('big', 10**12), ('mid', 10**6), ('small', 10)]",
+    "assert sort_counter({3: 30, 1: 10, 2: 20}) == [(3, 30), (2, 20), (1, 10)]",
+    "assert sort_counter({True: 1, False: 0, 'maybe': 0}) == [(True, 1), (False, 0), ('maybe', 0)]",
+    "assert sort_counter({'a': 'c', 'b': 'a', 'c': 'b'}) == [('a', 'c'), ('c', 'b'), ('b', 'a')]",
+    "assert sort_counter({'pos': 5, 'neg': -5, 'zero': 0}) == [('pos', 5), ('zero', 0), ('neg', -5)]",
+    "assert sort_counter({'a': 1, 'b': 1, 'c': 1}) == [('a', 1), ('b', 1), ('c', 1)]"
+  ],
+  "raw": "```python\nassert sort_counter({'Math': 81, 'Physics': 83, 'Chemistry': 87}) == [('Chemistry', 87), ('Physics', 83), ('Math', 81)]\nassert sort_counter({}) == []\nassert sort_counter({'only': 42}) == [('only', 42)]\nassert sort_counter({'a': 5, 'b': 5, 'c': 3}) == [('a', 5), ('b', 5), ('c', 3)]\nassert sort_counter({'x': -10, 'y': 0, 'z': -5}) == [('y', 0), ('z', -5), ('x', -10)]\nassert sort_counter({'i': 2, 'f': 2.5, 'd': 2.0}) == [('f', 2.5), ('i', 2), ('d', 2.0)]\nassert sort_counter({'big': 10**12, 'mid': 10**6, 'small': 10}) == [('big', 10**12), ('mid', 10**6), ('small', 10)]\nassert sort_counter({3: 30, 1: 10, 2: 20}) == [(3, 30), (2, 20), (1, 10)]\nassert sort_counter({True: 1, False: 0, 'maybe': 0}) == [(True, 1), (False, 0), ('maybe', 0)]\nassert sort_counter({'a': 'c', 'b': 'a', 'c': 'b'}) == [('a', 'c'), ('c', 'b'), ('b', 'a')]\nassert sort_counter({'pos': 5, 'neg': -5, 'zero': 0}) == [('pos', 5), ('zero', 0), ('neg', -5)]\nassert sort_counter({'k1': 3, 'k2': 9, 'k3': 1, 'k4': 4, 'k5': 7,\n                     'k6': 2, 'k7': 8, 'k8': 5, 'k9': 6, 'k10': 0}) == [\n    ('k2', 9), ('k7', 8), ('k5', 7), ('k9', 6), ('k8', 5),\n    ('k4', 4), ('k1', 3), ('k6', 2), ('k3', 1), ('k10', 0)\n]\nassert sort_counter({('x', 1): 3, ('y', 2): 5, ('z', 3): 1}) == [\n    (('y', 2), 5), (('x', 1), 3), (('z', 3), 1)\n]\nassert sort_counter({'a': 1, 'b': 1, 'c': 1}) == [('a', 1), ('b', 1), ('c', 1)]\n```",
+  "prompt_tokens": 236,
+  "completion_tokens": 2368
+}

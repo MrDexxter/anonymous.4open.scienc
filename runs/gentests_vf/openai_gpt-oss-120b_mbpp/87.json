@@ -1,0 +1,21 @@
+{
+  "task_id": "87",
+  "asserts": [
+    "assert merge_dictionaries_three({}, {}, {}) == {}",
+    "assert merge_dictionaries_three({\"a\": 1, \"b\": 2}, {}, {}) == {\"a\": 1, \"b\": 2}",
+    "assert merge_dictionaries_three({}, {\"x\": 10}, {}) == {\"x\": 10}",
+    "assert merge_dictionaries_three({}, {}, {\"key\": \"value\"}) == {\"key\": \"value\"}",
+    "assert merge_dictionaries_three({\"a\": 1}, {\"a\": 2}, {\"a\": 3}) == {\"a\": 3}",
+    "assert merge_dictionaries_three({\"x\": 10}, {\"x\": 20}, {}) == {\"x\": 20}",
+    "assert merge_dictionaries_three({\"k\": \"first\"}, {\"k\": \"second\"}, {\"k\": \"third\"}) == {\"k\": \"third\"}",
+    "assert merge_dictionaries_three({\"a\": 1, \"b\": 2}, {\"b\": 3, \"c\": 4}, {\"c\": 5, \"d\": 6}) == {\"a\": 1, \"b\": 3, \"c\": 5, \"d\": 6}",
+    "assert merge_dictionaries_three({1: \"one\"}, {(2, 3): \"tuple\"}, {1: \"uno\"}) == {1: \"uno\", (2, 3): \"tuple\"}",
+    "assert merge_dictionaries_three({\"list\": [1]}, {\"list\": [2]}, {\"extra\": [3]}) == {\"list\": [2], \"extra\": [3]}",
+    "assert merge_dictionaries_three({\"nested\": {\"a\": 1}}, {\"nested\": {\"b\": 2}}, {}) == {\"nested\": {\"b\": 2}}",
+    "assert merge_dictionaries_three({\"a\": 1}, {\"a\": 1}, {\"a\": 1}) == {\"a\": 1}",
+    "assert merge_dictionaries_three({\"x\": None}, {\"x\": 0}, {\"y\": None}) == {\"x\": 0, \"y\": None}"
+  ],
+  "raw": "```python\nassert merge_dictionaries_three(\n    {\"R\": \"Red\", \"B\": \"Black\", \"P\": \"Pink\"},\n    {\"G\": \"Green\", \"W\": \"White\"},\n    {\"O\": \"Orange\", \"W\": \"White\", \"B\": \"Black\"}\n) == {'B': 'Black', 'R': 'Red', 'P': 'Pink', 'G': 'Green', 'W': 'White', 'O': 'Orange'}\n\nassert merge_dictionaries_three({}, {}, {}) == {}\n\nassert merge_dictionaries_three({\"a\": 1, \"b\": 2}, {}, {}) == {\"a\": 1, \"b\": 2}\n\nassert merge_dictionaries_three({}, {\"x\": 10}, {}) == {\"x\": 10}\n\nassert merge_dictionaries_three({}, {}, {\"key\": \"value\"}) == {\"key\": \"value\"}\n\nassert merge_dictionaries_three({\"a\": 1}, {\"a\": 2}, {\"a\": 3}) == {\"a\": 3}\n\nassert merge_dictionaries_three({\"x\": 10}, {\"x\": 20}, {}) == {\"x\": 20}\n\nassert merge_dictionaries_three({\"k\": \"first\"}, {\"k\": \"second\"}, {\"k\": \"third\"}) == {\"k\": \"third\"}\n\nassert merge_dictionaries_three({\"a\": 1, \"b\": 2}, {\"b\": 3, \"c\": 4}, {\"c\": 5, \"d\": 6}) == {\"a\": 1, \"b\": 3, \"c\": 5, \"d\": 6}\n\nassert merge_dictionaries_three({1: \"one\"}, {(2, 3): \"tuple\"}, {1: \"uno\"}) == {1: \"uno\", (2, 3): \"tuple\"}\n\nassert merge_dictionaries_three({\"list\": [1]}, {\"list\": [2]}, {\"extra\": [3]}) == {\"list\": [2], \"extra\": [3]}\n\nassert merge_dictionaries_three({\"nested\": {\"a\": 1}}, {\"nested\": {\"b\": 2}}, {}) == {\"nested\": {\"b\": 2}}\n\nassert merge_dictionaries_three(\n    {i: i for i in range(0, 5)},\n    {i: i * 10 for i in range(3, 8)},\n    {i: i * 100 for i in range(6, 10)}\n) == {\n    0: 0, 1: 1, 2: 2,\n    3: 30, 4: 40, 5: 50,\n    6: 600, 7: 700,\n    8: 800, 9: 900\n}\n\nassert merge_dictionaries_three({\"a\": 1}, {\"a\": 1}, {\"a\": 1}) == {\"a\": 1}\n\nassert merge_dictionaries_three({\"x\": None}, {\"x\": 0}, {\"y\": None}) == {\"x\": 0, \"y\": None}\n```",
+  "prompt_tokens": 298,
+  "completion_tokens": 1598
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/148",
+  "asserts": [
+    "assert bf(\"Jupiter\", \"Neptune\") == (\"Saturn\", \"Uranus\")",
+    "assert bf(\"Neptune\", \"Jupiter\") == (\"Saturn\", \"Uranus\")",
+    "assert bf(\"Earth\", \"Mercury\") == (\"Venus\",)",
+    "assert bf(\"Mercury\", \"Earth\") == (\"Venus\",)",
+    "assert bf(\"Mercury\", \"Uranus\") == (\"Venus\", \"Earth\", \"Mars\", \"Jupiter\", \"Saturn\")",
+    "assert bf(\"Mercury\", \"Mercury\") == ()",
+    "assert bf(\"Mercury\", \"Venus\") == ()",
+    "assert bf(\"Mars\", \"Earth\") == ()",
+    "assert bf(\"Venus\", \"Jupiter\") == (\"Earth\",)",
+    "assert bf(\"Jupiter\", \"Saturn\") == ()",
+    "assert bf(\"Saturn\", \"Mercury\") == (\"Venus\", \"Earth\", \"Mars\", \"Jupiter\")",
+    "assert bf(\"Uranus\", \"Jupiter\") == (\"Saturn\",)",
+    "assert bf(\"Pluto\", \"Earth\") == ()",
+    "assert bf(\"mars\", \"Earth\") == ()",
+    "assert bf(\"Earth\", \"Pluto\") == ()"
+  ],
+  "raw": "```python\nassert bf(\"Jupiter\", \"Neptune\") == (\"Saturn\", \"Uranus\")\nassert bf(\"Neptune\", \"Jupiter\") == (\"Saturn\", \"Uranus\")\nassert bf(\"Earth\", \"Mercury\") == (\"Venus\",)\nassert bf(\"Mercury\", \"Earth\") == (\"Venus\",)\nassert bf(\"Mercury\", \"Uranus\") == (\"Venus\", \"Earth\", \"Mars\", \"Jupiter\", \"Saturn\")\nassert bf(\"Mercury\", \"Mercury\") == ()\nassert bf(\"Mercury\", \"Venus\") == ()\nassert bf(\"Mars\", \"Earth\") == ()\nassert bf(\"Venus\", \"Jupiter\") == (\"Earth\",)\nassert bf(\"Jupiter\", \"Saturn\") == ()\nassert bf(\"Saturn\", \"Mercury\") == (\"Venus\", \"Earth\", \"Mars\", \"Jupiter\")\nassert bf(\"Uranus\", \"Jupiter\") == (\"Saturn\",)\nassert bf(\"Pluto\", \"Earth\") == ()\nassert bf(\"mars\", \"Earth\") == ()\nassert bf(\"Earth\", \"Pluto\") == ()\n```",
+  "prompt_tokens": 385,
+  "completion_tokens": 1881
+}

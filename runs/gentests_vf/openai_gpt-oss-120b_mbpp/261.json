@@ -1,0 +1,23 @@
+{
+  "task_id": "261",
+  "asserts": [
+    "assert division_elements((10, 4, 6, 9), (5, 2, 3, 3)) == (2, 2, 2, 3)",
+    "assert division_elements((8, 9), (2, 3)) == (4, 3)",
+    "assert division_elements((7, 5), (1, 5)) == (7, 1)",
+    "assert division_elements((0, 10, -4), (1, -2, -2)) == (0, -5, 2)",
+    "assert division_elements((), ()) == ()",
+    "assert division_elements((100,), (10,)) == (10,)",
+    "assert division_elements((1, 2, 3, 4, 5), (1, 1, 1, 1, 1)) == (1, 2, 3, 4, 5)",
+    "assert division_elements((9, 8, 7), (3, 4, 7)) == (3, 2, 1)",
+    "assert division_elements((-6, -12), (3, -4)) == (-2, 3)",
+    "assert division_elements((5, 0, 10), (5, 1, 2)) == (1, 0, 5)",
+    "assert division_elements((2, 3, 4), (2, 3, 2)) == (1, 1, 2)",
+    "assert division_elements((1000, 2000), (10, 400)) == (100, 5)",
+    "assert division_elements((9, 27, 81), (3, 3, 3)) == (3, 9, 27)",
+    "assert division_elements((2, 4, 8, 16), (2, 2, 2, 2)) == (1, 2, 4, 8)",
+    "assert division_elements((5, 10, 15), (5, 5, 5)) == (1, 2, 3)"
+  ],
+  "raw": "```python\nassert division_elements((10, 4, 6, 9), (5, 2, 3, 3)) == (2, 2, 2, 3)\nassert division_elements((8, 9), (2, 3)) == (4, 3)\nassert division_elements((7, 5), (1, 5)) == (7, 1)\nassert division_elements((0, 10, -4), (1, -2, -2)) == (0, -5, 2)\nassert division_elements((), ()) == ()\nassert division_elements((100,), (10,)) == (10,)\nassert division_elements((1, 2, 3, 4, 5), (1, 1, 1, 1, 1)) == (1, 2, 3, 4, 5)\nassert division_elements((9, 8, 7), (3, 4, 7)) == (3, 2, 1)\nassert division_elements((-6, -12), (3, -4)) == (-2, 3)\nassert division_elements((5, 0, 10), (5, 1, 2)) == (1, 0, 5)\nassert division_elements((2, 3, 4), (2, 3, 2)) == (1, 1, 2)\nassert division_elements((1000, 2000), (10, 400)) == (100, 5)\nassert division_elements((9, 27, 81), (3, 3, 3)) == (3, 9, 27)\nassert division_elements((2, 4, 8, 16), (2, 2, 2, 2)) == (1, 2, 4, 8)\nassert division_elements((5, 10, 15), (5, 5, 5)) == (1, 2, 3)\n```",
+  "prompt_tokens": 244,
+  "completion_tokens": 1910
+}

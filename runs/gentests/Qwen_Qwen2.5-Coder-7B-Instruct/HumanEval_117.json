@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/117",
+  "asserts": [
+    "assert select_words(\"\", 2) == []",
+    "assert select_words(\"Mary had a little lamb\", 4) == [\"little\"]",
+    "assert select_words(\"Mary had a little lamb\", 3) == [\"Mary\", \"lamb\"]",
+    "assert select_words(\"simple white space\", 2) == []",
+    "assert select_words(\"Hello world\", 4) == [\"world\"]",
+    "assert select_words(\"Uncle sam\", 3) == [\"Uncle\"]",
+    "assert select_words(\"a e i o u\", 0) == [\"a\", \"e\", \"i\", \"o\", \"u\"]",
+    "assert select_words(\"Python programming\", 6) == [\"programming\"]",
+    "assert select_words(\"Consonant-heavy sentence\", 8) == [\"Consonant-heavy\"]",
+    "assert select_words(\"One two three four five six\", 1) == [\"one\", \"two\", \"three\", \"four\", \"five\", \"six\"]",
+    "assert select_words(\"Quick brown fox jumps over lazy dog\", 3) == [\"brown\", \"jumps\", \"over\", \"lazy\"]",
+    "assert select_words(\"A B C D E F G H I J K L M N O P Q R S T U V W X Y Z\", 21) == [\"A\", \"B\", \"C\", \"D\", \"E\", \"F\", \"G\", \"H\", \"I\", \"J\", \"K\", \"L\", \"M\", \"N\", \"O\", \"P\", \"Q\", \"R\", \"S\", \"T\", \"U\", \"V\", \"W\", \"X\", \"Y\", \"Z\"]",
+    "assert select_words(\"No matches here\", 5) == []",
+    "assert select_words(\"Multiple   spaces\", 1) == [\"Multiple\"]",
+    "assert select_words(\"1234567890\", 2) == []"
+  ],
+  "raw": "```python\nassert select_words(\"\", 2) == []\nassert select_words(\"Mary had a little lamb\", 4) == [\"little\"]\nassert select_words(\"Mary had a little lamb\", 3) == [\"Mary\", \"lamb\"]\nassert select_words(\"simple white space\", 2) == []\nassert select_words(\"Hello world\", 4) == [\"world\"]\nassert select_words(\"Uncle sam\", 3) == [\"Uncle\"]\nassert select_words(\"a e i o u\", 0) == [\"a\", \"e\", \"i\", \"o\", \"u\"]\nassert select_words(\"Python programming\", 6) == [\"programming\"]\nassert select_words(\"Consonant-heavy sentence\", 8) == [\"Consonant-heavy\"]\nassert select_words(\"One two three four five six\", 1) == [\"one\", \"two\", \"three\", \"four\", \"five\", \"six\"]\nassert select_words(\"Quick brown fox jumps over lazy dog\", 3) == [\"brown\", \"jumps\", \"over\", \"lazy\"]\nassert select_words(\"A B C D E F G H I J K L M N O P Q R S T U V W X Y Z\", 21) == [\"A\", \"B\", \"C\", \"D\", \"E\", \"F\", \"G\", \"H\", \"I\", \"J\", \"K\", \"L\", \"M\", \"N\", \"O\", \"P\", \"Q\", \"R\", \"S\", \"T\", \"U\", \"V\", \"W\", \"X\", \"Y\", \"Z\"]\nassert select_words(\"No matches here\", 5) == []\nassert select_words(\"Multiple   spaces\", 1) == [\"Multiple\"]\nassert select_words(\"1234567890\", 2) == []\n```",
+  "prompt_tokens": 300,
+  "completion_tokens": 382
+}

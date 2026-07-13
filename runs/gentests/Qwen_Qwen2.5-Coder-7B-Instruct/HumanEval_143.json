@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/143",
+  "asserts": [
+    "assert words_in_sentence(\"This is a test\") == \"is\"",
+    "assert words_in_sentence(\"lets go for swimming\") == \"go for\"",
+    "assert words_in_sentence(\"one two three four five six\") == \"two three five\"",
+    "assert words_in_sentence(\"Python programming language\") == \"programming\"",
+    "assert words_in_sentence(\"a\") == \"\"",
+    "assert words_in_sentence(\"ab\") == \"ab\"",
+    "assert words_in_sentence(\"abc\") == \"abc\"",
+    "assert words_in_sentence(\"abcd\") == \"\"",
+    "assert words_in_sentence(\"prime number example\") == \"prime number\"",
+    "assert words_in_sentence(\"the quick brown fox jumps over the lazy dog\") == \"the fox over the\"",
+    "assert words_in_sentence(\"big data analytics machine learning\") == \"data analytics machine\"",
+    "assert words_in_sentence(\"hello world this is a test case\") == \"this is a test\"",
+    "assert words_in_sentence(\"one two three four five six seven eight nine ten\") == \"two three five seven\"",
+    "assert words_in_sentence(\"data science artificial intelligence\") == \"data science artificial\""
+  ],
+  "raw": "```python\nassert words_in_sentence(\"This is a test\") == \"is\"\nassert words_in_sentence(\"lets go for swimming\") == \"go for\"\nassert words_in_sentence(\"one two three four five six\") == \"two three five\"\nassert words_in_sentence(\"Python programming language\") == \"programming\"\nassert words_in_sentence(\"a\") == \"\"\nassert words_in_sentence(\"ab\") == \"ab\"\nassert words_in_sentence(\"abc\") == \"abc\"\nassert words_in_sentence(\"abcd\") == \"\"\nassert words_in_sentence(\"prime number example\") == \"prime number\"\nassert words_in_sentence(\"the quick brown fox jumps over the lazy dog\") == \"the fox over the\"\nassert words_in_sentence(\"big data analytics machine learning\") == \"data analytics machine\"\nassert words_in_sentence(\"hello world this is a test case\") == \"this is a test\"\nassert words_in_sentence(\"one two three four five six seven eight nine ten\") == \"two three five seven\"\nassert words_in_sentence(\"data science artificial intelligence\") == \"data science artificial\"\n```",
+  "prompt_tokens": 270,
+  "completion_tokens": 217
+}

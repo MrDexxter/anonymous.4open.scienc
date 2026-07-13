@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/74",
+  "asserts": [
+    "assert total_match([], []) == []",
+    "assert total_match(['hi', 'admin'], ['hI', 'Hi']) == ['hI', 'Hi']",
+    "assert total_match(['hi', 'admin'], ['hi', 'hi', 'admin', 'project']) == ['hi', 'admin']",
+    "assert total_match(['hi', 'admin'], ['hI', 'hi', 'hi']) == ['hI', 'hi', 'hi']",
+    "assert total_match(['4'], ['1', '2', '3', '4', '5']) == ['4']",
+    "assert total_match([], ['a', 'b']) == []",
+    "assert total_match(['ab', 'c'], ['a', 'bc']) == ['ab', 'c']",
+    "assert total_match(['a b', 'c'], ['ab', 'c d']) == ['a b', 'c']",
+    "assert total_match(['\ud83d\ude00', '\ud83d\ude03\ud83d\ude04'], ['\ud83d\ude0e']) == ['\ud83d\ude0e']",
+    "assert total_match(['', 'a'], ['b']) == ['', 'a']",
+    "assert total_match(['x'*10]*5, ['y'*3]*10) == ['y'*3]*10",
+    "assert total_match(['a', 'b', 'c'], ['ab', 'c']) == ['a', 'b', 'c']",
+    "assert total_match(['12345'], ['abc', 'de']) == ['12345']",
+    "assert total_match(['same', 'list'], ['same', 'list']) == ['same', 'list']",
+    "assert total_match(['Hello'], ['hello']) == ['Hello']"
+  ],
+  "raw": "```python\nassert total_match([], []) == []\nassert total_match(['hi', 'admin'], ['hI', 'Hi']) == ['hI', 'Hi']\nassert total_match(['hi', 'admin'], ['hi', 'hi', 'admin', 'project']) == ['hi', 'admin']\nassert total_match(['hi', 'admin'], ['hI', 'hi', 'hi']) == ['hI', 'hi', 'hi']\nassert total_match(['4'], ['1', '2', '3', '4', '5']) == ['4']\n\nassert total_match([], ['a', 'b']) == []\nassert total_match(['ab', 'c'], ['a', 'bc']) == ['ab', 'c']\nassert total_match(['a b', 'c'], ['ab', 'c d']) == ['a b', 'c']\nassert total_match(['\ud83d\ude00', '\ud83d\ude03\ud83d\ude04'], ['\ud83d\ude0e']) == ['\ud83d\ude0e']\nassert total_match(['', 'a'], ['b']) == ['', 'a']\n\nassert total_match(['x'*10]*5, ['y'*3]*10) == ['y'*3]*10\nassert total_match(['a', 'b', 'c'], ['ab', 'c']) == ['a', 'b', 'c']\nassert total_match(['12345'], ['abc', 'de']) == ['12345']\nassert total_match(['same', 'list'], ['same', 'list']) == ['same', 'list']\nassert total_match(['Hello'], ['hello']) == ['Hello']\n```",
+  "prompt_tokens": 369,
+  "completion_tokens": 1660
+}

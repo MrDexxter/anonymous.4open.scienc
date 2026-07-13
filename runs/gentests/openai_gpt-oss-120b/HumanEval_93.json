@@ -1,0 +1,19 @@
+{
+  "task_id": "HumanEval/93",
+  "asserts": [
+    "assert encode('') == ''",
+    "assert encode('a') == 'C'",
+    "assert encode('A') == 'c'",
+    "assert encode('u') == 'W'",
+    "assert encode('U') == 'w'",
+    "assert encode('xyz') == 'XYZ'",
+    "assert encode('XYZ') == 'xyz'",
+    "assert encode('hello') == 'HGLLQ'",
+    "assert encode('HELLO') == 'hgllq'",
+    "assert encode('AeIoU') == 'cGkQw'",
+    "assert encode('bcdEFG') == 'BCDgfg'"
+  ],
+  "raw": "```python\nassert encode('') == ''\nassert encode('a') == 'C'\nassert encode('A') == 'c'\nassert encode('u') == 'W'\nassert encode('U') == 'w'\nassert encode('xyz') == 'XYZ'\nassert encode('XYZ') == 'xyz'\nassert encode('hello') == 'HGLLQ'\nassert encode('HELLO') == 'hgllq'\nassert encode('AeIoU') == 'cGkQw'\nassert encode('bcdEFG') == 'BCDgfg'\nassert encode('The quick brown fox",
+  "prompt_tokens": 283,
+  "completion_tokens": 3072
+}

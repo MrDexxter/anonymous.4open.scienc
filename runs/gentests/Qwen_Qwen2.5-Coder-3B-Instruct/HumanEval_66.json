@@ -1,0 +1,21 @@
+{
+  "task_id": "HumanEval/66",
+  "asserts": [
+    "assert digitSum(\"\") == 0",
+    "assert digitSum(\"abAB\") == 131",
+    "assert digitSum(\"abcCd\") == 67",
+    "assert digitSum(\"helloE\") == 69",
+    "assert digitSum(\"woArBld\") == 131",
+    "assert digitSum(\"aAaaaXa\") == 153",
+    "assert digitSum(\"zbcd\") == 0",
+    "assert digitSum(\"Zebra123\") == 69",
+    "assert digitSum(\"12345\") == 0",
+    "assert digitSum(\"ABCdefGHIJK\") == 294",
+    "assert digitSum(\"1234567890\") == 0",
+    "assert digitSum(\"a1b2c3d4e5f6g7h8i9j0\") == 153",
+    "assert digitSum(\"AaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUuVvWwXxYyZz\") == 6765"
+  ],
+  "raw": "```python\nassert digitSum(\"\") == 0\nassert digitSum(\"abAB\") == 131\nassert digitSum(\"abcCd\") == 67\nassert digitSum(\"helloE\") == 69\nassert digitSum(\"woArBld\") == 131\nassert digitSum(\"aAaaaXa\") == 153\nassert digitSum(\"zbcd\") == 0\nassert digitSum(\"Zebra123\") == 69\nassert digitSum(\"12345\") == 0\nassert digitSum(\"ABCdefGHIJK\") == 294\nassert digitSum(\"1234567890\") == 0\nassert digitSum(\"a1b2c3d4e5f6g7h8i9j0\") == 153\nassert digitSum(\"AaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUuVvWwXxYyZz\") == 6765\nassert digitSum(\"aAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaA",
+  "prompt_tokens": 239,
+  "completion_tokens": 1024
+}

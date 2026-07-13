@@ -1,0 +1,23 @@
+{
+  "task_id": "388",
+  "asserts": [
+    "assert highest_Power_of_2(0) == 0",
+    "assert highest_Power_of_2(-5) == 0",
+    "assert highest_Power_of_2(1) == 1",
+    "assert highest_Power_of_2(2) == 2",
+    "assert highest_Power_of_2(3) == 2",
+    "assert highest_Power_of_2(4) == 4",
+    "assert highest_Power_of_2(5) == 4",
+    "assert highest_Power_of_2(7) == 4",
+    "assert highest_Power_of_2(8) == 8",
+    "assert highest_Power_of_2(9) == 8",
+    "assert highest_Power_of_2(10) == 8",
+    "assert highest_Power_of_2(16) == 16",
+    "assert highest_Power_of_2(32) == 32",
+    "assert highest_Power_of_2(1000) == 512",
+    "assert highest_Power_of_2(1024) == 1024"
+  ],
+  "raw": "```python\nassert highest_Power_of_2(0) == 0\nassert highest_Power_of_2(-5) == 0\nassert highest_Power_of_2(1) == 1\nassert highest_Power_of_2(2) == 2\nassert highest_Power_of_2(3) == 2\nassert highest_Power_of_2(4) == 4\nassert highest_Power_of_2(5) == 4\nassert highest_Power_of_2(7) == 4\nassert highest_Power_of_2(8) == 8\nassert highest_Power_of_2(9) == 8\nassert highest_Power_of_2(10) == 8\nassert highest_Power_of_2(16) == 16\nassert highest_Power_of_2(32) == 32\nassert highest_Power_of_2(1000) == 512\nassert highest_Power_of_2(1024) == 1024\n```",
+  "prompt_tokens": 228,
+  "completion_tokens": 1112
+}

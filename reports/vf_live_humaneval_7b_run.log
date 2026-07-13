@@ -1,0 +1,18 @@
+VF-LIVE [humaneval]: authoring/loading openai/gpt-oss-120b asserts for 163 problems ...
+VF-LIVE [humaneval]: 163 problems × 3 seeds; asserts for 162/163; authoring $0.0370/run
+
+================================================================================
+VERIFICATION-FIRST LIVE PIPELINE [humaneval] — big-model-authored asserts as feedback
+  explorer = Qwen/Qwen2.5-Coder-7B-Instruct   (config configs/experiments/pipeline_7b_explorer.yaml)
+================================================================================
+  pass@1          = 0.9407 ± 0.0020   per-seed [0.9387, 0.9448, 0.9387]
+  explorer ORACLE = 0.7996 ± 0.0041   per-seed [0.8037, 0.7914, 0.8037]
+  big-model calls = 34.2%   accepted 322/489, escalated 167/489
+  cost/run        = $0.0269 (loop+synth) + $0.0370 (authoring) = $0.0638 full
+  acceptance precision = 0.9596  false-accepts=13/322
+
+  per-instance McNemar (exact):
+    VF-live vs baseline                     n=489 vf_only=25 other_only=11 net=+14 p=0.0288 [SIGNIFICANT]
+    VF-live vs pipeline-3B(always-synth)    n=489 vf_only=15 other_only=10 net=+5 p=0.4244 [n.s.]
+
+wrote reports/vf_live_humaneval_7b_results.json + reports/vf_live_humaneval_7b_instances.jsonl

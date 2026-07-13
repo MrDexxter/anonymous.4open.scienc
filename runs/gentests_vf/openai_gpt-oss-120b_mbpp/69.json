@@ -1,0 +1,23 @@
+{
+  "task_id": "69",
+  "asserts": [
+    "assert is_sublist([2,4,3,5,7],[3,7]) == False",
+    "assert is_sublist([1,2,3,4,5],[1,2]) == True",
+    "assert is_sublist([1,2,3,4,5],[4,5]) == True",
+    "assert is_sublist([1,2,3,4,5],[2,3,4]) == True",
+    "assert is_sublist([1,2,3,4,5],[2,4]) == False",
+    "assert is_sublist([],[]) == True",
+    "assert is_sublist([1,2,3],[]) == True",
+    "assert is_sublist([], [1]) == False",
+    "assert is_sublist([1,2,1,2,1,2],[1,2,1]) == True",
+    "assert is_sublist([1,2,3],[1,2,3,4]) == False",
+    "assert is_sublist(['a','b','c','d'],['b','c']) == True",
+    "assert is_sublist([0,0,0,0],[0,0]) == True",
+    "assert is_sublist([True, False, True],[False, True]) == True",
+    "assert is_sublist([1.1,2.2,3.3],[2.2,3.3]) == True",
+    "assert is_sublist([1,2,3,4],[3,2]) == False"
+  ],
+  "raw": "```python\nassert is_sublist([2,4,3,5,7],[3,7]) == False\nassert is_sublist([1,2,3,4,5],[1,2]) == True\nassert is_sublist([1,2,3,4,5],[4,5]) == True\nassert is_sublist([1,2,3,4,5],[2,3,4]) == True\nassert is_sublist([1,2,3,4,5],[2,4]) == False\nassert is_sublist([],[]) == True\nassert is_sublist([1,2,3],[]) == True\nassert is_sublist([], [1]) == False\nassert is_sublist([1,2,1,2,1,2],[1,2,1]) == True\nassert is_sublist([1,2,3],[1,2,3,4]) == False\nassert is_sublist(['a','b','c','d'],['b','c']) == True\nassert is_sublist([0,0,0,0],[0,0]) == True\nassert is_sublist([True, False, True],[False, True]) == True\nassert is_sublist([1.1,2.2,3.3],[2.2,3.3]) == True\nassert is_sublist([1,2,3,4],[3,2]) == False\n```",
+  "prompt_tokens": 225,
+  "completion_tokens": 884
+}

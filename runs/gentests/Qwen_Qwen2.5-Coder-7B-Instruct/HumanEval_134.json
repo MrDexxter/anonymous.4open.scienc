@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/134",
+  "asserts": [
+    "assert check_if_last_char_is_a_letter(\"apple pie\") == False",
+    "assert check_if_last_char_is_a_letter(\"apple pi e\") == True",
+    "assert check_if_last_char_is_a_letter(\"apple pi e \") == False",
+    "assert check_if_last_char_is_a_letter(\"\") == False",
+    "assert check_if_last_char_is_a_letter(\"a\") == True",
+    "assert check_if_last_char_is_a_letter(\"The quick brown fox jumps over the lazy dog z\") == True",
+    "assert check_if_last_char_is_a_letter(\"The quick brown fox jumps over the lazy dog 2\") == False",
+    "assert check_if_last_char_is_a_letter(\"The quick brown fox jumps over the lazy dog!\") == False",
+    "assert check_if_last_char_is_a_letter(\"The quick brown fox jumps over the lazy dog?\") == False",
+    "assert check_if_last_char_is_a_letter(\"The quick brown fox jumps over the lazy dog_\") == False",
+    "assert check_if_last_char_is_a_letter(\"The quick brown fox jumps over the lazy dog-\") == False",
+    "assert check_if_last_char_is_a_letter(\"The quick brown fox jumps over the lazy dog.\") == False",
+    "assert check_if_last_char_is_a_letter(\"The quick brown fox jumps over the lazy dog,\") == False",
+    "assert check_if_last_char_is_a_letter(\"The quick brown fox jumps over the lazy dog;\") == False",
+    "assert check_if_last_char_is_a_letter(\"The quick brown fox jumps over the lazy dog:\") == False"
+  ],
+  "raw": "```python\nassert check_if_last_char_is_a_letter(\"apple pie\") == False\nassert check_if_last_char_is_a_letter(\"apple pi e\") == True\nassert check_if_last_char_is_a_letter(\"apple pi e \") == False\nassert check_if_last_char_is_a_letter(\"\") == False\nassert check_if_last_char_is_a_letter(\"a\") == True\nassert check_if_last_char_is_a_letter(\"The quick brown fox jumps over the lazy dog z\") == True\nassert check_if_last_char_is_a_letter(\"The quick brown fox jumps over the lazy dog 2\") == False\nassert check_if_last_char_is_a_letter(\"The quick brown fox jumps over the lazy dog!\") == False\nassert check_if_last_char_is_a_letter(\"The quick brown fox jumps over the lazy dog?\") == False\nassert check_if_last_char_is_a_letter(\"The quick brown fox jumps over the lazy dog_\") == False\nassert check_if_last_char_is_a_letter(\"The quick brown fox jumps over the lazy dog-\") == False\nassert check_if_last_char_is_a_letter(\"The quick brown fox jumps over the lazy dog.\") == False\nassert check_if_last_char_is_a_letter(\"The quick brown fox jumps over the lazy dog,\") == False\nassert check_if_last_char_is_a_letter(\"The quick brown fox jumps over the lazy dog;\") == False\nassert check_if_last_char_is_a_letter(\"The quick brown fox jumps over the lazy dog:\") == False\n```",
+  "prompt_tokens": 266,
+  "completion_tokens": 306
+}

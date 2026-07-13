@@ -1,0 +1,23 @@
+{
+  "task_id": "413",
+  "asserts": [
+    "assert extract_nth_element([('Greyson Fulton', 98, 99), ('Brady Kent', 97, 96), ('Wyatt Knott', 91, 94), ('Beau Turnbull', 94, 98)], 0) == ['Greyson Fulton', 'Brady Kent', 'Wyatt Knott', 'Beau Turnbull']",
+    "assert extract_nth_element([], 0) == []",
+    "assert extract_nth_element([(42,)], 0) == [42]",
+    "assert extract_nth_element([(1, 2, 3)], 1) == [2]",
+    "assert extract_nth_element([('a', 'b'), ('c', 'd')], -1) == ['b', 'd']",
+    "assert extract_nth_element([(1, 2, 3), (4, 5, 6)], 2) == [3, 6]",
+    "assert extract_nth_element([(0, 1, 2, 3), (4, 5, 6, 7)], 3) == [3, 7]",
+    "assert extract_nth_element([(None, 'x'), ('y', None)], 1) == ['x', None]",
+    "assert extract_nth_element([(True, False), (False, True)], 0) == [True, False]",
+    "assert extract_nth_element([(1, 2, [3, 4]), (5, 6, [7, 8])], 2) == [[3, 4], [7, 8]]",
+    "assert extract_nth_element([(1, 'a', True), (2, 'b', False)], 1) == ['a', 'b']",
+    "assert extract_nth_element([(9, 9), (9, 9)], 0) == [9, 9]",
+    "assert extract_nth_element([(0, 1, 2, 3, 4), (5, 6, 7, 8, 9)], 4) == [4, 9]",
+    "assert extract_nth_element([('x', 'x', 'x'), ('y', 'y', 'y')], 2) == ['x', 'y']",
+    "assert extract_nth_element([(10, 20), (30, 40), (50, 60)], 0) == [10, 30, 50]"
+  ],
+  "raw": "```python\nassert extract_nth_element([('Greyson Fulton', 98, 99), ('Brady Kent', 97, 96), ('Wyatt Knott', 91, 94), ('Beau Turnbull', 94, 98)], 0) == ['Greyson Fulton', 'Brady Kent', 'Wyatt Knott', 'Beau Turnbull']\nassert extract_nth_element([], 0) == []\nassert extract_nth_element([(42,)], 0) == [42]\nassert extract_nth_element([(1, 2, 3)], 1) == [2]\nassert extract_nth_element([('a', 'b'), ('c', 'd')], -1) == ['b', 'd']\nassert extract_nth_element([(1, 2, 3), (4, 5, 6)], 2) == [3, 6]\nassert extract_nth_element([(0, 1, 2, 3), (4, 5, 6, 7)], 3) == [3, 7]\nassert extract_nth_element([(None, 'x'), ('y', None)], 1) == ['x', None]\nassert extract_nth_element([(True, False), (False, True)], 0) == [True, False]\nassert extract_nth_element([(1, 2, [3, 4]), (5, 6, [7, 8])], 2) == [[3, 4], [7, 8]]\nassert extract_nth_element([(1, 'a', True), (2, 'b', False)], 1) == ['a', 'b']\nassert extract_nth_element([(9, 9), (9, 9)], 0) == [9, 9]\nassert extract_nth_element([(0, 1, 2, 3, 4), (5, 6, 7, 8, 9)], 4) == [4, 9]\nassert extract_nth_element([('x', 'x', 'x'), ('y', 'y', 'y')], 2) == ['x', 'y']\nassert extract_nth_element([(10, 20), (30, 40), (50, 60)], 0) == [10, 30, 50]\n```",
+  "prompt_tokens": 281,
+  "completion_tokens": 1505
+}

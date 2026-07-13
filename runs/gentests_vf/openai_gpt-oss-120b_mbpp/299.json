@@ -1,0 +1,23 @@
+{
+  "task_id": "299",
+  "asserts": [
+    "assert max_aggregate([('Juan Whelan',90),('Sabah Colley',88),('Peter Nichols',7),('Juan Whelan',122),('Sabah Colley',84)]) == ('Juan Whelan', 212)",
+    "assert max_aggregate([('Alice', 10)]) == ('Alice', 10)",
+    "assert max_aggregate([('Bob',5),('Carol',7),('Bob',3),('Carol',2)]) == ('Carol', 9)",
+    "assert max_aggregate([('Dan', -5),('Eve', -2),('Dan', -3),('Eve', -4)]) == ('Eve', -6)",
+    "assert max_aggregate([('Fay',0),('Gus',0),('Fay',0),('Gus',1)]) == ('Gus', 1)",
+    "assert max_aggregate([('Hank', 2_000_000_000),('Ivy',1_500_000_000),('Hank',1_000_000_000)]) == ('Hank', 3000000000)",
+    "assert max_aggregate([('Jack',10),('Jackie',20),('Jack',5),('Jackie',5)]) == ('Jackie', 25)",
+    "assert max_aggregate([('Jos\u00e9',30),('Miyuki',40),('Jos\u00e9',20)]) == ('Jos\u00e9', 50)",
+    "assert max_aggregate([('kate',10),('Kate',20),('kate',5)]) == ('Kate', 20)",
+    "assert max_aggregate([('A',1),('B',4),('C',0),('A',2),('B',5),('C',10),('A',3)]) == ('C', 10)",
+    "assert max_aggregate([('Dylan',5),('Dylan',10),('Dylan',-3)]) == ('Dylan', 12)",
+    "assert max_aggregate([('E1',1),('E2',2),('E3',3)]) == ('E3', 3)",
+    "assert max_aggregate([('F1',-10),('F2',-20),('F1',-5)]) == ('F1', -15)",
+    "assert max_aggregate([('G',1),('H',2),('G',3),('H',4),('G',5),('H',6)]) == ('H', 12)",
+    "assert max_aggregate([('I',0),('J',-1),('I',-2),('J',3)]) == ('J', 2)"
+  ],
+  "raw": "```python\nassert max_aggregate([('Juan Whelan',90),('Sabah Colley',88),('Peter Nichols',7),('Juan Whelan',122),('Sabah Colley',84)]) == ('Juan Whelan', 212)\nassert max_aggregate([('Alice', 10)]) == ('Alice', 10)\nassert max_aggregate([('Bob',5),('Carol',7),('Bob',3),('Carol',2)]) == ('Carol', 9)\nassert max_aggregate([('Dan', -5),('Eve', -2),('Dan', -3),('Eve', -4)]) == ('Eve', -6)\nassert max_aggregate([('Fay',0),('Gus',0),('Fay',0),('Gus',1)]) == ('Gus', 1)\nassert max_aggregate([('Hank', 2_000_000_000),('Ivy',1_500_000_000),('Hank',1_000_000_000)]) == ('Hank', 3000000000)\nassert max_aggregate([('Jack',10),('Jackie',20),('Jack',5),('Jackie',5)]) == ('Jackie', 25)\nassert max_aggregate([('Jos\u00e9',30),('Miyuki',40),('Jos\u00e9',20)]) == ('Jos\u00e9', 50)\nassert max_aggregate([('kate',10),('Kate',20),('kate',5)]) == ('Kate', 20)\nassert max_aggregate([('A',1),('B',4),('C',0),('A',2),('B',5),('C',10),('A',3)]) == ('C', 10)\nassert max_aggregate([('Dylan',5),('Dylan',10),('Dylan',-3)]) == ('Dylan', 12)\nassert max_aggregate([('E1',1),('E2',2),('E3',3)]) == ('E3', 3)\nassert max_aggregate([('F1',-10),('F2',-20),('F1',-5)]) == ('F1', -15)\nassert max_aggregate([('G',1),('H',2),('G',3),('H',4),('G',5),('H',6)]) == ('H', 12)\nassert max_aggregate([('I',0),('J',-1),('I',-2),('J',3)]) == ('J', 2)\n```",
+  "prompt_tokens": 254,
+  "completion_tokens": 1977
+}

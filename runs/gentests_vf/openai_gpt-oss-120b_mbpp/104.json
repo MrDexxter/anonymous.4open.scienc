@@ -1,0 +1,23 @@
+{
+  "task_id": "104",
+  "asserts": [
+    "assert sort_sublists(([\"green\", \"orange\"], [\"black\", \"white\"], [\"white\", \"black\", \"orange\"])) == [['green', 'orange'], ['black', 'white'], ['black', 'orange', 'white']]",
+    "assert sort_sublists([]) == []",
+    "assert sort_sublists(([], [\"b\", \"a\"])) == [[], ['a', 'b']]",
+    "assert sort_sublists(([\"z\"],)) == [['z']]",
+    "assert sort_sublists(([\"apple\", \"banana\"],)) == [['apple', 'banana']]",
+    "assert sort_sublists(([\"zebra\", \"yak\", \"xenon\"],)) == [['xenon', 'yak', 'zebra']]",
+    "assert sort_sublists(([\"c\", \"a\", \"b\"], [\"d\"], [\"g\", \"f\"])) == [['a', 'b', 'c'], ['d'], ['f', 'g']]",
+    "assert sort_sublists(([\"cat\", \"dog\", \"cat\"], [\"bird\", \"bird\"])) == [['cat', 'cat', 'dog'], ['bird', 'bird']]",
+    "assert sort_sublists(([\"Apple\", \"banana\", \"apple\"], [\"Banana\", \"apple\"])) == [['Apple', 'apple', 'banana'], ['Banana', 'apple']]",
+    "assert sort_sublists([(\"delta\", \"alpha\"), (\"gamma\", \"beta\")]) == [['alpha', 'delta'], ['beta', 'gamma']]",
+    "assert sort_sublists(([\"a\", \"b\"], [\"c\", \"b\", \"a\"])) == [['a', 'b'], ['a', 'b', 'c']]",
+    "assert sort_sublists(([\"10\", \"2\", \"1\"],)) == [['1', '10', '2']]",
+    "assert sort_sublists(([\"e\", \"d\", \"c\", \"b\", \"a\"],)) == [['a', 'b', 'c', 'd', 'e']]",
+    "assert sort_sublists(([\"\", \"a\", \" \"],)) == [['', ' ', 'a']]",
+    "assert sort_sublists(([\"z\"], (\"y\", \"x\"), [])) == [['z'], ['x', 'y'], []]"
+  ],
+  "raw": "```python\nassert sort_sublists(([\"green\", \"orange\"], [\"black\", \"white\"], [\"white\", \"black\", \"orange\"])) == [['green', 'orange'], ['black', 'white'], ['black', 'orange', 'white']]\nassert sort_sublists([]) == []\nassert sort_sublists(([], [\"b\", \"a\"])) == [[], ['a', 'b']]\nassert sort_sublists(([\"z\"],)) == [['z']]\nassert sort_sublists(([\"apple\", \"banana\"],)) == [['apple', 'banana']]\nassert sort_sublists(([\"zebra\", \"yak\", \"xenon\"],)) == [['xenon', 'yak', 'zebra']]\nassert sort_sublists(([\"c\", \"a\", \"b\"], [\"d\"], [\"g\", \"f\"])) == [['a', 'b', 'c'], ['d'], ['f', 'g']]\nassert sort_sublists(([\"cat\", \"dog\", \"cat\"], [\"bird\", \"bird\"])) == [['cat', 'cat', 'dog'], ['bird', 'bird']]\nassert sort_sublists(([\"Apple\", \"banana\", \"apple\"], [\"Banana\", \"apple\"])) == [['Apple', 'apple', 'banana'], ['Banana', 'apple']]\nassert sort_sublists([(\"delta\", \"alpha\"), (\"gamma\", \"beta\")]) == [['alpha', 'delta'], ['beta', 'gamma']]\nassert sort_sublists(([\"a\", \"b\"], [\"c\", \"b\", \"a\"])) == [['a', 'b'], ['a', 'b', 'c']]\nassert sort_sublists(([\"10\", \"2\", \"1\"],)) == [['1', '10', '2']]\nassert sort_sublists(([\"e\", \"d\", \"c\", \"b\", \"a\"],)) == [['a', 'b', 'c', 'd', 'e']]\nassert sort_sublists(([\"\", \"a\", \" \"],)) == [['', ' ', 'a']]\nassert sort_sublists(([\"z\"], (\"y\", \"x\"), [])) == [['z'], ['x', 'y'], []]\n```",
+  "prompt_tokens": 256,
+  "completion_tokens": 1367
+}

@@ -1,0 +1,16 @@
+seed 1338: 163 instances  big-model=openai/gpt-oss-120b
+
+================================================================
+PATCH-MODE (keep-or-fix) vs FULL-SYNTHESIS  — seed 1338, N=163
+================================================================
+  mode breakdown: {'KEEP': 120, 'FIX': 43}
+  accuracy:   patch=0.9509   full-synth=0.9387   (+1.23pp)
+  big OUTPUT tokens: patch=134,640   full=97,109   (+38.6%)
+  selector cost:     patch=$0.0732  full=$0.0621  (+18.0%)
+
+  generative-fix subset (full fixed, no candidate passed): n=8  patch recovered=8/8
+  broke subset (full broke a passing candidate):           n=2  patch correct=2/2
+
+  KEEP_BAD (model kept an out-of-range idx): 0
+
+wrote reports/patchmode_summary.json

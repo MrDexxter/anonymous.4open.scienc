@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/163",
+  "asserts": [
+    "assert generate_integers(2, 8) == [2, 4, 6, 8]",
+    "assert generate_integers(8, 2) == [2, 4, 6, 8]",
+    "assert generate_integers(10, 14) == []",
+    "assert generate_integers(1, 9) == [2, 4, 6, 8]",
+    "assert generate_integers(3, 3) == []",
+    "assert generate_integers(4, 4) == [4]",
+    "assert generate_integers(9, 2) == [2, 4, 6, 8]",
+    "assert generate_integers(15, 25) == []",
+    "assert generate_integers(1, 2) == [2]",
+    "assert generate_integers(7, 11) == [8]",
+    "assert generate_integers(20, 30) == []",
+    "assert generate_integers(5, 20) == [6, 8]",
+    "assert generate_integers(8, 8) == [8]",
+    "assert generate_integers(2, 3) == [2]",
+    "assert generate_integers(1000, 2000) == []"
+  ],
+  "raw": "```python\nassert generate_integers(2, 8) == [2, 4, 6, 8]\nassert generate_integers(8, 2) == [2, 4, 6, 8]\nassert generate_integers(10, 14) == []\nassert generate_integers(1, 9) == [2, 4, 6, 8]\nassert generate_integers(3, 3) == []\nassert generate_integers(4, 4) == [4]\nassert generate_integers(9, 2) == [2, 4, 6, 8]\nassert generate_integers(15, 25) == []\nassert generate_integers(1, 2) == [2]\nassert generate_integers(7, 11) == [8]\nassert generate_integers(20, 30) == []\nassert generate_integers(5, 20) == [6, 8]\nassert generate_integers(8, 8) == [8]\nassert generate_integers(2, 3) == [2]\nassert generate_integers(1000, 2000) == []\n```",
+  "prompt_tokens": 288,
+  "completion_tokens": 1799
+}

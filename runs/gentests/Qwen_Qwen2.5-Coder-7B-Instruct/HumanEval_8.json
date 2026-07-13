@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/8",
+  "asserts": [
+    "assert sum_product([]) == (0, 1)",
+    "assert sum_product([7]) == (7, 7)",
+    "assert sum_product([-1, -2, -3]) == (-6, -6)",
+    "assert sum_product([0, 0, 0]) == (0, 0)",
+    "assert sum_product([1, -1, 1, -1]) == (0, 1)",
+    "assert sum_product([2, 3, 5]) == (10, 30)",
+    "assert sum_product([10, 20, 30]) == (60, 6000)",
+    "assert sum_product([-2, 3, -4, 5]) == (4, 120)",
+    "assert sum_product([100]) == (100, 100)",
+    "assert sum_product([-10, 20, -30]) == (-40, 6000)",
+    "assert sum_product([1, 2, 3, 4, 5]) == (15, 120)",
+    "assert sum_product([10, 20, 30, 40, 50]) == (150, 12000000)",
+    "assert sum_product([-1, 2, -3, 4, -5]) == (-9, 120)",
+    "assert sum_product([1, 2, 3, 4, 5, 6]) == (21, 720)"
+  ],
+  "raw": "```python\nassert sum_product([]) == (0, 1)\nassert sum_product([7]) == (7, 7)\nassert sum_product([-1, -2, -3]) == (-6, -6)\nassert sum_product([0, 0, 0]) == (0, 0)\nassert sum_product([1, -1, 1, -1]) == (0, 1)\nassert sum_product([2, 3, 5]) == (10, 30)\nassert sum_product([10, 20, 30]) == (60, 6000)\nassert sum_product([-2, 3, -4, 5]) == (4, 120)\nassert sum_product([100]) == (100, 100)\nassert sum_product([-10, 20, -30]) == (-40, 6000)\nassert sum_product([1, 2, 3, 4, 5]) == (15, 120)\nassert sum_product([10, 20, 30, 40, 50]) == (150, 12000000)\nassert sum_product([-1, 2, -3, 4, -5]) == (-9, 120)\nassert sum_product([1, 2, 3, 4, 5, 6]) == (21, 720)\n```",
+  "prompt_tokens": 231,
+  "completion_tokens": 331
+}

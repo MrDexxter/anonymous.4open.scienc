@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/53",
+  "asserts": [
+    "assert add(0, 0) == 0",
+    "assert add(-1, -1) == -2",
+    "assert add(-5, 5) == 0",
+    "assert add(100, 200) == 300",
+    "assert add(-100, 200) == 100",
+    "assert add(200, -100) == 100",
+    "assert add(0, 1000) == 1000",
+    "assert add(1000, 0) == 1000",
+    "assert add(-1000, -1000) == -2000",
+    "assert add(1, 2) == 3",
+    "assert add(99, 1) == 100",
+    "assert add(1, 99) == 100",
+    "assert add(-99, 1) == -98",
+    "assert add(1, -99) == -98",
+    "assert add(2**31 - 1, 1) == 2**31"
+  ],
+  "raw": "```python\nassert add(0, 0) == 0\nassert add(-1, -1) == -2\nassert add(-5, 5) == 0\nassert add(100, 200) == 300\nassert add(-100, 200) == 100\nassert add(200, -100) == 100\nassert add(0, 1000) == 1000\nassert add(1000, 0) == 1000\nassert add(-1000, -1000) == -2000\nassert add(1, 2) == 3\nassert add(99, 1) == 100\nassert add(1, 99) == 100\nassert add(-99, 1) == -98\nassert add(1, -99) == -98\nassert add(2**31 - 1, 1) == 2**31\n```",
+  "prompt_tokens": 171,
+  "completion_tokens": 243
+}

@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/6",
+  "asserts": [
+    "assert parse_nested_parens('(()()) ((())) () ((())()())') == [2, 3, 1, 3]",
+    "assert parse_nested_parens('() (()) ((())) (((())))') == [1, 2, 3, 4]",
+    "assert parse_nested_parens('(((())())) ((())()) ()') == [4, 3, 1, 1]",
+    "assert parse_nested_parens('()') == [1]",
+    "assert parse_nested_parens('') == []",
+    "assert parse_nested_parens('((((((()))))))') == [8]",
+    "assert parse_nested_parens('(()(())) ((())()) (())') == [3, 3, 2]",
+    "assert parse_nested_parens('()()()') == [1, 1, 1]",
+    "assert parse_nested_parens('(((()))) ((())) (()()) ()') == [4, 3, 3, 1]",
+    "assert parse_nested_parens('()()()()') == [1, 1, 1, 1, 1]",
+    "assert parse_nested_parens('(((()())())())') == [4]",
+    "assert parse_nested_parens('(()(())) (()) (()()) (())') == [3, 2, 2, 2]",
+    "assert parse_nested_parens('(()(())) ((())()) (()()) () ()') == [3, 3, 3, 1, 1]",
+    "assert parse_nested_parens('()()()()()') == [1, 1, 1, 1, 1, 1]"
+  ],
+  "raw": "```python\nassert parse_nested_parens('(()()) ((())) () ((())()())') == [2, 3, 1, 3]\nassert parse_nested_parens('() (()) ((())) (((())))') == [1, 2, 3, 4]\nassert parse_nested_parens('(((())())) ((())()) ()') == [4, 3, 1, 1]\nassert parse_nested_parens('()') == [1]\nassert parse_nested_parens('') == []\nassert parse_nested_parens('((((((()))))))') == [8]\nassert parse_nested_parens('(()(())) ((())()) (())') == [3, 3, 2]\nassert parse_nested_parens('()()()') == [1, 1, 1]\nassert parse_nested_parens('(((()))) ((())) (()()) ()') == [4, 3, 3, 1]\nassert parse_nested_parens('()()()()') == [1, 1, 1, 1, 1]\nassert parse_nested_parens('(((()())())())') == [4]\nassert parse_nested_parens('(()(())) (()) (()()) (())') == [3, 2, 2, 2]\nassert parse_nested_parens('(()(())) ((())()) (()()) () ()') == [3, 3, 3, 1, 1]\nassert parse_nested_parens('()()()()()') == [1, 1, 1, 1, 1, 1]\n```",
+  "prompt_tokens": 237,
+  "completion_tokens": 347
+}

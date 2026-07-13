@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/4",
+  "asserts": [
+    "assert mean_absolute_deviation([1.0, 2.0, 3.0, 4.0]) == 1.0",
+    "assert mean_absolute_deviation([5]) == 0.0",
+    "assert mean_absolute_deviation([3, 3]) == 0.0",
+    "assert mean_absolute_deviation([0, 10]) == 5.0",
+    "assert mean_absolute_deviation([-5, -3, -1]) == 1.3333333333333333",
+    "assert mean_absolute_deviation([-2, 0, 2]) == 1.3333333333333333",
+    "assert mean_absolute_deviation([1000000, 1000001]) == 0.5",
+    "assert mean_absolute_deviation([0.1, 0.2, 0.3]) == 0.06666666666666667",
+    "assert mean_absolute_deviation([1e-9, -1e-9]) == 1e-9",
+    "assert mean_absolute_deviation([7, 7, 7, 7, 7]) == 0.0",
+    "assert mean_absolute_deviation([1, 2, 4]) == 1.1111111111111112",
+    "assert mean_absolute_deviation(list(range(10))) == 2.5",
+    "assert mean_absolute_deviation([1.5, 2.5, 3.5]) == 0.6666666666666666",
+    "assert mean_absolute_deviation([-100, 0, 100]) == 66.66666666666667",
+    "assert mean_absolute_deviation([0, 0, 0, 0]) == 0.0"
+  ],
+  "raw": "```python\nassert mean_absolute_deviation([1.0, 2.0, 3.0, 4.0]) == 1.0\nassert mean_absolute_deviation([5]) == 0.0\nassert mean_absolute_deviation([3, 3]) == 0.0\nassert mean_absolute_deviation([0, 10]) == 5.0\nassert mean_absolute_deviation([-5, -3, -1]) == 1.3333333333333333\nassert mean_absolute_deviation([-2, 0, 2]) == 1.3333333333333333\nassert mean_absolute_deviation([1000000, 1000001]) == 0.5\nassert mean_absolute_deviation([0.1, 0.2, 0.3]) == 0.06666666666666667\nassert mean_absolute_deviation([1e-9, -1e-9]) == 1e-9\nassert mean_absolute_deviation([7, 7, 7, 7, 7]) == 0.0\nassert mean_absolute_deviation([1, 2, 4]) == 1.1111111111111112\nassert mean_absolute_deviation(list(range(10))) == 2.5\nassert mean_absolute_deviation([1.5, 2.5, 3.5]) == 0.6666666666666666\nassert mean_absolute_deviation([-100, 0, 100]) == 66.66666666666667\nassert mean_absolute_deviation([0, 0, 0, 0]) == 0.0\n```",
+  "prompt_tokens": 297,
+  "completion_tokens": 1546
+}

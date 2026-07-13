@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/12",
+  "asserts": [
+    "assert longest([]) == None",
+    "assert longest(['hello']) == 'hello'",
+    "assert longest(['world', 'python']) == 'python'",
+    "assert longest(['short', 'longer', 'longest']) == 'longest'",
+    "assert longest(['one', 'two', 'three', 'four']) == 'three'",
+    "assert longest(['a', 'ab', 'abc', 'abcd']) == 'abcd'",
+    "assert longest(['abcd', 'abc', 'ab', 'a']) == 'abcd'",
+    "assert longest(['equal', 'words', 'size']) == 'equal'",
+    "assert longest(['single']) == 'single'",
+    "assert longest(['multiple', 'of', 'same', 'length']) == 'multiple'",
+    "assert longest(['short', 'longer', 'longest', 'longerer']) == 'longerer'",
+    "assert longest(['a', 'b', 'cc', 'ddd', 'eeeee']) == 'eeeee'",
+    "assert longest(['short', 'longer', 'longest', 'longerer', 'longererest']) == 'longererest'",
+    "assert longest(['a', 'bb', 'ccc', 'dd', 'e']) == 'ccc'"
+  ],
+  "raw": "```python\nassert longest([]) == None\nassert longest(['hello']) == 'hello'\nassert longest(['world', 'python']) == 'python'\nassert longest(['short', 'longer', 'longest']) == 'longest'\nassert longest(['one', 'two', 'three', 'four']) == 'three'\nassert longest(['a', 'ab', 'abc', 'abcd']) == 'abcd'\nassert longest(['abcd', 'abc', 'ab', 'a']) == 'abcd'\nassert longest(['equal', 'words', 'size']) == 'equal'\nassert longest(['single']) == 'single'\nassert longest(['multiple', 'of', 'same', 'length']) == 'multiple'\nassert longest(['short', 'longer', 'longest', 'longerer']) == 'longerer'\nassert longest(['a', 'b', 'cc', 'ddd', 'eeeee']) == 'eeeee'\nassert longest(['short', 'longer', 'longest', 'longerer', 'longererest']) == 'longererest'\nassert longest(['a', 'bb', 'ccc', 'dd', 'e']) == 'ccc'\n```",
+  "prompt_tokens": 220,
+  "completion_tokens": 241
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "252",
+  "asserts": [
+    "assert convert(1) == (1.0, 0.0)",
+    "assert convert(0) == (0.0, 0.0)",
+    "assert convert(-1) == (1.0, 3.141592653589793)",
+    "assert convert(1j) == (1.0, 1.5707963267948966)",
+    "assert convert(-1j) == (1.0, -1.5707963267948966)",
+    "assert convert(1+1j) == (1.4142135623730951, 0.7853981633974483)",
+    "assert convert(-1+1j) == (1.4142135623730951, 2.356194490192345)",
+    "assert convert(-1-1j) == (1.4142135623730951, -2.356194490192345)",
+    "assert convert(1-1j) == (1.4142135623730951, -0.7853981633974483)",
+    "assert convert(3+4j) == (5.0, 0.9272952180016122)",
+    "assert convert(-3+4j) == (5.0, 2.214297435588181)",
+    "assert convert(-3-4j) == (5.0, -2.214297435588181)",
+    "assert convert(3-4j) == (5.0, -0.9272952180016122)",
+    "assert convert(2j) == (2.0, 1.5707963267948966)",
+    "assert convert(complex(0, 0)) == (0.0, 0.0)"
+  ],
+  "raw": "```python\nassert convert(1) == (1.0, 0.0)\nassert convert(0) == (0.0, 0.0)\nassert convert(-1) == (1.0, 3.141592653589793)\nassert convert(1j) == (1.0, 1.5707963267948966)\nassert convert(-1j) == (1.0, -1.5707963267948966)\nassert convert(1+1j) == (1.4142135623730951, 0.7853981633974483)\nassert convert(-1+1j) == (1.4142135623730951, 2.356194490192345)\nassert convert(-1-1j) == (1.4142135623730951, -2.356194490192345)\nassert convert(1-1j) == (1.4142135623730951, -0.7853981633974483)\nassert convert(3+4j) == (5.0, 0.9272952180016122)\nassert convert(-3+4j) == (5.0, 2.214297435588181)\nassert convert(-3-4j) == (5.0, -2.214297435588181)\nassert convert(3-4j) == (5.0, -0.9272952180016122)\nassert convert(2j) == (2.0, 1.5707963267948966)\nassert convert(complex(0, 0)) == (0.0, 0.0)\n```",
+  "prompt_tokens": 211,
+  "completion_tokens": 2256
+}

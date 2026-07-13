@@ -1,0 +1,23 @@
+{
+  "task_id": "309",
+  "asserts": [
+    "assert maximum(5, 10) == 10",
+    "assert maximum(-3, -7) == -3",
+    "assert maximum(0, 0) == 0",
+    "assert maximum(3.5, 2.1) == 3.5",
+    "assert maximum(-2.5, 2.5) == 2.5",
+    "assert maximum(1000000, 999999) == 1000000",
+    "assert maximum(-100, 50) == 50",
+    "assert maximum(7, 7) == 7",
+    "assert maximum(1e-10, -1e-10) == 1e-10",
+    "assert maximum(float('inf'), 1000) == float('inf')",
+    "assert maximum(-float('inf'), -1e308) == -1e308",
+    "assert maximum(2**31 - 1, -2**31) == 2**31 - 1",
+    "assert maximum(0.0, -0.0) == 0.0",
+    "assert maximum(True, False) == True",
+    "assert maximum(5, 5.0) == 5"
+  ],
+  "raw": "```python\nassert maximum(5, 10) == 10\nassert maximum(-3, -7) == -3\nassert maximum(0, 0) == 0\nassert maximum(3.5, 2.1) == 3.5\nassert maximum(-2.5, 2.5) == 2.5\nassert maximum(1000000, 999999) == 1000000\nassert maximum(-100, 50) == 50\nassert maximum(7, 7) == 7\nassert maximum(1e-10, -1e-10) == 1e-10\nassert maximum(float('inf'), 1000) == float('inf')\nassert maximum(-float('inf'), -1e308) == -1e308\nassert maximum(2**31 - 1, -2**31) == 2**31 - 1\nassert maximum(0.0, -0.0) == 0.0\nassert maximum(True, False) == True\nassert maximum(5, 5.0) == 5\n```",
+  "prompt_tokens": 206,
+  "completion_tokens": 888
+}

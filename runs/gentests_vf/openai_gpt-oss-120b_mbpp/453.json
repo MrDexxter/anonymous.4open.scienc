@@ -1,0 +1,23 @@
+{
+  "task_id": "453",
+  "asserts": [
+    "assert sumofFactors(18) == 26",
+    "assert sumofFactors(1) == 0",
+    "assert sumofFactors(2) == 2",
+    "assert sumofFactors(3) == 0",
+    "assert sumofFactors(4) == 6",
+    "assert sumofFactors(6) == 8",
+    "assert sumofFactors(8) == 14",
+    "assert sumofFactors(10) == 12",
+    "assert sumofFactors(12) == 24",
+    "assert sumofFactors(16) == 30",
+    "assert sumofFactors(20) == 36",
+    "assert sumofFactors(25) == 0",
+    "assert sumofFactors(36) == 78",
+    "assert sumofFactors(100) == 186",
+    "assert sumofFactors(64) == 126"
+  ],
+  "raw": "```python\nassert sumofFactors(18) == 26\nassert sumofFactors(1) == 0\nassert sumofFactors(2) == 2\nassert sumofFactors(3) == 0\nassert sumofFactors(4) == 6\nassert sumofFactors(6) == 8\nassert sumofFactors(8) == 14\nassert sumofFactors(10) == 12\nassert sumofFactors(12) == 24\nassert sumofFactors(16) == 30\nassert sumofFactors(20) == 36\nassert sumofFactors(25) == 0\nassert sumofFactors(36) == 78\nassert sumofFactors(100) == 186\nassert sumofFactors(64) == 126\n```",
+  "prompt_tokens": 213,
+  "completion_tokens": 1600
+}

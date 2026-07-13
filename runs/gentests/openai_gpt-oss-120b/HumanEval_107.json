@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/107",
+  "asserts": [
+    "assert even_odd_palindrome(1) == (0, 1)",
+    "assert even_odd_palindrome(2) == (1, 1)",
+    "assert even_odd_palindrome(3) == (1, 2)",
+    "assert even_odd_palindrome(9) == (4, 5)",
+    "assert even_odd_palindrome(10) == (4, 5)",
+    "assert even_odd_palindrome(11) == (4, 6)",
+    "assert even_odd_palindrome(12) == (4, 6)",
+    "assert even_odd_palindrome(22) == (5, 6)",
+    "assert even_odd_palindrome(33) == (5, 7)",
+    "assert even_odd_palindrome(99) == (8, 10)",
+    "assert even_odd_palindrome(101) == (8, 11)",
+    "assert even_odd_palindrome(199) == (8, 20)",
+    "assert even_odd_palindrome(299) == (18, 20)",
+    "assert even_odd_palindrome(999) == (48, 60)",
+    "assert even_odd_palindrome(1000) == (48, 60)"
+  ],
+  "raw": "```python\nassert even_odd_palindrome(1) == (0, 1)\nassert even_odd_palindrome(2) == (1, 1)\nassert even_odd_palindrome(3) == (1, 2)\nassert even_odd_palindrome(9) == (4, 5)\nassert even_odd_palindrome(10) == (4, 5)\nassert even_odd_palindrome(11) == (4, 6)\nassert even_odd_palindrome(12) == (4, 6)\nassert even_odd_palindrome(22) == (5, 6)\nassert even_odd_palindrome(33) == (5, 7)\nassert even_odd_palindrome(99) == (8, 10)\nassert even_odd_palindrome(101) == (8, 11)\nassert even_odd_palindrome(199) == (8, 20)\nassert even_odd_palindrome(299) == (18, 20)\nassert even_odd_palindrome(999) == (48, 60)\nassert even_odd_palindrome(1000) == (48, 60)\n```",
+  "prompt_tokens": 392,
+  "completion_tokens": 2871
+}

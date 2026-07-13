@@ -1,0 +1,23 @@
+{
+  "task_id": "91",
+  "asserts": [
+    "assert find_substring([\"red\", \"black\", \"white\", \"green\", \"orange\"], \"ack\") == True",
+    "assert find_substring([\"apple\", \"banana\", \"cherry\"], \"nan\") == True",
+    "assert find_substring([\"python\", \"java\", \"c++\"], \"C++\") == False",
+    "assert find_substring([\"hello world\", \"goodbye\"], \"world\") == True",
+    "assert find_substring([\"hello world\", \"goodbye\"], \"good\") == True",
+    "assert find_substring([\"abc\", \"def\"], \"gh\") == False",
+    "assert find_substring([], \"any\") == False",
+    "assert find_substring([\"\"], \"\") == True",
+    "assert find_substring([\"nonempty\"], \"\") == True",
+    "assert find_substring([\"   \"], \" \") == True",
+    "assert find_substring([\"c#\", \"c++\", \"java\"], \"c+\") == True",
+    "assert find_substring([\"12345\", \"67890\"], \"345\") == True",
+    "assert find_substring([\"na\u00efve\", \"caf\u00e9\"], \"\u00e9\") == True",
+    "assert find_substring([\"duplicate\", \"duplicate\"], \"cate\") == True",
+    "assert find_substring([\"mixED\", \"Case\"], \"ed\") == False"
+  ],
+  "raw": "```python\nassert find_substring([\"red\", \"black\", \"white\", \"green\", \"orange\"], \"ack\") == True\nassert find_substring([\"apple\", \"banana\", \"cherry\"], \"nan\") == True\nassert find_substring([\"python\", \"java\", \"c++\"], \"C++\") == False\nassert find_substring([\"hello world\", \"goodbye\"], \"world\") == True\nassert find_substring([\"hello world\", \"goodbye\"], \"good\") == True\nassert find_substring([\"abc\", \"def\"], \"gh\") == False\nassert find_substring([], \"any\") == False\nassert find_substring([\"\"], \"\") == True\nassert find_substring([\"nonempty\"], \"\") == True\nassert find_substring([\"   \"], \" \") == True\nassert find_substring([\"c#\", \"c++\", \"java\"], \"c+\") == True\nassert find_substring([\"12345\", \"67890\"], \"345\") == True\nassert find_substring([\"na\u00efve\", \"caf\u00e9\"], \"\u00e9\") == True\nassert find_substring([\"duplicate\", \"duplicate\"], \"cate\") == True\nassert find_substring([\"mixED\", \"Case\"], \"ed\") == False\n```",
+  "prompt_tokens": 232,
+  "completion_tokens": 1000
+}

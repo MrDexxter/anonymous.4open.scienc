@@ -1,0 +1,23 @@
+{
+  "task_id": "171",
+  "asserts": [
+    "assert perimeter_pentagon(0) == 0",
+    "assert perimeter_pentagon(1) == 5",
+    "assert perimeter_pentagon(2) == 10",
+    "assert perimeter_pentagon(10) == 50",
+    "assert perimeter_pentagon(123456) == 617280",
+    "assert perimeter_pentagon(-3) == -15",
+    "assert perimeter_pentagon(0.5) == 2.5",
+    "assert perimeter_pentagon(1.5) == 7.5",
+    "assert perimeter_pentagon(2.0) == 10.0",
+    "assert perimeter_pentagon(3.25) == 16.25",
+    "assert perimeter_pentagon(1e2) == 500.0",
+    "assert perimeter_pentagon(1e-3) == 0.005",
+    "assert perimeter_pentagon(999999999) == 4999999995",
+    "assert perimeter_pentagon(-0.2) == -1.0",
+    "assert perimeter_pentagon(7) == 35"
+  ],
+  "raw": "```python\nassert perimeter_pentagon(0) == 0\nassert perimeter_pentagon(1) == 5\nassert perimeter_pentagon(2) == 10\nassert perimeter_pentagon(10) == 50\nassert perimeter_pentagon(123456) == 617280\nassert perimeter_pentagon(-3) == -15\nassert perimeter_pentagon(0.5) == 2.5\nassert perimeter_pentagon(1.5) == 7.5\nassert perimeter_pentagon(2.0) == 10.0\nassert perimeter_pentagon(3.25) == 16.25\nassert perimeter_pentagon(1e2) == 500.0\nassert perimeter_pentagon(1e-3) == 0.005\nassert perimeter_pentagon(999999999) == 4999999995\nassert perimeter_pentagon(-0.2) == -1.0\nassert perimeter_pentagon(7) == 35\n```",
+  "prompt_tokens": 221,
+  "completion_tokens": 1058
+}

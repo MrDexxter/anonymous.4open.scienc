@@ -1,0 +1,23 @@
+{
+  "task_id": "222",
+  "asserts": [
+    "assert check_type((5, 6, 7, 3, 5, 6)) == True",
+    "assert check_type(()) == True",
+    "assert check_type((42,)) == True",
+    "assert check_type((\"a\", \"b\", \"c\")) == True",
+    "assert check_type((1, 2.0, 3)) == False",
+    "assert check_type((0, True, 2)) == False",
+    "assert check_type((True, False, True)) == True",
+    "assert check_type((None, None)) == True",
+    "assert check_type((None, 1)) == False",
+    "assert check_type(([1, 2], [3], [])) == True",
+    "assert check_type(([1], (2,))) == False",
+    "assert check_type(((1, 2), (3, 4))) == True",
+    "assert check_type((1+2j, 3j)) == True",
+    "assert check_type((1+2j, 5)) == False",
+    "assert check_type((frozenset({1}), frozenset())) == True"
+  ],
+  "raw": "```python\nassert check_type((5, 6, 7, 3, 5, 6)) == True\nassert check_type(()) == True\nassert check_type((42,)) == True\nassert check_type((\"a\", \"b\", \"c\")) == True\nassert check_type((1, 2.0, 3)) == False\nassert check_type((0, True, 2)) == False\nassert check_type((True, False, True)) == True\nassert check_type((None, None)) == True\nassert check_type((None, 1)) == False\nassert check_type(([1, 2], [3], [])) == True\nassert check_type(([1], (2,))) == False\nassert check_type(((1, 2), (3, 4))) == True\nassert check_type((1+2j, 3j)) == True\nassert check_type((1+2j, 5)) == False\nassert check_type((frozenset({1}), frozenset())) == True\n```",
+  "prompt_tokens": 228,
+  "completion_tokens": 1001
+}

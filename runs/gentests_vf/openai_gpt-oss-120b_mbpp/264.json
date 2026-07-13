@@ -1,0 +1,23 @@
+{
+  "task_id": "264",
+  "asserts": [
+    "assert dog_age(0) == 0",
+    "assert dog_age(1) == 10.5",
+    "assert dog_age(2) == 21",
+    "assert dog_age(3) == 25",
+    "assert dog_age(4) == 29",
+    "assert dog_age(5) == 33",
+    "assert dog_age(10) == 53",
+    "assert dog_age(12) == 61",
+    "assert dog_age(13) == 65",
+    "assert dog_age(15) == 73",
+    "assert dog_age(20) == 93",
+    "assert dog_age(25) == 113",
+    "assert dog_age(30) == 133",
+    "assert dog_age(100) == 413",
+    "assert dog_age(200) == 813"
+  ],
+  "raw": "```python\nassert dog_age(0) == 0\nassert dog_age(1) == 10.5\nassert dog_age(2) == 21\nassert dog_age(3) == 25\nassert dog_age(4) == 29\nassert dog_age(5) == 33\nassert dog_age(10) == 53\nassert dog_age(12) == 61\nassert dog_age(13) == 65\nassert dog_age(15) == 73\nassert dog_age(20) == 93\nassert dog_age(25) == 113\nassert dog_age(30) == 133\nassert dog_age(100) == 413\nassert dog_age(200) == 813\n```",
+  "prompt_tokens": 205,
+  "completion_tokens": 1281
+}

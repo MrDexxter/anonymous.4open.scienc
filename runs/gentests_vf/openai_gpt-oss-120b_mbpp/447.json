@@ -1,0 +1,23 @@
+{
+  "task_id": "447",
+  "asserts": [
+    "assert cube_nums([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]) == [1, 8, 27, 64, 125, 216, 343, 512, 729, 1000]",
+    "assert cube_nums([]) == []",
+    "assert cube_nums([0]) == [0]",
+    "assert cube_nums([-1]) == [-1]",
+    "assert cube_nums([-2, -1, 0, 1, 2]) == [-8, -1, 0, 1, 8]",
+    "assert cube_nums([100, -100]) == [1000000, -1000000]",
+    "assert cube_nums([3, 3, 3]) == [27, 27, 27]",
+    "assert cube_nums([0.5, -0.5]) == [0.125, -0.125]",
+    "assert cube_nums([12345]) == [1881365963625]",
+    "assert cube_nums([-12345]) == [-1881365963625]",
+    "assert cube_nums([0, 7, -7]) == [0, 343, -343]",
+    "assert cube_nums([1000]) == [1000000000]",
+    "assert cube_nums([-1, 1]) == [-1, 1]",
+    "assert cube_nums([0, 0, 0]) == [0, 0, 0]",
+    "assert cube_nums([2, 2.0, -2]) == [8, 8.0, -8]"
+  ],
+  "raw": "```python\nassert cube_nums([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]) == [1, 8, 27, 64, 125, 216, 343, 512, 729, 1000]\nassert cube_nums([]) == []\nassert cube_nums([0]) == [0]\nassert cube_nums([-1]) == [-1]\nassert cube_nums([-2, -1, 0, 1, 2]) == [-8, -1, 0, 1, 8]\nassert cube_nums([100, -100]) == [1000000, -1000000]\nassert cube_nums([3, 3, 3]) == [27, 27, 27]\nassert cube_nums([0.5, -0.5]) == [0.125, -0.125]\nassert cube_nums([12345]) == [1881365963625]\nassert cube_nums([-12345]) == [-1881365963625]\nassert cube_nums([0, 7, -7]) == [0, 343, -343]\nassert cube_nums([1000]) == [1000000000]\nassert cube_nums([-1, 1]) == [-1, 1]\nassert cube_nums([0, 0, 0]) == [0, 0, 0]\nassert cube_nums([2, 2.0, -2]) == [8, 8.0, -8]\n```",
+  "prompt_tokens": 263,
+  "completion_tokens": 1733
+}

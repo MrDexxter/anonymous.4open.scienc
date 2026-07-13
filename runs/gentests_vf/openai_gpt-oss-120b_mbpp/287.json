@@ -1,0 +1,23 @@
+{
+  "task_id": "287",
+  "asserts": [
+    "assert square_Sum(0) == 0",
+    "assert square_Sum(1) == 4",
+    "assert square_Sum(2) == 20",
+    "assert square_Sum(3) == 56",
+    "assert square_Sum(4) == 120",
+    "assert square_Sum(5) == 220",
+    "assert square_Sum(6) == 364",
+    "assert square_Sum(7) == 560",
+    "assert square_Sum(8) == 816",
+    "assert square_Sum(9) == 1140",
+    "assert square_Sum(10) == 1540",
+    "assert square_Sum(12) == 2600",
+    "assert square_Sum(15) == 4960",
+    "assert square_Sum(20) == 11480",
+    "assert square_Sum(100) == 1353400"
+  ],
+  "raw": "```python\nassert square_Sum(0) == 0\nassert square_Sum(1) == 4\nassert square_Sum(2) == 20\nassert square_Sum(3) == 56\nassert square_Sum(4) == 120\nassert square_Sum(5) == 220\nassert square_Sum(6) == 364\nassert square_Sum(7) == 560\nassert square_Sum(8) == 816\nassert square_Sum(9) == 1140\nassert square_Sum(10) == 1540\nassert square_Sum(12) == 2600\nassert square_Sum(15) == 4960\nassert square_Sum(20) == 11480\nassert square_Sum(100) == 1353400\n```",
+  "prompt_tokens": 220,
+  "completion_tokens": 1519
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/153",
+  "asserts": [
+    "assert Strongest_Extension('my_class', ['AA', 'Be', 'CC']) == 'my_class.AA'",
+    "assert Strongest_Extension('Slices', ['SErviNGSliCes', 'Cheese', 'StuFfed']) == 'Slices.SErviNGSliCes'",
+    "assert Strongest_Extension('Test', ['abc']) == 'Test.abc'",
+    "assert Strongest_Extension('Alpha', ['XYZ', 'ABCD', 'QW']) == 'Alpha.ABCD'",
+    "assert Strongest_Extension('Beta', ['abc', 'defg', 'h']) == 'Beta.h'",
+    "assert Strongest_Extension('Gamma', ['Aa', 'Bb', 'Cc']) == 'Gamma.Aa'",
+    "assert Strongest_Extension('Delta', ['aB', 'bC', 'cD']) == 'Delta.aB'",
+    "assert Strongest_Extension('Epsilon', ['A', 'b', 'C']) == 'Epsilon.A'",
+    "assert Strongest_Extension('Class123', ['A1', 'B2']) == 'Class123.A1'",
+    "assert Strongest_Extension('Zero', ['123', '456']) == 'Zero.123'",
+    "assert Strongest_Extension('Long', ['A'*1000 + 'b'*500, 'B'*800 + 'c'*200]) == 'Long.' + ('B'*800 + 'c'*200)",
+    "assert Strongest_Extension('Mixed', ['Ab1C', 'dE2f']) == 'Mixed.Ab1C'",
+    "assert Strongest_Extension('Special', ['A!b@C', 'D#e$F']) == 'Special.A!b@C'",
+    "assert Strongest_Extension('My_Class', ['XyZ', 'abc']) == 'My_Class.XyZ'",
+    "assert Strongest_Extension('', ['A', 'b']) == '.A'"
+  ],
+  "raw": "```python\nassert Strongest_Extension('my_class', ['AA', 'Be', 'CC']) == 'my_class.AA'\nassert Strongest_Extension('Slices', ['SErviNGSliCes', 'Cheese', 'StuFfed']) == 'Slices.SErviNGSliCes'\nassert Strongest_Extension('Test', ['abc']) == 'Test.abc'\nassert Strongest_Extension('Alpha', ['XYZ', 'ABCD', 'QW']) == 'Alpha.ABCD'\nassert Strongest_Extension('Beta', ['abc', 'defg', 'h']) == 'Beta.h'\nassert Strongest_Extension('Gamma', ['Aa', 'Bb', 'Cc']) == 'Gamma.Aa'\nassert Strongest_Extension('Delta', ['aB', 'bC', 'cD']) == 'Delta.aB'\nassert Strongest_Extension('Epsilon', ['A', 'b', 'C']) == 'Epsilon.A'\nassert Strongest_Extension('Class123', ['A1', 'B2']) == 'Class123.A1'\nassert Strongest_Extension('Zero', ['123', '456']) == 'Zero.123'\nassert Strongest_Extension('Long', ['A'*1000 + 'b'*500, 'B'*800 + 'c'*200]) == 'Long.' + ('B'*800 + 'c'*200)\nassert Strongest_Extension('Mixed', ['Ab1C', 'dE2f']) == 'Mixed.Ab1C'\nassert Strongest_Extension('Special', ['A!b@C', 'D#e$F']) == 'Special.A!b@C'\nassert Strongest_Extension('My_Class', ['XyZ', 'abc']) == 'My_Class.XyZ'\nassert Strongest_Extension('', ['A', 'b']) == '.A'\n```",
+  "prompt_tokens": 452,
+  "completion_tokens": 2498
+}

@@ -1,0 +1,11 @@
+{
+  "task_id": "HumanEval/129",
+  "asserts": [
+    "assert minPath([[1, 2], [3, 4]], 1) == [1]",
+    "assert minPath([[1, 2], [3, 4]], 2) == [1, 2]",
+    "assert minPath([[1, 2], [3, 4]], 3) == [1, 2, 1]"
+  ],
+  "raw": "```python\nassert minPath([[1, 2], [3, 4]], 1) == [1]\nassert minPath([[1, 2], [3, 4]], 2) == [1, 2]\nassert minPath([[1, 2], [3, 4]], 3) == [1, 2, 1]\nassert minPath([[1, 2], [3, 4]], 5) == [",
+  "prompt_tokens": 572,
+  "completion_tokens": 4096
+}

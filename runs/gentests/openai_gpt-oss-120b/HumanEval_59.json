@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/59",
+  "asserts": [
+    "assert largest_prime_factor(13195) == 29",
+    "assert largest_prime_factor(2048) == 2",
+    "assert largest_prime_factor(600851475143) == 6857",
+    "assert largest_prime_factor(100) == 5",
+    "assert largest_prime_factor(49) == 7",
+    "assert largest_prime_factor(27) == 3",
+    "assert largest_prime_factor(30030) == 13",
+    "assert largest_prime_factor(1024) == 2",
+    "assert largest_prime_factor(243) == 3",
+    "assert largest_prime_factor(1994) == 997",
+    "assert largest_prime_factor(1000001) == 9901",
+    "assert largest_prime_factor(123456) == 643",
+    "assert largest_prime_factor(1999966) == 999983",
+    "assert largest_prime_factor(9699690) == 19",
+    "assert largest_prime_factor(75600) == 7"
+  ],
+  "raw": "```python\nassert largest_prime_factor(13195) == 29\nassert largest_prime_factor(2048) == 2\nassert largest_prime_factor(600851475143) == 6857\nassert largest_prime_factor(100) == 5\nassert largest_prime_factor(49) == 7\nassert largest_prime_factor(27) == 3\nassert largest_prime_factor(30030) == 13\nassert largest_prime_factor(1024) == 2\nassert largest_prime_factor(243) == 3\nassert largest_prime_factor(1994) == 997\nassert largest_prime_factor(1000001) == 9901\nassert largest_prime_factor(123456) == 643\nassert largest_prime_factor(1999966) == 999983\nassert largest_prime_factor(9699690) == 19\nassert largest_prime_factor(75600) == 7\n```",
+  "prompt_tokens": 241,
+  "completion_tokens": 1058
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/56",
+  "asserts": [
+    "assert correct_bracketing(\"\") == True",
+    "assert correct_bracketing(\"<\") == False",
+    "assert correct_bracketing(\">\") == False",
+    "assert correct_bracketing(\"<>\") == True",
+    "assert correct_bracketing(\"<<>>\") == True",
+    "assert correct_bracketing(\"<><>\") == True",
+    "assert correct_bracketing(\"<<><>>\") == True",
+    "assert correct_bracketing(\"><\") == False",
+    "assert correct_bracketing(\">>>\") == False",
+    "assert correct_bracketing(\"<<<\") == False",
+    "assert correct_bracketing(\"<>><<\") == False",
+    "assert correct_bracketing(\"<<>><>\") == True",
+    "assert correct_bracketing(\"<\"*10 + \">\"*10) == True",
+    "assert correct_bracketing(\">\" + \"<\"*5 + \">\"*5) == False",
+    "assert correct_bracketing(\"<>\"*7) == True"
+  ],
+  "raw": "```python\nassert correct_bracketing(\"\") == True\nassert correct_bracketing(\"<\") == False\nassert correct_bracketing(\">\") == False\nassert correct_bracketing(\"<>\") == True\nassert correct_bracketing(\"<<>>\") == True\nassert correct_bracketing(\"<><>\") == True\nassert correct_bracketing(\"<<><>>\") == True\nassert correct_bracketing(\"><\") == False\nassert correct_bracketing(\">>>\") == False\nassert correct_bracketing(\"<<<\") == False\nassert correct_bracketing(\"<>><<\") == False\nassert correct_bracketing(\"<<>><>\") == True\nassert correct_bracketing(\"<\"*10 + \">\"*10) == True\nassert correct_bracketing(\">\" + \"<\"*5 + \">\"*5) == False\nassert correct_bracketing(\"<>\"*7) == True\n```",
+  "prompt_tokens": 273,
+  "completion_tokens": 781
+}

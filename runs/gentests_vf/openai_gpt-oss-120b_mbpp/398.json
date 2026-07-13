@@ -1,0 +1,23 @@
+{
+  "task_id": "398",
+  "asserts": [
+    "assert sum_of_digits([10, 2, 56]) == 14",
+    "assert sum_of_digits([]) == 0",
+    "assert sum_of_digits([0]) == 0",
+    "assert sum_of_digits([5]) == 5",
+    "assert sum_of_digits([999]) == 27",
+    "assert sum_of_digits([-12, 34]) == 10",
+    "assert sum_of_digits([1234567890]) == 45",
+    "assert sum_of_digits([111, 222, 333]) == 18",
+    "assert sum_of_digits([0, 1000, 200]) == 3",
+    "assert sum_of_digits([0, 0, 0]) == 0",
+    "assert sum_of_digits([-999]) == 27",
+    "assert sum_of_digits([5, -10, 0, 23]) == 11",
+    "assert sum_of_digits([987654321]) == 45",
+    "assert sum_of_digits([2147483647]) == 46",
+    "assert sum_of_digits(list(range(10))) == 45"
+  ],
+  "raw": "```python\nassert sum_of_digits([10, 2, 56]) == 14\nassert sum_of_digits([]) == 0\nassert sum_of_digits([0]) == 0\nassert sum_of_digits([5]) == 5\nassert sum_of_digits([999]) == 27\nassert sum_of_digits([-12, 34]) == 10\nassert sum_of_digits([1234567890]) == 45\nassert sum_of_digits([111, 222, 333]) == 18\nassert sum_of_digits([0, 1000, 200]) == 3\nassert sum_of_digits([0, 0, 0]) == 0\nassert sum_of_digits([-999]) == 27\nassert sum_of_digits([5, -10, 0, 23]) == 11\nassert sum_of_digits([987654321]) == 45\nassert sum_of_digits([2147483647]) == 46\nassert sum_of_digits(list(range(10))) == 45\n```",
+  "prompt_tokens": 218,
+  "completion_tokens": 1242
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/92",
+  "asserts": [
+    "assert any_int(5, 2, 7) == True",
+    "assert any_int(3, 2, 2) == False",
+    "assert any_int(3, -2, 1) == True",
+    "assert any_int(3.6, -2.2, 2) == False",
+    "assert any_int(0, 0, 0) == True",
+    "assert any_int(1, 1, 2) == True",
+    "assert any_int(-1, 1, 0) == True",
+    "assert any_int(10, 5, 5) == True",
+    "assert any_int(10, 5, 4) == False",
+    "assert any_int(100, 50, 50) == True",
+    "assert any_int(100, 51, 49) == True",
+    "assert any_int(100, 51, 50) == False",
+    "assert any_int(1, 2, 3) == True",
+    "assert any_int(1, 2, 4) == False",
+    "assert any_int(10, -5, 15) == True"
+  ],
+  "raw": "```python\nassert any_int(5, 2, 7) == True\nassert any_int(3, 2, 2) == False\nassert any_int(3, -2, 1) == True\nassert any_int(3.6, -2.2, 2) == False\nassert any_int(0, 0, 0) == True\nassert any_int(1, 1, 2) == True\nassert any_int(-1, 1, 0) == True\nassert any_int(10, 5, 5) == True\nassert any_int(10, 5, 4) == False\nassert any_int(100, 50, 50) == True\nassert any_int(100, 51, 49) == True\nassert any_int(100, 51, 50) == False\nassert any_int(1, 2, 3) == True\nassert any_int(1, 2, 4) == False\nassert any_int(10, -5, 15) == True\n```",
+  "prompt_tokens": 254,
+  "completion_tokens": 250
+}

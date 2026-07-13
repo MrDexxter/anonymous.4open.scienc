@@ -1,0 +1,21 @@
+{
+  "task_id": "HumanEval/155",
+  "asserts": [
+    "assert even_odd_count(-12) == (1, 1)",
+    "assert even_odd_count(123) == (1, 2)",
+    "assert even_odd_count(0) == (1, 0)",
+    "assert even_odd_count(2468) == (4, 0)",
+    "assert even_odd_count(13579) == (0, 5)",
+    "assert even_odd_count(1111) == (0, 4)",
+    "assert even_odd_count(2222) == (4, 0)",
+    "assert even_odd_count(-1111) == (0, 4)",
+    "assert even_odd_count(22222222) == (8, 0)",
+    "assert even_odd_count(-22222222) == (8, 0)",
+    "assert even_odd_count(1234567890) == (5, 5)",
+    "assert even_odd_count(1000000000) == (1, 9)",
+    "assert even_odd_count(-1000000000) == (1, 9)"
+  ],
+  "raw": "```python\nassert even_odd_count(-12) == (1, 1)\nassert even_odd_count(123) == (1, 2)\nassert even_odd_count(0) == (1, 0)\nassert even_odd_count(2468) == (4, 0)\nassert even_odd_count(13579) == (0, 5)\nassert even_odd_count(1111) == (0, 4)\nassert even_odd_count(2222) == (4, 0)\nassert even_odd_count(-1111) == (0, 4)\nassert even_odd_count(22222222) == (8, 0)\nassert even_odd_count(-22222222) == (8, 0)\nassert even_odd_count(1234567890) == (5, 5)\nassert even_odd_count(1000000000) == (1, 9)\nassert even_odd_count(-1000000000) == (1, 9)\n```",
+  "prompt_tokens": 189,
+  "completion_tokens": 247
+}

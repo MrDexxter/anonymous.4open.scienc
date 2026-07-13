@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/155",
+  "asserts": [
+    "assert even_odd_count(-12) == (1, 1)",
+    "assert even_odd_count(123) == (1, 2)",
+    "assert even_odd_count(0) == (1, 0)",
+    "assert even_odd_count(2468) == (4, 0)",
+    "assert even_odd_count(13579) == (0, 5)",
+    "assert even_odd_count(1001) == (3, 1)",
+    "assert even_odd_count(-13579) == (0, 5)",
+    "assert even_odd_count(222222) == (6, 0)",
+    "assert even_odd_count(111111) == (0, 6)",
+    "assert even_odd_count(1234567890) == (5, 5)",
+    "assert even_odd_count(9876543210) == (5, 5)",
+    "assert even_odd_count(-2468) == (4, 0)",
+    "assert even_odd_count(1020304050) == (5, 5)",
+    "assert even_odd_count(1122334455) == (5, 5)",
+    "assert even_odd_count(1) == (0, 1)"
+  ],
+  "raw": "```python\nassert even_odd_count(-12) == (1, 1)\nassert even_odd_count(123) == (1, 2)\nassert even_odd_count(0) == (1, 0)\nassert even_odd_count(2468) == (4, 0)\nassert even_odd_count(13579) == (0, 5)\nassert even_odd_count(1001) == (3, 1)\nassert even_odd_count(-13579) == (0, 5)\nassert even_odd_count(222222) == (6, 0)\nassert even_odd_count(111111) == (0, 6)\nassert even_odd_count(1234567890) == (5, 5)\nassert even_odd_count(9876543210) == (5, 5)\nassert even_odd_count(-2468) == (4, 0)\nassert even_odd_count(1020304050) == (5, 5)\nassert even_odd_count(1122334455) == (5, 5)\nassert even_odd_count(1) == (0, 1)\n```",
+  "prompt_tokens": 189,
+  "completion_tokens": 281
+}

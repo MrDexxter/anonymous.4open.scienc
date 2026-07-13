@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/49",
+  "asserts": [
+    "assert modp(3, 5) == 3",
+    "assert modp(1101, 101) == 2",
+    "assert modp(0, 101) == 1",
+    "assert modp(3, 11) == 8",
+    "assert modp(100, 101) == 1",
+    "assert modp(1, 2) == 0",
+    "assert modp(2, 3) == 1",
+    "assert modp(10, 17) == 15",
+    "assert modp(123456, 789) == 630",
+    "assert modp(1000, 1009) == 566",
+    "assert modp(5, 13) == 6",
+    "assert modp(7, 19) == 11",
+    "assert modp(10, 1000) == 24",
+    "assert modp(20, 23) == 16",
+    "assert modp(30, 31) == 1"
+  ],
+  "raw": "```python\nassert modp(3, 5) == 3\nassert modp(1101, 101) == 2\nassert modp(0, 101) == 1\nassert modp(3, 11) == 8\nassert modp(100, 101) == 1\nassert modp(1, 2) == 0\nassert modp(2, 3) == 1\nassert modp(10, 17) == 15\nassert modp(123456, 789) == 630\nassert modp(1000, 1009) == 566\nassert modp(5, 13) == 6\nassert modp(7, 19) == 11\nassert modp(10, 1000) == 24\nassert modp(20, 23) == 16\nassert modp(30, 31) == 1\n```",
+  "prompt_tokens": 235,
+  "completion_tokens": 245
+}

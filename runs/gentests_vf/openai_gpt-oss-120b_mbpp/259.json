@@ -1,0 +1,10 @@
+{
+  "task_id": "259",
+  "asserts": [
+    "assert maximize_elements((), ()) == ()",
+    "assert maximize_elements(((-5, 0),), ((-3, -1),)) == ((-3, 0),)"
+  ],
+  "raw": "```python\nassert maximize_elements(((1, 3), (4, 5), (2, 9), (1, 10)),\n                        ((6, 7), (3, 9), (1, 1), (7, 3))) == ((6, 7), (4, 9), (2, 9), (7, 10))\n\nassert maximize_elements((), ()) == ()\n\nassert maximize_elements(((-5, 0),), ((-3, -1),)) == ((-3, 0),)\n\nassert maximize_elements(((1, 2, 3), (4, 5, 6)),\n                        ((3, 1, 4), (2, 7, 5))) == ((3, 2, 4), (4, 7, 6))\n\nassert maximize_elements(((0, -2), (-5, 5)),\n                        ((-1, 0), (-5, -6))) == ((0, 0), (-5, 5))\n\nassert maximize_elements(((8, 9), (10, 11)),\n                        ((8, 9), (10, 11))) == ((8, 9), (10, 11))\n\nassert maximize_elements(((10, 20), (30, 40)),\n                        ((5, 15), (25, 35))) == ((10, 20), (30, 40))\n\nassert maximize_elements(((1, 2), (3, 4)),\n                        ((5, 6), (7, 8))) == ((5, 6), (7, 8))\n\nassert maximize_elements(((5,), (2,)),\n                        ((3,), (9,))) == ((5,), (9,))\n\nassert maximize_elements(((1000000, -1000000),),\n                        ((999999, -999999),)) == ((1000000, -999999),)\n\nassert maximize_elements(((1.5, 2.5), (3.1, 4.9)),\n                        ((1.4, 2.6), (3.2, 4.8))) == ((1.5, 2.6), (3.2, 4.9))\n\nassert maximize_elements(((1, 2.5), (3.0, 4)),\n                        ((2, 2.0), (2.5, 5.0))) == ((2, 2.5), (3.0, 5.0))\n\nassert maximize_elements(((-10, 20), (-30, 40)),\n                        ((-5, 15), (-35, 45))) == ((-5, 20), (-30, 45))\n\nassert maximize_elements(((1, 2), (3, 4), (5, 6), (7, 8), (9, 10)),\n                        ((0, 3), (4, 1), (5, 7), (6, 9), (10, 8))) == ((1, 3), (4, 4), (5, 7), (7, 9), (10, 10))\n\nassert maximize_elements(((1, 2, 3, 4), (5, 6, 7, 8)),\n                        ((0, 3, 2, 5), (6, 5, 8, 7))) == ((1, 3, 3, 5), (6, 6, 8, 8))\n```",
+  "prompt_tokens": 271,
+  "completion_tokens": 1736
+}

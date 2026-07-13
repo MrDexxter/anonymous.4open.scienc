@@ -1,0 +1,23 @@
+{
+  "task_id": "456",
+  "asserts": [
+    "assert reverse_string_list(['Red', 'Green', 'Blue', 'White', 'Black']) == ['deR', 'neerG', 'eulB', 'etihW', 'kcalB']",
+    "assert reverse_string_list([]) == []",
+    "assert reverse_string_list(['']) == ['']",
+    "assert reverse_string_list(['a']) == ['a']",
+    "assert reverse_string_list(['Hello World', '  leading', 'trailing  ']) == ['dlroW olleH', 'gnidael  ', '  gniliart']",
+    "assert reverse_string_list(['caf\u00e9', 'na\u00efve', '\u6771\u4eac']) == ['\u00e9fac', 'ev\u00efan', '\u4eac\u6771']",
+    "assert reverse_string_list(['12345', '00100']) == ['54321', '00100']",
+    "assert reverse_string_list(['madam', 'racecar']) == ['madam', 'racecar']",
+    "assert reverse_string_list(['test', 'test', '']) == ['tset', 'tset', '']",
+    "assert reverse_string_list(['!@#$', '^&*()']) == ['$#@!', ')(*&^']",
+    "assert reverse_string_list(['line1\\nline2', '\\tTab']) == ['2enil\\n1enil', 'baT\\t']",
+    "assert reverse_string_list(['\ud83d\ude00\ud83d\ude03\ud83d\ude04', '\ud83d\udc4d\ud83c\udffd']) == ['\ud83d\ude04\ud83d\ude03\ud83d\ude00', '\ud83c\udffd\ud83d\udc4d']",
+    "assert reverse_string_list(['a1b2c3', 'XYZ123']) == ['3c2b1a', '321ZYX']",
+    "assert reverse_string_list(['  spaced  ', 'noSpace']) == ['  decaps  ', 'ecapSOn']",
+    "assert reverse_string_list(['abcdefghijabcdefghijabcdefghij']) == ['jihgfedcbajihgfedcbajihgfedcba']"
+  ],
+  "raw": "```python\nassert reverse_string_list(['Red', 'Green', 'Blue', 'White', 'Black']) == ['deR', 'neerG', 'eulB', 'etihW', 'kcalB']\nassert reverse_string_list([]) == []\nassert reverse_string_list(['']) == ['']\nassert reverse_string_list(['a']) == ['a']\nassert reverse_string_list(['Hello World', '  leading', 'trailing  ']) == ['dlroW olleH', 'gnidael  ', '  gniliart']\nassert reverse_string_list(['caf\u00e9', 'na\u00efve', '\u6771\u4eac']) == ['\u00e9fac', 'ev\u00efan', '\u4eac\u6771']\nassert reverse_string_list(['12345', '00100']) == ['54321', '00100']\nassert reverse_string_list(['madam', 'racecar']) == ['madam', 'racecar']\nassert reverse_string_list(['test', 'test', '']) == ['tset', 'tset', '']\nassert reverse_string_list(['!@#$', '^&*()']) == ['$#@!', ')(*&^']\nassert reverse_string_list(['line1\\nline2', '\\tTab']) == ['2enil\\n1enil', 'baT\\t']\nassert reverse_string_list(['\ud83d\ude00\ud83d\ude03\ud83d\ude04', '\ud83d\udc4d\ud83c\udffd']) == ['\ud83d\ude04\ud83d\ude03\ud83d\ude00', '\ud83c\udffd\ud83d\udc4d']\nassert reverse_string_list(['a1b2c3', 'XYZ123']) == ['3c2b1a', '321ZYX']\nassert reverse_string_list(['  spaced  ', 'noSpace']) == ['  decaps  ', 'ecapSOn']\nassert reverse_string_list(['abcdefghijabcdefghijabcdefghij']) == ['jihgfedcbajihgfedcbajihgfedcba']\n```\n",
+  "prompt_tokens": 246,
+  "completion_tokens": 1398
+}

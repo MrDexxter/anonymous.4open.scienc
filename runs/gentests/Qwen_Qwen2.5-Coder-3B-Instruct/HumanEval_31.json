@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/31",
+  "asserts": [
+    "assert is_prime(6) == False",
+    "assert is_prime(101) == True",
+    "assert is_prime(11) == True",
+    "assert is_prime(13441) == True",
+    "assert is_prime(61) == True",
+    "assert is_prime(4) == False",
+    "assert is_prime(1) == False",
+    "assert is_prime(2) == True",
+    "assert is_prime(3) == True",
+    "assert is_prime(29) == True",
+    "assert is_prime(97) == True",
+    "assert is_prime(100) == False",
+    "assert is_prime(103) == True",
+    "assert is_prime(104) == False"
+  ],
+  "raw": "```python\nassert is_prime(6) == False\nassert is_prime(101) == True\nassert is_prime(11) == True\nassert is_prime(13441) == True\nassert is_prime(61) == True\nassert is_prime(4) == False\nassert is_prime(1) == False\nassert is_prime(2) == True\nassert is_prime(3) == True\nassert is_prime(29) == True\nassert is_prime(97) == True\nassert is_prime(100) == False\nassert is_prime(103) == True\nassert is_prime(104) == False\n```",
+  "prompt_tokens": 225,
+  "completion_tokens": 147
+}

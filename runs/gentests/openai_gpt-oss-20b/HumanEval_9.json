@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/9",
+  "asserts": [
+    "assert rolling_max([]) == []",
+    "assert rolling_max([5]) == [5]",
+    "assert rolling_max([3, 3, 3, 3]) == [3, 3, 3, 3]",
+    "assert rolling_max([1, 2, 3, 4]) == [1, 2, 3, 4]",
+    "assert rolling_max([4, 3, 2, 1]) == [4, 4, 4, 4]",
+    "assert rolling_max([1, 5, 2, 6, 3, 7]) == [1, 5, 5, 6, 6, 7]",
+    "assert rolling_max([-1, -2, -3, -4]) == [-1, -1, -1, -1]",
+    "assert rolling_max([-2, 0, 3, -1, 4]) == [-2, 0, 3, 3, 4]",
+    "assert rolling_max([0, 0, 0]) == [0, 0, 0]",
+    "assert rolling_max([1000000, 999999, 1000001]) == [1000000, 1000000, 1000001]",
+    "assert rolling_max([2, 2, 1, 2, 2]) == [2, 2, 2, 2, 2]",
+    "assert rolling_max([5, 4, 3, 6, 7]) == [5, 5, 5, 6, 7]",
+    "assert rolling_max([3, 1, 4, 1, 5, 9, 2, 6, 5]) == [3, 3, 4, 4, 5, 9, 9, 9, 9]",
+    "assert rolling_max([-5, 0, -1, 10, 0]) == [-5, 0, 0, 10, 10]",
+    "assert rolling_max([-1000000, 0, 1000000]) == [-1000000, 0, 1000000]"
+  ],
+  "raw": "```python\nassert rolling_max([]) == []\nassert rolling_max([5]) == [5]\nassert rolling_max([3, 3, 3, 3]) == [3, 3, 3, 3]\nassert rolling_max([1, 2, 3, 4]) == [1, 2, 3, 4]\nassert rolling_max([4, 3, 2, 1]) == [4, 4, 4, 4]\nassert rolling_max([1, 5, 2, 6, 3, 7]) == [1, 5, 5, 6, 6, 7]\nassert rolling_max([-1, -2, -3, -4]) == [-1, -1, -1, -1]\nassert rolling_max([-2, 0, 3, -1, 4]) == [-2, 0, 3, 3, 4]\nassert rolling_max([0, 0, 0]) == [0, 0, 0]\nassert rolling_max([1000000, 999999, 1000001]) == [1000000, 1000000, 1000001]\nassert rolling_max([2, 2, 1, 2, 2]) == [2, 2, 2, 2, 2]\nassert rolling_max([5, 4, 3, 6, 7]) == [5, 5, 5, 6, 7]\nassert rolling_max([3, 1, 4, 1, 5, 9, 2, 6, 5]) == [3, 3, 4, 4, 5, 9, 9, 9, 9]\nassert rolling_max([-5, 0, -1, 10, 0]) == [-5, 0, 0, 10, 10]\nassert rolling_max([-1000000, 0, 1000000]) == [-1000000, 0, 1000000]\n```",
+  "prompt_tokens": 275,
+  "completion_tokens": 1911
+}

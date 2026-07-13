@@ -1,0 +1,23 @@
+{
+  "task_id": "61",
+  "asserts": [
+    "assert count_Substrings('') == 0",
+    "assert count_Substrings('0') == 0",
+    "assert count_Substrings('1') == 1",
+    "assert count_Substrings('11') == 3",
+    "assert count_Substrings('111') == 6",
+    "assert count_Substrings('101') == 2",
+    "assert count_Substrings('12') == 1",
+    "assert count_Substrings('21') == 1",
+    "assert count_Substrings('112') == 3",
+    "assert count_Substrings('121') == 2",
+    "assert count_Substrings('222') == 0",
+    "assert count_Substrings('1100') == 3",
+    "assert count_Substrings('1110') == 6",
+    "assert count_Substrings('11111') == 15",
+    "assert count_Substrings('123456789') == 1"
+  ],
+  "raw": "```python\nassert count_Substrings('') == 0\nassert count_Substrings('0') == 0\nassert count_Substrings('1') == 1\nassert count_Substrings('11') == 3\nassert count_Substrings('111') == 6\nassert count_Substrings('101') == 2\nassert count_Substrings('12') == 1\nassert count_Substrings('21') == 1\nassert count_Substrings('112') == 3\nassert count_Substrings('121') == 2\nassert count_Substrings('222') == 0\nassert count_Substrings('1100') == 3\nassert count_Substrings('1110') == 6\nassert count_Substrings('11111') == 15\nassert count_Substrings('123456789') == 1\n```",
+  "prompt_tokens": 220,
+  "completion_tokens": 2045
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "113",
+  "asserts": [
+    "assert check_integer(\"python\") == False",
+    "assert check_integer(\"123\") == True",
+    "assert check_integer(\"-456\") == True",
+    "assert check_integer(\"+789\") == True",
+    "assert check_integer(\"0\") == True",
+    "assert check_integer(\"-0\") == True",
+    "assert check_integer(\"00123\") == True",
+    "assert check_integer(\" 123\") == False",
+    "assert check_integer(\"123 \") == False",
+    "assert check_integer(\"12.3\") == False",
+    "assert check_integer(\"1e3\") == False",
+    "assert check_integer(\"\") == False",
+    "assert check_integer(\"123abc\") == False",
+    "assert check_integer(\"\u0660\u0661\u0662\") == False",
+    "assert check_integer(\"2147483648\") == True"
+  ],
+  "raw": "```python\nassert check_integer(\"python\") == False\nassert check_integer(\"123\") == True\nassert check_integer(\"-456\") == True\nassert check_integer(\"+789\") == True\nassert check_integer(\"0\") == True\nassert check_integer(\"-0\") == True\nassert check_integer(\"00123\") == True\nassert check_integer(\" 123\") == False\nassert check_integer(\"123 \") == False\nassert check_integer(\"12.3\") == False\nassert check_integer(\"1e3\") == False\nassert check_integer(\"\") == False\nassert check_integer(\"123abc\") == False\nassert check_integer(\"\u0660\u0661\u0662\") == False\nassert check_integer(\"2147483648\") == True\n```",
+  "prompt_tokens": 207,
+  "completion_tokens": 638
+}

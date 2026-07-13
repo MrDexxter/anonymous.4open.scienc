@@ -1,0 +1,23 @@
+{
+  "task_id": "74",
+  "asserts": [
+    "assert is_samepatterns([\"red\",\"green\",\"green\"], [\"a\", \"b\", \"b\"]) == True",
+    "assert is_samepatterns([], []) == True",
+    "assert is_samepatterns([\"a\"], [\"x\"]) == True",
+    "assert is_samepatterns([\"a\",\"a\"], [\"x\",\"x\"]) == True",
+    "assert is_samepatterns([\"a\",\"a\"], [\"x\",\"y\"]) == False",
+    "assert is_samepatterns([\"a\",\"b\"], [\"x\",\"x\"]) == False",
+    "assert is_samepatterns([\"cat\",\"dog\",\"cat\",\"dog\"], [\"1\",\"2\",\"1\",\"2\"]) == True",
+    "assert is_samepatterns([\"cat\",\"dog\",\"dog\"], [\"1\",\"2\",\"1\"]) == False",
+    "assert is_samepatterns([1,2,2], [\"a\",\"b\",\"b\"]) == True",
+    "assert is_samepatterns([None, None, \"x\"], [\"a\",\"a\",\"b\"]) == True",
+    "assert is_samepatterns([\"a\",\"b\",\"c\"], [\"x\",\"x\",\"x\"]) == False",
+    "assert is_samepatterns([\"a\",\"b\",\"c\",\"a\"], [\"x\",\"y\",\"z\",\"x\"]) == True",
+    "assert is_samepatterns([\"a\",\"b\",\"c\",\"a\"], [\"x\",\"y\",\"z\",\"y\"]) == False",
+    "assert is_samepatterns([\"a\",\"b\",\"c\"], [\"x\",\"y\"]) == False",
+    "assert is_samepatterns([\"a\",\"b\",\"b\",\"c\"], [\"x\",\"y\",\"y\",\"z\"]) == True"
+  ],
+  "raw": "```python\nassert is_samepatterns([\"red\",\"green\",\"green\"], [\"a\", \"b\", \"b\"]) == True\nassert is_samepatterns([], []) == True\nassert is_samepatterns([\"a\"], [\"x\"]) == True\nassert is_samepatterns([\"a\",\"a\"], [\"x\",\"x\"]) == True\nassert is_samepatterns([\"a\",\"a\"], [\"x\",\"y\"]) == False\nassert is_samepatterns([\"a\",\"b\"], [\"x\",\"x\"]) == False\nassert is_samepatterns([\"cat\",\"dog\",\"cat\",\"dog\"], [\"1\",\"2\",\"1\",\"2\"]) == True\nassert is_samepatterns([\"cat\",\"dog\",\"dog\"], [\"1\",\"2\",\"1\"]) == False\nassert is_samepatterns([1,2,2], [\"a\",\"b\",\"b\"]) == True\nassert is_samepatterns([None, None, \"x\"], [\"a\",\"a\",\"b\"]) == True\nassert is_samepatterns([\"a\",\"b\",\"c\"], [\"x\",\"x\",\"x\"]) == False\nassert is_samepatterns([\"a\",\"b\",\"c\",\"a\"], [\"x\",\"y\",\"z\",\"x\"]) == True\nassert is_samepatterns([\"a\",\"b\",\"c\",\"a\"], [\"x\",\"y\",\"z\",\"y\"]) == False\nassert is_samepatterns([\"a\",\"b\",\"c\"], [\"x\",\"y\"]) == False\nassert is_samepatterns([\"a\",\"b\",\"b\",\"c\"], [\"x\",\"y\",\"y\",\"z\"]) == True\n```",
+  "prompt_tokens": 226,
+  "completion_tokens": 1403
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/28",
+  "asserts": [
+    "assert concatenate([]) == ''",
+    "assert concatenate(['a']) == 'a'",
+    "assert concatenate(['ab']) == 'ab'",
+    "assert concatenate(['abc']) == 'abc'",
+    "assert concatenate(['a', 'b']) == 'ab'",
+    "assert concatenate(['a', 'b', 'c']) == 'abc'",
+    "assert concatenate(['hello', 'world']) == 'helloworld'",
+    "assert concatenate(['Python', 'is', 'awesome']) == 'Pythonisawesome'",
+    "assert concatenate(['123', '456', '789']) == '123456789'",
+    "assert concatenate(['a', '', 'c']) == 'ac'",
+    "assert concatenate(['', 'b', '']) == 'b'",
+    "assert concatenate(['', '', '']) == ''",
+    "assert concatenate(['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z']) == 'abcdefghijklmnopqrstuvwxyz'",
+    "assert concatenate(['1', '2', '3', '4', '5', '6', '7', '8', '9', '0']) == '1234567890'",
+    "assert concatenate(['!@#$%^&*()']) == '!@#$%^&*()'"
+  ],
+  "raw": "```python\nassert concatenate([]) == ''\nassert concatenate(['a']) == 'a'\nassert concatenate(['ab']) == 'ab'\nassert concatenate(['abc']) == 'abc'\nassert concatenate(['a', 'b']) == 'ab'\nassert concatenate(['a', 'b', 'c']) == 'abc'\nassert concatenate(['hello', 'world']) == 'helloworld'\nassert concatenate(['Python', 'is', 'awesome']) == 'Pythonisawesome'\nassert concatenate(['123', '456', '789']) == '123456789'\nassert concatenate(['a', '', 'c']) == 'ac'\nassert concatenate(['', 'b', '']) == 'b'\nassert concatenate(['', '', '']) == ''\nassert concatenate(['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z']) == 'abcdefghijklmnopqrstuvwxyz'\nassert concatenate(['1', '2', '3', '4', '5', '6', '7', '8', '9', '0']) == '1234567890'\nassert concatenate(['!@#$%^&*()']) == '!@#$%^&*()'\n```",
+  "prompt_tokens": 175,
+  "completion_tokens": 308
+}

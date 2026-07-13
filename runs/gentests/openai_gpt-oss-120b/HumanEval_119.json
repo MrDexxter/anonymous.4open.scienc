@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/119",
+  "asserts": [
+    "assert match_parens(['()(', ')']) == 'Yes'",
+    "assert match_parens([')', ')']) == 'No'",
+    "assert match_parens(['(', ')']) == 'Yes'",
+    "assert match_parens(['', '']) == 'Yes'",
+    "assert match_parens(['(((', ')))']) == 'Yes'",
+    "assert match_parens(['()))', '(']) == 'No'",
+    "assert match_parens([')(', '(']) == 'No'",
+    "assert match_parens(['(()', '())']) == 'Yes'",
+    "assert match_parens(['(()', '())(']) == 'No'",
+    "assert match_parens(['))((', '']) == 'No'",
+    "assert match_parens(['()()', '']) == 'Yes'",
+    "assert match_parens(['(()())', '(()())']) == 'Yes'",
+    "assert match_parens(['(()', ')']) == 'Yes'",
+    "assert match_parens(['())', '(']) == 'No'",
+    "assert match_parens(['((()))', ')(']) == 'No'"
+  ],
+  "raw": "```python\nassert match_parens(['()(', ')']) == 'Yes'\nassert match_parens([')', ')']) == 'No'\nassert match_parens(['(', ')']) == 'Yes'\nassert match_parens(['', '']) == 'Yes'\nassert match_parens(['(((', ')))']) == 'Yes'\nassert match_parens(['()))', '(']) == 'No'\nassert match_parens([')(', '(']) == 'No'\nassert match_parens(['(()', '())']) == 'Yes'\nassert match_parens(['(()', '())(']) == 'No'\nassert match_parens(['))((', '']) == 'No'\nassert match_parens(['()()', '']) == 'Yes'\nassert match_parens(['(()())', '(()())']) == 'Yes'\nassert match_parens(['(()', ')']) == 'Yes'\nassert match_parens(['())', '(']) == 'No'\nassert match_parens(['((()))', ')(']) == 'No'\n```",
+  "prompt_tokens": 343,
+  "completion_tokens": 1289
+}

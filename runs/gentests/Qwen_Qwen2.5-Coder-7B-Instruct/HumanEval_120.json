@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/120",
+  "asserts": [
+    "assert maximum([1, 2, 3, 4, 5], 3) == [3, 4, 5]",
+    "assert maximum([-1, -2, -3, -4, -5], 2) == [-3, -4]",
+    "assert maximum([7, 7, 7, 7], 4) == [7, 7, 7, 7]",
+    "assert maximum([0, 0, 0, 0], 0) == []",
+    "assert maximum([], 0) == []",
+    "assert maximum([10], 1) == [10]",
+    "assert maximum([10, 20], 1) == [20]",
+    "assert maximum([10, 20, 30, 40, 50], 5) == [10, 20, 30, 40, 50]",
+    "assert maximum([10, 20, 30, 40, 50], 1) == [50]",
+    "assert maximum([5, 1, 8, 9, 3, 6], 4) == [3, 5, 6, 8]",
+    "assert maximum([-10, -20, -30, -40, -50], 3) == [-30, -40, -50]",
+    "assert maximum([1, 2, 3, 4, 5], 10) == [1, 2, 3, 4, 5]",
+    "assert maximum([1, 2, 3, 4, 5], -1) == []",
+    "assert maximum([1, 2, 3, 4, 5], 2) == [4, 5]"
+  ],
+  "raw": "```python\nassert maximum([1, 2, 3, 4, 5], 3) == [3, 4, 5]\nassert maximum([-1, -2, -3, -4, -5], 2) == [-3, -4]\nassert maximum([7, 7, 7, 7], 4) == [7, 7, 7, 7]\nassert maximum([0, 0, 0, 0], 0) == []\nassert maximum([], 0) == []\nassert maximum([10], 1) == [10]\nassert maximum([10, 20], 1) == [20]\nassert maximum([10, 20, 30, 40, 50], 5) == [10, 20, 30, 40, 50]\nassert maximum([10, 20, 30, 40, 50], 1) == [50]\nassert maximum([5, 1, 8, 9, 3, 6], 4) == [3, 5, 6, 8]\nassert maximum([-10, -20, -30, -40, -50], 3) == [-30, -40, -50]\nassert maximum([1, 2, 3, 4, 5], 10) == [1, 2, 3, 4, 5]\nassert maximum([1, 2, 3, 4, 5], -1) == []\nassert maximum([1, 2, 3, 4, 5], 2) == [4, 5]\n```",
+  "prompt_tokens": 340,
+  "completion_tokens": 387
+}

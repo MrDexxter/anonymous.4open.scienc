@@ -1,0 +1,23 @@
+{
+  "task_id": "65",
+  "asserts": [
+    "assert recursive_list_sum(([1, 2, [3, 4], [5, 6]])) == 21",
+    "assert recursive_list_sum([]) == 0",
+    "assert recursive_list_sum([[], [[]], [[[]]]]) == 0",
+    "assert recursive_list_sum([42]) == 42",
+    "assert recursive_list_sum([-1, [-2, -3], 4]) == -2",
+    "assert recursive_list_sum([1.5, [2, 3.5], 4]) == 11.0",
+    "assert recursive_list_sum([1, [2, [3, [4, [5]]]]]) == 15",
+    "assert recursive_list_sum([10**6, [10**6, [10**6]]]) == 3000000",
+    "assert recursive_list_sum([True, [False, True]]) == 2",
+    "assert recursive_list_sum([0, [0, [0]]]) == 0",
+    "assert recursive_list_sum([-5, 0, [5]]) == 0",
+    "assert recursive_list_sum([[1, 2, 3]]) == 6",
+    "assert recursive_list_sum([1,2,3,4,5,6,7,8,9,10]) == 55",
+    "assert recursive_list_sum([[], [1, [], [2, []]], 3]) == 6",
+    "assert recursive_list_sum([-1.5, [-2.5, 4.0]]) == 0.0"
+  ],
+  "raw": "```python\nassert recursive_list_sum(([1, 2, [3, 4], [5, 6]])) == 21\nassert recursive_list_sum([]) == 0\nassert recursive_list_sum([[], [[]], [[[]]]]) == 0\nassert recursive_list_sum([42]) == 42\nassert recursive_list_sum([-1, [-2, -3], 4]) == -2\nassert recursive_list_sum([1.5, [2, 3.5], 4]) == 11.0\nassert recursive_list_sum([1, [2, [3, [4, [5]]]]]) == 15\nassert recursive_list_sum([10**6, [10**6, [10**6]]]) == 3000000\nassert recursive_list_sum([True, [False, True]]) == 2\nassert recursive_list_sum([0, [0, [0]]]) == 0\nassert recursive_list_sum([-5, 0, [5]]) == 0\nassert recursive_list_sum([[1, 2, 3]]) == 6\nassert recursive_list_sum([1,2,3,4,5,6,7,8,9,10]) == 55\nassert recursive_list_sum([[], [1, [], [2, []]], 3]) == 6\nassert recursive_list_sum([-1.5, [-2.5, 4.0]]) == 0.0\n```",
+  "prompt_tokens": 224,
+  "completion_tokens": 1065
+}

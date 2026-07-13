@@ -1,0 +1,23 @@
+{
+  "task_id": "96",
+  "asserts": [
+    "assert divisor(15) == 4",
+    "assert divisor(1) == 1",
+    "assert divisor(2) == 2",
+    "assert divisor(3) == 2",
+    "assert divisor(4) == 3",
+    "assert divisor(6) == 4",
+    "assert divisor(12) == 6",
+    "assert divisor(16) == 5",
+    "assert divisor(18) == 6",
+    "assert divisor(25) == 3",
+    "assert divisor(36) == 9",
+    "assert divisor(49) == 3",
+    "assert divisor(60) == 12",
+    "assert divisor(97) == 2",
+    "assert divisor(360) == 24"
+  ],
+  "raw": "```python\nassert divisor(15) == 4\nassert divisor(1) == 1\nassert divisor(2) == 2\nassert divisor(3) == 2\nassert divisor(4) == 3\nassert divisor(6) == 4\nassert divisor(12) == 6\nassert divisor(16) == 5\nassert divisor(18) == 6\nassert divisor(25) == 3\nassert divisor(36) == 9\nassert divisor(49) == 3\nassert divisor(60) == 12\nassert divisor(97) == 2\nassert divisor(360) == 24\n```",
+  "prompt_tokens": 209,
+  "completion_tokens": 904
+}

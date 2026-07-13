@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/98",
+  "asserts": [
+    "assert count_upper('') == 0",
+    "assert count_upper('A') == 1",
+    "assert count_upper('b') == 0",
+    "assert count_upper('Ab') == 1",
+    "assert count_upper('aB') == 0",
+    "assert count_upper('AEIOU') == 3",
+    "assert count_upper('aEiOu') == 0",
+    "assert count_upper('XAXAX') == 0",
+    "assert count_upper('A!E@I#O$U%') == 5",
+    "assert count_upper('abcDEFghiJKL') == 1",
+    "assert count_upper('UuUuU') == 3",
+    "assert count_upper('123AEIOU456') == 2",
+    "assert count_upper('AeIoU') == 3",
+    "assert count_upper('BBBBB') == 0",
+    "assert count_upper('AaEeIiOoUu') == 5"
+  ],
+  "raw": "```python\nassert count_upper('') == 0\nassert count_upper('A') == 1\nassert count_upper('b') == 0\nassert count_upper('Ab') == 1\nassert count_upper('aB') == 0\nassert count_upper('AEIOU') == 3\nassert count_upper('aEiOu') == 0\nassert count_upper('XAXAX') == 0\nassert count_upper('A!E@I#O$U%') == 5\nassert count_upper('abcDEFghiJKL') == 1\nassert count_upper('UuUuU') == 3\nassert count_upper('123AEIOU456') == 2\nassert count_upper('AeIoU') == 3\nassert count_upper('BBBBB') == 0\nassert count_upper('AaEeIiOoUu') == 5\n```",
+  "prompt_tokens": 248,
+  "completion_tokens": 985
+}

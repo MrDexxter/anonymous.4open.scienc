@@ -1,0 +1,9 @@
+{
+  "task_id": "HumanEval/101",
+  "asserts": [
+    "assert words_string(\"Hi, my name is John\") == [\"Hi\", \"my\", \"name\", \"is\", \"John\"]"
+  ],
+  "raw": "```python\nassert words_string(\"Hi, my name is John\") == [\"Hi\", \"my\", \"name\", \"is\", \"John\"]\nassert words_string(\"",
+  "prompt_tokens": 292,
+  "completion_tokens": 1024
+}

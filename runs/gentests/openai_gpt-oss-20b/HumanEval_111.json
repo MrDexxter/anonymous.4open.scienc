@@ -1,0 +1,12 @@
+{
+  "task_id": "HumanEval/111",
+  "asserts": [
+    "assert histogram('') == {}",
+    "assert histogram('a') == {'a': 1}",
+    "assert histogram('a b') == {'a': 1, 'b': 1}",
+    "assert histogram('a a a') == {'a': 3}"
+  ],
+  "raw": "```python\nassert histogram('') == {}\nassert histogram('a') == {'a': 1}\nassert histogram('a b') == {'a': 1, 'b': 1}\nassert histogram('a a a') == {'a': 3}\nassert histogram('a b b a') == {'a':",
+  "prompt_tokens": 326,
+  "completion_tokens": 1024
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "478",
+  "asserts": [
+    "assert remove_lowercase(\"PYTHon\") == \"PYTH\"",
+    "assert remove_lowercase(\"\") == \"\"",
+    "assert remove_lowercase(\"python\") == \"\"",
+    "assert remove_lowercase(\"PYTHON\") == \"PYTHON\"",
+    "assert remove_lowercase(\"AbCdeF\") == \"ACF\"",
+    "assert remove_lowercase(\"Hello-World!\") == \"H-W!\"",
+    "assert remove_lowercase(\"A1b2C3d4\") == \"A1C3\"",
+    "assert remove_lowercase(\"A b C d\") == \"A  C \"",
+    "assert remove_lowercase(\"12345\") == \"12345\"",
+    "assert remove_lowercase(\"!@# $%^\") == \"!@# $%^\"",
+    "assert remove_lowercase(\"MixedCASEwithLOWERlower\") == \"MCASELOWER\"",
+    "assert remove_lowercase(\"\\nABC\\ndef\") == \"\\nABC\\n\"",
+    "assert remove_lowercase(\"UpperCASE123lower\") == \"UCASE123\"",
+    "assert remove_lowercase(\"   spaced   \") == \"      \"",
+    "assert remove_lowercase(\"CamelCase_With-Mixed123\") == \"CC_W-M123\""
+  ],
+  "raw": "```python\nassert remove_lowercase(\"PYTHon\") == \"PYTH\"\nassert remove_lowercase(\"\") == \"\"\nassert remove_lowercase(\"python\") == \"\"\nassert remove_lowercase(\"PYTHON\") == \"PYTHON\"\nassert remove_lowercase(\"AbCdeF\") == \"ACF\"\nassert remove_lowercase(\"Hello-World!\") == \"H-W!\"\nassert remove_lowercase(\"A1b2C3d4\") == \"A1C3\"\nassert remove_lowercase(\"A b C d\") == \"A  C \"\nassert remove_lowercase(\"12345\") == \"12345\"\nassert remove_lowercase(\"!@# $%^\") == \"!@# $%^\"\nassert remove_lowercase(\"MixedCASEwithLOWERlower\") == \"MCASELOWER\"\nassert remove_lowercase(\"\\nABC\\ndef\") == \"\\nABC\\n\"\nassert remove_lowercase(\"UpperCASE123lower\") == \"UCASE123\"\nassert remove_lowercase(\"   spaced   \") == \"      \"\nassert remove_lowercase(\"CamelCase_With-Mixed123\") == \"CC_W-M123\"\n```",
+  "prompt_tokens": 213,
+  "completion_tokens": 2132
+}

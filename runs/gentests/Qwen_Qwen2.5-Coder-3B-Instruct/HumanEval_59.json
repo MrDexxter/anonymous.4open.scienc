@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/59",
+  "asserts": [
+    "assert largest_prime_factor(13195) == 29",
+    "assert largest_prime_factor(2048) == 2",
+    "assert largest_prime_factor(600851475143) == 6857",
+    "assert largest_prime_factor(91) == 7",
+    "assert largest_prime_factor(49) == 7",
+    "assert largest_prime_factor(100) == 5",
+    "assert largest_prime_factor(143) == 11",
+    "assert largest_prime_factor(169) == 13",
+    "assert largest_prime_factor(2310) == 13",
+    "assert largest_prime_factor(441) == 21",
+    "assert largest_prime_factor(121) == 11",
+    "assert largest_prime_factor(1000) == 5",
+    "assert largest_prime_factor(2000) == 5",
+    "assert largest_prime_factor(3000) == 5",
+    "assert largest_prime_factor(4000) == 5"
+  ],
+  "raw": "```python\nassert largest_prime_factor(13195) == 29\nassert largest_prime_factor(2048) == 2\nassert largest_prime_factor(600851475143) == 6857\nassert largest_prime_factor(91) == 7\nassert largest_prime_factor(49) == 7\nassert largest_prime_factor(100) == 5\nassert largest_prime_factor(143) == 11\nassert largest_prime_factor(169) == 13\nassert largest_prime_factor(2310) == 13\nassert largest_prime_factor(441) == 21\nassert largest_prime_factor(121) == 11\nassert largest_prime_factor(1000) == 5\nassert largest_prime_factor(2000) == 5\nassert largest_prime_factor(3000) == 5\nassert largest_prime_factor(4000) == 5\n```",
+  "prompt_tokens": 191,
+  "completion_tokens": 224
+}

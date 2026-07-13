@@ -1,0 +1,23 @@
+{
+  "task_id": "64",
+  "asserts": [
+    "assert subject_marks([('English', 88), ('Science', 90), ('Maths', 97), ('Social sciences', 82)]) == [('Social sciences', 82), ('English', 88), ('Science', 90), ('Maths', 97)]",
+    "assert subject_marks([]) == []",
+    "assert subject_marks([('History', 75)]) == [('History', 75)]",
+    "assert subject_marks([('Art', 50), ('Biology', 60), ('Chemistry', 70)]) == [('Art', 50), ('Biology', 60), ('Chemistry', 70)]",
+    "assert subject_marks([('Physics', 100), ('Chem', 90), ('Bio', 80)]) == [('Bio', 80), ('Chem', 90), ('Physics', 100)]",
+    "assert subject_marks([('A', 80), ('B', 70), ('C', 80), ('D', 70)]) == [('B', 70), ('D', 70), ('A', 80), ('C', 80)]",
+    "assert subject_marks([('X', -10), ('Y', -20), ('Z', 0)]) == [('Y', -20), ('X', -10), ('Z', 0)]",
+    "assert subject_marks([('P', 0), ('Q', 0), ('R', 5)]) == [('P', 0), ('Q', 0), ('R', 5)]",
+    "assert subject_marks([('M', -5), ('N', 5), ('O', -1), ('P', 3)]) == [('M', -5), ('O', -1), ('P', 3), ('N', 5)]",
+    "assert subject_marks([('big1', 1000000), ('big2', 999999), ('big3', 1000001)]) == [('big2', 999999), ('big1', 1000000), ('big3', 1000001)]",
+    "assert subject_marks([('f1', 88.5), ('f2', 88.2), ('f3', 88.7)]) == [('f2', 88.2), ('f1', 88.5), ('f3', 88.7)]",
+    "assert subject_marks([('a', 50), ('b', 50), ('c', 40), ('d', 40)]) == [('c', 40), ('d', 40), ('a', 50), ('b', 50)]",
+    "assert subject_marks([('Math', 90), ('Math', 80), ('Science', 85)]) == [('Math', 80), ('Science', 85), ('Math', 90)]",
+    "assert subject_marks([(1, 30), (2, 20), (3, 40)]) == [(2, 20), (1, 30), (3, 40)]",
+    "assert subject_marks([('s1', 55), ('s2', 23), ('s3', 78), ('s4', 23), ('s5', 99), ('s6', 0), ('s7', 55), ('s8', -10), ('s9', 78), ('s10', 55)]) == [('s8', -10), ('s6', 0), ('s2', 23), ('s4', 23), ('s1', 55), ('s7', 55), ('s10', 55), ('s3', 78), ('s9', 78), ('s5', 99)]"
+  ],
+  "raw": "```python\nassert subject_marks([('English', 88), ('Science', 90), ('Maths', 97), ('Social sciences', 82)]) == [('Social sciences', 82), ('English', 88), ('Science', 90), ('Maths', 97)]\nassert subject_marks([]) == []\nassert subject_marks([('History', 75)]) == [('History', 75)]\nassert subject_marks([('Art', 50), ('Biology', 60), ('Chemistry', 70)]) == [('Art', 50), ('Biology', 60), ('Chemistry', 70)]\nassert subject_marks([('Physics', 100), ('Chem', 90), ('Bio', 80)]) == [('Bio', 80), ('Chem', 90), ('Physics', 100)]\nassert subject_marks([('A', 80), ('B', 70), ('C', 80), ('D', 70)]) == [('B', 70), ('D', 70), ('A', 80), ('C', 80)]\nassert subject_marks([('X', -10), ('Y', -20), ('Z', 0)]) == [('Y', -20), ('X', -10), ('Z', 0)]\nassert subject_marks([('P', 0), ('Q', 0), ('R', 5)]) == [('P', 0), ('Q', 0), ('R', 5)]\nassert subject_marks([('M', -5), ('N', 5), ('O', -1), ('P', 3)]) == [('M', -5), ('O', -1), ('P', 3), ('N', 5)]\nassert subject_marks([('big1', 1000000), ('big2', 999999), ('big3', 1000001)]) == [('big2', 999999), ('big1', 1000000), ('big3', 1000001)]\nassert subject_marks([('f1', 88.5), ('f2', 88.2), ('f3', 88.7)]) == [('f2', 88.2), ('f1', 88.5), ('f3', 88.7)]\nassert subject_marks([('a', 50), ('b', 50), ('c', 40), ('d', 40)]) == [('c', 40), ('d', 40), ('a', 50), ('b', 50)]\nassert subject_marks([('Math', 90), ('Math', 80), ('Science', 85)]) == [('Math', 80), ('Science', 85), ('Math', 90)]\nassert subject_marks([(1, 30), (2, 20), (3, 40)]) == [(2, 20), (1, 30), (3, 40)]\nassert subject_marks([('s1', 55), ('s2', 23), ('s3', 78), ('s4', 23), ('s5', 99), ('s6', 0), ('s7', 55), ('s8', -10), ('s9', 78), ('s10', 55)]) == [('s8', -10), ('s6', 0), ('s2', 23), ('s4', 23), ('s1', 55), ('s7', 55), ('s10', 55), ('s3', 78), ('s9', 78), ('s5', 99)]\n```",
+  "prompt_tokens": 261,
+  "completion_tokens": 2043
+}

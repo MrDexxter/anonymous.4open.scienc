@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/81",
+  "asserts": [
+    "assert numerical_letter_grade([4.0]) == ['A+']",
+    "assert numerical_letter_grade([3.9, 3.8]) == ['A', 'A']",
+    "assert numerical_letter_grade([3.7, 3.5, 3.4]) == ['A-', 'A-', 'A-']",
+    "assert numerical_letter_grade([3.3, 3.2, 3.0]) == ['B+', 'B+', 'B']",
+    "assert numerical_letter_grade([2.7, 2.6, 2.5]) == ['B', 'B-', 'B-']",
+    "assert numerical_letter_grade([2.3, 2.2, 2.0]) == ['C+', 'C+', 'C']",
+    "assert numerical_letter_grade([1.7, 1.6, 1.4]) == ['C', 'C-', 'C-']",
+    "assert numerical_letter_grade([1.3, 1.2, 1.0]) == ['D+', 'D+', 'D']",
+    "assert numerical_letter_grade([0.7, 0.6, 0.1]) == ['D', 'D-', 'D-']",
+    "assert numerical_letter_grade([0.0]) == ['E']",
+    "assert numerical_letter_grade([4.0, 3.7, 3.3, 3.0, 2.7, 2.3, 2.0, 1.7, 1.3, 1.0, 0.7, 0.0]) == ['A+', 'A-', 'B+', 'B', 'B', 'C+', 'C', 'C', 'D+', 'D', 'D', 'E']",
+    "assert numerical_letter_grade([3.85, 2.15, 0.05]) == ['A', 'C+', 'D-']",
+    "assert numerical_letter_grade([0.0, 0.0, 0.0]) == ['E', 'E', 'E']",
+    "assert numerical_letter_grade([]) == []",
+    "assert numerical_letter_grade([2.999, 1.001, 0.999]) == ['B', 'D+', 'D']"
+  ],
+  "raw": "```python\nassert numerical_letter_grade([4.0]) == ['A+']\nassert numerical_letter_grade([3.9, 3.8]) == ['A', 'A']\nassert numerical_letter_grade([3.7, 3.5, 3.4]) == ['A-', 'A-', 'A-']\nassert numerical_letter_grade([3.3, 3.2, 3.0]) == ['B+', 'B+', 'B']\nassert numerical_letter_grade([2.7, 2.6, 2.5]) == ['B', 'B-', 'B-']\nassert numerical_letter_grade([2.3, 2.2, 2.0]) == ['C+', 'C+', 'C']\nassert numerical_letter_grade([1.7, 1.6, 1.4]) == ['C', 'C-', 'C-']\nassert numerical_letter_grade([1.3, 1.2, 1.0]) == ['D+', 'D+', 'D']\nassert numerical_letter_grade([0.7, 0.6, 0.1]) == ['D', 'D-', 'D-']\nassert numerical_letter_grade([0.0]) == ['E']\nassert numerical_letter_grade([4.0, 3.7, 3.3, 3.0, 2.7, 2.3, 2.0, 1.7, 1.3, 1.0, 0.7, 0.0]) == ['A+', 'A-', 'B+', 'B', 'B', 'C+', 'C', 'C', 'D+', 'D', 'D', 'E']\nassert numerical_letter_grade([3.85, 2.15, 0.05]) == ['A', 'C+', 'D-']\nassert numerical_letter_grade([0.0, 0.0, 0.0]) == ['E', 'E', 'E']\nassert numerical_letter_grade([]) == []\nassert numerical_letter_grade([2.999, 1.001, 0.999]) == ['B', 'D+', 'D']\n```",
+  "prompt_tokens": 449,
+  "completion_tokens": 2576
+}

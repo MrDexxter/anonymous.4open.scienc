@@ -1,0 +1,16 @@
+{
+  "task_id": "HumanEval/50",
+  "asserts": [
+    "assert decode_shift(\"abc\") == \"xyz\"",
+    "assert decode_shift(\"xyz\") == \"abc\"",
+    "assert decode_shift(\"hello\") == \"ebiil\"",
+    "assert decode_shift(\"world\") == \"asvph\"",
+    "assert decode_shift(\"Python\") == \"Xqjxqf\"",
+    "assert decode_shift(\"Decode\") == \"Gnffkz\"",
+    "assert decode_shift(\"Shift\") == \"Ujwvq\"",
+    "assert decode_shift(\"Encode\") == \"Gnffkz\""
+  ],
+  "raw": "```python\nassert decode_shift(\"abc\") == \"xyz\"\nassert decode_shift(\"xyz\") == \"abc\"\nassert decode_shift(\"hello\") == \"ebiil\"\nassert decode_shift(\"world\") == \"asvph\"\nassert decode_shift(\"Python\") == \"Xqjxqf\"\nassert decode_shift(\"Decode\") == \"Gnffkz\"\nassert decode_shift(\"Shift\") == \"Ujwvq\"\nassert decode_shift(\"Encode\") == \"Gnffkz\"\nassert decode_shift(\"Decode\") == \"Gnffkz\"\nassert decode_shift(\"Shift\") == \"Ujwvq\"\nassert decode_shift(\"Encode\") == \"Gnffkz\"\nassert decode_shift(\"Decode\") == \"Gnffkz\"\nassert decode_shift(\"Shift\") == \"Ujwvq\"\nassert decode_shift(\"Encode\") == \"Gnffkz\"\nassert decode_shift(\"Decode\") == \"Gnffkz\"\n```",
+  "prompt_tokens": 210,
+  "completion_tokens": 204
+}

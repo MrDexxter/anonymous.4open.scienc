@@ -1,0 +1,23 @@
+{
+  "task_id": "257",
+  "asserts": [
+    "assert swap_numbers(10, 20) == (20, 10)",
+    "assert swap_numbers(-5, 3) == (3, -5)",
+    "assert swap_numbers(0, 0) == (0, 0)",
+    "assert swap_numbers(1.5, 2.5) == (2.5, 1.5)",
+    "assert swap_numbers(-2.75, 0) == (0, -2.75)",
+    "assert swap_numbers(1000000, -1000000) == (-1000000, 1000000)",
+    "assert swap_numbers(42, 42) == (42, 42)",
+    "assert swap_numbers(3.14159, 2.71828) == (2.71828, 3.14159)",
+    "assert swap_numbers(-0.0, 0.0) == (0.0, -0.0)",
+    "assert swap_numbers(2**31, -2**31) == (-2**31, 2**31)",
+    "assert swap_numbers(1e-10, -1e-10) == (-1e-10, 1e-10)",
+    "assert swap_numbers(999999999999999999, 1) == (1, 999999999999999999)",
+    "assert swap_numbers(-123456789, 987654321) == (987654321, -123456789)",
+    "assert swap_numbers(0.0, -5) == (-5, 0.0)",
+    "assert swap_numbers(7, 3.0) == (3.0, 7)"
+  ],
+  "raw": "```python\nassert swap_numbers(10, 20) == (20, 10)\nassert swap_numbers(-5, 3) == (3, -5)\nassert swap_numbers(0, 0) == (0, 0)\nassert swap_numbers(1.5, 2.5) == (2.5, 1.5)\nassert swap_numbers(-2.75, 0) == (0, -2.75)\nassert swap_numbers(1000000, -1000000) == (-1000000, 1000000)\nassert swap_numbers(42, 42) == (42, 42)\nassert swap_numbers(3.14159, 2.71828) == (2.71828, 3.14159)\nassert swap_numbers(-0.0, 0.0) == (0.0, -0.0)\nassert swap_numbers(2**31, -2**31) == (-2**31, 2**31)\nassert swap_numbers(1e-10, -1e-10) == (-1e-10, 1e-10)\nassert swap_numbers(999999999999999999, 1) == (1, 999999999999999999)\nassert swap_numbers(-123456789, 987654321) == (987654321, -123456789)\nassert swap_numbers(0.0, -5) == (-5, 0.0)\nassert swap_numbers(7, 3.0) == (3.0, 7)\n```",
+  "prompt_tokens": 220,
+  "completion_tokens": 928
+}

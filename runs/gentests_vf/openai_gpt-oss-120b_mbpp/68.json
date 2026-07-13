@@ -1,0 +1,23 @@
+{
+  "task_id": "68",
+  "asserts": [
+    "assert is_Monotonic([6, 5, 4, 4]) == True",
+    "assert is_Monotonic([1, 2, 2, 3]) == True",
+    "assert is_Monotonic([10, 9, 8, 7, 6]) == True",
+    "assert is_Monotonic([5]) == True",
+    "assert is_Monotonic([]) == True",
+    "assert is_Monotonic([3, 3, 3, 3]) == True",
+    "assert is_Monotonic([1, 3, 2, 4]) == False",
+    "assert is_Monotonic([-5, -4, -4, -2, 0]) == True",
+    "assert is_Monotonic([1000000, 999999, 999999, 0]) == True",
+    "assert is_Monotonic([0.1, 0.2, 0.2, 0.3]) == True",
+    "assert is_Monotonic([0.5, 0.4, 0.4, 0.3]) == True",
+    "assert is_Monotonic([1, 2, 1, 0]) == False",
+    "assert is_Monotonic([2, 2, 2, 1, 0]) == True",
+    "assert is_Monotonic([1, 1, 2, 2, 1]) == False",
+    "assert is_Monotonic([-10, -20, -30, -30, -40]) == True"
+  ],
+  "raw": "```python\nassert is_Monotonic([6, 5, 4, 4]) == True\nassert is_Monotonic([1, 2, 2, 3]) == True\nassert is_Monotonic([10, 9, 8, 7, 6]) == True\nassert is_Monotonic([5]) == True\nassert is_Monotonic([]) == True\nassert is_Monotonic([3, 3, 3, 3]) == True\nassert is_Monotonic([1, 3, 2, 4]) == False\nassert is_Monotonic([-5, -4, -4, -2, 0]) == True\nassert is_Monotonic([1000000, 999999, 999999, 0]) == True\nassert is_Monotonic([0.1, 0.2, 0.2, 0.3]) == True\nassert is_Monotonic([0.5, 0.4, 0.4, 0.3]) == True\nassert is_Monotonic([1, 2, 1, 0]) == False\nassert is_Monotonic([2, 2, 2, 1, 0]) == True\nassert is_Monotonic([1, 1, 2, 2, 1]) == False\nassert is_Monotonic([-10, -20, -30, -30, -40]) == True\n```",
+  "prompt_tokens": 228,
+  "completion_tokens": 964
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/158",
+  "asserts": [
+    "assert find_max([\"name\", \"of\", \"string\"]) == \"string\"",
+    "assert find_max([\"name\", \"enam\", \"game\"]) == \"enam\"",
+    "assert find_max([\"aaaaaaa\", \"bb\", \"cc\"]) == \"aaaaaaa\"",
+    "assert find_max([\"abc\", \"bca\", \"cabd\"]) == \"cabd\"",
+    "assert find_max([\"abcd\", \"abce\", \"abcf\"]) == \"abcd\"",
+    "assert find_max([\"Abc\", \"aBc\", \"abC\"]) == \"Abc\"",
+    "assert find_max([\"12345\", \"!@#$%\", \"abcde\"]) == \"!@#$%\"",
+    "assert find_max([\"\", \"a\", \"ab\"]) == \"ab\"",
+    "assert find_max([\"unique\"]) == \"unique\"",
+    "assert find_max([\"abcdefghijklmnopqrstuvwxyz\", \"abcabcabc\"]) == \"abcdefghijklmnopqrstuvwxyz\"",
+    "assert find_max([\"aabbccddeeff\", \"abcde\", \"abcd\"]) == \"aabbccddeeff\"",
+    "assert find_max([\"\u00f1\u00e1\u00e9\u00ed\u00f3\u00fa\", \"abc\", \"\u00e1\u00e9\u00ed\u00f3\u00fa\u00f1\"]) == \"\u00e1\u00e9\u00ed\u00f3\u00fa\u00f1\"",
+    "assert find_max([\"AaAa\", \"BbBb\", \"Cc\"]) == \"AaAa\"",
+    "assert find_max([\"a b c\", \"abc\", \"a  b\"]) == \"a b c\"",
+    "assert find_max([\"zzzz\", \"abcd\", \"abce\"]) == \"abcd\""
+  ],
+  "raw": "```python\nassert find_max([\"name\", \"of\", \"string\"]) == \"string\"\nassert find_max([\"name\", \"enam\", \"game\"]) == \"enam\"\nassert find_max([\"aaaaaaa\", \"bb\", \"cc\"]) == \"aaaaaaa\"\nassert find_max([\"abc\", \"bca\", \"cabd\"]) == \"cabd\"\nassert find_max([\"abcd\", \"abce\", \"abcf\"]) == \"abcd\"\nassert find_max([\"Abc\", \"aBc\", \"abC\"]) == \"Abc\"\nassert find_max([\"12345\", \"!@#$%\", \"abcde\"]) == \"!@#$%\"\nassert find_max([\"\", \"a\", \"ab\"]) == \"ab\"\nassert find_max([\"unique\"]) == \"unique\"\nassert find_max([\"abcdefghijklmnopqrstuvwxyz\", \"abcabcabc\"]) == \"abcdefghijklmnopqrstuvwxyz\"\nassert find_max([\"aabbccddeeff\", \"abcde\", \"abcd\"]) == \"aabbccddeeff\"\nassert find_max([\"\u00f1\u00e1\u00e9\u00ed\u00f3\u00fa\", \"abc\", \"\u00e1\u00e9\u00ed\u00f3\u00fa\u00f1\"]) == \"\u00e1\u00e9\u00ed\u00f3\u00fa\u00f1\"\nassert find_max([\"AaAa\", \"BbBb\", \"Cc\"]) == \"AaAa\"\nassert find_max([\"a b c\", \"abc\", \"a  b\"]) == \"a b c\"\nassert find_max([\"zzzz\", \"abcd\", \"abce\"]) == \"abcd\"\n```",
+  "prompt_tokens": 296,
+  "completion_tokens": 2070
+}

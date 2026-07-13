@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/145",
+  "asserts": [
+    "assert order_by_points([1, 11, -1, -11, -12]) == [-1, -11, 1, -12, 11]",
+    "assert order_by_points([56, 34, 23, 12, 89]) == [12, 23, 34, 56, 89]",
+    "assert order_by_points([-5, -23, -12, -7, -1]) == [-1, -5, -7, -12, -23]",
+    "assert order_by_points([0, 10, 20, 30, 40]) == [0, 10, 20, 30, 40]",
+    "assert order_by_points([111, 222, 333, 444, 555]) == [111, 222, 333, 444, 555]",
+    "assert order_by_points([1, 2, 3, 4, 5]) == [1, 2, 3, 4, 5]",
+    "assert order_by_points([-1, -2, -3, -4, -5]) == [-1, -2, -3, -4, -5]",
+    "assert order_by_points([11, 22, 33, 44, 55]) == [11, 22, 33, 44, 55]",
+    "assert order_by_points([100, 200, 300, 400, 500]) == [100, 200, 300, 400, 500]",
+    "assert order_by_points([10, 20, 30, 40, 50]) == [10, 20, 30, 40, 50]",
+    "assert order_by_points([-10, -20, -30, -40, -50]) == [-10, -20, -30, -40, -50]",
+    "assert order_by_points([1000, 2000, 3000, 4000, 5000]) == [1000, 2000, 3000, 4000, 5000]",
+    "assert order_by_points([100, 200, 300, 400, 500, 600]) == [100, 200, 300, 400, 500, 600]",
+    "assert order_by_points([]) == []"
+  ],
+  "raw": "```python\nassert order_by_points([1, 11, -1, -11, -12]) == [-1, -11, 1, -12, 11]\nassert order_by_points([56, 34, 23, 12, 89]) == [12, 23, 34, 56, 89]\nassert order_by_points([-5, -23, -12, -7, -1]) == [-1, -5, -7, -12, -23]\nassert order_by_points([0, 10, 20, 30, 40]) == [0, 10, 20, 30, 40]\nassert order_by_points([111, 222, 333, 444, 555]) == [111, 222, 333, 444, 555]\nassert order_by_points([1, 2, 3, 4, 5]) == [1, 2, 3, 4, 5]\nassert order_by_points([-1, -2, -3, -4, -5]) == [-1, -2, -3, -4, -5]\nassert order_by_points([11, 22, 33, 44, 55]) == [11, 22, 33, 44, 55]\nassert order_by_points([100, 200, 300, 400, 500]) == [100, 200, 300, 400, 500]\nassert order_by_points([10, 20, 30, 40, 50]) == [10, 20, 30, 40, 50]\nassert order_by_points([-10, -20, -30, -40, -50]) == [-10, -20, -30, -40, -50]\nassert order_by_points([1000, 2000, 3000, 4000, 5000]) == [1000, 2000, 3000, 4000, 5000]\nassert order_by_points([100, 200, 300, 400, 500, 600]) == [100, 200, 300, 400, 500, 600]\nassert order_by_points([]) == []\n```",
+  "prompt_tokens": 242,
+  "completion_tokens": 626
+}

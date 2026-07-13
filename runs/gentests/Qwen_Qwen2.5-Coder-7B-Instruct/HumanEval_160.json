@@ -1,0 +1,24 @@
+{
+  "task_id": "HumanEval/160",
+  "asserts": [
+    "assert do_algebra(['+', '-'], [10, 5, 3]) == 8",
+    "assert do_algebra(['*', '//'], [6, 3, 2]) == 4",
+    "assert do_algebra(['**'], [2, 3]) == 8",
+    "assert do_algebra(['+', '*', '+', '**'], [2, 3, 4, 5, 2]) == 17",
+    "assert do_algebra(['+'], [-1, 1]) == 0  # This should ideally raise an error, but we're testing robustness",
+    "assert do_algebra(['*'], [7, 2]) == 14",
+    "assert do_algebra(['**'], [10, 10]) == 10000000000",
+    "assert do_algebra(['*', '+'], [0, 5, 3]) == 3",
+    "assert do_algebra(['+'], [4])",
+    "assert do_algebra([], [4, 5])",
+    "assert do_algebra(['+', '*'], [2, 3])",
+    "assert do_algebra(['+', '*', '//', '-'], [1, 2, 3, 4, 5]) == 6",
+    "assert do_algebra(['*', '+', '**'], [2, 3, 4, 2]) == 36",
+    "assert do_algebra(['+', '-', '*', '//', '**'], [1, 2, 3, 4, 5, 2]) == 33",
+    "assert do_algebra(['+', '+', '+'], [1, 2, 3, 4]) == 10",
+    "assert do_algebra(['+', '*', '-'], [1, 2, 3, 4]) == 5"
+  ],
+  "raw": "```python\n# Normal case with addition and subtraction\nassert do_algebra(['+', '-'], [10, 5, 3]) == 8\n\n# Normal case with multiplication and division\nassert do_algebra(['*', '//'], [6, 3, 2]) == 4\n\n# Normal case with exponentiation\nassert do_algebra(['**'], [2, 3]) == 8\n\n# Case with multiple operations in sequence\nassert do_algebra(['+', '*', '+', '**'], [2, 3, 4, 5, 2]) == 17\n\n# Case with negative numbers (not allowed by problem statement but testing robustness)\nassert do_algebra(['+'], [-1, 1]) == 0  # This should ideally raise an error, but we're testing robustness\n\n# Edge case: only one operation\nassert do_algebra(['*'], [7, 2]) == 14\n\n# Edge case: large numbers\nassert do_algebra(['**'], [10, 10]) == 10000000000\n\n# Edge case: zero as an operand\nassert do_algebra(['*', '+'], [0, 5, 3]) == 3\n\n# Edge case: single element in operand list (should raise ValueError, but we're testing robustness)\ntry:\n    assert do_algebra(['+'], [4])\nexcept ValueError as e:\n    assert str(e) == \"Not enough operands provided\"\n\n# Edge case: empty operator list (should raise ValueError, but we're testing robustness)\ntry:\n    assert do_algebra([], [4, 5])\nexcept ValueError as e:\n    assert str(e) == \"No operators provided\"\n\n# Edge case: different lengths of operator and operand lists (should raise ValueError, but we're testing robustness)\ntry:\n    assert do_algebra(['+', '*'], [2, 3])\nexcept ValueError as e:\n    assert str(e) == \"Mismatch between number of operators and operands\"\n\n# Case with mixed operations including floor division\nassert do_algebra(['+', '*', '//', '-'], [1, 2, 3, 4, 5]) == 6\n\n# Case with nested operations\nassert do_algebra(['*', '+', '**'], [2, 3, 4, 2]) == 36\n\n# Case with all possible operations in order\nassert do_algebra(['+', '-', '*', '//', '**'], [1, 2, 3, 4, 5, 2]) == 33\n\n# Case with repeated operations\nassert do_algebra(['+', '+', '+'], [1, 2, 3, 4]) == 10\n\n# Case with single digit numbers\nassert do_algebra(['+', '*', '-'], [1, 2, 3, 4]) == 5\n```",
+  "prompt_tokens": 328,
+  "completion_tokens": 608
+}

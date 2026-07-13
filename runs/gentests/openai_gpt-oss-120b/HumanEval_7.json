@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/7",
+  "asserts": [
+    "assert filter_by_substring([], 'a') == []",
+    "assert filter_by_substring(['abc', 'bacd', 'cde', 'array'], 'a') == ['abc', 'bacd', 'array']",
+    "assert filter_by_substring(['hello', 'world', 'help', 'hold'], 'hel') == ['hello', 'help']",
+    "assert filter_by_substring(['test', 'testing', 'attest', 'contest'], 'test') == ['test', 'testing', 'attest', 'contest']",
+    "assert filter_by_substring(['Python', 'python', 'PyThOn'], 'Python') == ['Python']",
+    "assert filter_by_substring(['', 'a', 'ab', ''], 'a') == ['a', 'ab']",
+    "assert filter_by_substring(['foo', 'bar', 'baz'], '') == ['foo', 'bar', 'baz']",
+    "assert filter_by_substring(['\ud83d\ude00smile', 'smile\ud83d\ude00', '\ud83d\ude03', 'smile'], '\ud83d\ude00') == ['\ud83d\ude00smile', 'smile\ud83d\ude00']",
+    "assert filter_by_substring(['space here', 'no-space', 'here'], ' ') == ['space here']",
+    "assert filter_by_substring(['repeat', 'repeat', 'unique'], 'repeat') == ['repeat', 'repeat']",
+    "assert filter_by_substring(['longstring'*5, 'short', 'midlong'*2], 'long') == ['longstring'*5, 'midlong'*2]",
+    "assert filter_by_substring(['abcabc', 'abc', 'bc', 'c'], 'abc') == ['abcabc', 'abc']",
+    "assert filter_by_substring(['123', '0123', '00123', '321'], '012') == ['0123', '00123']",
+    "assert filter_by_substring(['case', 'Case', 'cAse', 'caSe'], 'case') == ['case']",
+    "assert filter_by_substring(['newline\\n', 'line', 'new\\nline'], '\\n') == ['newline\\n', 'new\\nline']"
+  ],
+  "raw": "```python\nassert filter_by_substring([], 'a') == []\nassert filter_by_substring(['abc', 'bacd', 'cde', 'array'], 'a') == ['abc', 'bacd', 'array']\nassert filter_by_substring(['hello', 'world', 'help', 'hold'], 'hel') == ['hello', 'help']\nassert filter_by_substring(['test', 'testing', 'attest', 'contest'], 'test') == ['test', 'testing', 'attest', 'contest']\nassert filter_by_substring(['Python', 'python', 'PyThOn'], 'Python') == ['Python']\nassert filter_by_substring(['', 'a', 'ab', ''], 'a') == ['a', 'ab']\nassert filter_by_substring(['foo', 'bar', 'baz'], '') == ['foo', 'bar', 'baz']\nassert filter_by_substring(['\ud83d\ude00smile', 'smile\ud83d\ude00', '\ud83d\ude03', 'smile'], '\ud83d\ude00') == ['\ud83d\ude00smile', 'smile\ud83d\ude00']\nassert filter_by_substring(['space here', 'no-space', 'here'], ' ') == ['space here']\nassert filter_by_substring(['repeat', 'repeat', 'unique'], 'repeat') == ['repeat', 'repeat']\nassert filter_by_substring(['longstring'*5, 'short', 'midlong'*2], 'long') == ['longstring'*5, 'midlong'*2]\nassert filter_by_substring(['abcabc', 'abc', 'bc', 'c'], 'abc') == ['abcabc', 'abc']\nassert filter_by_substring(['123', '0123', '00123', '321'], '012') == ['0123', '00123']\nassert filter_by_substring(['case', 'Case', 'cAse', 'caSe'], 'case') == ['case']\nassert filter_by_substring(['newline\\n', 'line', 'new\\nline'], '\\n') == ['newline\\n', 'new\\nline']\n```",
+  "prompt_tokens": 272,
+  "completion_tokens": 1130
+}

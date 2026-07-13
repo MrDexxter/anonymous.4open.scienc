@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/51",
+  "asserts": [
+    "assert remove_vowels('') == ''",
+    "assert remove_vowels('aeiou') == ''",
+    "assert remove_vowels('AEIOU') == ''",
+    "assert remove_vowels('bcdfg') == 'bcdfg'",
+    "assert remove_vowels('AbcE') == 'bc'",
+    "assert remove_vowels('Hello, World!') == 'Hll, Wrld!'",
+    "assert remove_vowels('a1e2i3o4u5') == '12345'",
+    "assert remove_vowels('a b c') == ' b c'",
+    "assert remove_vowels('a\\nb') == '\\nb'",
+    "assert remove_vowels('a\\tb') == '\\tb'",
+    "assert remove_vowels('\u00e1\u00e9\u00ed\u00f3\u00fa') == '\u00e1\u00e9\u00ed\u00f3\u00fa'",
+    "assert remove_vowels('ae\u00e1\u00e9') == '\u00e1\u00e9'",
+    "assert remove_vowels('a\\n!e') == '\\n!'",
+    "assert remove_vowels('aaaaaaa') == ''",
+    "assert remove_vowels('BCDFGH') == 'BCDFGH'"
+  ],
+  "raw": "```python\nassert remove_vowels('') == ''\nassert remove_vowels('aeiou') == ''\nassert remove_vowels('AEIOU') == ''\nassert remove_vowels('bcdfg') == 'bcdfg'\nassert remove_vowels('AbcE') == 'bc'\nassert remove_vowels('Hello, World!') == 'Hll, Wrld!'\nassert remove_vowels('a1e2i3o4u5') == '12345'\nassert remove_vowels('a b c') == ' b c'\nassert remove_vowels('a\\nb') == '\\nb'\nassert remove_vowels('a\\tb') == '\\tb'\nassert remove_vowels('\u00e1\u00e9\u00ed\u00f3\u00fa') == '\u00e1\u00e9\u00ed\u00f3\u00fa'\nassert remove_vowels('ae\u00e1\u00e9') == '\u00e1\u00e9'\nassert remove_vowels('a\\n!e') == '\\n!'\nassert remove_vowels('aaaaaaa') == ''\nassert remove_vowels('BCDFGH') == 'BCDFGH'\n```",
+  "prompt_tokens": 293,
+  "completion_tokens": 3177
+}

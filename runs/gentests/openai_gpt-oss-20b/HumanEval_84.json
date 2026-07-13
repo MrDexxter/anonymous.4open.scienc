@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/84",
+  "asserts": [
+    "assert solve(0) == \"0\"",
+    "assert solve(5) == \"101\"",
+    "assert solve(9) == \"1001\"",
+    "assert solve(10) == \"1\"",
+    "assert solve(11) == \"10\"",
+    "assert solve(99) == \"10010\"",
+    "assert solve(123) == \"110\"",
+    "assert solve(4567) == \"10110\"",
+    "assert solve(9999) == \"100100\"",
+    "assert solve(10000) == \"1\"",
+    "assert solve(9876) == \"11110\"",
+    "assert solve(7777) == \"11100\"",
+    "assert solve(8888) == \"100000\"",
+    "assert solve(1234) == \"1010\"",
+    "assert solve(7654) == \"10110\""
+  ],
+  "raw": "```python\nassert solve(0) == \"0\"\nassert solve(5) == \"101\"\nassert solve(9) == \"1001\"\nassert solve(10) == \"1\"\nassert solve(11) == \"10\"\nassert solve(99) == \"10010\"\nassert solve(123) == \"110\"\nassert solve(4567) == \"10110\"\nassert solve(9999) == \"100100\"\nassert solve(10000) == \"1\"\nassert solve(9876) == \"11110\"\nassert solve(7777) == \"11100\"\nassert solve(8888) == \"100000\"\nassert solve(1234) == \"1010\"\nassert solve(7654) == \"10110\"\n```",
+  "prompt_tokens": 307,
+  "completion_tokens": 1564
+}

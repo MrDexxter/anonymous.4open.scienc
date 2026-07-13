@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/112",
+  "asserts": [
+    "assert reverse_delete(\"abcde\", \"ae\") == ('bcd', False)",
+    "assert reverse_delete(\"abcdef\", \"b\") == ('acdef', False)",
+    "assert reverse_delete(\"abcdedcba\", \"ab\") == ('cdedc', True)",
+    "assert reverse_delete(\"racecar\", \"xyz\") == ('racecar', True)",
+    "assert reverse_delete(\"palindrome\", \"aeiou\") == ('plndrm', False)",
+    "assert reverse_delete(\"level\", \"v\") == ('leel', True)",
+    "assert reverse_delete(\"noon\", \"n\") == ('oo', True)",
+    "assert reverse_delete(\"hello\", \"h\") == ('ello', False)",
+    "assert reverse_delete(\"world\", \"dlrow\") == ('', True)",
+    "assert reverse_delete(\"aabbcc\", \"abc\") == ('', True)",
+    "assert reverse_delete(\"\", \"abc\") == ('', True)",
+    "assert reverse_delete(\"abc\", \"\") == ('abc', False)",
+    "assert reverse_delete(\"madam\", \"xyz\") == ('madam', True)",
+    "assert reverse_delete(\"step on no pets\", \" \") == ('steponnopets', True)",
+    "assert reverse_delete(\"Was it a car or a cat I saw\", \"W \") == ('asitaacaroracatIsaw', False)"
+  ],
+  "raw": "```python\nassert reverse_delete(\"abcde\", \"ae\") == ('bcd', False)\nassert reverse_delete(\"abcdef\", \"b\") == ('acdef', False)\nassert reverse_delete(\"abcdedcba\", \"ab\") == ('cdedc', True)\nassert reverse_delete(\"racecar\", \"xyz\") == ('racecar', True)\nassert reverse_delete(\"palindrome\", \"aeiou\") == ('plndrm', False)\nassert reverse_delete(\"level\", \"v\") == ('leel', True)\nassert reverse_delete(\"noon\", \"n\") == ('oo', True)\nassert reverse_delete(\"hello\", \"h\") == ('ello', False)\nassert reverse_delete(\"world\", \"dlrow\") == ('', True)\nassert reverse_delete(\"aabbcc\", \"abc\") == ('', True)\nassert reverse_delete(\"\", \"abc\") == ('', True)\nassert reverse_delete(\"abc\", \"\") == ('abc', False)\nassert reverse_delete(\"madam\", \"xyz\") == ('madam', True)\nassert reverse_delete(\"step on no pets\", \" \") == ('steponnopets', True)\nassert reverse_delete(\"Was it a car or a cat I saw\", \"W \") == ('asitaacaroracatIsaw', False)\n```",
+  "prompt_tokens": 281,
+  "completion_tokens": 262
+}

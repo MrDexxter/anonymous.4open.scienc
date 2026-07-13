@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/104",
+  "asserts": [
+    "assert unique_digits([]) == []",
+    "assert unique_digits([2, 4, 6, 8, 0]) == []",
+    "assert unique_digits([1, 3, 5, 7, 9]) == [1, 3, 5, 7, 9]",
+    "assert unique_digits([9, 7, 5, 3, 1]) == [1, 3, 5, 7, 9]",
+    "assert unique_digits([15, 33, 1422, 1]) == [1, 15, 33]",
+    "assert unique_digits([152, 323, 1422, 10]) == []",
+    "assert unique_digits([111, 135, 246, 357]) == [111, 135, 357]",
+    "assert unique_digits([101, 111, 121, 131]) == [111, 131]",
+    "assert unique_digits([999999999, 777777777, 888888888]) == [777777777, 999999999]",
+    "assert unique_digits([33, 33, 15]) == [15, 33, 33]",
+    "assert unique_digits([123456789, 13579, 24680]) == [13579]",
+    "assert unique_digits([5]) == [5]",
+    "assert unique_digits([10]) == []",
+    "assert unique_digits([55555, 5555, 555]) == [555, 5555, 55555]",
+    "assert unique_digits([999, 1999, 2999, 3999]) == [999, 1999, 3999]"
+  ],
+  "raw": "```python\nassert unique_digits([]) == []\nassert unique_digits([2, 4, 6, 8, 0]) == []\nassert unique_digits([1, 3, 5, 7, 9]) == [1, 3, 5, 7, 9]\nassert unique_digits([9, 7, 5, 3, 1]) == [1, 3, 5, 7, 9]\nassert unique_digits([15, 33, 1422, 1]) == [1, 15, 33]\nassert unique_digits([152, 323, 1422, 10]) == []\nassert unique_digits([111, 135, 246, 357]) == [111, 135, 357]\nassert unique_digits([101, 111, 121, 131]) == [111, 131]\nassert unique_digits([999999999, 777777777, 888888888]) == [777777777, 999999999]\nassert unique_digits([33, 33, 15]) == [15, 33, 33]\nassert unique_digits([123456789, 13579, 24680]) == [13579]\nassert unique_digits([5]) == [5]\nassert unique_digits([10]) == []\nassert unique_digits([55555, 5555, 555]) == [555, 5555, 55555]\nassert unique_digits([999, 1999, 2999, 3999]) == [999, 1999, 3999]\n```",
+  "prompt_tokens": 277,
+  "completion_tokens": 1262
+}

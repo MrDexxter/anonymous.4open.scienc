@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/158",
+  "asserts": [
+    "assert find_max([\"name\", \"of\", \"string\"]) == \"string\"",
+    "assert find_max([\"name\", \"enam\", \"game\"]) == \"enam\"",
+    "assert find_max([\"aaaaaaa\", \"bb\", \"cc\"]) == \"aaaaaaa\"",
+    "assert find_max([\"hello\"]) == \"hello\"",
+    "assert find_max([\"ab\", \"ba\", \"aa\"]) == \"ab\"",
+    "assert find_max([\"abc\", \"abc\"]) == \"abc\"",
+    "assert find_max([\"Abc\", \"abc\", \"aBc\"]) == \"Abc\"",
+    "assert find_max([\"123\", \"12\", \"abc\"]) == \"123\"",
+    "assert find_max([\"abcd\", \"ab\", \"abc\"]) == \"abcd\"",
+    "assert find_max([\"aaaa\", \"bbbb\", \"cccc\"]) == \"aaaa\"",
+    "assert find_max([\"\", \"a\", \"ab\"]) == \"ab\"",
+    "assert find_max([\"Abc\", \"ABC\", \"abc\"]) == \"ABC\"",
+    "assert find_max([\"\u00f1a\", \"na\", \"\u00f1\"]) == \"na\"",
+    "assert find_max([\"bcd\", \"abc\", \"cde\"]) == \"abc\"",
+    "assert find_max([\"abc\", \"abd\", \"ab\"]) == \"abc\""
+  ],
+  "raw": "```python\nassert find_max([\"name\", \"of\", \"string\"]) == \"string\"\nassert find_max([\"name\", \"enam\", \"game\"]) == \"enam\"\nassert find_max([\"aaaaaaa\", \"bb\", \"cc\"]) == \"aaaaaaa\"\nassert find_max([\"hello\"]) == \"hello\"\nassert find_max([\"ab\", \"ba\", \"aa\"]) == \"ab\"\nassert find_max([\"abc\", \"abc\"]) == \"abc\"\nassert find_max([\"Abc\", \"abc\", \"aBc\"]) == \"Abc\"\nassert find_max([\"123\", \"12\", \"abc\"]) == \"123\"\nassert find_max([\"abcd\", \"ab\", \"abc\"]) == \"abcd\"\nassert find_max([\"aaaa\", \"bbbb\", \"cccc\"]) == \"aaaa\"\nassert find_max([\"\", \"a\", \"ab\"]) == \"ab\"\nassert find_max([\"Abc\", \"ABC\", \"abc\"]) == \"ABC\"\nassert find_max([\"\u00f1a\", \"na\", \"\u00f1\"]) == \"na\"\nassert find_max([\"bcd\", \"abc\", \"cde\"]) == \"abc\"\nassert find_max([\"abc\", \"abd\", \"ab\"]) == \"abc\"\n```",
+  "prompt_tokens": 296,
+  "completion_tokens": 2465
+}

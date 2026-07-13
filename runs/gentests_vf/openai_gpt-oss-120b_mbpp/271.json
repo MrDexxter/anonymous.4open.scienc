@@ -1,0 +1,23 @@
+{
+  "task_id": "271",
+  "asserts": [
+    "assert even_Power_Sum(0) == 0",
+    "assert even_Power_Sum(1) == 32",
+    "assert even_Power_Sum(2) == 1056",
+    "assert even_Power_Sum(3) == 8832",
+    "assert even_Power_Sum(4) == 41600",
+    "assert even_Power_Sum(5) == 141600",
+    "assert even_Power_Sum(6) == 390432",
+    "assert even_Power_Sum(7) == 928256",
+    "assert even_Power_Sum(8) == 1976832",
+    "assert even_Power_Sum(9) == 3866400",
+    "assert even_Power_Sum(10) == 7066400",
+    "assert even_Power_Sum(12) == 20182656",
+    "assert even_Power_Sum(15) == 73574400",
+    "assert even_Power_Sum(20) == 394665600",
+    "assert even_Power_Sum(25) == 1463540000"
+  ],
+  "raw": "```python\nassert even_Power_Sum(0) == 0\nassert even_Power_Sum(1) == 32\nassert even_Power_Sum(2) == 1056\nassert even_Power_Sum(3) == 8832\nassert even_Power_Sum(4) == 41600\nassert even_Power_Sum(5) == 141600\nassert even_Power_Sum(6) == 390432\nassert even_Power_Sum(7) == 928256\nassert even_Power_Sum(8) == 1976832\nassert even_Power_Sum(9) == 3866400\nassert even_Power_Sum(10) == 7066400\nassert even_Power_Sum(12) == 20182656\nassert even_Power_Sum(15) == 73574400\nassert even_Power_Sum(20) == 394665600\nassert even_Power_Sum(25) == 1463540000\n```",
+  "prompt_tokens": 234,
+  "completion_tokens": 3472
+}

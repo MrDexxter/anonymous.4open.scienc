@@ -1,0 +1,23 @@
+{
+  "task_id": "427",
+  "asserts": [
+    "assert change_date_format(\"2026-01-02\") == \"02-01-2026\"",
+    "assert change_date_format(\"1999-12-31\") == \"31-12-1999\"",
+    "assert change_date_format(\"2000-02-29\") == \"29-02-2000\"",
+    "assert change_date_format(\"1900-02-28\") == \"28-02-1900\"",
+    "assert change_date_format(\"2024-07-04\") == \"04-07-2024\"",
+    "assert change_date_format(\"2023-11-09\") == \"09-11-2023\"",
+    "assert change_date_format(\"2025-10-01\") == \"01-10-2025\"",
+    "assert change_date_format(\"2022-03-15\") == \"15-03-2022\"",
+    "assert change_date_format(\"2021-08-31\") == \"31-08-2021\"",
+    "assert change_date_format(\"2020-12-01\") == \"01-12-2020\"",
+    "assert change_date_format(\"0001-01-01\") == \"01-01-0001\"",
+    "assert change_date_format(\"9999-12-31\") == \"31-12-9999\"",
+    "assert change_date_format(\"2026-04-30\") == \"30-04-2026\"",
+    "assert change_date_format(\"2026-05-31\") == \"31-05-2026\"",
+    "assert change_date_format(\"2026-06-09\") == \"09-06-2026\""
+  ],
+  "raw": "```python\nassert change_date_format(\"2026-01-02\") == \"02-01-2026\"\nassert change_date_format(\"1999-12-31\") == \"31-12-1999\"\nassert change_date_format(\"2000-02-29\") == \"29-02-2000\"\nassert change_date_format(\"1900-02-28\") == \"28-02-1900\"\nassert change_date_format(\"2024-07-04\") == \"04-07-2024\"\nassert change_date_format(\"2023-11-09\") == \"09-11-2023\"\nassert change_date_format(\"2025-10-01\") == \"01-10-2025\"\nassert change_date_format(\"2022-03-15\") == \"15-03-2022\"\nassert change_date_format(\"2021-08-31\") == \"31-08-2021\"\nassert change_date_format(\"2020-12-01\") == \"01-12-2020\"\nassert change_date_format(\"0001-01-01\") == \"01-01-0001\"\nassert change_date_format(\"9999-12-31\") == \"31-12-9999\"\nassert change_date_format(\"2026-04-30\") == \"30-04-2026\"\nassert change_date_format(\"2026-05-31\") == \"31-05-2026\"\nassert change_date_format(\"2026-06-09\") == \"09-06-2026\"\n```",
+  "prompt_tokens": 226,
+  "completion_tokens": 800
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "434",
+  "asserts": [
+    "assert text_match_one(\"ab\") == True",
+    "assert text_match_one(\"abb\") == True",
+    "assert text_match_one(\"abbb\") == True",
+    "assert text_match_one(\"a\") == False",
+    "assert text_match_one(\"b\") == False",
+    "assert text_match_one(\"ac\") == False",
+    "assert text_match_one(\"abc\") == False",
+    "assert text_match_one(\"\") == False",
+    "assert text_match_one(\"ababa\") == False",
+    "assert text_match_one(\"abbbbbb\") == True",
+    "assert text_match_one(\"ab \") == False",
+    "assert text_match_one(\"ab\\n\") == False",
+    "assert text_match_one(\"AB\") == False",
+    "assert text_match_one(\"aB\") == False",
+    "assert text_match_one(\"abbbbbc\") == False"
+  ],
+  "raw": "```python\nassert text_match_one(\"ab\") == True\nassert text_match_one(\"abb\") == True\nassert text_match_one(\"abbb\") == True\nassert text_match_one(\"a\") == False\nassert text_match_one(\"b\") == False\nassert text_match_one(\"ac\") == False\nassert text_match_one(\"abc\") == False\nassert text_match_one(\"\") == False\nassert text_match_one(\"ababa\") == False\nassert text_match_one(\"abbbbbb\") == True\nassert text_match_one(\"ab \") == False\nassert text_match_one(\"ab\\n\") == False\nassert text_match_one(\"AB\") == False\nassert text_match_one(\"aB\") == False\nassert text_match_one(\"abbbbbc\") == False\n```",
+  "prompt_tokens": 215,
+  "completion_tokens": 598
+}

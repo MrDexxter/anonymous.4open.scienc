@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/19",
+  "asserts": [
+    "assert sort_numbers('three one five') == 'one three five'",
+    "assert sort_numbers('nine eight seven') == 'seven eight nine'",
+    "assert sort_numbers('zero four two') == 'zero two four'",
+    "assert sort_numbers('six six six') == 'six six six'",
+    "assert sort_numbers('one') == 'one'",
+    "assert sort_numbers('') == ''",
+    "assert sort_numbers('five nine zero three') == 'zero three five nine'",
+    "assert sort_numbers('two one zero') == 'zero one two'",
+    "assert sort_numbers('seven four six') == 'four six seven'",
+    "assert sort_numbers('eight five one') == 'one five eight'",
+    "assert sort_numbers('nine zero') == 'zero nine'",
+    "assert sort_numbers('three three two two one one') == 'one one two two three three'",
+    "assert sort_numbers('four four four four') == 'four four four four'",
+    "assert sort_numbers('nine eight seven six five four three two one zero') == 'zero one two three four five six seven eight nine'",
+    "assert sort_numbers('zero zero zero') == 'zero zero zero'"
+  ],
+  "raw": "```python\nassert sort_numbers('three one five') == 'one three five'\nassert sort_numbers('nine eight seven') == 'seven eight nine'\nassert sort_numbers('zero four two') == 'zero two four'\nassert sort_numbers('six six six') == 'six six six'\nassert sort_numbers('one') == 'one'\nassert sort_numbers('') == ''\nassert sort_numbers('five nine zero three') == 'zero three five nine'\nassert sort_numbers('two one zero') == 'zero one two'\nassert sort_numbers('seven four six') == 'four six seven'\nassert sort_numbers('eight five one') == 'one five eight'\nassert sort_numbers('nine zero') == 'zero nine'\nassert sort_numbers('three three two two one one') == 'one one two two three three'\nassert sort_numbers('four four four four') == 'four four four four'\nassert sort_numbers('nine eight seven six five four three two one zero') == 'zero one two three four five six seven eight nine'\nassert sort_numbers('zero zero zero') == 'zero zero zero'\n```",
+  "prompt_tokens": 224,
+  "completion_tokens": 226
+}

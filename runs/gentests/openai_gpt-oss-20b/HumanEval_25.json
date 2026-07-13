@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/25",
+  "asserts": [
+    "assert factorize(1) == []",
+    "assert factorize(2) == [2]",
+    "assert factorize(3) == [3]",
+    "assert factorize(4) == [2, 2]",
+    "assert factorize(6) == [2, 3]",
+    "assert factorize(8) == [2, 2, 2]",
+    "assert factorize(9) == [3, 3]",
+    "assert factorize(10) == [2, 5]",
+    "assert factorize(12) == [2, 2, 3]",
+    "assert factorize(25) == [5, 5]",
+    "assert factorize(70) == [2, 5, 7]",
+    "assert factorize(100) == [2, 2, 5, 5]",
+    "assert factorize(101) == [101]",
+    "assert factorize(1024) == [2, 2, 2, 2, 2, 2, 2, 2, 2, 2]",
+    "assert factorize(99460729) == [9973, 9973]"
+  ],
+  "raw": "```python\nassert factorize(1) == []\nassert factorize(2) == [2]\nassert factorize(3) == [3]\nassert factorize(4) == [2, 2]\nassert factorize(6) == [2, 3]\nassert factorize(8) == [2, 2, 2]\nassert factorize(9) == [3, 3]\nassert factorize(10) == [2, 5]\nassert factorize(12) == [2, 2, 3]\nassert factorize(25) == [5, 5]\nassert factorize(70) == [2, 5, 7]\nassert factorize(100) == [2, 2, 5, 5]\nassert factorize(101) == [101]\nassert factorize(1024) == [2, 2, 2, 2, 2, 2, 2, 2, 2, 2]\nassert factorize(99460729) == [9973, 9973]\n```",
+  "prompt_tokens": 301,
+  "completion_tokens": 783
+}

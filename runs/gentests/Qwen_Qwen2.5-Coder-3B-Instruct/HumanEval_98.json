@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/98",
+  "asserts": [
+    "assert count_upper('aBCdEf') == 1",
+    "assert count_upper('abcdefg') == 0",
+    "assert count_upper('dBBE') == 0",
+    "assert count_upper('AeIoU') == 2",
+    "assert count_upper('') == 0",
+    "assert count_upper('xyz') == 0",
+    "assert count_upper('ABCDEF') == 3",
+    "assert count_upper('aBcDeFg') == 1",
+    "assert count_upper('a') == 0",
+    "assert count_upper('A') == 1",
+    "assert count_upper('abCDeFg') == 1",
+    "assert count_upper('aBcDeFgH') == 1",
+    "assert count_upper('aBcDeFgHi') == 1",
+    "assert count_upper('aBcDeFgHiJ') == 1"
+  ],
+  "raw": "```python\nassert count_upper('aBCdEf') == 1\nassert count_upper('abcdefg') == 0\nassert count_upper('dBBE') == 0\nassert count_upper('AeIoU') == 2\nassert count_upper('') == 0\nassert count_upper('xyz') == 0\nassert count_upper('ABCDEF') == 3\nassert count_upper('aBcDeFg') == 1\nassert count_upper('a') == 0\nassert count_upper('A') == 1\nassert count_upper('abCDeFg') == 1\nassert count_upper('aBcDeFgH') == 1\nassert count_upper('aBcDeFgHi') == 1\nassert count_upper('aBcDeFgHiJ') == 1\n```",
+  "prompt_tokens": 191,
+  "completion_tokens": 182
+}

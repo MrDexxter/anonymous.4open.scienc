@@ -1,0 +1,23 @@
+{
+  "task_id": "93",
+  "asserts": [
+    "assert power(3, 4) == 81",
+    "assert power(2, 0) == 1",
+    "assert power(0, 5) == 0",
+    "assert power(5, 1) == 5",
+    "assert power(-2, 3) == -8",
+    "assert power(-2, 4) == 16",
+    "assert power(10, 2) == 100",
+    "assert power(7, 3) == 343",
+    "assert power(1, 100) == 1",
+    "assert power(0, 0) == 1",
+    "assert power(2, -3) == 0.125",
+    "assert power(-3, -2) == 0.1111111111111111",
+    "assert power(123456, 1) == 123456",
+    "assert power(2, 10) == 1024",
+    "assert power(8, 5) == 32768"
+  ],
+  "raw": "```python\nassert power(3, 4) == 81\nassert power(2, 0) == 1\nassert power(0, 5) == 0\nassert power(5, 1) == 5\nassert power(-2, 3) == -8\nassert power(-2, 4) == 16\nassert power(10, 2) == 100\nassert power(7, 3) == 343\nassert power(1, 100) == 1\nassert power(0, 0) == 1\nassert power(2, -3) == 0.125\nassert power(-3, -2) == 0.1111111111111111\nassert power(123456, 1) == 123456\nassert power(2, 10) == 1024\nassert power(8, 5) == 32768\n```",
+  "prompt_tokens": 211,
+  "completion_tokens": 790
+}

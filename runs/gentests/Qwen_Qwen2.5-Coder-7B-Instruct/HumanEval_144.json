@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/144",
+  "asserts": [
+    "assert simplify(\"1/5\", \"5/1\") == True",
+    "assert simplify(\"1/6\", \"2/1\") == False",
+    "assert simplify(\"7/10\", \"10/2\") == False",
+    "assert simplify(\"3/4\", \"8/6\") == False",
+    "assert simplify(\"2/3\", \"9/6\") == True",
+    "assert simplify(\"5/7\", \"14/10\") == False",
+    "assert simplify(\"1/2\", \"2/1\") == True",
+    "assert simplify(\"3/8\", \"16/4\") == True",
+    "assert simplify(\"1/3\", \"3/1\") == True",
+    "assert simplify(\"2/7\", \"14/5\") == False",
+    "assert simplify(\"1/10\", \"10/10\") == True",
+    "assert simplify(\"5/12\", \"24/4\") == False",
+    "assert simplify(\"7/20\", \"40/10\") == False",
+    "assert simplify(\"9/16\", \"32/8\") == True",
+    "assert simplify(\"1/100\", \"100/1\") == True"
+  ],
+  "raw": "```python\nassert simplify(\"1/5\", \"5/1\") == True\nassert simplify(\"1/6\", \"2/1\") == False\nassert simplify(\"7/10\", \"10/2\") == False\nassert simplify(\"3/4\", \"8/6\") == False\nassert simplify(\"2/3\", \"9/6\") == True\nassert simplify(\"5/7\", \"14/10\") == False\nassert simplify(\"1/2\", \"2/1\") == True\nassert simplify(\"3/8\", \"16/4\") == True\nassert simplify(\"1/3\", \"3/1\") == True\nassert simplify(\"2/7\", \"14/5\") == False\nassert simplify(\"1/10\", \"10/10\") == True\nassert simplify(\"5/12\", \"24/4\") == False\nassert simplify(\"7/20\", \"40/10\") == False\nassert simplify(\"9/16\", \"32/8\") == True\nassert simplify(\"1/100\", \"100/1\") == True\n```",
+  "prompt_tokens": 275,
+  "completion_tokens": 250
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/95",
+  "asserts": [
+    "assert check_dict_case({\"a\": \"apple\", \"b\": \"banana\"}) == True",
+    "assert check_dict_case({\"A\": \"APPLE\", \"B\": \"BANANA\"}) == True",
+    "assert check_dict_case({\"a\": \"apple\", \"A\": \"banana\"}) == False",
+    "assert check_dict_case({}) == False",
+    "assert check_dict_case({\"Name\": \"John\", \"Age\": \"36\"}) == False",
+    "assert check_dict_case({\"STATE\": \"NC\", \"ZIP\": \"12345\"}) == True",
+    "assert check_dict_case({\"a\": \"apple\", 8: \"banana\"}) == False",
+    "assert check_dict_case({\"a\": \"apple\", \"b1\": \"banana\"}) == False",
+    "assert check_dict_case({\"A\": \"APPLE\", \"B1\": \"BANANA\"}) == False",
+    "assert check_dict_case({\"single\": \"value\"}) == True",
+    "assert check_dict_case({\"SINGLE\": \"VALUE\"}) == True",
+    "assert check_dict_case({\"lowercase\": \"value\", \"UPPERCASE\": \"value\"}) == False",
+    "assert check_dict_case({\"_\": \"underscore\"}) == False",
+    "assert check_dict_case({\"a b\": \"value\"}) == False",
+    "assert check_dict_case({\"a\": \"apple\", \"b\": \"banana\", \"c\": \"cherry\", \"d\": \"date\"}) == True"
+  ],
+  "raw": "```python\nassert check_dict_case({\"a\": \"apple\", \"b\": \"banana\"}) == True\nassert check_dict_case({\"A\": \"APPLE\", \"B\": \"BANANA\"}) == True\nassert check_dict_case({\"a\": \"apple\", \"A\": \"banana\"}) == False\nassert check_dict_case({}) == False\nassert check_dict_case({\"Name\": \"John\", \"Age\": \"36\"}) == False\nassert check_dict_case({\"STATE\": \"NC\", \"ZIP\": \"12345\"}) == True\nassert check_dict_case({\"a\": \"apple\", 8: \"banana\"}) == False\nassert check_dict_case({\"a\": \"apple\", \"b1\": \"banana\"}) == False\nassert check_dict_case({\"A\": \"APPLE\", \"B1\": \"BANANA\"}) == False\nassert check_dict_case({\"single\": \"value\"}) == True\nassert check_dict_case({\"SINGLE\": \"VALUE\"}) == True\nassert check_dict_case({\"lowercase\": \"value\", \"UPPERCASE\": \"value\"}) == False\nassert check_dict_case({\"_\": \"underscore\"}) == False\nassert check_dict_case({\"a b\": \"value\"}) == False\nassert check_dict_case({\"a\": \"apple\", \"b\": \"banana\", \"c\": \"cherry\", \"d\": \"date\"}) == True\n```",
+  "prompt_tokens": 347,
+  "completion_tokens": 1121
+}

@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/82",
+  "asserts": [
+    "assert prime_length('a') == True",
+    "assert prime_length('ab') == True",
+    "assert prime_length('abc') == True",
+    "assert prime_length('abcd') == False",
+    "assert prime_length('abcde') == True",
+    "assert prime_length('abcdef') == False",
+    "assert prime_length('abcdefghijklmnopqrstuvwxyz') == True",
+    "assert prime_length('the quick brown fox jumps over the lazy dog') == False",
+    "assert prime_length('') == False",
+    "assert prime_length('prime') == True",
+    "assert prime_length('length') == False",
+    "assert prime_length('is') == True",
+    "assert prime_length('thisisaverylongstringthatwillfailtheprimetest') == False",
+    "assert prime_length('12345678901234567890') == False"
+  ],
+  "raw": "```python\nassert prime_length('a') == True\nassert prime_length('ab') == True\nassert prime_length('abc') == True\nassert prime_length('abcd') == False\nassert prime_length('abcde') == True\nassert prime_length('abcdef') == False\nassert prime_length('abcdefghijklmnopqrstuvwxyz') == True\nassert prime_length('the quick brown fox jumps over the lazy dog') == False\nassert prime_length('') == False\nassert prime_length('prime') == True\nassert prime_length('length') == False\nassert prime_length('is') == True\nassert prime_length('prime') == True\nassert prime_length('thisisaverylongstringthatwillfailtheprimetest') == False\nassert prime_length('12345678901234567890') == False\n```",
+  "prompt_tokens": 200,
+  "completion_tokens": 178
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "244",
+  "asserts": [
+    "assert next_Perfect_Square(35) == 36",
+    "assert next_Perfect_Square(36) == 49",
+    "assert next_Perfect_Square(0) == 1",
+    "assert next_Perfect_Square(-5) == 0",
+    "assert next_Perfect_Square(1) == 4",
+    "assert next_Perfect_Square(2) == 4",
+    "assert next_Perfect_Square(15) == 16",
+    "assert next_Perfect_Square(16) == 25",
+    "assert next_Perfect_Square(24) == 25",
+    "assert next_Perfect_Square(99) == 100",
+    "assert next_Perfect_Square(100) == 121",
+    "assert next_Perfect_Square(12345) == 12544",
+    "assert next_Perfect_Square(12544) == 12769",
+    "assert next_Perfect_Square(2147483647) == 2147488281",
+    "assert next_Perfect_Square(10**12) == 1000002000001"
+  ],
+  "raw": "```python\nassert next_Perfect_Square(35) == 36\nassert next_Perfect_Square(36) == 49\nassert next_Perfect_Square(0) == 1\nassert next_Perfect_Square(-5) == 0\nassert next_Perfect_Square(1) == 4\nassert next_Perfect_Square(2) == 4\nassert next_Perfect_Square(15) == 16\nassert next_Perfect_Square(16) == 25\nassert next_Perfect_Square(24) == 25\nassert next_Perfect_Square(99) == 100\nassert next_Perfect_Square(100) == 121\nassert next_Perfect_Square(12345) == 12544\nassert next_Perfect_Square(12544) == 12769\nassert next_Perfect_Square(2147483647) == 2147488281\nassert next_Perfect_Square(10**12) == 1000002000001\n```",
+  "prompt_tokens": 220,
+  "completion_tokens": 1009
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/27",
+  "asserts": [
+    "assert flip_case('') == ''",
+    "assert flip_case('python') == 'PYTHON'",
+    "assert flip_case('PYTHON') == 'python'",
+    "assert flip_case('Hello World!') == 'hELLO wORLD!'",
+    "assert flip_case('1234!@#') == '1234!@#'",
+    "assert flip_case(' \\t\\n') == ' \\t\\n'",
+    "assert flip_case('AaAa') == 'aAaA'",
+    "assert flip_case('Madam') == 'mADAM'",
+    "assert flip_case('\u00df') == 'SS'",
+    "assert flip_case('\u0391\u03b2\u0393\u03b4') == '\u03b1\u0392\u03b3\u0394'",
+    "assert flip_case('The quick brown FOX jumps over 13 lazy DOGs.') == 'tHE QUICK BROWN fox JUMPS OVER 13 LAZY dogS.'",
+    "assert flip_case('Hello \ud83d\ude0a') == 'hELLO \ud83d\ude0a'",
+    "assert flip_case('Caf\u00e9') == 'cAF\u00c9'",
+    "assert flip_case('a1B2c3D4') == 'A1b2C3d4'",
+    "assert flip_case('Line1\\nLine2') == 'lINE1\\nlINE2'"
+  ],
+  "raw": "```python\nassert flip_case('') == ''\nassert flip_case('python') == 'PYTHON'\nassert flip_case('PYTHON') == 'python'\nassert flip_case('Hello World!') == 'hELLO wORLD!'\nassert flip_case('1234!@#') == '1234!@#'\nassert flip_case(' \\t\\n') == ' \\t\\n'\nassert flip_case('AaAa') == 'aAaA'\nassert flip_case('Madam') == 'mADAM'\nassert flip_case('\u00df') == 'SS'\nassert flip_case('\u0391\u03b2\u0393\u03b4') == '\u03b1\u0392\u03b3\u0394'\nassert flip_case('The quick brown FOX jumps over 13 lazy DOGs.') == 'tHE QUICK BROWN fox JUMPS OVER 13 LAZY dogS.'\nassert flip_case('Hello \ud83d\ude0a') == 'hELLO \ud83d\ude0a'\nassert flip_case('Caf\u00e9') == 'cAF\u00c9'\nassert flip_case('a1B2c3D4') == 'A1b2C3d4'\nassert flip_case('Line1\\nLine2') == 'lINE1\\nlINE2'\n```",
+  "prompt_tokens": 224,
+  "completion_tokens": 1448
+}

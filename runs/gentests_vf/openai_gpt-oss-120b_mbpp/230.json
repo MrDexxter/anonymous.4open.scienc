@@ -1,0 +1,23 @@
+{
+  "task_id": "230",
+  "asserts": [
+    "assert replace_blank(\"hello people\", '@') == \"hello@people\"",
+    "assert replace_blank(\"a b c\", '#') == \"a#b#c\"",
+    "assert replace_blank(\"   \", '*') == \"***\"",
+    "assert replace_blank(\"\", '!') == \"\"",
+    "assert replace_blank(\"nospace\", '$') == \"nospace\"",
+    "assert replace_blank(\" leading\", '+') == \"+leading\"",
+    "assert replace_blank(\"trailing \", '-') == \"trailing-\"",
+    "assert replace_blank(\"multiple   spaces\", '=') == \"multiple===spaces\"",
+    "assert replace_blank(\"mix ed  spaces\", '?') == \"mix?ed??spaces\"",
+    "assert replace_blank(\"tab\\tspace\", '@') == \"tab\\tspace\"",
+    "assert replace_blank(\"newline\\nspace\", '%') == \"newline\\nspace\"",
+    "assert replace_blank(\"unicode\u202fspace\", '&') == \"unicode\u202fspace\"",
+    "assert replace_blank(\"123 456 789\", '0') == \"12304560789\"",
+    "assert replace_blank(\"special! @ #\", '*') == \"special!*@*#\"",
+    "assert replace_blank(\"ends with space \", '.') == \"ends with space.\""
+  ],
+  "raw": "```python\nassert replace_blank(\"hello people\", '@') == \"hello@people\"\nassert replace_blank(\"a b c\", '#') == \"a#b#c\"\nassert replace_blank(\"   \", '*') == \"***\"\nassert replace_blank(\"\", '!') == \"\"\nassert replace_blank(\"nospace\", '$') == \"nospace\"\nassert replace_blank(\" leading\", '+') == \"+leading\"\nassert replace_blank(\"trailing \", '-') == \"trailing-\"\nassert replace_blank(\"multiple   spaces\", '=') == \"multiple===spaces\"\nassert replace_blank(\"mix ed  spaces\", '?') == \"mix?ed??spaces\"\nassert replace_blank(\"tab\\tspace\", '@') == \"tab\\tspace\"\nassert replace_blank(\"newline\\nspace\", '%') == \"newline\\nspace\"\nassert replace_blank(\"unicode\u202fspace\", '&') == \"unicode\u202fspace\"\nassert replace_blank(\"123 456 789\", '0') == \"12304560789\"\nassert replace_blank(\"special! @ #\", '*') == \"special!*@*#\"\nassert replace_blank(\"ends with space \", '.') == \"ends with space.\"\n```",
+  "prompt_tokens": 226,
+  "completion_tokens": 882
+}

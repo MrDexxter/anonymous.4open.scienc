@@ -1,0 +1,28 @@
+pipeline instances: 489  unique problems: 163
+
+[1/4] generating ~15 asserts per problem (SLM=Qwen/Qwen2.5-Coder-7B-Instruct) ...
+      asserts/problem: mean=14.5 min=4 max=18  testgen_cost(489-equiv)=$0.0067
+[2/4] validating generated tests against canonical solution ...
+      validated asserts/problem: mean=10.6 min=0 max=15  dropped 637 wrong asserts (26.9%)
+[3/4] running logged candidates against generated tests ...
+[4/4] simulating routers ...
+
+SIGNAL QUALITY — predictor: candidate passes ALL canonical-validated generated tests
+  precision=0.930 (of candidates flagged correct, 93.0% truly pass hidden) <- false-confidence = 7.0%
+  recall=0.939   tp=1810 fp=136 fn=117 tn=1849
+
+ROUTER VARIANTS  (anchor always-synth acc=0.9305 cost/run=$0.0797 | baseline acc=0.9120 cost/run=$0.0387)
+  [oracle ceiling skip-if-hidden-correct ≈ 0.953 @ ~10% big | selection-oracle=0.8998]
+
+  -- canonical-validated pool (UPPER BOUND; needs reference solution) --
+  validated, skip if top passes ALL              acc=0.9243 (-0.61pp) big= 9.6%  cost/run=$0.0281  skips: good=413 bad=29
+  validated, skip if >=2 pass ALL                acc=0.9182 (-1.23pp) big=15.3%  cost/run=$0.0327  skips: good=386 bad=28
+  validated, skip if >=3 pass ALL                acc=0.9182 (-1.23pp) big=24.7%  cost/run=$0.0386  skips: good=344 bad=24
+  -- consensus-filtered pool (DEPLOYABLE; no reference solution) --
+  consensus-filtered, skip if top passes ALL     acc=0.8119 (-11.86pp) big= 6.3%  cost/run=$0.0253  skips: good=367 bad=91
+  consensus-filtered, skip if >=2 pass ALL       acc=0.8139 (-11.66pp) big= 7.0%  cost/run=$0.0260  skips: good=366 bad=89
+  -- raw pool (DEPLOYABLE, no filter) --
+  RAW (no filter), skip if top passes ALL        acc=0.9243 (-0.61pp) big=78.1%  cost/run=$0.0683  skips: good=97 bad=10
+  RAW (no filter), skip if >=2 pass ALL          acc=0.9243 (-0.61pp) big=80.6%  cost/run=$0.0699  skips: good=87 bad=8
+
+wrote reports/gentest_router_summary.json

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/149",
+  "asserts": [
+    "assert sorted_list_sum([\"aa\", \"a\", \"aaa\"]) == [\"aa\"]",
+    "assert sorted_list_sum([\"ab\", \"a\", \"aaa\", \"cd\"]) == [\"ab\", \"cd\"]",
+    "assert sorted_list_sum([\"hello\", \"world\", \"hi\", \"code\"]) == [\"hi\", \"code\"]",
+    "assert sorted_list_sum([\"test\", \"even\", \"odd\", \"pair\"]) == [\"even\", \"pair\", \"test\"]",
+    "assert sorted_list_sum([\"a\", \"bb\", \"ccc\", \"dddd\"]) == [\"bb\", \"dddd\"]",
+    "assert sorted_list_sum([\"same\", \"size\", \"word\", \"list\"]) == [\"list\", \"same\", \"size\", \"word\"]",
+    "assert sorted_list_sum([]) == []",
+    "assert sorted_list_sum([\"one\", \"two\", \"three\", \"four\"]) == [\"four\"]",
+    "assert sorted_list_sum([\"xy\", \"yx\", \"zz\", \"ww\"]) == [\"ww\", \"xy\", \"yx\", \"zz\"]",
+    "assert sorted_list_sum([\"abc\", \"def\", \"ghi\", \"jklmno\"]) == [\"jklmno\"]",
+    "assert sorted_list_sum([\"apple\", \"banana\", \"pear\", \"peach\"]) == [\"pear\", \"peach\"]",
+    "assert sorted_list_sum([\"abcd\", \"dcba\", \"ab\", \"ba\"]) == [\"ab\", \"ba\", \"abcd\", \"dcba\"]",
+    "assert sorted_list_sum([\"aabb\", \"bbaa\", \"ccdd\", \"ddcc\"]) == [\"aabb\", \"bbaa\", \"ccdd\", \"ddcc\"]",
+    "assert sorted_list_sum([\"repeat\", \"repeat\", \"even\", \"even\"]) == [\"even\", \"even\", \"repeat\", \"repeat\"]",
+    "assert sorted_list_sum([\"single\"]) == []"
+  ],
+  "raw": "```python\nassert sorted_list_sum([\"aa\", \"a\", \"aaa\"]) == [\"aa\"]\nassert sorted_list_sum([\"ab\", \"a\", \"aaa\", \"cd\"]) == [\"ab\", \"cd\"]\nassert sorted_list_sum([\"hello\", \"world\", \"hi\", \"code\"]) == [\"hi\", \"code\"]\nassert sorted_list_sum([\"test\", \"even\", \"odd\", \"pair\"]) == [\"even\", \"pair\", \"test\"]\nassert sorted_list_sum([\"a\", \"bb\", \"ccc\", \"dddd\"]) == [\"bb\", \"dddd\"]\nassert sorted_list_sum([\"same\", \"size\", \"word\", \"list\"]) == [\"list\", \"same\", \"size\", \"word\"]\nassert sorted_list_sum([]) == []\nassert sorted_list_sum([\"one\", \"two\", \"three\", \"four\"]) == [\"four\"]\nassert sorted_list_sum([\"xy\", \"yx\", \"zz\", \"ww\"]) == [\"ww\", \"xy\", \"yx\", \"zz\"]\nassert sorted_list_sum([\"abc\", \"def\", \"ghi\", \"jklmno\"]) == [\"jklmno\"]\nassert sorted_list_sum([\"apple\", \"banana\", \"pear\", \"peach\"]) == [\"pear\", \"peach\"]\nassert sorted_list_sum([\"abcd\", \"dcba\", \"ab\", \"ba\"]) == [\"ab\", \"ba\", \"abcd\", \"dcba\"]\nassert sorted_list_sum([\"aabb\", \"bbaa\", \"ccdd\", \"ddcc\"]) == [\"aabb\", \"bbaa\", \"ccdd\", \"ddcc\"]\nassert sorted_list_sum([\"repeat\", \"repeat\", \"even\", \"even\"]) == [\"even\", \"even\", \"repeat\", \"repeat\"]\nassert sorted_list_sum([\"single\"]) == []\n```",
+  "prompt_tokens": 308,
+  "completion_tokens": 362
+}

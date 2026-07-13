@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/28",
+  "asserts": [
+    "assert concatenate([]) == ''",
+    "assert concatenate(['a']) == 'a'",
+    "assert concatenate(['hello', 'world']) == 'helloworld'",
+    "assert concatenate(['Python', ' ', 'is', ' ', 'awesome']) == 'Python is awesome'",
+    "assert concatenate(['123', '456', '789']) == '123456789'",
+    "assert concatenate(['', '', '']) == ''",
+    "assert concatenate(['single']) == 'single'",
+    "assert concatenate(['a', '', 'b']) == 'ab'",
+    "assert concatenate(['line1\\n', 'line2\\n', 'line3']) == 'line1\\nline2\\nline3'",
+    "assert concatenate(['space ', ' at end']) == 'space  at end'",
+    "assert concatenate(['no space', 'at end']) == 'no spaceat end'",
+    "assert concatenate(['start', ' with', ' space']) == 'start with space'",
+    "assert concatenate(['start', '', 'with', '', 'space']) == 'startwithspace'",
+    "assert concatenate(['special', '\\t', 'characters', '\\n']) == 'special\\tcharacters\\n'",
+    "assert concatenate(['multiple', 'lines\\n', 'in', 'list\\n']) == 'multiplelines\\ninlist\\n'"
+  ],
+  "raw": "```python\nassert concatenate([]) == ''\nassert concatenate(['a']) == 'a'\nassert concatenate(['hello', 'world']) == 'helloworld'\nassert concatenate(['Python', ' ', 'is', ' ', 'awesome']) == 'Python is awesome'\nassert concatenate(['123', '456', '789']) == '123456789'\nassert concatenate(['', '', '']) == ''\nassert concatenate(['single']) == 'single'\nassert concatenate(['a', '', 'b']) == 'ab'\nassert concatenate(['line1\\n', 'line2\\n', 'line3']) == 'line1\\nline2\\nline3'\nassert concatenate(['space ', ' at end']) == 'space  at end'\nassert concatenate(['no space', 'at end']) == 'no spaceat end'\nassert concatenate(['start', ' with', ' space']) == 'start with space'\nassert concatenate(['start', '', 'with', '', 'space']) == 'startwithspace'\nassert concatenate(['special', '\\t', 'characters', '\\n']) == 'special\\tcharacters\\n'\nassert concatenate(['multiple', 'lines\\n', 'in', 'list\\n']) == 'multiplelines\\ninlist\\n'\n```",
+  "prompt_tokens": 175,
+  "completion_tokens": 256
+}

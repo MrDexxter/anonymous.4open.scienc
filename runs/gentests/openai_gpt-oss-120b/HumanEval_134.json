@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/134",
+  "asserts": [
+    "assert check_if_last_char_is_a_letter(\"apple pie\") == False",
+    "assert check_if_last_char_is_a_letter(\"apple pi e\") == True",
+    "assert check_if_last_char_is_a_letter(\"apple pi e \") == False",
+    "assert check_if_last_char_is_a_letter(\"\") == False",
+    "assert check_if_last_char_is_a_letter(\"a\") == True",
+    "assert check_if_last_char_is_a_letter(\"ab\") == False",
+    "assert check_if_last_char_is_a_letter(\"ab c\") == True",
+    "assert check_if_last_char_is_a_letter(\"ab c!\") == False",
+    "assert check_if_last_char_is_a_letter(\"ab c d\") == True",
+    "assert check_if_last_char_is_a_letter(\"ab c d \") == False",
+    "assert check_if_last_char_is_a_letter(\"ab c d1\") == False",
+    "assert check_if_last_char_is_a_letter(\"ab   c   d\") == True",
+    "assert check_if_last_char_is_a_letter(\"   a\") == True",
+    "assert check_if_last_char_is_a_letter(\"   \") == False",
+    "assert check_if_last_char_is_a_letter(\"hello world Z\") == True"
+  ],
+  "raw": "```python\nassert check_if_last_char_is_a_letter(\"apple pie\") == False\nassert check_if_last_char_is_a_letter(\"apple pi e\") == True\nassert check_if_last_char_is_a_letter(\"apple pi e \") == False\nassert check_if_last_char_is_a_letter(\"\") == False\nassert check_if_last_char_is_a_letter(\"a\") == True\nassert check_if_last_char_is_a_letter(\"ab\") == False\nassert check_if_last_char_is_a_letter(\"ab c\") == True\nassert check_if_last_char_is_a_letter(\"ab c!\") == False\nassert check_if_last_char_is_a_letter(\"ab c d\") == True\nassert check_if_last_char_is_a_letter(\"ab c d \") == False\nassert check_if_last_char_is_a_letter(\"ab c d1\") == False\nassert check_if_last_char_is_a_letter(\"ab   c   d\") == True\nassert check_if_last_char_is_a_letter(\"   a\") == True\nassert check_if_last_char_is_a_letter(\"   \") == False\nassert check_if_last_char_is_a_letter(\"hello world Z\") == True\n```",
+  "prompt_tokens": 323,
+  "completion_tokens": 1256
+}

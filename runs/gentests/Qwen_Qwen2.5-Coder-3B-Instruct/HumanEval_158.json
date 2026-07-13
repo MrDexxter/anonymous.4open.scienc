@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/158",
+  "asserts": [
+    "assert find_max([\"name\", \"of\", \"string\"]) == \"string\"",
+    "assert find_max([\"name\", \"enam\", \"game\"]) == \"enam\"",
+    "assert find_max([\"aaaaaaa\", \"bb\", \"cc\"]) == \"aaaaaaa\"",
+    "assert find_max([\"hello\", \"world\", \"python\"]) == \"python\"",
+    "assert find_max([\"abc\", \"acb\", \"bac\"]) == \"abc\"",
+    "assert find_max([\"a\", \"ab\", \"abc\", \"abcd\"]) == \"abcd\"",
+    "assert find_max([\"zzz\", \"yyy\", \"xx\", \"x\"]) == \"zzz\"",
+    "assert find_max([\"same\", \"size\", \"words\"]) == \"same\"",
+    "assert find_max([\"\", \"a\", \"aa\", \"aaa\"]) == \"\"",
+    "assert find_max([\"one\", \"two\", \"three\", \"four\"]) == \"three\"",
+    "assert find_max([\"apple\", \"banana\", \"cherry\", \"date\"]) == \"banana\"",
+    "assert find_max([\"dog\", \"cat\", \"bat\"]) == \"bat\"",
+    "assert find_max([\"hello\", \"hi\", \"hey\"]) == \"hello\"",
+    "assert find_max([\"same\", \"size\", \"words\", \"test\"]) == \"same\""
+  ],
+  "raw": "```python\nassert find_max([\"name\", \"of\", \"string\"]) == \"string\"\nassert find_max([\"name\", \"enam\", \"game\"]) == \"enam\"\nassert find_max([\"aaaaaaa\", \"bb\", \"cc\"]) == \"aaaaaaa\"\nassert find_max([\"hello\", \"world\", \"python\"]) == \"python\"\nassert find_max([\"abc\", \"acb\", \"bac\"]) == \"abc\"\nassert find_max([\"a\", \"ab\", \"abc\", \"abcd\"]) == \"abcd\"\nassert find_max([\"zzz\", \"yyy\", \"xx\", \"x\"]) == \"zzz\"\nassert find_max([\"same\", \"size\", \"words\"]) == \"same\"\nassert find_max([\"\", \"a\", \"aa\", \"aaa\"]) == \"\"\nassert find_max([\"one\", \"two\", \"three\", \"four\"]) == \"three\"\nassert find_max([\"apple\", \"banana\", \"cherry\", \"date\"]) == \"banana\"\nassert find_max([\"dog\", \"cat\", \"bat\"]) == \"bat\"\nassert find_max([\"hello\", \"hi\", \"hey\"]) == \"hello\"\nassert find_max([\"same\", \"size\", \"words\", \"test\"]) == \"same\"\n```",
+  "prompt_tokens": 239,
+  "completion_tokens": 251
+}

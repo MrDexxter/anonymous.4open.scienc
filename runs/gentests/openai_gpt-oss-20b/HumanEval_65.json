@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/65",
+  "asserts": [
+    "assert circular_shift(12, 1) == \"21\"",
+    "assert circular_shift(12, 2) == \"12\"",
+    "assert circular_shift(12, 3) == \"21\"",
+    "assert circular_shift(123, 1) == \"312\"",
+    "assert circular_shift(123, 2) == \"231\"",
+    "assert circular_shift(123, 3) == \"123\"",
+    "assert circular_shift(123, 4) == \"321\"",
+    "assert circular_shift(0, 0) == \"0\"",
+    "assert circular_shift(0, 1) == \"0\"",
+    "assert circular_shift(0, 2) == \"0\"",
+    "assert circular_shift(101, 1) == \"110\"",
+    "assert circular_shift(101, 2) == \"011\"",
+    "assert circular_shift(101, 3) == \"101\"",
+    "assert circular_shift(1234567890, 10) == \"1234567890\"",
+    "assert circular_shift(1234567890, 11) == \"0987654321\""
+  ],
+  "raw": "```python\nassert circular_shift(12, 1) == \"21\"\nassert circular_shift(12, 2) == \"12\"\nassert circular_shift(12, 3) == \"21\"\nassert circular_shift(123, 1) == \"312\"\nassert circular_shift(123, 2) == \"231\"\nassert circular_shift(123, 3) == \"123\"\nassert circular_shift(123, 4) == \"321\"\nassert circular_shift(0, 0) == \"0\"\nassert circular_shift(0, 1) == \"0\"\nassert circular_shift(0, 2) == \"0\"\nassert circular_shift(101, 1) == \"110\"\nassert circular_shift(101, 2) == \"011\"\nassert circular_shift(101, 3) == \"101\"\nassert circular_shift(1234567890, 10) == \"1234567890\"\nassert circular_shift(1234567890, 11) == \"0987654321\"\n```\n",
+  "prompt_tokens": 259,
+  "completion_tokens": 2508
+}

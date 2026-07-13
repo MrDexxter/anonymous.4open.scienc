@@ -1,0 +1,23 @@
+{
+  "task_id": "140",
+  "asserts": [
+    "assert set(extract_singly([(3, 4, 5), (4, 5, 7), (1, 4)])) == set([3, 4, 5, 7, 1])",
+    "assert set(extract_singly([])) == set([])",
+    "assert set(extract_singly([(1, 1, 2)])) == set([1, 2])",
+    "assert set(extract_singly([[3, 4], (5, 6, 3)])) == set([3, 4, 5, 6])",
+    "assert set(extract_singly([(-1, -2), (2, -1)])) == set([-1, -2, 2])",
+    "assert set(extract_singly([(0, 1000000), (1000000, 0, 5)])) == set([0, 1000000, 5])",
+    "assert set(extract_singly([[7], [8], (9,)])) == set([7, 8, 9])",
+    "assert set(extract_singly([(1, 2, 3), (3, 2, 1), [1, 2, 3]])) == set([1, 2, 3])",
+    "assert set(extract_singly([(1.5, 2), (2, 2.5)])) == set([1.5, 2, 2.5])",
+    "assert set(extract_singly([(), [], (1,)])) == set([1])",
+    "assert set(extract_singly([list(range(5)), tuple(range(3, 8))])) == set([0, 1, 2, 3, 4, 5, 6, 7])",
+    "assert set(extract_singly([(0, 0, 0), (0,)])) == set([0])",
+    "assert set(extract_singly([[]])) == set([])",
+    "assert set(extract_singly([(10, 20), [20, 30, 10], (30, 40)])) == set([10, 20, 30, 40])",
+    "assert set(extract_singly([(100,), (200, 100), [300, 200], (400,)])) == set([100, 200, 300, 400])"
+  ],
+  "raw": "```python\nassert set(extract_singly([(3, 4, 5), (4, 5, 7), (1, 4)])) == set([3, 4, 5, 7, 1])\nassert set(extract_singly([])) == set([])\nassert set(extract_singly([(1, 1, 2)])) == set([1, 2])\nassert set(extract_singly([[3, 4], (5, 6, 3)])) == set([3, 4, 5, 6])\nassert set(extract_singly([(-1, -2), (2, -1)])) == set([-1, -2, 2])\nassert set(extract_singly([(0, 1000000), (1000000, 0, 5)])) == set([0, 1000000, 5])\nassert set(extract_singly([[7], [8], (9,)])) == set([7, 8, 9])\nassert set(extract_singly([(1, 2, 3), (3, 2, 1), [1, 2, 3]])) == set([1, 2, 3])\nassert set(extract_singly([(1.5, 2), (2, 2.5)])) == set([1.5, 2, 2.5])\nassert set(extract_singly([(), [], (1,)])) == set([1])\nassert set(extract_singly([list(range(5)), tuple(range(3, 8))])) == set([0, 1, 2, 3, 4, 5, 6, 7])\nassert set(extract_singly([(0, 0, 0), (0,)])) == set([0])\nassert set(extract_singly([[]])) == set([])\nassert set(extract_singly([(10, 20), [20, 30, 10], (30, 40)])) == set([10, 20, 30, 40])\nassert set(extract_singly([(100,), (200, 100), [300, 200], (400,)])) == set([100, 200, 300, 400])\n```",
+  "prompt_tokens": 247,
+  "completion_tokens": 2349
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/66",
+  "asserts": [
+    "assert digitSum(\"\") == 0",
+    "assert digitSum(\"abcdefghijklmnopqrstuvwxyz\") == 0",
+    "assert digitSum(\"ABCDEFGHIJKLMNOPQRSTUVWXYZ\") == 2015",
+    "assert digitSum(\"AbCdeFGhI\") == 346",
+    "assert digitSum(\"A\") == 65",
+    "assert digitSum(\"a\") == 0",
+    "assert digitSum(\"AAA\") == 195",
+    "assert digitSum(\"aaa\") == 0",
+    "assert digitSum(\"123ABC456\") == 198",
+    "assert digitSum(\"!@#ABC$%^\") == 198",
+    "assert digitSum(\" A B C \") == 198",
+    "assert digitSum(\"\\nA\\nB\\n\") == 131",
+    "assert digitSum(\"aAaAaA\") == 195",
+    "assert digitSum(\"woArBld\") == 131",
+    "assert digitSum(\"ABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZ\") == 4030"
+  ],
+  "raw": "```python\nassert digitSum(\"\") == 0\nassert digitSum(\"abcdefghijklmnopqrstuvwxyz\") == 0\nassert digitSum(\"ABCDEFGHIJKLMNOPQRSTUVWXYZ\") == 2015\nassert digitSum(\"AbCdeFGhI\") == 346\nassert digitSum(\"A\") == 65\nassert digitSum(\"a\") == 0\nassert digitSum(\"AAA\") == 195\nassert digitSum(\"aaa\") == 0\nassert digitSum(\"123ABC456\") == 198\nassert digitSum(\"!@#ABC$%^\") == 198\nassert digitSum(\" A B C \") == 198\nassert digitSum(\"\\nA\\nB\\n\") == 131\nassert digitSum(\"aAaAaA\") == 195\nassert digitSum(\"woArBld\") == 131\nassert digitSum(\"ABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZ\") == 4030\n```",
+  "prompt_tokens": 287,
+  "completion_tokens": 1966
+}

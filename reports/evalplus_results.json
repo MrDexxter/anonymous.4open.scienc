@@ -1,0 +1,284 @@
+{
+  "conditions": {
+    "humaneval::baseline": {
+      "benchmark": "humaneval",
+      "pipeline": "baseline",
+      "explorer": "openai/gpt-oss-120b",
+      "label": "baseline",
+      "seeds": [
+        1337,
+        1338,
+        1339
+      ],
+      "coverage_per_seed": 163,
+      "n_problems_total": 163,
+      "plus_pass_per_seed": {
+        "1337": 0.8957055214723927,
+        "1338": 0.9079754601226994,
+        "1339": 0.9079754601226994
+      },
+      "base_pass_per_seed": {
+        "1337": 0.9570552147239264,
+        "1338": 0.950920245398773,
+        "1339": 0.9570552147239264
+      },
+      "plus_pass_mean": 0.9038854805725971,
+      "plus_pass_se": 0.004089979550102226,
+      "base_pass_mean": 0.9550102249488752,
+      "base_pass_se": 0.0020449897750511497,
+      "oracle_plus": null,
+      "fixed_plus": null,
+      "broke_plus": null,
+      "project_hidden_pass_but_plus_fail": 17
+    },
+    "mbpp::baseline": {
+      "benchmark": "mbpp",
+      "pipeline": "baseline",
+      "explorer": "openai/gpt-oss-120b",
+      "label": "baseline",
+      "seeds": [
+        1337,
+        1338,
+        1339
+      ],
+      "coverage_per_seed": 224,
+      "n_problems_total": 257,
+      "plus_pass_per_seed": {
+        "1337": 0.8035714285714286,
+        "1338": 0.78125,
+        "1339": 0.8303571428571429
+      },
+      "base_pass_per_seed": {
+        "1337": 0.96875,
+        "1338": 0.9642857142857143,
+        "1339": 0.96875
+      },
+      "plus_pass_mean": 0.8050595238095238,
+      "plus_pass_se": 0.014195523830609322,
+      "base_pass_mean": 0.9672619047619048,
+      "base_pass_se": 0.0014880952380952328,
+      "oracle_plus": null,
+      "fixed_plus": null,
+      "broke_plus": null,
+      "project_hidden_pass_but_plus_fail": 107
+    },
+    "humaneval::big_model_loop": {
+      "benchmark": "humaneval",
+      "pipeline": "big_model_loop",
+      "explorer": "openai/gpt-oss-120b",
+      "label": "big_model_loop",
+      "seeds": [
+        1337,
+        1338,
+        1339
+      ],
+      "coverage_per_seed": 163,
+      "n_problems_total": 163,
+      "plus_pass_per_seed": {
+        "1337": 0.9447852760736196,
+        "1338": 0.9386503067484663,
+        "1339": 0.9570552147239264
+      },
+      "base_pass_per_seed": {
+        "1337": 0.9815950920245399,
+        "1338": 0.9754601226993865,
+        "1339": 0.9877300613496932
+      },
+      "plus_pass_mean": 0.9468302658486708,
+      "plus_pass_se": 0.005410534378455199,
+      "base_pass_mean": 0.9815950920245399,
+      "base_pass_se": 0.003542026191347377,
+      "oracle_plus": null,
+      "fixed_plus": null,
+      "broke_plus": null,
+      "project_hidden_pass_but_plus_fail": 18
+    },
+    "mbpp::big_model_loop": {
+      "benchmark": "mbpp",
+      "pipeline": "big_model_loop",
+      "explorer": "openai/gpt-oss-120b",
+      "label": "big_model_loop",
+      "seeds": [
+        1337,
+        1338,
+        1339
+      ],
+      "coverage_per_seed": 224,
+      "n_problems_total": 257,
+      "plus_pass_per_seed": {
+        "1337": 0.7901785714285714,
+        "1338": 0.78125,
+        "1339": 0.7857142857142857
+      },
+      "base_pass_per_seed": {
+        "1337": 0.96875,
+        "1338": 0.9732142857142857,
+        "1339": 0.96875
+      },
+      "plus_pass_mean": 0.7857142857142857,
+      "plus_pass_se": 0.0025774565588822487,
+      "base_pass_mean": 0.9702380952380952,
+      "base_pass_se": 0.0014880952380952328,
+      "oracle_plus": null,
+      "fixed_plus": null,
+      "broke_plus": null,
+      "project_hidden_pass_but_plus_fail": 126
+    },
+    "humaneval::pipeline": {
+      "benchmark": "humaneval",
+      "pipeline": "pipeline",
+      "explorer": "Qwen/Qwen2.5-Coder-3B-Instruct",
+      "label": "pipeline",
+      "seeds": [
+        1337,
+        1338,
+        1339
+      ],
+      "coverage_per_seed": 163,
+      "n_problems_total": 163,
+      "plus_pass_per_seed": {
+        "1337": 0.9202453987730062,
+        "1338": 0.9447852760736196,
+        "1339": 0.9263803680981595
+      },
+      "base_pass_per_seed": {
+        "1337": 0.950920245398773,
+        "1338": 0.9815950920245399,
+        "1339": 0.9754601226993865
+      },
+      "plus_pass_mean": 0.9304703476482618,
+      "plus_pass_se": 0.007373315491746392,
+      "base_pass_mean": 0.9693251533742332,
+      "base_pass_se": 0.009371320439582513,
+      "oracle_plus": null,
+      "fixed_plus": null,
+      "broke_plus": null,
+      "project_hidden_pass_but_plus_fail": 19
+    },
+    "mbpp::pipeline": {
+      "benchmark": "mbpp",
+      "pipeline": "pipeline",
+      "explorer": "Qwen/Qwen2.5-Coder-3B-Instruct",
+      "label": "pipeline",
+      "seeds": [
+        1337,
+        1338,
+        1339
+      ],
+      "coverage_per_seed": 224,
+      "n_problems_total": 257,
+      "plus_pass_per_seed": {
+        "1337": 0.8169642857142857,
+        "1338": 0.8482142857142857,
+        "1339": 0.8080357142857143
+      },
+      "base_pass_per_seed": {
+        "1337": 0.9642857142857143,
+        "1338": 0.9553571428571429,
+        "1339": 0.9642857142857143
+      },
+      "plus_pass_mean": 0.8244047619047619,
+      "plus_pass_se": 0.012180584481953043,
+      "base_pass_mean": 0.9613095238095238,
+      "base_pass_se": 0.0029761904761904656,
+      "oracle_plus": null,
+      "fixed_plus": null,
+      "broke_plus": null,
+      "project_hidden_pass_but_plus_fail": 91
+    },
+    "mbpp::pipeline (Qwen2.5-Coder-7B-Instruct explorer)": {
+      "benchmark": "mbpp",
+      "pipeline": "pipeline",
+      "explorer": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "label": "pipeline (Qwen2.5-Coder-7B-Instruct explorer)",
+      "seeds": [
+        1337,
+        1338,
+        1339
+      ],
+      "coverage_per_seed": 224,
+      "n_problems_total": 257,
+      "plus_pass_per_seed": {
+        "1337": 0.8303571428571429,
+        "1338": 0.8303571428571429,
+        "1339": 0.8214285714285714
+      },
+      "base_pass_per_seed": {
+        "1337": 0.9821428571428571,
+        "1338": 0.9776785714285714,
+        "1339": 0.96875
+      },
+      "plus_pass_mean": 0.8273809523809524,
+      "plus_pass_se": 0.002976190476190503,
+      "base_pass_mean": 0.9761904761904762,
+      "base_pass_se": 0.003937129927179437,
+      "oracle_plus": null,
+      "fixed_plus": null,
+      "broke_plus": null,
+      "project_hidden_pass_but_plus_fail": 100
+    },
+    "humaneval::slm_only": {
+      "benchmark": "humaneval",
+      "pipeline": "slm_only",
+      "explorer": "Qwen/Qwen2.5-Coder-3B-Instruct",
+      "label": "slm_only",
+      "seeds": [
+        1337,
+        1338,
+        1339
+      ],
+      "coverage_per_seed": 163,
+      "n_problems_total": 163,
+      "plus_pass_per_seed": {
+        "1337": 0.6871165644171779,
+        "1338": 0.6993865030674846,
+        "1339": 0.6625766871165644
+      },
+      "base_pass_per_seed": {
+        "1337": 0.7484662576687117,
+        "1338": 0.7607361963190185,
+        "1339": 0.6932515337423313
+      },
+      "plus_pass_mean": 0.6830265848670756,
+      "plus_pass_se": 0.010821068756910399,
+      "base_pass_mean": 0.7341513292433538,
+      "base_pass_se": 0.02075437947871621,
+      "oracle_plus": null,
+      "fixed_plus": null,
+      "broke_plus": null,
+      "project_hidden_pass_but_plus_fail": 26
+    },
+    "mbpp::slm_only": {
+      "benchmark": "mbpp",
+      "pipeline": "slm_only",
+      "explorer": "Qwen/Qwen2.5-Coder-3B-Instruct",
+      "label": "slm_only",
+      "seeds": [
+        1337,
+        1338,
+        1339
+      ],
+      "coverage_per_seed": 224,
+      "n_problems_total": 257,
+      "plus_pass_per_seed": {
+        "1337": 0.6071428571428571,
+        "1338": 0.59375,
+        "1339": 0.6205357142857143
+      },
+      "base_pass_per_seed": {
+        "1337": 0.6785714285714286,
+        "1338": 0.6651785714285714,
+        "1339": 0.71875
+      },
+      "plus_pass_mean": 0.6071428571428571,
+      "plus_pass_se": 0.007732369676646778,
+      "base_pass_mean": 0.6875,
+      "base_pass_se": 0.016096211051178526,
+      "oracle_plus": null,
+      "fixed_plus": null,
+      "broke_plus": null,
+      "project_hidden_pass_but_plus_fail": 65
+    }
+  },
+  "pass_constant": "pass"
+}

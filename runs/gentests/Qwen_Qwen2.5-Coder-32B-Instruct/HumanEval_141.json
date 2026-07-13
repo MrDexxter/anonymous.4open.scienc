@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/141",
+  "asserts": [
+    "assert file_name_check(\"example.txt\") == 'Yes'",
+    "assert file_name_check(\"test.exe\") == 'Yes'",
+    "assert file_name_check(\"program.dll\") == 'Yes'",
+    "assert file_name_check(\"file123.txt\") == 'Yes'",
+    "assert file_name_check(\"doc.123\") == 'No'",
+    "assert file_name_check(\"file..txt\") == 'No'",
+    "assert file_name_check(\".hiddenfile.txt\") == 'No'",
+    "assert file_name_check(\"noextension\") == 'No'",
+    "assert file_name_check(\"123numbers.txt\") == 'No'",
+    "assert file_name_check(\"valid123.exe\") == 'Yes'",
+    "assert file_name_check(\"valid1234.dll\") == 'No'",
+    "assert file_name_check(\"UPPERCASE.TXT\") == 'Yes'",
+    "assert file_name_check(\"lowercase.dll\") == 'Yes'",
+    "assert file_name_check(\"mixedCASE.Exe\") == 'Yes'",
+    "assert file_name_check(\"special@char.txt\") == 'No'"
+  ],
+  "raw": "```python\nassert file_name_check(\"example.txt\") == 'Yes'\nassert file_name_check(\"test.exe\") == 'Yes'\nassert file_name_check(\"program.dll\") == 'Yes'\nassert file_name_check(\"file123.txt\") == 'Yes'\nassert file_name_check(\"doc.123\") == 'No'\nassert file_name_check(\"file..txt\") == 'No'\nassert file_name_check(\".hiddenfile.txt\") == 'No'\nassert file_name_check(\"noextension\") == 'No'\nassert file_name_check(\"123numbers.txt\") == 'No'\nassert file_name_check(\"valid123.exe\") == 'Yes'\nassert file_name_check(\"valid1234.dll\") == 'No'\nassert file_name_check(\"UPPERCASE.TXT\") == 'Yes'\nassert file_name_check(\"lowercase.dll\") == 'Yes'\nassert file_name_check(\"mixedCASE.Exe\") == 'Yes'\nassert file_name_check(\"special@char.txt\") == 'No'\n```",
+  "prompt_tokens": 335,
+  "completion_tokens": 210
+}

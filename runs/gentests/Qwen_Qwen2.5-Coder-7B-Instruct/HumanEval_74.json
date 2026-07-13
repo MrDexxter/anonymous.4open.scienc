@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/74",
+  "asserts": [
+    "assert total_match([], []) == []",
+    "assert total_match(['hello', 'world'], ['python', 'rocks']) == ['hello', 'world']",
+    "assert total_match(['short'], ['longer', 'list']) == ['short']",
+    "assert total_match(['equal', 'size'], ['equal', 'size']) == ['equal', 'size']",
+    "assert total_match(['one'], ['two', 'three']) == ['one']",
+    "assert total_match(['single'], ['double', 'triple']) == ['single']",
+    "assert total_match(['a', 'b', 'c'], ['d', 'e']) == ['d', 'e']",
+    "assert total_match(['abc'], ['abcd']) == ['abc']",
+    "assert total_match(['x', 'y', 'z'], ['w', 'v']) == ['w', 'v']",
+    "assert total_match(['12345'], ['123', '456789']) == ['12345']",
+    "assert total_match(['shortest'], ['longest', 'words', 'here']) == ['shortest']",
+    "assert total_match(['one', 'two'], ['three']) == ['three']",
+    "assert total_match(['single'], ['']) == ['single']",
+    "assert total_match(['a'], ['b', 'c', 'd', 'e', 'f']) == ['a']",
+    "assert total_match(['same', 'chars'], ['same', 'chars']) == ['same', 'chars']"
+  ],
+  "raw": "```python\nassert total_match([], []) == []\nassert total_match(['hello', 'world'], ['python', 'rocks']) == ['hello', 'world']\nassert total_match(['short'], ['longer', 'list']) == ['short']\nassert total_match(['equal', 'size'], ['equal', 'size']) == ['equal', 'size']\nassert total_match(['one'], ['two', 'three']) == ['one']\nassert total_match(['single'], ['double', 'triple']) == ['single']\nassert total_match(['a', 'b', 'c'], ['d', 'e']) == ['d', 'e']\nassert total_match(['abc'], ['abcd']) == ['abc']\nassert total_match(['x', 'y', 'z'], ['w', 'v']) == ['w', 'v']\nassert total_match(['12345'], ['123', '456789']) == ['12345']\nassert total_match(['shortest'], ['longest', 'words', 'here']) == ['shortest']\nassert total_match(['one', 'two'], ['three']) == ['three']\nassert total_match(['single'], ['']) == ['single']\nassert total_match(['a'], ['b', 'c', 'd', 'e', 'f']) == ['a']\nassert total_match(['same', 'chars'], ['same', 'chars']) == ['same', 'chars']\n```",
+  "prompt_tokens": 312,
+  "completion_tokens": 298
+}

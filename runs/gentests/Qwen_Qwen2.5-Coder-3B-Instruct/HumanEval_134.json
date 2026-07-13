@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/134",
+  "asserts": [
+    "assert check_if_last_char_is_a_letter(\"apple pie\") == False",
+    "assert check_if_last_char_is_a_letter(\"apple pi e\") == True",
+    "assert check_if_last_char_is_a_letter(\"apple pi e \") == False",
+    "assert check_if_last_char_is_a_letter(\"\") == False",
+    "assert check_if_last_char_is_a_letter(\"a\") == True",
+    "assert check_if_last_char_is_a_letter(\"a \") == False",
+    "assert check_if_last_char_is_a_letter(\"a b\") == False",
+    "assert check_if_last_char_is_a_letter(\"a b \") == False",
+    "assert check_if_last_char_is_a_letter(\"a b c\") == False",
+    "assert check_if_last_char_is_a_letter(\"a b c \") == False",
+    "assert check_if_last_char_is_a_letter(\"a b c d\") == False",
+    "assert check_if_last_char_is_a_letter(\"a b c d \") == False",
+    "assert check_if_last_char_is_a_letter(\"a b c d e\") == True",
+    "assert check_if_last_char_is_a_letter(\"a b c d e \") == False",
+    "assert check_if_last_char_is_a_letter(\"a b c d e f\") == False"
+  ],
+  "raw": "```python\nassert check_if_last_char_is_a_letter(\"apple pie\") == False\nassert check_if_last_char_is_a_letter(\"apple pi e\") == True\nassert check_if_last_char_is_a_letter(\"apple pi e \") == False\nassert check_if_last_char_is_a_letter(\"\") == False\nassert check_if_last_char_is_a_letter(\"a\") == True\nassert check_if_last_char_is_a_letter(\"a \") == False\nassert check_if_last_char_is_a_letter(\"a b\") == False\nassert check_if_last_char_is_a_letter(\"a b \") == False\nassert check_if_last_char_is_a_letter(\"a b c\") == False\nassert check_if_last_char_is_a_letter(\"a b c \") == False\nassert check_if_last_char_is_a_letter(\"a b c d\") == False\nassert check_if_last_char_is_a_letter(\"a b c d \") == False\nassert check_if_last_char_is_a_letter(\"a b c d e\") == True\nassert check_if_last_char_is_a_letter(\"a b c d e \") == False\nassert check_if_last_char_is_a_letter(\"a b c d e f\") == False\n```",
+  "prompt_tokens": 266,
+  "completion_tokens": 243
+}

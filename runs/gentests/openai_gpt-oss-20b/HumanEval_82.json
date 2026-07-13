@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/82",
+  "asserts": [
+    "assert prime_length('') == False",
+    "assert prime_length('a') == False",
+    "assert prime_length('ab') == True",
+    "assert prime_length('abc') == True",
+    "assert prime_length('abcde') == True",
+    "assert prime_length('abcdef') == False",
+    "assert prime_length('abcdefg') == True",
+    "assert prime_length('abcdefgh') == False",
+    "assert prime_length('abcdefghi') == False",
+    "assert prime_length('abcdefghijk') == True",
+    "assert prime_length('abcdefghijkl') == False",
+    "assert prime_length('abcdefghijklm') == True",
+    "assert prime_length('\ud83d\ude00\ud83d\ude03\ud83d\ude04\ud83d\ude01\ud83d\ude06') == True",
+    "assert prime_length('a'*100) == False",
+    "assert prime_length('a'*101) == True"
+  ],
+  "raw": "```python\nassert prime_length('') == False\nassert prime_length('a') == False\nassert prime_length('ab') == True\nassert prime_length('abc') == True\nassert prime_length('abcde') == True\nassert prime_length('abcdef') == False\nassert prime_length('abcdefg') == True\nassert prime_length('abcdefgh') == False\nassert prime_length('abcdefghi') == False\nassert prime_length('abcdefghijk') == True\nassert prime_length('abcdefghijkl') == False\nassert prime_length('abcdefghijklm') == True\nassert prime_length('\ud83d\ude00\ud83d\ude03\ud83d\ude04\ud83d\ude01\ud83d\ude06') == True\nassert prime_length('a'*100) == False\nassert prime_length('a'*101) == True\n```",
+  "prompt_tokens": 257,
+  "completion_tokens": 3356
+}

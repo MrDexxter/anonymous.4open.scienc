@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/155",
+  "asserts": [
+    "assert even_odd_count(-12) == (1, 1)",
+    "assert even_odd_count(123) == (1, 2)",
+    "assert even_odd_count(0) == (1, 0)",
+    "assert even_odd_count(1111) == (0, 4)",
+    "assert even_odd_count(2222) == (4, 0)",
+    "assert even_odd_count(123456789) == (4, 5)",
+    "assert even_odd_count(987654321) == (5, 4)",
+    "assert even_odd_count(1234567890) == (5, 5)",
+    "assert even_odd_count(-11112222) == (4, 4)",
+    "assert even_odd_count(10001000) == (4, 4)",
+    "assert even_odd_count(123456789012345) == (6, 8)",
+    "assert even_odd_count(-123456789012345) == (6, 8)",
+    "assert even_odd_count(1) == (0, 1)",
+    "assert even_odd_count(-1) == (0, 1)"
+  ],
+  "raw": "```python\nassert even_odd_count(-12) == (1, 1)\nassert even_odd_count(123) == (1, 2)\nassert even_odd_count(0) == (1, 0)\nassert even_odd_count(1111) == (0, 4)\nassert even_odd_count(2222) == (4, 0)\nassert even_odd_count(123456789) == (4, 5)\nassert even_odd_count(987654321) == (5, 4)\nassert even_odd_count(1234567890) == (5, 5)\nassert even_odd_count(-11112222) == (4, 4)\nassert even_odd_count(10001000) == (4, 4)\nassert even_odd_count(123456789012345) == (6, 8)\nassert even_odd_count(-123456789012345) == (6, 8)\nassert even_odd_count(1) == (0, 1)\nassert even_odd_count(-1) == (0, 1)\n```",
+  "prompt_tokens": 189,
+  "completion_tokens": 277
+}

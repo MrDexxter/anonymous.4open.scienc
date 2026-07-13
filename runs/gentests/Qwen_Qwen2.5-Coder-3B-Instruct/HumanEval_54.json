@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/54",
+  "asserts": [
+    "assert same_chars('eabcdzzzz', 'dddzzzzzzzddeddabc') == True",
+    "assert same_chars('abcd', 'dddddddabc') == True",
+    "assert same_chars('dddddddabc', 'abcd') == True",
+    "assert same_chars('eabcd', 'dddddddabc') == False",
+    "assert same_chars('abcd', 'dddddddabce') == False",
+    "assert same_chars('eabcdzzzz', 'dddzzzzzzzddddabc') == False",
+    "assert same_chars('a', 'a') == True",
+    "assert same_chars('ab', 'ba') == True",
+    "assert same_chars('abc', 'cba') == True",
+    "assert same_chars('abc', 'cab') == True",
+    "assert same_chars('abc', 'abcd') == False",
+    "assert same_chars('abc', 'ab') == False",
+    "assert same_chars('', '') == True",
+    "assert same_chars('a', '') == False"
+  ],
+  "raw": "```python\nassert same_chars('eabcdzzzz', 'dddzzzzzzzddeddabc') == True\nassert same_chars('abcd', 'dddddddabc') == True\nassert same_chars('dddddddabc', 'abcd') == True\nassert same_chars('eabcd', 'dddddddabc') == False\nassert same_chars('abcd', 'dddddddabce') == False\nassert same_chars('eabcdzzzz', 'dddzzzzzzzddddabc') == False\nassert same_chars('a', 'a') == True\nassert same_chars('ab', 'ba') == True\nassert same_chars('abc', 'cba') == True\nassert same_chars('abc', 'cab') == True\nassert same_chars('abc', 'abcd') == False\nassert same_chars('abc', 'ab') == False\nassert same_chars('', '') == True\nassert same_chars('a', '') == False\n```",
+  "prompt_tokens": 259,
+  "completion_tokens": 196
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/91",
+  "asserts": [
+    "assert is_bored(\"\") == 0",
+    "assert is_bored(\"Hello world\") == 0",
+    "assert is_bored(\"Is it raining? Yes, it is.\") == 0",
+    "assert is_bored(\"I am bored. Are you? No, I'm not.\") == 1",
+    "assert is_bored(\"I am so bored!\") == 1",
+    "assert is_bored(\"They are bored. I am not.\") == 1",
+    "assert is_bored(\"I am feeling quite bored. It's been a long day.\") == 2",
+    "assert is_bored(\"I wonder if I should go out. Maybe I will.\") == 1",
+    "assert is_bored(\"I think I might stay in today.\") == 1",
+    "assert is_bored(\"What about going for a walk? That could help me feel less bored.\") == 1",
+    "assert is_bored(\"I am not bored. They are.\") == 0",
+    "assert is_bored(\"I am really bored now. Why can't we do anything fun?\") == 2",
+    "assert is_bored(\"I have no interest in what you're saying.\") == 1",
+    "assert is_bored(\"They are interested. I am not.\") == 1",
+    "assert is_bored(\"I am the most bored person ever. This is unbearable!\") == 3"
+  ],
+  "raw": "```python\nassert is_bored(\"\") == 0\nassert is_bored(\"Hello world\") == 0\nassert is_bored(\"Is it raining? Yes, it is.\") == 0\nassert is_bored(\"I am bored. Are you? No, I'm not.\") == 1\nassert is_bored(\"I am so bored!\") == 1\nassert is_bored(\"They are bored. I am not.\") == 1\nassert is_bored(\"I am feeling quite bored. It's been a long day.\") == 2\nassert is_bored(\"I wonder if I should go out. Maybe I will.\") == 1\nassert is_bored(\"I think I might stay in today.\") == 1\nassert is_bored(\"What about going for a walk? That could help me feel less bored.\") == 1\nassert is_bored(\"I am not bored. They are.\") == 0\nassert is_bored(\"I am really bored now. Why can't we do anything fun?\") == 2\nassert is_bored(\"I have no interest in what you're saying.\") == 1\nassert is_bored(\"They are interested. I am not.\") == 1\nassert is_bored(\"I am the most bored person ever. This is unbearable!\") == 3\n```",
+  "prompt_tokens": 228,
+  "completion_tokens": 279
+}

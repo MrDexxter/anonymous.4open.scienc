@@ -1,0 +1,23 @@
+{
+  "task_id": "118",
+  "asserts": [
+    "assert string_to_list(\"python programming\") == ['python', 'programming']",
+    "assert string_to_list(\"hello world\") == ['hello', 'world']",
+    "assert string_to_list(\"\") == ['']",
+    "assert string_to_list(\" \") == ['', '']",
+    "assert string_to_list(\"  leading\") == ['', '', 'leading']",
+    "assert string_to_list(\"trailing  \") == ['trailing', '', '']",
+    "assert string_to_list(\"multiple   spaces\") == ['multiple', '', '', 'spaces']",
+    "assert string_to_list(\"a b c\") == ['a', 'b', 'c']",
+    "assert string_to_list(\"a  b  c\") == ['a', '', 'b', '', 'c']",
+    "assert string_to_list(\"   \") == ['', '', '', '']",
+    "assert string_to_list(\"word\") == ['word']",
+    "assert string_to_list(\"word \") == ['word', '']",
+    "assert string_to_list(\" line\") == ['', 'line']",
+    "assert string_to_list(\"line1\\nline2\") == ['line1\\nline2']",
+    "assert string_to_list(\"mix of spaces\\tand tabs\") == ['mix', 'of', 'spaces\\tand', 'tabs']"
+  ],
+  "raw": "```python\nassert string_to_list(\"python programming\") == ['python', 'programming']\nassert string_to_list(\"hello world\") == ['hello', 'world']\nassert string_to_list(\"\") == ['']\nassert string_to_list(\" \") == ['', '']\nassert string_to_list(\"  leading\") == ['', '', 'leading']\nassert string_to_list(\"trailing  \") == ['trailing', '', '']\nassert string_to_list(\"multiple   spaces\") == ['multiple', '', '', 'spaces']\nassert string_to_list(\"a b c\") == ['a', 'b', 'c']\nassert string_to_list(\"a  b  c\") == ['a', '', 'b', '', 'c']\nassert string_to_list(\"   \") == ['', '', '', '']\nassert string_to_list(\"word\") == ['word']\nassert string_to_list(\"word \") == ['word', '']\nassert string_to_list(\" line\") == ['', 'line']\nassert string_to_list(\"line1\\nline2\") == ['line1\\nline2']\nassert string_to_list(\"mix of spaces\\tand tabs\") == ['mix', 'of', 'spaces\\tand', 'tabs']\n```",
+  "prompt_tokens": 219,
+  "completion_tokens": 1042
+}

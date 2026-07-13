@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/22",
+  "asserts": [
+    "assert filter_integers(['a', 3.14, 5]) == [5]",
+    "assert filter_integers([1, 2, 3, 'abc', {}, []]) == [1, 2, 3]",
+    "assert filter_integers([0, -1, 100, 200]) == [0, -1, 100, 200]",
+    "assert filter_integers([]) == []",
+    "assert filter_integers(['string', True, False, None]) == []",
+    "assert filter_integers([None, None, None]) == []",
+    "assert filter_integers([1.0, 2.0, 3.0]) == []",
+    "assert filter_integers([1, '2', 3.0, 4, 'five']) == [1, 4]",
+    "assert filter_integers([True, False, 1, 0, -1]) == [1, 0, -1]",
+    "assert filter_integers([{}, [], (), set(), frozenset()]) == []",
+    "assert filter_integers([1, 2, 3, 4, 5]) == [1, 2, 3, 4, 5]",
+    "assert filter_integers(['1', '2', '3', 1, 2, 3]) == [1, 2, 3]",
+    "assert filter_integers([1000000, -1000000, 0]) == [1000000, -1000000, 0]",
+    "assert filter_integers([1, 2, 3, '4', '5', 6, 7, '8', 9]) == [1, 2, 3, 6, 7, 9]",
+    "assert filter_integers([[], [1, 2], [3, 4, 5], 1, 2, 3]) == [1, 2, 3]"
+  ],
+  "raw": "```python\nassert filter_integers(['a', 3.14, 5]) == [5]\nassert filter_integers([1, 2, 3, 'abc', {}, []]) == [1, 2, 3]\nassert filter_integers([0, -1, 100, 200]) == [0, -1, 100, 200]\nassert filter_integers([]) == []\nassert filter_integers(['string', True, False, None]) == []\nassert filter_integers([None, None, None]) == []\nassert filter_integers([1.0, 2.0, 3.0]) == []\nassert filter_integers([1, '2', 3.0, 4, 'five']) == [1, 4]\nassert filter_integers([True, False, 1, 0, -1]) == [1, 0, -1]\nassert filter_integers([{}, [], (), set(), frozenset()]) == []\nassert filter_integers([1, 2, 3, 4, 5]) == [1, 2, 3, 4, 5]\nassert filter_integers(['1', '2', '3', 1, 2, 3]) == [1, 2, 3]\nassert filter_integers([1000000, -1000000, 0]) == [1000000, -1000000, 0]\nassert filter_integers([1, 2, 3, '4', '5', 6, 7, '8', 9]) == [1, 2, 3, 6, 7, 9]\nassert filter_integers([[], [1, 2], [3, 4, 5], 1, 2, 3]) == [1, 2, 3]\n```",
+  "prompt_tokens": 213,
+  "completion_tokens": 425
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "392",
+  "asserts": [
+    "assert get_max_sum(0) == 0",
+    "assert get_max_sum(1) == 1",
+    "assert get_max_sum(2) == 2",
+    "assert get_max_sum(3) == 3",
+    "assert get_max_sum(4) == 4",
+    "assert get_max_sum(5) == 5",
+    "assert get_max_sum(6) == 7",
+    "assert get_max_sum(10) == 12",
+    "assert get_max_sum(15) == 18",
+    "assert get_max_sum(30) == 44",
+    "assert get_max_sum(60) == 106",
+    "assert get_max_sum(64) == 114",
+    "assert get_max_sum(72) == 133",
+    "assert get_max_sum(90) == 164",
+    "assert get_max_sum(100) == 200"
+  ],
+  "raw": "```python\nassert get_max_sum(0) == 0\nassert get_max_sum(1) == 1\nassert get_max_sum(2) == 2\nassert get_max_sum(3) == 3\nassert get_max_sum(4) == 4\nassert get_max_sum(5) == 5\nassert get_max_sum(6) == 7\nassert get_max_sum(10) == 12\nassert get_max_sum(15) == 18\nassert get_max_sum(30) == 44\nassert get_max_sum(60) == 106\nassert get_max_sum(64) == 114\nassert get_max_sum(72) == 133\nassert get_max_sum(90) == 164\nassert get_max_sum(100) == 200\n```",
+  "prompt_tokens": 244,
+  "completion_tokens": 6621
+}

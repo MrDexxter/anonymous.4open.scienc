@@ -1,0 +1,23 @@
+{
+  "task_id": "273",
+  "asserts": [
+    "assert substract_elements((10, 4, 5), (2, 5, 18)) == (8, -1, -13)",
+    "assert substract_elements((), ()) == ()",
+    "assert substract_elements((5,), (3,)) == (2,)",
+    "assert substract_elements((0, 0, 0), (0, 0, 0)) == (0, 0, 0)",
+    "assert substract_elements((-5, 10, -3), (2, -4, 5)) == (-7, 14, -8)",
+    "assert substract_elements((1000000, 2000000), (999999, 1999999)) == (1, 1)",
+    "assert substract_elements((1.5, 2.5), (0.5, 1.0)) == (1.0, 1.5)",
+    "assert substract_elements((True, False, True), (False, True, True)) == (1, -1, 0)",
+    "assert substract_elements((7, 7, 7), (7, 7, 7)) == (0, 0, 0)",
+    "assert substract_elements((1, 2, 3), (5, 5, 5)) == (-4, -3, -2)",
+    "assert substract_elements((10, 20, 30, 40), (1, 2, 3, 4)) == (9, 18, 27, 36)",
+    "assert substract_elements((-10, 0, 10, -20, 20), (5, -5, 5, -5, 5)) == (-15, 5, 5, -15, 15)",
+    "assert substract_elements((-100000, -200000), (-50000, -150000)) == (-50000, -50000)",
+    "assert substract_elements((3, 6, 9), (1, 2, 3)) == (2, 4, 6)",
+    "assert substract_elements((0, 5, 0), (5, 0, 5)) == (-5, 5, -5)"
+  ],
+  "raw": "```python\nassert substract_elements((10, 4, 5), (2, 5, 18)) == (8, -1, -13)\nassert substract_elements((), ()) == ()\nassert substract_elements((5,), (3,)) == (2,)\nassert substract_elements((0, 0, 0), (0, 0, 0)) == (0, 0, 0)\nassert substract_elements((-5, 10, -3), (2, -4, 5)) == (-7, 14, -8)\nassert substract_elements((1000000, 2000000), (999999, 1999999)) == (1, 1)\nassert substract_elements((1.5, 2.5), (0.5, 1.0)) == (1.0, 1.5)\nassert substract_elements((True, False, True), (False, True, True)) == (1, -1, 0)\nassert substract_elements((7, 7, 7), (7, 7, 7)) == (0, 0, 0)\nassert substract_elements((1, 2, 3), (5, 5, 5)) == (-4, -3, -2)\nassert substract_elements((10, 20, 30, 40), (1, 2, 3, 4)) == (9, 18, 27, 36)\nassert substract_elements((-10, 0, 10, -20, 20), (5, -5, 5, -5, 5)) == (-15, 5, 5, -15, 15)\nassert substract_elements((-100000, -200000), (-50000, -150000)) == (-50000, -50000)\nassert substract_elements((3, 6, 9), (1, 2, 3)) == (2, 4, 6)\nassert substract_elements((0, 5, 0), (5, 0, 5)) == (-5, 5, -5)\n```",
+  "prompt_tokens": 248,
+  "completion_tokens": 1514
+}

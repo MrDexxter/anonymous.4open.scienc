@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/143",
+  "asserts": [
+    "assert words_in_sentence(\"This is a test\") == \"is\"",
+    "assert words_in_sentence(\"lets go for swimming\") == \"go for\"",
+    "assert words_in_sentence(\"hi\") == \"hi\"",
+    "assert words_in_sentence(\"four\") == \"\"",
+    "assert words_in_sentence(\"hi cat hello world testing\") == \"hi cat hello world testing\"",
+    "assert words_in_sentence(\"a four sixsix\") == \"\"",
+    "assert words_in_sentence(\"Hello WORLD\") == \"Hello WORLD\"",
+    "assert words_in_sentence(\"a\"*97) == \"a\"*97",
+    "assert words_in_sentence(\"a\") == \"\"",
+    "assert words_in_sentence(\"ab\") == \"ab\"",
+    "assert words_in_sentence(\"abc\") == \"abc\"",
+    "assert words_in_sentence(\"abcd\") == \"\"",
+    "assert words_in_sentence(\"abcde\") == \"abcde\"",
+    "assert words_in_sentence(\"abcdefg\") == \"abcdefg\"",
+    "assert words_in_sentence(\"abcdefgh\") == \"\""
+  ],
+  "raw": "```python\nassert words_in_sentence(\"This is a test\") == \"is\"\nassert words_in_sentence(\"lets go for swimming\") == \"go for\"\nassert words_in_sentence(\"hi\") == \"hi\"\nassert words_in_sentence(\"four\") == \"\"\nassert words_in_sentence(\"hi cat hello world testing\") == \"hi cat hello world testing\"\nassert words_in_sentence(\"a four sixsix\") == \"\"\nassert words_in_sentence(\"Hello WORLD\") == \"Hello WORLD\"\nassert words_in_sentence(\"a\"*97) == \"a\"*97\nassert words_in_sentence(\"a\") == \"\"\nassert words_in_sentence(\"ab\") == \"ab\"\nassert words_in_sentence(\"abc\") == \"abc\"\nassert words_in_sentence(\"abcd\") == \"\"\nassert words_in_sentence(\"abcde\") == \"abcde\"\nassert words_in_sentence(\"abcdefg\") == \"abcdefg\"\nassert words_in_sentence(\"abcdefgh\") == \"\"\n```",
+  "prompt_tokens": 325,
+  "completion_tokens": 1956
+}

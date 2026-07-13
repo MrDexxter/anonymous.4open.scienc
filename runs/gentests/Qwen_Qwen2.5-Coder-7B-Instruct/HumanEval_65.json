@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/65",
+  "asserts": [
+    "assert circular_shift(12345, 1) == \"51234\"",
+    "assert circular_shift(12345, 2) == \"45123\"",
+    "assert circular_shift(12345, 3) == \"34512\"",
+    "assert circular_shift(12345, 4) == \"23451\"",
+    "assert circular_shift(12345, 5) == \"12345\"",
+    "assert circular_shift(12345, 6) == \"54321\"",
+    "assert circular_shift(98765, 0) == \"98765\"",
+    "assert circular_shift(0, 1) == \"0\"",
+    "assert circular_shift(123, 1) == \"312\"",
+    "assert circular_shift(123, -1) == \"312\"  # Negative shift should behave like positive shift",
+    "assert circular_shift(123, -2) == \"123\"  # Negative shift should behave like positive shift",
+    "assert circular_shift(123, 10) == \"123\"  # Shift greater than number of digits",
+    "assert circular_shift(123, 11) == \"321\"  # Shift greater than number of digits",
+    "assert circular_shift(123, 20) == \"123\"  # Shift greater than number of digits",
+    "assert circular_shift(123, 21) == \"321\"  # Shift greater than number of digits"
+  ],
+  "raw": "```python\nassert circular_shift(12345, 1) == \"51234\"\nassert circular_shift(12345, 2) == \"45123\"\nassert circular_shift(12345, 3) == \"34512\"\nassert circular_shift(12345, 4) == \"23451\"\nassert circular_shift(12345, 5) == \"12345\"\nassert circular_shift(12345, 6) == \"54321\"\nassert circular_shift(98765, 0) == \"98765\"\nassert circular_shift(0, 1) == \"0\"\nassert circular_shift(123, 1) == \"312\"\nassert circular_shift(123, -1) == \"312\"  # Negative shift should behave like positive shift\nassert circular_shift(123, -2) == \"123\"  # Negative shift should behave like positive shift\nassert circular_shift(123, 10) == \"123\"  # Shift greater than number of digits\nassert circular_shift(123, 11) == \"321\"  # Shift greater than number of digits\nassert circular_shift(123, 20) == \"123\"  # Shift greater than number of digits\nassert circular_shift(123, 21) == \"321\"  # Shift greater than number of digits\n```",
+  "prompt_tokens": 206,
+  "completion_tokens": 344
+}

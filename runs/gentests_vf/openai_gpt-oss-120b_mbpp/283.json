@@ -1,0 +1,23 @@
+{
+  "task_id": "283",
+  "asserts": [
+    "assert validate(1234) == True",
+    "assert validate(1) == True",
+    "assert validate(0) == False",
+    "assert validate(11) == False",
+    "assert validate(22) == True",
+    "assert validate(222) == False",
+    "assert validate(1223) == True",
+    "assert validate(1123) == False",
+    "assert validate(122333) == True",
+    "assert validate(1223334) == True",
+    "assert validate(1223334444) == True",
+    "assert validate(12233344445) == False",
+    "assert validate(999999999) == True",
+    "assert validate(9999999999) == False",
+    "assert validate(-122333444455555) == True"
+  ],
+  "raw": "```python\nassert validate(1234) == True\nassert validate(1) == True\nassert validate(0) == False\nassert validate(11) == False\nassert validate(22) == True\nassert validate(222) == False\nassert validate(1223) == True\nassert validate(1123) == False\nassert validate(122333) == True\nassert validate(1223334) == True\nassert validate(1223334444) == True\nassert validate(12233344445) == False\nassert validate(999999999) == True\nassert validate(9999999999) == False\nassert validate(-122333444455555) == True\n```",
+  "prompt_tokens": 221,
+  "completion_tokens": 1510
+}

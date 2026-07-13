@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/102",
+  "asserts": [
+    "assert choose_num(12, 15) == 14",
+    "assert choose_num(13, 12) == -1",
+    "assert choose_num(10, 10) == 10",
+    "assert choose_num(11, 11) == -1",
+    "assert choose_num(2, 5) == 4",
+    "assert choose_num(1, 1) == -1",
+    "assert choose_num(8, 8) == 8",
+    "assert choose_num(7, 9) == 8",
+    "assert choose_num(14, 20) == 20",
+    "assert choose_num(21, 29) == 28",
+    "assert choose_num(0, 2) == 2",
+    "assert choose_num(1, 2) == 2",
+    "assert choose_num(15, 15) == -1",
+    "assert choose_num(16, 16) == 16",
+    "assert choose_num(100, 105) == 104"
+  ],
+  "raw": "```python\nassert choose_num(12, 15) == 14\nassert choose_num(13, 12) == -1\nassert choose_num(10, 10) == 10\nassert choose_num(11, 11) == -1\nassert choose_num(2, 5) == 4\nassert choose_num(1, 1) == -1\nassert choose_num(8, 8) == 8\nassert choose_num(7, 9) == 8\nassert choose_num(14, 20) == 20\nassert choose_num(21, 29) == 28\nassert choose_num(0, 2) == 2\nassert choose_num(1, 2) == 2\nassert choose_num(15, 15) == -1\nassert choose_num(16, 16) == 16\nassert choose_num(100, 105) == 104\n```",
+  "prompt_tokens": 218,
+  "completion_tokens": 227
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/86",
+  "asserts": [
+    "assert anti_shuffle('Hi') == 'Hi'",
+    "assert anti_shuffle('hello') == 'ehllo'",
+    "assert anti_shuffle('Hello World!!!') == 'Hello !!!Wdlor'",
+    "assert anti_shuffle('a b c') == 'a b c'",
+    "assert anti_shuffle('A B C') == 'A B C'",
+    "assert anti_shuffle('abc def ghi') == 'abc def ghi'",
+    "assert anti_shuffle('ABC DEF GHI') == 'ABC DEF GHI'",
+    "assert anti_shuffle('123 456 789') == '123 456 789'",
+    "assert anti_shuffle('123 456 789!@#') == '123 456 789!@#'",
+    "assert anti_shuffle('') == ''",
+    "assert anti_shuffle('   ') == '   '",
+    "assert anti_shuffle('a') == 'a'",
+    "assert anti_shuffle('A') == 'A'",
+    "assert anti_shuffle('1') == '1'",
+    "assert anti_shuffle('!') == '!'"
+  ],
+  "raw": "```python\nassert anti_shuffle('Hi') == 'Hi'\nassert anti_shuffle('hello') == 'ehllo'\nassert anti_shuffle('Hello World!!!') == 'Hello !!!Wdlor'\nassert anti_shuffle('a b c') == 'a b c'\nassert anti_shuffle('A B C') == 'A B C'\nassert anti_shuffle('abc def ghi') == 'abc def ghi'\nassert anti_shuffle('ABC DEF GHI') == 'ABC DEF GHI'\nassert anti_shuffle('123 456 789') == '123 456 789'\nassert anti_shuffle('123 456 789!@#') == '123 456 789!@#'\nassert anti_shuffle('') == ''\nassert anti_shuffle('   ') == '   '\nassert anti_shuffle('a') == 'a'\nassert anti_shuffle('A') == 'A'\nassert anti_shuffle('1') == '1'\nassert anti_shuffle('!') == '!'\n```",
+  "prompt_tokens": 249,
+  "completion_tokens": 225
+}

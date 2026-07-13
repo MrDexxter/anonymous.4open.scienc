@@ -1,0 +1,16 @@
+{
+  "task_id": "HumanEval/29",
+  "asserts": [
+    "assert filter_by_prefix([], 'a') == []",
+    "assert filter_by_prefix(['b', 'c', 'd'], 'a') == []",
+    "assert filter_by_prefix(['a', 'ab', 'ac'], 'a') == ['a', 'ab', 'ac']",
+    "assert filter_by_prefix(['abc', 'bcd', 'cde', 'array'], 'a') == ['abc', 'array']",
+    "assert filter_by_prefix(['a', 'ab'], 'abc') == []",
+    "assert filter_by_prefix(['abc', 'abcd'], 'abc') == ['abc']",
+    "assert filter_by_prefix(['a', 'b'], '') == ['a', 'b']",
+    "assert filter_by_prefix([' hello', 'hello', ' hi'], ' ') == [' hello']"
+  ],
+  "raw": "```python\nassert filter_by_prefix([], 'a') == []\nassert filter_by_prefix(['b', 'c', 'd'], 'a') == []\nassert filter_by_prefix(['a', 'ab', 'ac'], 'a') == ['a', 'ab', 'ac']\nassert filter_by_prefix(['abc', 'bcd', 'cde', 'array'], 'a') == ['abc', 'array']\nassert filter_by_prefix(['a', 'ab'], 'abc') == []\nassert filter_by_prefix(['abc', 'abcd'], 'abc') == ['abc']\nassert filter_by_prefix(['a', 'b'], '') == ['a', 'b']\nassert filter_by_prefix([' hello', 'hello', ' hi'], ' ') == [' hello']\nassert filter_by_prefix(['#hash', '@at', '#hashtag'], '#') == ['#hash', '#hashtag",
+  "prompt_tokens": 265,
+  "completion_tokens": 1024
+}

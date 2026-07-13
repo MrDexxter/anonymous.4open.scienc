@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/93",
+  "asserts": [
+    "assert encode('test') == 'TGST'",
+    "assert encode('This is a message') == 'tHKS KS C MGSSCGG'",
+    "assert encode('Hello World') == 'hKLLP wPRMD'",
+    "assert encode('AEIOUaeiou') == 'CGKMWcgkmw'",
+    "assert encode('BCDFGHbcdfgh') == 'DEFGHIdeghi'",
+    "assert encode('Python Programming') == 'pYTHQN prOGRMMRKNG'",
+    "assert encode('12345') == '12345'",
+    "assert encode('') == ''",
+    "assert encode('aAeEiIoOuU') == 'cCfFiIoOvV'",
+    "assert encode('BbCcDd') == 'DdDeEfF'",
+    "assert encode('ZzYyXxWw') == 'BbCcDdEeFf'",
+    "assert encode('bcdfghjklmnpqrstvwxyz') == 'defghijklmnopqrstuvwxyz'",
+    "assert encode('ABCDEFGHIJKLMNOPQRSTUVWXYZ') == 'CDEFGHIJKLMNOPQRSTUVWXYZ'",
+    "assert encode('abcdefghijklmnopqrstuvwxyz') == 'cdefghijklmnopqrstuvwxyz'",
+    "assert encode('1234567890') == '1234567890'"
+  ],
+  "raw": "```python\nassert encode('test') == 'TGST'\nassert encode('This is a message') == 'tHKS KS C MGSSCGG'\nassert encode('Hello World') == 'hKLLP wPRMD'\nassert encode('AEIOUaeiou') == 'CGKMWcgkmw'\nassert encode('BCDFGHbcdfgh') == 'DEFGHIdeghi'\nassert encode('Python Programming') == 'pYTHQN prOGRMMRKNG'\nassert encode('12345') == '12345'\nassert encode('') == ''\nassert encode('aAeEiIoOuU') == 'cCfFiIoOvV'\nassert encode('BbCcDd') == 'DdDeEfF'\nassert encode('ZzYyXxWw') == 'BbCcDdEeFf'\nassert encode('bcdfghjklmnpqrstvwxyz') == 'defghijklmnopqrstuvwxyz'\nassert encode('ABCDEFGHIJKLMNOPQRSTUVWXYZ') == 'CDEFGHIJKLMNOPQRSTUVWXYZ'\nassert encode('abcdefghijklmnopqrstuvwxyz') == 'cdefghijklmnopqrstuvwxyz'\nassert encode('1234567890') == '1234567890'\n```",
+  "prompt_tokens": 226,
+  "completion_tokens": 272
+}

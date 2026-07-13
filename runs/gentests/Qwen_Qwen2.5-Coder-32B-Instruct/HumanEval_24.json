@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/24",
+  "asserts": [
+    "assert largest_divisor(15) == 5",
+    "assert largest_divisor(100) == 50",
+    "assert largest_divisor(37) == 1",
+    "assert largest_divisor(49) == 7",
+    "assert largest_divisor(81) == 27",
+    "assert largest_divisor(60) == 30",
+    "assert largest_divisor(13) == 1",
+    "assert largest_divisor(2) == 1",
+    "assert largest_divisor(1) == 1  # Edge case: no divisor smaller than 1",
+    "assert largest_divisor(1024) == 512",
+    "assert largest_divisor(999) == 333",
+    "assert largest_divisor(10) == 5",
+    "assert largest_divisor(41) == 1",
+    "assert largest_divisor(64) == 32",
+    "assert largest_divisor(121) == 11"
+  ],
+  "raw": "```python\nassert largest_divisor(15) == 5\nassert largest_divisor(100) == 50\nassert largest_divisor(37) == 1\nassert largest_divisor(49) == 7\nassert largest_divisor(81) == 27\nassert largest_divisor(60) == 30\nassert largest_divisor(13) == 1\nassert largest_divisor(2) == 1\nassert largest_divisor(1) == 1  # Edge case: no divisor smaller than 1\nassert largest_divisor(1024) == 512\nassert largest_divisor(999) == 333\nassert largest_divisor(10) == 5\nassert largest_divisor(41) == 1\nassert largest_divisor(64) == 32\nassert largest_divisor(121) == 11\n```",
+  "prompt_tokens": 175,
+  "completion_tokens": 208
+}

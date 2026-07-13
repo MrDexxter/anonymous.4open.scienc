@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/80",
+  "asserts": [
+    "assert is_happy(\"\") == False",
+    "assert is_happy(\"a\") == False",
+    "assert is_happy(\"ab\") == False",
+    "assert is_happy(\"abc\") == True",
+    "assert is_happy(\"aba\") == False",
+    "assert is_happy(\"abca\") == True",
+    "assert is_happy(\"abcb\") == False",
+    "assert is_happy(\"abcd\") == True",
+    "assert is_happy(\"aabb\") == False",
+    "assert is_happy(\"xyzxyz\") == True",
+    "assert is_happy(\"xyzz\") == False",
+    "assert is_happy(\"abccba\") == False",
+    "assert is_happy(\"123456\") == True",
+    "assert is_happy(\"112233\") == False",
+    "assert is_happy(\"a!b@c#\") == True"
+  ],
+  "raw": "```python\nassert is_happy(\"\") == False\nassert is_happy(\"a\") == False\nassert is_happy(\"ab\") == False\nassert is_happy(\"abc\") == True\nassert is_happy(\"aba\") == False\nassert is_happy(\"abca\") == True\nassert is_happy(\"abcb\") == False\nassert is_happy(\"abcd\") == True\nassert is_happy(\"aabb\") == False\nassert is_happy(\"xyzxyz\") == True\nassert is_happy(\"xyzz\") == False\nassert is_happy(\"abccba\") == False\nassert is_happy(\"123456\") == True\nassert is_happy(\"112233\") == False\nassert is_happy(\"a!b@c#\") == True\n```",
+  "prompt_tokens": 300,
+  "completion_tokens": 831
+}

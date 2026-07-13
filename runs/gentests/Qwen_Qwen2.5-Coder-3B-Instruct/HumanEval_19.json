@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/19",
+  "asserts": [
+    "assert sort_numbers('three one five') == 'one three five'",
+    "assert sort_numbers('nine eight seven') == 'seven eight nine'",
+    "assert sort_numbers('zero two four') == 'zero two four'",
+    "assert sort_numbers('six nine three') == 'three six nine'",
+    "assert sort_numbers('five one zero') == 'zero one five'",
+    "assert sort_numbers('four six eight') == 'four six eight'",
+    "assert sort_numbers('seven nine one') == 'one seven nine'",
+    "assert sort_numbers('two three five') == 'two three five'",
+    "assert sort_numbers('zero zero zero') == 'zero zero zero'",
+    "assert sort_numbers('nine nine nine') == 'nine nine nine'",
+    "assert sort_numbers('four four four') == 'four four four'",
+    "assert sort_numbers('two two two') == 'two two two'",
+    "assert sort_numbers('one one one') == 'one one one'",
+    "assert sort_numbers('six six six') == 'six six six'",
+    "assert sort_numbers('three three three') == 'three three three'"
+  ],
+  "raw": "```python\nassert sort_numbers('three one five') == 'one three five'\nassert sort_numbers('nine eight seven') == 'seven eight nine'\nassert sort_numbers('zero two four') == 'zero two four'\nassert sort_numbers('six nine three') == 'three six nine'\nassert sort_numbers('five one zero') == 'zero one five'\nassert sort_numbers('four six eight') == 'four six eight'\nassert sort_numbers('seven nine one') == 'one seven nine'\nassert sort_numbers('two three five') == 'two three five'\nassert sort_numbers('zero zero zero') == 'zero zero zero'\nassert sort_numbers('nine nine nine') == 'nine nine nine'\nassert sort_numbers('four four four') == 'four four four'\nassert sort_numbers('two two two') == 'two two two'\nassert sort_numbers('one one one') == 'one one one'\nassert sort_numbers('six six six') == 'six six six'\nassert sort_numbers('three three three') == 'three three three'\n```",
+  "prompt_tokens": 224,
+  "completion_tokens": 215
+}

@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/142",
+  "asserts": [
+    "assert sum_squares([5]) == 25",
+    "assert sum_squares([2, 3]) == 7",
+    "assert sum_squares([1, 2, 3, 4]) == 22",
+    "assert sum_squares([0, 1, 2, 3, 2]) == 20",
+    "assert sum_squares([2, -1, 5, -2, 3]) == 39",
+    "assert sum_squares(list(range(1, 14))) == 1141",
+    "assert sum_squares([-2, -3, -4, -5, -6]) == -194",
+    "assert sum_squares([0, 0, 0, 0, 0, 0]) == 0",
+    "assert sum_squares([10**5, 2, 3, 4, 5]) == 10000000146",
+    "assert sum_squares([1] * 13) == 13",
+    "assert sum_squares([-1, 2, 3, 4, -2]) == 14",
+    "assert sum_squares([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]) == 949",
+    "assert sum_squares([]) == 0",
+    "assert sum_squares([2, 3, 4, 5]) == 36"
+  ],
+  "raw": "```python\nassert sum_squares([5]) == 25\nassert sum_squares([2, 3]) == 7\nassert sum_squares([1, 2, 3, 4]) == 22\nassert sum_squares([0, 1, 2, 3, 2]) == 20\nassert sum_squares([2, -1, 5, -2, 3]) == 39\nassert sum_squares(list(range(1, 14))) == 1141\nassert sum_squares([-2, -3, -4, -5, -6]) == -194\nassert sum_squares([0, 0, 0, 0, 0, 0]) == 0\nassert sum_squares([10**5, 2, 3, 4, 5]) == 10000000146\nassert sum_squares([1] * 13) == 13\nassert sum_squares([-1, 2, 3, 4, -2]) == 14\nassert sum_squares([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]) == 949\nassert sum_squares([]) == 0\nassert sum_squares([2, 3, 4, 5]) == 36\nassert sum_squares([7, 8]) ==",
+  "prompt_tokens": 347,
+  "completion_tokens": 3072
+}

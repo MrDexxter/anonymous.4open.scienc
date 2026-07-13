@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/101",
+  "asserts": [
+    "assert words_string(\"Hi, my name is John\") == [\"Hi\", \"my\", \"name\", \"is\", \"John\"]",
+    "assert words_string(\"One, two, three, four, five, six\") == [\"One\", \"two\", \"three\", \"four\", \"five\", \"six\"]",
+    "assert words_string(\"apple,banana,cherry\") == [\"apple\", \"banana\", \"cherry\"]",
+    "assert words_string(\"hello world\") == [\"hello\", \"world\"]",
+    "assert words_string(\"singleword\") == [\"singleword\"]",
+    "assert words_string(\"\") == []",
+    "assert words_string(\"   \") == []",
+    "assert words_string(\", , ,\") == []",
+    "assert words_string(\"a,b,c,d,e,f,g\") == [\"a\", \"b\", \"c\", \"d\", \"e\", \"f\", \"g\"]",
+    "assert words_string(\" spaced , out , words \") == [\"spaced\", \"out\", \"words\"]",
+    "assert words_string(\"no,commas just spaces\") == [\"no\", \"commas\", \"just\", \"spaces\"]",
+    "assert words_string(\"mixed,delimiters and spaces\") == [\"mixed\", \"delimiters\", \"and\", \"spaces\"]",
+    "assert words_string(\"trailing, comma, \") == [\"trailing\", \"comma\"]",
+    "assert words_string(\" leading, comma\") == [\"leading\", \"comma\"]"
+  ],
+  "raw": "```python\nassert words_string(\"Hi, my name is John\") == [\"Hi\", \"my\", \"name\", \"is\", \"John\"]\nassert words_string(\"One, two, three, four, five, six\") == [\"One\", \"two\", \"three\", \"four\", \"five\", \"six\"]\nassert words_string(\"apple,banana,cherry\") == [\"apple\", \"banana\", \"cherry\"]\nassert words_string(\"hello world\") == [\"hello\", \"world\"]\nassert words_string(\"singleword\") == [\"singleword\"]\nassert words_string(\"\") == []\nassert words_string(\"   \") == []\nassert words_string(\", , ,\") == []\nassert words_string(\"a,b,c,d,e,f,g\") == [\"a\", \"b\", \"c\", \"d\", \"e\", \"f\", \"g\"]\nassert words_string(\" spaced , out , words \") == [\"spaced\", \"out\", \"words\"]\nassert words_string(\"no,commas just spaces\") == [\"no\", \"commas\", \"just\", \"spaces\"]\nassert words_string(\"mixed,delimiters and spaces\") == [\"mixed\", \"delimiters\", \"and\", \"spaces\"]\nassert words_string(\"trailing, comma, \") == [\"trailing\", \"comma\"]\nassert words_string(\" leading, comma\") == [\"leading\", \"comma\"]\n```",
+  "prompt_tokens": 235,
+  "completion_tokens": 275
+}

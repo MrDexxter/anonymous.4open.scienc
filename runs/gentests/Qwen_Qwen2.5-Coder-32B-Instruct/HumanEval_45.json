@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/45",
+  "asserts": [
+    "assert triangle_area(5, 3) == 7.5",
+    "assert triangle_area(10, 2) == 10.0",
+    "assert triangle_area(0, 5) == 0.0",
+    "assert triangle_area(5, 0) == 0.0",
+    "assert triangle_area(7, 4) == 14.0",
+    "assert triangle_area(1, 1) == 0.5",
+    "assert triangle_area(12.5, 6.4) == 40.0",
+    "assert triangle_area(3, 9) == 13.5",
+    "assert triangle_area(8, 8) == 32.0",
+    "assert triangle_area(100, 1) == 50.0",
+    "assert triangle_area(1, 100) == 50.0",
+    "assert triangle_area(2.5, 4.2) == 5.25",
+    "assert triangle_area(10, 10.5) == 52.5",
+    "assert triangle_area(0.1, 0.2) == 0.01",
+    "assert triangle_area(1000, 0.001) == 0.5"
+  ],
+  "raw": "```python\nassert triangle_area(5, 3) == 7.5\nassert triangle_area(10, 2) == 10.0\nassert triangle_area(0, 5) == 0.0\nassert triangle_area(5, 0) == 0.0\nassert triangle_area(7, 4) == 14.0\nassert triangle_area(1, 1) == 0.5\nassert triangle_area(12.5, 6.4) == 40.0\nassert triangle_area(3, 9) == 13.5\nassert triangle_area(8, 8) == 32.0\nassert triangle_area(100, 1) == 50.0\nassert triangle_area(1, 100) == 50.0\nassert triangle_area(2.5, 4.2) == 5.25\nassert triangle_area(10, 10.5) == 52.5\nassert triangle_area(0.1, 0.2) == 0.01\nassert triangle_area(1000, 0.001) == 0.5\n```",
+  "prompt_tokens": 165,
+  "completion_tokens": 269
+}

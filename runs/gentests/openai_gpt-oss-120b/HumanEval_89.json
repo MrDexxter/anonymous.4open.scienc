@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/89",
+  "asserts": [
+    "assert encrypt('') == ''",
+    "assert encrypt('a') == 'e'",
+    "assert encrypt('z') == 'd'",
+    "assert encrypt('wxyz') == 'abcd'",
+    "assert encrypt('hello') == 'lipps'",
+    "assert encrypt('world') == 'asvph'",
+    "assert encrypt('abcdefghijklmnopqrstuvwxyz') == 'efghijklmnopqrstuvwxyzabcd'",
+    "assert encrypt('zzzz') == 'dddd'",
+    "assert encrypt('thequickbrownfox') == 'xliuymgofvsarjsb'",
+    "assert encrypt('abba') == 'effe'",
+    "assert encrypt('abcxyz') == 'efgbcd'",
+    "assert encrypt('hellohello') == 'lippslipps'",
+    "assert encrypt('et') == 'ix'",
+    "assert encrypt('gf') == 'kj'",
+    "assert encrypt('asdfghjkl') == 'ewhjklnop'"
+  ],
+  "raw": "```python\nassert encrypt('') == ''\nassert encrypt('a') == 'e'\nassert encrypt('z') == 'd'\nassert encrypt('wxyz') == 'abcd'\nassert encrypt('hello') == 'lipps'\nassert encrypt('world') == 'asvph'\nassert encrypt('abcdefghijklmnopqrstuvwxyz') == 'efghijklmnopqrstuvwxyzabcd'\nassert encrypt('zzzz') == 'dddd'\nassert encrypt('thequickbrownfox') == 'xliuymgofvsarjsb'\nassert encrypt('abba') == 'effe'\nassert encrypt('abcxyz') == 'efgbcd'\nassert encrypt('hellohello') == 'lippslipps'\nassert encrypt('et') == 'ix'\nassert encrypt('gf') == 'kj'\nassert encrypt('asdfghjkl') == 'ewhjklnop'\n```",
+  "prompt_tokens": 284,
+  "completion_tokens": 1451
+}

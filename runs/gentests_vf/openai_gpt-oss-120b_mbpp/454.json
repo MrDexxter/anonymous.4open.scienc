@@ -1,0 +1,23 @@
+{
+  "task_id": "454",
+  "asserts": [
+    "assert text_match_wordz(\"zebra\") == True",
+    "assert text_match_wordz(\"Zebra\") == False",
+    "assert text_match_wordz(\"the lazy dog\") == True",
+    "assert text_match_wordz(\"buzzword!\") == True",
+    "assert text_match_wordz(\"nope\") == False",
+    "assert text_match_wordz(\"pizza, pizza, pizza\") == True",
+    "assert text_match_wordz(\"crazy.\") == True",
+    "assert text_match_wordz(\"amazing\") == True",
+    "assert text_match_wordz(\"fizz\") == True",
+    "assert text_match_wordz(\"fizzbuzz\") == True",
+    "assert text_match_wordz(\"fizz buzz\") == True",
+    "assert text_match_wordz(\"hello world\") == False",
+    "assert text_match_wordz(\"\") == False",
+    "assert text_match_wordz(\"...z...\") == True",
+    "assert text_match_wordz(\"zzzz\") == True"
+  ],
+  "raw": "```python\nassert text_match_wordz(\"zebra\") == True\nassert text_match_wordz(\"Zebra\") == False\nassert text_match_wordz(\"the lazy dog\") == True\nassert text_match_wordz(\"buzzword!\") == True\nassert text_match_wordz(\"nope\") == False\nassert text_match_wordz(\"pizza, pizza, pizza\") == True\nassert text_match_wordz(\"crazy.\") == True\nassert text_match_wordz(\"amazing\") == True\nassert text_match_wordz(\"fizz\") == True\nassert text_match_wordz(\"fizzbuzz\") == True\nassert text_match_wordz(\"fizz buzz\") == True\nassert text_match_wordz(\"hello world\") == False\nassert text_match_wordz(\"\") == False\nassert text_match_wordz(\"...z...\") == True\nassert text_match_wordz(\"zzzz\") == True\n```",
+  "prompt_tokens": 212,
+  "completion_tokens": 603
+}

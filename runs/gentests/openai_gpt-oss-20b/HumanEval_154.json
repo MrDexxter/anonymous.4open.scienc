@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/154",
+  "asserts": [
+    "assert cycpattern_check(\"hello\", \"ell\") == True",
+    "assert cycpattern_check(\"abcd\", \"dabc\") == True",
+    "assert cycpattern_check(\"abcd\", \"abd\") == False",
+    "assert cycpattern_check(\"abcd\", \"bcad\") == False",
+    "assert cycpattern_check(\"abc\", \"\") == True",
+    "assert cycpattern_check(\"\", \"a\") == False",
+    "assert cycpattern_check(\"\", \"\") == True",
+    "assert cycpattern_check(\"test\", \"test\") == True",
+    "assert cycpattern_check(\"Abc\", \"abc\") == False",
+    "assert cycpattern_check(\"!@#$%^\", \"$%^\") == True",
+    "assert cycpattern_check(\"   \", \" \") == True",
+    "assert cycpattern_check(\"  \", \"   \") == False",
+    "assert cycpattern_check(\"\u4f60\u597d\u4e16\u754c\", \"\u4e16\u754c\") == True",
+    "assert cycpattern_check(\"123456\", \"345\") == True",
+    "assert cycpattern_check(\"ababab\", \"bab\") == True"
+  ],
+  "raw": "```python\nassert cycpattern_check(\"hello\", \"ell\") == True\nassert cycpattern_check(\"abcd\", \"dabc\") == True\nassert cycpattern_check(\"abcd\", \"abd\") == False\nassert cycpattern_check(\"abcd\", \"bcad\") == False\nassert cycpattern_check(\"abc\", \"\") == True\nassert cycpattern_check(\"\", \"a\") == False\nassert cycpattern_check(\"\", \"\") == True\nassert cycpattern_check(\"test\", \"test\") == True\nassert cycpattern_check(\"Abc\", \"abc\") == False\nassert cycpattern_check(\"!@#$%^\", \"$%^\") == True\nassert cycpattern_check(\"   \", \" \") == True\nassert cycpattern_check(\"  \", \"   \") == False\nassert cycpattern_check(\"\u4f60\u597d\u4e16\u754c\", \"\u4e16\u754c\") == True\nassert cycpattern_check(\"123456\", \"345\") == True\nassert cycpattern_check(\"ababab\", \"bab\") == True\n```",
+  "prompt_tokens": 306,
+  "completion_tokens": 3537
+}

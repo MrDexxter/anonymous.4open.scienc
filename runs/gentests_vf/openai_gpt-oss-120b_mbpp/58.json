@@ -1,0 +1,23 @@
+{
+  "task_id": "58",
+  "asserts": [
+    "assert opposite_Signs(1, -2) == True",
+    "assert opposite_Signs(-5, 10) == True",
+    "assert opposite_Signs(0, 5) == False",
+    "assert opposite_Signs(5, 0) == False",
+    "assert opposite_Signs(0, -3) == False",
+    "assert opposite_Signs(-3, 0) == False",
+    "assert opposite_Signs(7, 8) == False",
+    "assert opposite_Signs(-7, -8) == False",
+    "assert opposite_Signs(123456789, -987654321) == True",
+    "assert opposite_Signs(-2147483648, 2147483647) == True",
+    "assert opposite_Signs(2147483647, -2147483648) == True",
+    "assert opposite_Signs(-1, -1) == False",
+    "assert opposite_Signs(1, 1) == False",
+    "assert opposite_Signs(-1000, 1000) == True",
+    "assert opposite_Signs(999999999, -1) == True"
+  ],
+  "raw": "```python\nassert opposite_Signs(1, -2) == True\nassert opposite_Signs(-5, 10) == True\nassert opposite_Signs(0, 5) == False\nassert opposite_Signs(5, 0) == False\nassert opposite_Signs(0, -3) == False\nassert opposite_Signs(-3, 0) == False\nassert opposite_Signs(7, 8) == False\nassert opposite_Signs(-7, -8) == False\nassert opposite_Signs(123456789, -987654321) == True\nassert opposite_Signs(-2147483648, 2147483647) == True\nassert opposite_Signs(2147483647, -2147483648) == True\nassert opposite_Signs(-1, -1) == False\nassert opposite_Signs(1, 1) == False\nassert opposite_Signs(-1000, 1000) == True\nassert opposite_Signs(999999999, -1) == True\n```",
+  "prompt_tokens": 217,
+  "completion_tokens": 646
+}

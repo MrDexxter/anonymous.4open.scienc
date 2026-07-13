@@ -1,0 +1,23 @@
+{
+  "task_id": "131",
+  "asserts": [
+    "assert reverse_vowels(\"Python\") == \"Python\"",
+    "assert reverse_vowels(\"hello\") == \"holle\"",
+    "assert reverse_vowels(\"aeiou\") == \"uoiea\"",
+    "assert reverse_vowels(\"AEIOU\") == \"UOIEA\"",
+    "assert reverse_vowels(\"Abcde\") == \"ebcdA\"",
+    "assert reverse_vowels(\"hello world\") == \"hollo werld\"",
+    "assert reverse_vowels(\"\") == \"\"",
+    "assert reverse_vowels(\"bcdfg\") == \"bcdfg\"",
+    "assert reverse_vowels(\"a\") == \"a\"",
+    "assert reverse_vowels(\"b\") == \"b\"",
+    "assert reverse_vowels(\"AaEeIiOoUu\") == \"uUoOiIeEaA\"",
+    "assert reverse_vowels(\"racecar\") == \"racecar\"",
+    "assert reverse_vowels(\"Raspberry\") == \"Respbary\"",
+    "assert reverse_vowels(\"I love AI\") == \"I lAve oI\"",
+    "assert reverse_vowels(\"123!@#aeiouXYZ\") == \"123!@#uoieaXYZ\""
+  ],
+  "raw": "```python\nassert reverse_vowels(\"Python\") == \"Python\"\nassert reverse_vowels(\"hello\") == \"holle\"\nassert reverse_vowels(\"aeiou\") == \"uoiea\"\nassert reverse_vowels(\"AEIOU\") == \"UOIEA\"\nassert reverse_vowels(\"Abcde\") == \"ebcdA\"\nassert reverse_vowels(\"hello world\") == \"hollo werld\"\nassert reverse_vowels(\"\") == \"\"\nassert reverse_vowels(\"bcdfg\") == \"bcdfg\"\nassert reverse_vowels(\"a\") == \"a\"\nassert reverse_vowels(\"b\") == \"b\"\nassert reverse_vowels(\"AaEeIiOoUu\") == \"uUoOiIeEaA\"\nassert reverse_vowels(\"racecar\") == \"racecar\"\nassert reverse_vowels(\"Raspberry\") == \"Respbary\"\nassert reverse_vowels(\"I love AI\") == \"I lAve oI\"\nassert reverse_vowels(\"123!@#aeiouXYZ\") == \"123!@#uoieaXYZ\"\n```",
+  "prompt_tokens": 219,
+  "completion_tokens": 3885
+}

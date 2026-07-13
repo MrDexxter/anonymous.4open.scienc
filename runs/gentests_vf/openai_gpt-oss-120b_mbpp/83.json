@@ -1,0 +1,23 @@
+{
+  "task_id": "83",
+  "asserts": [
+    "assert get_Char(\"abc\") == \"f\"",
+    "assert get_Char(\"z\") == \"z\"",
+    "assert get_Char(\"\") == \"z\"",
+    "assert get_Char(\"a\") == \"a\"",
+    "assert get_Char(\"az\") == \"a\"",
+    "assert get_Char(\"zz\") == \"z\"",
+    "assert get_Char(\"abcxyz\") == \"c\"",
+    "assert get_Char(\"hello\") == \"z\"",
+    "assert get_Char(\"world\") == \"t\"",
+    "assert get_Char(\"python\") == \"t\"",
+    "assert get_Char(\"abcdefghijklmnopqrstuvwxyz\") == \"m\"",
+    "assert get_Char(\"aaa\") == \"c\"",
+    "assert get_Char(\"zzz\") == \"z\"",
+    "assert get_Char(\"abcz\") == \"f\"",
+    "assert get_Char(\"mnop\") == \"f\""
+  ],
+  "raw": "```python\nassert get_Char(\"abc\") == \"f\"\nassert get_Char(\"z\") == \"z\"\nassert get_Char(\"\") == \"z\"\nassert get_Char(\"a\") == \"a\"\nassert get_Char(\"az\") == \"a\"\nassert get_Char(\"zz\") == \"z\"\nassert get_Char(\"abcxyz\") == \"c\"\nassert get_Char(\"hello\") == \"z\"\nassert get_Char(\"world\") == \"t\"\nassert get_Char(\"python\") == \"t\"\nassert get_Char(\"abcdefghijklmnopqrstuvwxyz\") == \"m\"\nassert get_Char(\"aaa\") == \"c\"\nassert get_Char(\"zzz\") == \"z\"\nassert get_Char(\"abcz\") == \"f\"\nassert get_Char(\"mnop\") == \"f\"\n```",
+  "prompt_tokens": 224,
+  "completion_tokens": 1866
+}

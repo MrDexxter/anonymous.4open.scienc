@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/63",
+  "asserts": [
+    "assert fibfib(0) == 0",
+    "assert fibfib(1) == 0",
+    "assert fibfib(2) == 1",
+    "assert fibfib(3) == 1",
+    "assert fibfib(4) == 2",
+    "assert fibfib(5) == 4",
+    "assert fibfib(6) == 7",
+    "assert fibfib(8) == 24",
+    "assert fibfib(10) == 81",
+    "assert fibfib(15) == 1705",
+    "assert fibfib(20) == 35890",
+    "assert fibfib(25) == 755476",
+    "assert fibfib(30) == 15902591",
+    "assert fibfib(34) == 181997601",
+    "assert fibfib(35) == 334745777"
+  ],
+  "raw": "```python\nassert fibfib(0) == 0\nassert fibfib(1) == 0\nassert fibfib(2) == 1\nassert fibfib(3) == 1\nassert fibfib(4) == 2\nassert fibfib(5) == 4\nassert fibfib(6) == 7\nassert fibfib(8) == 24\nassert fibfib(10) == 81\nassert fibfib(15) == 1705\nassert fibfib(20) == 35890\nassert fibfib(25) == 755476\nassert fibfib(30) == 15902591\nassert fibfib(34) == 181997601\nassert fibfib(35) == 334745777\n```",
+  "prompt_tokens": 323,
+  "completion_tokens": 2215
+}

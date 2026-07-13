@@ -1,0 +1,23 @@
+{
+  "task_id": "162",
+  "asserts": [
+    "assert sum_series(6) == 12",
+    "assert sum_series(0) == 0",
+    "assert sum_series(1) == 1",
+    "assert sum_series(2) == 2",
+    "assert sum_series(3) == 4",
+    "assert sum_series(4) == 6",
+    "assert sum_series(5) == 9",
+    "assert sum_series(7) == 16",
+    "assert sum_series(8) == 20",
+    "assert sum_series(9) == 25",
+    "assert sum_series(10) == 30",
+    "assert sum_series(11) == 36",
+    "assert sum_series(12) == 42",
+    "assert sum_series(1000) == 250500",
+    "assert sum_series(999) == 250000"
+  ],
+  "raw": "```python\nassert sum_series(6) == 12\nassert sum_series(0) == 0\nassert sum_series(1) == 1\nassert sum_series(2) == 2\nassert sum_series(3) == 4\nassert sum_series(4) == 6\nassert sum_series(5) == 9\nassert sum_series(7) == 16\nassert sum_series(8) == 20\nassert sum_series(9) == 25\nassert sum_series(10) == 30\nassert sum_series(11) == 36\nassert sum_series(12) == 42\nassert sum_series(1000) == 250500\nassert sum_series(999) == 250000\n```",
+  "prompt_tokens": 243,
+  "completion_tokens": 1484
+}

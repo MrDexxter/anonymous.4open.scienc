@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/64",
+  "asserts": [
+    "assert vowels_count(\"abcde\") == 2",
+    "assert vowels_count(\"ACEDY\") == 3",
+    "assert vowels_count(\"rhythm\") == 0",
+    "assert vowels_count(\"SYZYGY\") == 1",
+    "assert vowels_count(\"quickly\") == 2",
+    "assert vowels_count(\"flyby\") == 0",
+    "assert vowels_count(\"aeiou\") == 5",
+    "assert vowels_count(\"AEIOU\") == 5",
+    "assert vowels_count(\"abcdefghijklmnopqrstuvwxyz\") == 6",
+    "assert vowels_count(\"ABCDEFGHIJKLMNOPQRSTUVWXYZ\") == 6",
+    "assert vowels_count(\"AeIoUy\") == 6",
+    "assert vowels_count(\"Y\") == 1",
+    "assert vowels_count(\"\") == 0",
+    "assert vowels_count(\"bcdfghjklmnpqrstvwxyz\") == 0",
+    "assert vowels_count(\"aEiOuY\") == 6"
+  ],
+  "raw": "```python\nassert vowels_count(\"abcde\") == 2\nassert vowels_count(\"ACEDY\") == 3\nassert vowels_count(\"rhythm\") == 0\nassert vowels_count(\"SYZYGY\") == 1\nassert vowels_count(\"quickly\") == 2\nassert vowels_count(\"flyby\") == 0\nassert vowels_count(\"aeiou\") == 5\nassert vowels_count(\"AEIOU\") == 5\nassert vowels_count(\"abcdefghijklmnopqrstuvwxyz\") == 6\nassert vowels_count(\"ABCDEFGHIJKLMNOPQRSTUVWXYZ\") == 6\nassert vowels_count(\"AeIoUy\") == 6\nassert vowels_count(\"Y\") == 1\nassert vowels_count(\"\") == 0\nassert vowels_count(\"bcdfghjklmnpqrstvwxyz\") == 0\nassert vowels_count(\"aEiOuY\") == 6\n```",
+  "prompt_tokens": 247,
+  "completion_tokens": 182
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/124",
+  "asserts": [
+    "assert valid_date('03-11-2000') == True",
+    "assert valid_date('06-04-2020') == True",
+    "assert valid_date('01-31-1999') == True",
+    "assert valid_date('04-30-2021') == True",
+    "assert valid_date('02-29-2020') == True",
+    "assert valid_date('02-30-2020') == False",
+    "assert valid_date('11-31-2022') == False",
+    "assert valid_date('13-01-2020') == False",
+    "assert valid_date('00-10-2020') == False",
+    "assert valid_date('06-00-2020') == False",
+    "assert valid_date('06-31-2020') == False",
+    "assert valid_date('') == False",
+    "assert valid_date('06/04/2020') == False",
+    "assert valid_date('6-04-2020') == False",
+    "assert valid_date('06-4-2020') == True"
+  ],
+  "raw": "```python\nassert valid_date('03-11-2000') == True\nassert valid_date('06-04-2020') == True\nassert valid_date('01-31-1999') == True\nassert valid_date('04-30-2021') == True\nassert valid_date('02-29-2020') == True\nassert valid_date('02-30-2020') == False\nassert valid_date('11-31-2022') == False\nassert valid_date('13-01-2020') == False\nassert valid_date('00-10-2020') == False\nassert valid_date('06-00-2020') == False\nassert valid_date('06-31-2020') == False\nassert valid_date('') == False\nassert valid_date('06/04/2020') == False\nassert valid_date('6-04-2020') == False\nassert valid_date('06-4-2020') == True\n```",
+  "prompt_tokens": 439,
+  "completion_tokens": 993
+}

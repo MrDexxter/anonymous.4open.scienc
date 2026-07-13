@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/19",
+  "asserts": [
+    "assert sort_numbers('three one five') == 'one three five'",
+    "assert sort_numbers('nine eight seven six five four three two one zero') == 'zero one two three four five six seven eight nine'",
+    "assert sort_numbers('zero zero zero') == 'zero zero zero'",
+    "assert sort_numbers('five five three three one one') == 'one one three three five five'",
+    "assert sort_numbers('four') == 'four'",
+    "assert sort_numbers('nine nine nine nine') == 'nine nine nine nine'",
+    "assert sort_numbers('two seven four') == 'two four seven'",
+    "assert sort_numbers('six three six') == 'three six six'",
+    "assert sort_numbers('') == ''",
+    "assert sort_numbers('   ') == ''",
+    "assert sort_numbers('eight two eight two') == 'two two eight eight'",
+    "assert sort_numbers('one two three four five six seven eight nine zero') == 'zero one two three four five six seven eight nine'",
+    "assert sort_numbers('seven five three one') == 'one three five seven'",
+    "assert sort_numbers('six five four three two one zero') == 'zero one two three four five six'",
+    "assert sort_numbers('three three three three') == 'three three three three'"
+  ],
+  "raw": "```python\nassert sort_numbers('three one five') == 'one three five'\nassert sort_numbers('nine eight seven six five four three two one zero') == 'zero one two three four five six seven eight nine'\nassert sort_numbers('zero zero zero') == 'zero zero zero'\nassert sort_numbers('five five three three one one') == 'one one three three five five'\nassert sort_numbers('four') == 'four'\nassert sort_numbers('nine nine nine nine') == 'nine nine nine nine'\nassert sort_numbers('two seven four') == 'two four seven'\nassert sort_numbers('six three six') == 'three six six'\nassert sort_numbers('') == ''\nassert sort_numbers('   ') == ''\nassert sort_numbers('eight two eight two') == 'two two eight eight'\nassert sort_numbers('one two three four five six seven eight nine zero') == 'zero one two three four five six seven eight nine'\nassert sort_numbers('seven five three one') == 'one three five seven'\nassert sort_numbers('six five four three two one zero') == 'zero one two three four five six'\nassert sort_numbers('three three three three') == 'three three three three'\n```",
+  "prompt_tokens": 280,
+  "completion_tokens": 792
+}

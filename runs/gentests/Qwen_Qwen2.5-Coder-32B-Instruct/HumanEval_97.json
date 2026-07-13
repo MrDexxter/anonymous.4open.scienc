@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/97",
+  "asserts": [
+    "assert multiply(148, 412) == 16",
+    "assert multiply(19, 28) == 72",
+    "assert multiply(2020, 1851) == 0",
+    "assert multiply(14, -15) == 20",
+    "assert multiply(-123, -456) == 18",
+    "assert multiply(0, 789) == 0",
+    "assert multiply(789, 0) == 0",
+    "assert multiply(10, 10) == 0",
+    "assert multiply(11, 11) == 1",
+    "assert multiply(99, 99) == 81",
+    "assert multiply(12345, 67890) == 0",
+    "assert multiply(12345, 67891) == 5",
+    "assert multiply(1, 99999) == 9",
+    "assert multiply(99999, 1) == 9",
+    "assert multiply(5, -5) == 25"
+  ],
+  "raw": "```python\nassert multiply(148, 412) == 16\nassert multiply(19, 28) == 72\nassert multiply(2020, 1851) == 0\nassert multiply(14, -15) == 20\nassert multiply(-123, -456) == 18\nassert multiply(0, 789) == 0\nassert multiply(789, 0) == 0\nassert multiply(10, 10) == 0\nassert multiply(11, 11) == 1\nassert multiply(99, 99) == 81\nassert multiply(12345, 67890) == 0\nassert multiply(12345, 67891) == 5\nassert multiply(1, 99999) == 9\nassert multiply(99999, 1) == 9\nassert multiply(5, -5) == 25\n```",
+  "prompt_tokens": 230,
+  "completion_tokens": 243
+}

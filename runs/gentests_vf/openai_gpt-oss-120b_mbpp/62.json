@@ -1,0 +1,23 @@
+{
+  "task_id": "62",
+  "asserts": [
+    "assert smallest_num([10, 20, 1, 45, 99]) == 1",
+    "assert smallest_num([5]) == 5",
+    "assert smallest_num([-3, -1, -7, -2]) == -7",
+    "assert smallest_num([0, 0, 0]) == 0",
+    "assert smallest_num([100, 50, 75, 25, 0]) == 0",
+    "assert smallest_num([3.5, 2.1, 4.8, 2.1]) == 2.1",
+    "assert smallest_num([-10, 20, -30, 40, -5]) == -30",
+    "assert smallest_num([999999999, 123456789, 987654321]) == 123456789",
+    "assert smallest_num([1, 2, 3, 4, 5]) == 1",
+    "assert smallest_num([5, 4, 3, 2, 1]) == 1",
+    "assert smallest_num([-1, 0, 1]) == -1",
+    "assert smallest_num([2, 2, 2, 2]) == 2",
+    "assert smallest_num([-0.5, -0.2, -0.9]) == -0.9",
+    "assert smallest_num([True, False, True]) == False",
+    "assert smallest_num([1.5, 2, -0.5, 0]) == -0.5"
+  ],
+  "raw": "```python\nassert smallest_num([10, 20, 1, 45, 99]) == 1\nassert smallest_num([5]) == 5\nassert smallest_num([-3, -1, -7, -2]) == -7\nassert smallest_num([0, 0, 0]) == 0\nassert smallest_num([100, 50, 75, 25, 0]) == 0\nassert smallest_num([3.5, 2.1, 4.8, 2.1]) == 2.1\nassert smallest_num([-10, 20, -30, 40, -5]) == -30\nassert smallest_num([999999999, 123456789, 987654321]) == 123456789\nassert smallest_num([1, 2, 3, 4, 5]) == 1\nassert smallest_num([5, 4, 3, 2, 1]) == 1\nassert smallest_num([-1, 0, 1]) == -1\nassert smallest_num([2, 2, 2, 2]) == 2\nassert smallest_num([-0.5, -0.2, -0.9]) == -0.9\nassert smallest_num([True, False, True]) == False\nassert smallest_num([1.5, 2, -0.5, 0]) == -0.5\n```",
+  "prompt_tokens": 220,
+  "completion_tokens": 1292
+}

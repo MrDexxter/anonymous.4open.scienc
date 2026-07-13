@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/74",
+  "asserts": [
+    "assert total_match([], []) == []",
+    "assert total_match(['hi', 'admin'], ['hI', 'Hi']) == ['hI', 'Hi']",
+    "assert total_match(['hi', 'admin'], ['hi', 'hi', 'admin', 'project']) == ['hi', 'admin']",
+    "assert total_match(['hi', 'admin'], ['hI', 'hi', 'hi']) == ['hI', 'hi', 'hi']",
+    "assert total_match(['4'], ['1', '2', '3', '4', '5']) == ['4']",
+    "assert total_match(['a', 'b', 'c'], ['d', 'e', 'f']) == ['a', 'b', 'c']",
+    "assert total_match(['apple', 'banana'], ['cherry', 'date']) == ['apple', 'banana']",
+    "assert total_match(['one', 'two', 'three'], ['four', 'five']) == ['one', 'two', 'three']",
+    "assert total_match(['same', 'size'], ['same', 'size']) == ['same', 'size']",
+    "assert total_match(['one', 'two'], ['one']) == ['one']",
+    "assert total_match(['one'], ['one', 'two']) == ['one']",
+    "assert total_match(['one', 'two', 'three'], ['one', 'two']) == ['one', 'two']",
+    "assert total_match(['one', 'two', 'three'], ['one', 'two', 'three']) == ['one', 'two', 'three']",
+    "assert total_match(['one', 'two', 'three'], ['four', 'five', 'six']) == ['four', 'five', 'six']"
+  ],
+  "raw": "```python\nassert total_match([], []) == []\nassert total_match(['hi', 'admin'], ['hI', 'Hi']) == ['hI', 'Hi']\nassert total_match(['hi', 'admin'], ['hi', 'hi', 'admin', 'project']) == ['hi', 'admin']\nassert total_match(['hi', 'admin'], ['hI', 'hi', 'hi']) == ['hI', 'hi', 'hi']\nassert total_match(['4'], ['1', '2', '3', '4', '5']) == ['4']\nassert total_match(['a', 'b', 'c'], ['d', 'e', 'f']) == ['a', 'b', 'c']\nassert total_match(['apple', 'banana'], ['cherry', 'date']) == ['apple', 'banana']\nassert total_match(['one', 'two', 'three'], ['four', 'five']) == ['one', 'two', 'three']\nassert total_match(['same', 'size'], ['same', 'size']) == ['same', 'size']\nassert total_match(['one', 'two'], ['one']) == ['one']\nassert total_match(['one'], ['one', 'two']) == ['one']\nassert total_match(['one', 'two', 'three'], ['one', 'two']) == ['one', 'two']\nassert total_match(['one', 'two', 'three'], ['one', 'two', 'three']) == ['one', 'two', 'three']\nassert total_match(['one', 'two', 'three'], ['four', 'five', 'six']) == ['four', 'five', 'six']\n```",
+  "prompt_tokens": 312,
+  "completion_tokens": 342
+}

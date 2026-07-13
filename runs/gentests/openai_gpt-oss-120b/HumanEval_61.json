@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/61",
+  "asserts": [
+    "assert correct_bracketing(\"\") == True",
+    "assert correct_bracketing(\"(\") == False",
+    "assert correct_bracketing(\")\") == False",
+    "assert correct_bracketing(\"()\") == True",
+    "assert correct_bracketing(\")(\") == False",
+    "assert correct_bracketing(\"(())\") == True",
+    "assert correct_bracketing(\"(()\") == False",
+    "assert correct_bracketing(\"())\") == False",
+    "assert correct_bracketing(\"()()\") == True",
+    "assert correct_bracketing(\"((()))\") == True",
+    "assert correct_bracketing(\"(()())\") == True",
+    "assert correct_bracketing(\"())(()\") == False",
+    "assert correct_bracketing(\"()(()())\") == True",
+    "assert correct_bracketing(\"((())())(()())\") == True",
+    "assert correct_bracketing(\"(((((())))))\") == True"
+  ],
+  "raw": "```python\nassert correct_bracketing(\"\") == True\nassert correct_bracketing(\"(\") == False\nassert correct_bracketing(\")\") == False\nassert correct_bracketing(\"()\") == True\nassert correct_bracketing(\")(\") == False\nassert correct_bracketing(\"(())\") == True\nassert correct_bracketing(\"(()\") == False\nassert correct_bracketing(\"())\") == False\nassert correct_bracketing(\"()()\") == True\nassert correct_bracketing(\"((()))\") == True\nassert correct_bracketing(\"(()())\") == True\nassert correct_bracketing(\"())(()\") == False\nassert correct_bracketing(\"()(()())\") == True\nassert correct_bracketing(\"((())())(()())\") == True\nassert correct_bracketing(\"(((((())))))\") == True\n```",
+  "prompt_tokens": 271,
+  "completion_tokens": 621
+}

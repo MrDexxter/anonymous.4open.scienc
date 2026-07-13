@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/117",
+  "asserts": [
+    "assert select_words(\"Mary had a little lamb\", 4) == [\"little\"]",
+    "assert select_words(\"Mary had a little lamb\", 3) == [\"Mary\", \"lamb\"]",
+    "assert select_words(\"simple white space\", 2) == []",
+    "assert select_words(\"Hello world\", 4) == [\"world\"]",
+    "assert select_words(\"Uncle sam\", 3) == [\"Uncle\"]",
+    "assert select_words(\"\", 3) == []",
+    "assert select_words(\"aeiou a e i o u\", 0) == [\"aeiou\", \"a\", \"e\", \"i\", \"o\", \"u\"]",
+    "assert select_words(\"sky aei\", 0) == [\"aei\"]",
+    "assert select_words(\"short long\", 10) == []",
+    "assert select_words(\"rhythms\", 7) == [\"rhythms\"]",
+    "assert select_words(\"team code\", 2) == [\"team\", \"code\"]",
+    "assert select_words(\"MIXED case\", 3) == [\"MIXED\"]",
+    "assert select_words(\"  many   spaces  here \", 3) == [\"many\"]",
+    "assert select_words(\"aqua be I\", 1) == [\"aqua\", \"be\"]",
+    "assert select_words(\"computer python\", 5) == [\"computer\", \"python\"]"
+  ],
+  "raw": "```python\nassert select_words(\"Mary had a little lamb\", 4) == [\"little\"]\nassert select_words(\"Mary had a little lamb\", 3) == [\"Mary\", \"lamb\"]\nassert select_words(\"simple white space\", 2) == []\nassert select_words(\"Hello world\", 4) == [\"world\"]\nassert select_words(\"Uncle sam\", 3) == [\"Uncle\"]\nassert select_words(\"\", 3) == []\nassert select_words(\"aeiou a e i o u\", 0) == [\"aeiou\", \"a\", \"e\", \"i\", \"o\", \"u\"]\nassert select_words(\"sky aei\", 0) == [\"aei\"]\nassert select_words(\"short long\", 10) == []\nassert select_words(\"rhythms\", 7) == [\"rhythms\"]\nassert select_words(\"team code\", 2) == [\"team\", \"code\"]\nassert select_words(\"MIXED case\", 3) == [\"MIXED\"]\nassert select_words(\"  many   spaces  here \", 3) == [\"many\"]\nassert select_words(\"aqua be I\", 1) == [\"aqua\", \"be\"]\nassert select_words(\"computer python\", 5) == [\"computer\", \"python\"]\n```",
+  "prompt_tokens": 357,
+  "completion_tokens": 2441
+}

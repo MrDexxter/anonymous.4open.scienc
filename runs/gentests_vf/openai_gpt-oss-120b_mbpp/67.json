@@ -1,0 +1,23 @@
+{
+  "task_id": "67",
+  "asserts": [
+    "assert bell_number(0) == 1",
+    "assert bell_number(1) == 1",
+    "assert bell_number(2) == 2",
+    "assert bell_number(3) == 5",
+    "assert bell_number(4) == 15",
+    "assert bell_number(5) == 52",
+    "assert bell_number(6) == 203",
+    "assert bell_number(7) == 877",
+    "assert bell_number(8) == 4140",
+    "assert bell_number(9) == 21147",
+    "assert bell_number(10) == 115975",
+    "assert bell_number(12) == 4213597",
+    "assert bell_number(14) == 190899322",
+    "assert bell_number(15) == 1382958545",
+    "assert bell_number(20) == 51724158235372"
+  ],
+  "raw": "```python\nassert bell_number(0) == 1\nassert bell_number(1) == 1\nassert bell_number(2) == 2\nassert bell_number(3) == 5\nassert bell_number(4) == 15\nassert bell_number(5) == 52\nassert bell_number(6) == 203\nassert bell_number(7) == 877\nassert bell_number(8) == 4140\nassert bell_number(9) == 21147\nassert bell_number(10) == 115975\nassert bell_number(12) == 4213597\nassert bell_number(14) == 190899322\nassert bell_number(15) == 1382958545\nassert bell_number(20) == 51724158235372\n```",
+  "prompt_tokens": 210,
+  "completion_tokens": 1376
+}

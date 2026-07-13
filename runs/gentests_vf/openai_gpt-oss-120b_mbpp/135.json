@@ -1,0 +1,23 @@
+{
+  "task_id": "135",
+  "asserts": [
+    "assert hexagonal_num(0) == 0",
+    "assert hexagonal_num(1) == 1",
+    "assert hexagonal_num(2) == 6",
+    "assert hexagonal_num(3) == 15",
+    "assert hexagonal_num(5) == 45",
+    "assert hexagonal_num(7) == 91",
+    "assert hexagonal_num(10) == 190",
+    "assert hexagonal_num(11) == 231",
+    "assert hexagonal_num(20) == 780",
+    "assert hexagonal_num(30) == 1770",
+    "assert hexagonal_num(50) == 4950",
+    "assert hexagonal_num(100) == 19900",
+    "assert hexagonal_num(1000) == 1999000",
+    "assert hexagonal_num(12345) == 304785705",
+    "assert hexagonal_num(99999) == 19999500003"
+  ],
+  "raw": "```python\nassert hexagonal_num(0) == 0\nassert hexagonal_num(1) == 1\nassert hexagonal_num(2) == 6\nassert hexagonal_num(3) == 15\nassert hexagonal_num(5) == 45\nassert hexagonal_num(7) == 91\nassert hexagonal_num(10) == 190\nassert hexagonal_num(11) == 231\nassert hexagonal_num(20) == 780\nassert hexagonal_num(30) == 1770\nassert hexagonal_num(50) == 4950\nassert hexagonal_num(100) == 19900\nassert hexagonal_num(1000) == 1999000\nassert hexagonal_num(12345) == 304785705\nassert hexagonal_num(99999) == 19999500003\n```",
+  "prompt_tokens": 209,
+  "completion_tokens": 1208
+}

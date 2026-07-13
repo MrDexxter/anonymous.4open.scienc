@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/111",
+  "asserts": [
+    "assert histogram('a b c') == {'a': 1, 'b': 1, 'c': 1}",
+    "assert histogram('a b b a') == {'a': 2, 'b': 2}",
+    "assert histogram('a b c a b') == {'a': 2, 'b': 2}",
+    "assert histogram('b b b b a') == {'b': 4}",
+    "assert histogram('') == {}",
+    "assert histogram('x') == {'x': 1}",
+    "assert histogram('y y x z z w') == {'y': 2, 'z': 2}",
+    "assert histogram('p q r s t u v w x y z p q r s t u v w x y z') == {'p': 2, 'q': 2, 'r': 2, 's': 2, 't': 2, 'u': 2, 'v': 2, 'w': 2, 'x': 2, 'y': 2, 'z': 2}",
+    "assert histogram('m n o m n o m n o m') == {'m': 5}",
+    "assert histogram('k l m n o k l m n o k l m n o k l m n o k l m n o') == {'k': 10, 'l': 10, 'm': 10, 'n': 10, 'o': 10}",
+    "assert histogram('g h i g h i g h i g h i g h i g h i g h i') == {'i': 17}",
+    "assert histogram('j k l j k l j k l j k l j k l j k l j k l j k l') == {'j': 23, 'k': 23, 'l': 23}",
+    "assert histogram('f f f f e e e d d d c c c b b b a a a') == {'f': 4}",
+    "assert histogram('s t u v w s t u v w s t u v w s t u v w s t u v w') == {'s': 26, 't': 26, 'u': 26, 'v': 26, 'w': 26}",
+    "assert histogram('q q q q q p p p p p o o o o o n n n n n m m m m m') == {'q': 5, 'p': 5, 'o': 5, 'n': 5, 'm': 5}"
+  ],
+  "raw": "```python\nassert histogram('a b c') == {'a': 1, 'b': 1, 'c': 1}\nassert histogram('a b b a') == {'a': 2, 'b': 2}\nassert histogram('a b c a b') == {'a': 2, 'b': 2}\nassert histogram('b b b b a') == {'b': 4}\nassert histogram('') == {}\nassert histogram('x') == {'x': 1}\nassert histogram('y y x z z w') == {'y': 2, 'z': 2}\nassert histogram('p q r s t u v w x y z p q r s t u v w x y z') == {'p': 2, 'q': 2, 'r': 2, 's': 2, 't': 2, 'u': 2, 'v': 2, 'w': 2, 'x': 2, 'y': 2, 'z': 2}\nassert histogram('m n o m n o m n o m') == {'m': 5}\nassert histogram('k l m n o k l m n o k l m n o k l m n o k l m n o') == {'k': 10, 'l': 10, 'm': 10, 'n': 10, 'o': 10}\nassert histogram('g h i g h i g h i g h i g h i g h i g h i') == {'i': 17}\nassert histogram('j k l j k l j k l j k l j k l j k l j k l j k l') == {'j': 23, 'k': 23, 'l': 23}\nassert histogram('f f f f e e e d d d c c c b b b a a a') == {'f': 4}\nassert histogram('s t u v w s t u v w s t u v w s t u v w s t u v w') == {'s': 26, 't': 26, 'u': 26, 'v': 26, 'w': 26}\nassert histogram('q q q q q p p p p p o o o o o n n n n n m m m m m') == {'q': 5, 'p': 5, 'o': 5, 'n': 5, 'm': 5}\n```",
+  "prompt_tokens": 269,
+  "completion_tokens": 548
+}

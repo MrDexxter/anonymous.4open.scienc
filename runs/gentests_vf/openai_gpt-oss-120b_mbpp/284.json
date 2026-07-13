@@ -1,0 +1,23 @@
+{
+  "task_id": "284",
+  "asserts": [
+    "assert check_element([\"green\", \"orange\", \"black\", \"white\"], 'blue') == False",
+    "assert check_element([5, 5, 5], 5) == True",
+    "assert check_element([5, 5, 6], 5) == False",
+    "assert check_element([], \"anything\") == True",
+    "assert check_element([\"apple\", \"apple\", \"apple\"], \"apple\") == True",
+    "assert check_element([\"apple\", \"Apple\", \"apple\"], \"apple\") == False",
+    "assert check_element([True, True, True], True) == True",
+    "assert check_element([True, False, True], True) == False",
+    "assert check_element([None, None, None], None) == True",
+    "assert check_element([None, 0, None], None) == False",
+    "assert check_element([(1, 2), (1, 2)], (1, 2)) == True",
+    "assert check_element([(1, 2), (2, 1)], (1, 2)) == False",
+    "assert check_element([0, 0.0, False], 0) == True",
+    "assert check_element([\" \", \" \"], \" \") == True",
+    "assert check_element([\"blue\", \"blue \"], \"blue\") == False"
+  ],
+  "raw": "```python\nassert check_element([\"green\", \"orange\", \"black\", \"white\"], 'blue') == False\nassert check_element([5, 5, 5], 5) == True\nassert check_element([5, 5, 6], 5) == False\nassert check_element([], \"anything\") == True\nassert check_element([\"apple\", \"apple\", \"apple\"], \"apple\") == True\nassert check_element([\"apple\", \"Apple\", \"apple\"], \"apple\") == False\nassert check_element([True, True, True], True) == True\nassert check_element([True, False, True], True) == False\nassert check_element([None, None, None], None) == True\nassert check_element([None, 0, None], None) == False\nassert check_element([(1, 2), (1, 2)], (1, 2)) == True\nassert check_element([(1, 2), (2, 1)], (1, 2)) == False\nassert check_element([0, 0.0, False], 0) == True\nassert check_element([\" \", \" \"], \" \") == True\nassert check_element([\"blue\", \"blue \"], \"blue\") == False\n```",
+  "prompt_tokens": 231,
+  "completion_tokens": 1001
+}

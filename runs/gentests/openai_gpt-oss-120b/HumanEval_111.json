@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/111",
+  "asserts": [
+    "assert histogram('a') == {'a': 1}",
+    "assert histogram('a b c') == {'a': 1, 'b': 1, 'c': 1}",
+    "assert histogram('a b b a') == {'a': 2, 'b': 2}",
+    "assert histogram('a b c a b') == {'a': 2, 'b': 2}",
+    "assert histogram('b b b b a') == {'b': 4}",
+    "assert histogram('') == {}",
+    "assert histogram('   ') == {}",
+    "assert histogram('m m n n o o p') == {'m': 2, 'n': 2, 'o': 2}",
+    "assert histogram('a a a a a') == {'a': 5}",
+    "assert histogram('c d e f g h i j k l m n o p q r s t u v w x y z a a') == {'a': 2}",
+    "assert histogram('b b c c d d e e f f') == {'b': 2, 'c': 2, 'd': 2, 'e': 2, 'f': 2}",
+    "assert histogram('x y z x y') == {'x': 2, 'y': 2}",
+    "assert histogram('q q q r r s') == {'q': 3}",
+    "assert histogram('a  b   c    d') == {'a': 1, 'b': 1, 'c': 1, 'd': 1}"
+  ],
+  "raw": "```python\nassert histogram('a') == {'a': 1}\nassert histogram('a b c') == {'a': 1, 'b': 1, 'c': 1}\nassert histogram('a b b a') == {'a': 2, 'b': 2}\nassert histogram('a b c a b') == {'a': 2, 'b': 2}\nassert histogram('b b b b a') == {'b': 4}\nassert histogram('') == {}\nassert histogram('   ') == {}\nassert histogram('z y x w v u t s r q p o n m l k j i h g f e d c b a') == {\n    'a': 1, 'b': 1, 'c': 1, 'd': 1, 'e': 1, 'f': 1, 'g': 1, 'h': 1,\n    'i': 1, 'j': 1, 'k': 1, 'l': 1, 'm': 1, 'n': 1, 'o': 1, 'p': 1,\n    'q': 1, 'r': 1, 's': 1, 't': 1, 'u': 1, 'v': 1, 'w': 1, 'x': 1,\n    'y': 1, 'z': 1\n}\nassert histogram('m m n n o o p') == {'m': 2, 'n': 2, 'o': 2}\nassert histogram('a a a a a') == {'a': 5}\nassert histogram('c d e f g h i j k l m n o p q r s t u v w x y z a a') == {'a': 2}\nassert histogram('b b c c d d e e f f') == {'b': 2, 'c': 2, 'd': 2, 'e': 2, 'f': 2}\nassert histogram('x y z x y') == {'x': 2, 'y': 2}\nassert histogram('q q q r r s') == {'q': 3}\nassert histogram('a  b   c    d') == {'a': 1, 'b': 1, 'c': 1, 'd': 1}\n```",
+  "prompt_tokens": 326,
+  "completion_tokens": 1253
+}

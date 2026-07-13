@@ -1,0 +1,23 @@
+{
+  "task_id": "256",
+  "asserts": [
+    "assert count_Primes_nums(0) == 0",
+    "assert count_Primes_nums(1) == 0",
+    "assert count_Primes_nums(2) == 0",
+    "assert count_Primes_nums(3) == 1",
+    "assert count_Primes_nums(4) == 2",
+    "assert count_Primes_nums(5) == 2",
+    "assert count_Primes_nums(6) == 3",
+    "assert count_Primes_nums(10) == 4",
+    "assert count_Primes_nums(11) == 4",
+    "assert count_Primes_nums(12) == 5",
+    "assert count_Primes_nums(20) == 8",
+    "assert count_Primes_nums(25) == 9",
+    "assert count_Primes_nums(30) == 10",
+    "assert count_Primes_nums(100) == 25",
+    "assert count_Primes_nums(1000) == 168"
+  ],
+  "raw": "```python\nassert count_Primes_nums(0) == 0\nassert count_Primes_nums(1) == 0\nassert count_Primes_nums(2) == 0\nassert count_Primes_nums(3) == 1\nassert count_Primes_nums(4) == 2\nassert count_Primes_nums(5) == 2\nassert count_Primes_nums(6) == 3\nassert count_Primes_nums(10) == 4\nassert count_Primes_nums(11) == 4\nassert count_Primes_nums(12) == 5\nassert count_Primes_nums(20) == 8\nassert count_Primes_nums(25) == 9\nassert count_Primes_nums(30) == 10\nassert count_Primes_nums(100) == 25\nassert count_Primes_nums(1000) == 168\n```",
+  "prompt_tokens": 227,
+  "completion_tokens": 863
+}

@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/58",
+  "asserts": [
+    "assert common([], []) == []",
+    "assert common([1], []) == []",
+    "assert common([], [1]) == []",
+    "assert common([1, 2, 3], [4, 5, 6]) == []",
+    "assert common([1, 2, 3], [3, 2, 1]) == [1, 2, 3]",
+    "assert common([1, 2, 2, 3], [2, 3, 3, 4]) == [2, 3]",
+    "assert common([1, 2, 3], [1, 2, 3]) == [1, 2, 3]",
+    "assert common([1, 2, 3, 4], [3, 4, 5, 6]) == [3, 4]",
+    "assert common([1, 2, 3, 4], [4, 3, 2, 1]) == [1, 2, 3, 4]",
+    "assert common([1, 2, 3, 4], [5, 6, 7, 8]) == []",
+    "assert common([1, 2, 3, 4], [1, 1, 1, 1]) == [1]",
+    "assert common([1, 2, 3, 4], [2, 2, 2, 2]) == [2]",
+    "assert common([1, 2, 3, 4], [3, 3, 3, 3]) == [3]",
+    "assert common([1, 2, 3, 4], [4, 4, 4, 4]) == [4]"
+  ],
+  "raw": "```python\nassert common([], []) == []\nassert common([1], []) == []\nassert common([], [1]) == []\nassert common([1, 2, 3], [4, 5, 6]) == []\nassert common([1, 2, 3], [3, 2, 1]) == [1, 2, 3]\nassert common([1, 2, 2, 3], [2, 3, 3, 4]) == [2, 3]\nassert common([1, 2, 3], [1, 2, 3]) == [1, 2, 3]\nassert common([1, 2, 3, 4], [3, 4, 5, 6]) == [3, 4]\nassert common([1, 2, 3, 4], [4, 3, 2, 1]) == [1, 2, 3, 4]\nassert common([1, 2, 3, 4], [5, 6, 7, 8]) == []\nassert common([1, 2, 3, 4], [1, 1, 1, 1]) == [1]\nassert common([1, 2, 3, 4], [2, 2, 2, 2]) == [2]\nassert common([1, 2, 3, 4], [3, 3, 3, 3]) == [3]\nassert common([1, 2, 3, 4], [4, 4, 4, 4]) == [4]\n```",
+  "prompt_tokens": 240,
+  "completion_tokens": 362
+}

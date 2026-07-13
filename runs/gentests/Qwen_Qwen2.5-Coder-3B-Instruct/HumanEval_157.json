@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/157",
+  "asserts": [
+    "assert right_angle_triangle(3, 4, 5) == True",
+    "assert right_angle_triangle(5, 12, 13) == True",
+    "assert right_angle_triangle(8, 15, 17) == True",
+    "assert right_angle_triangle(7, 24, 25) == True",
+    "assert right_angle_triangle(1, 1, 1.4142135623730951) == True  # Approximation of the hypotenuse of a 30-60-90 triangle",
+    "assert right_angle_triangle(2, 2, 2) == False  # Not a right-angled triangle",
+    "assert right_angle_triangle(10, 6, 8) == False  # Not a right-angled triangle",
+    "assert right_angle_triangle(0, 4, 5) == False  # Invalid side length",
+    "assert right_angle_triangle(3, 0, 5) == False  # Invalid side length",
+    "assert right_angle_triangle(3, 4, 0) == False  # Invalid side length",
+    "assert right_angle_triangle(1, 1, 1) == False  # Not a right-angled triangle",
+    "assert right_angle_triangle(10, 10, 10) == False  # Not a right-angled triangle",
+    "assert right_angle_triangle(1, 2, 2) == False  # Not a right-angled triangle",
+    "assert right_angle_triangle(2, 2, 3) == False  # Not a right-angled triangle"
+  ],
+  "raw": "```python\nassert right_angle_triangle(3, 4, 5) == True\nassert right_angle_triangle(5, 12, 13) == True\nassert right_angle_triangle(8, 15, 17) == True\nassert right_angle_triangle(7, 24, 25) == True\nassert right_angle_triangle(1, 1, 1.4142135623730951) == True  # Approximation of the hypotenuse of a 30-60-90 triangle\nassert right_angle_triangle(2, 2, 2) == False  # Not a right-angled triangle\nassert right_angle_triangle(10, 6, 8) == False  # Not a right-angled triangle\nassert right_angle_triangle(0, 4, 5) == False  # Invalid side length\nassert right_angle_triangle(3, 0, 5) == False  # Invalid side length\nassert right_angle_triangle(3, 4, 0) == False  # Invalid side length\nassert right_angle_triangle(1, 1, 1) == False  # Not a right-angled triangle\nassert right_angle_triangle(10, 10, 10) == False  # Not a right-angled triangle\nassert right_angle_triangle(1, 2, 2) == False  # Not a right-angled triangle\nassert right_angle_triangle(2, 2, 3) == False  # Not a right-angled triangle\n```",
+  "prompt_tokens": 230,
+  "completion_tokens": 340
+}

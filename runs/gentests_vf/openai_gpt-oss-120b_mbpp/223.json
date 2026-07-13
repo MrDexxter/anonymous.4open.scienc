@@ -1,0 +1,23 @@
+{
+  "task_id": "223",
+  "asserts": [
+    "assert is_majority([1, 2, 3, 3, 3, 3, 10], 7, 3) == True",
+    "assert is_majority([1, 1, 2, 2, 3, 4], 6, 1) == False",
+    "assert is_majority([5, 5, 5, 5, 6, 7, 8], 7, 5) == True",
+    "assert is_majority([1, 2, 3, 4, 9, 9, 9, 9, 9], 9, 9) == True",
+    "assert is_majority([2, 2, 3, 3], 4, 2) == False",
+    "assert is_majority([42], 1, 42) == True",
+    "assert is_majority([42], 1, 7) == False",
+    "assert is_majority([], 0, 1) == False",
+    "assert is_majority([-5, -5, -5, -5, -3, -2], 6, -5) == True",
+    "assert is_majority([1, 1, 1, 2, 2, 2, 2], 7, 2) == True",
+    "assert is_majority([1, 2, 3, 4, 5], 5, 6) == False",
+    "assert is_majority([10**9, 10**9, 10**9, 10**9, 10**9, 10**9+1, 10**9+1], 7, 10**9) == True",
+    "assert is_majority([8, 8, 8, 8, 9, 9], 6, 8) == True",
+    "assert is_majority([3, 3, 3, 4, 5], 5, 3) == True",
+    "assert is_majority([1, 1, 2, 3, 4], 5, 1) == False"
+  ],
+  "raw": "```python\nassert is_majority([1, 2, 3, 3, 3, 3, 10], 7, 3) == True\nassert is_majority([1, 1, 2, 2, 3, 4], 6, 1) == False\nassert is_majority([5, 5, 5, 5, 6, 7, 8], 7, 5) == True\nassert is_majority([1, 2, 3, 4, 9, 9, 9, 9, 9], 9, 9) == True\nassert is_majority([2, 2, 3, 3], 4, 2) == False\nassert is_majority([42], 1, 42) == True\nassert is_majority([42], 1, 7) == False\nassert is_majority([], 0, 1) == False\nassert is_majority([-5, -5, -5, -5, -3, -2], 6, -5) == True\nassert is_majority([1, 1, 1, 2, 2, 2, 2], 7, 2) == True\nassert is_majority([1, 2, 3, 4, 5], 5, 6) == False\nassert is_majority([10**9, 10**9, 10**9, 10**9, 10**9, 10**9+1, 10**9+1], 7, 10**9) == True\nassert is_majority([8, 8, 8, 8, 9, 9], 6, 8) == True\nassert is_majority([3, 3, 3, 4, 5], 5, 3) == True\nassert is_majority([1, 1, 2, 3, 4], 5, 1) == False\n```",
+  "prompt_tokens": 270,
+  "completion_tokens": 1608
+}

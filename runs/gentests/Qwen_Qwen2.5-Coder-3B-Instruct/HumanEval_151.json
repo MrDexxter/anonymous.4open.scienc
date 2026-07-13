@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/151",
+  "asserts": [
+    "assert double_the_difference([1, 3, 2, 0]) == 10",
+    "assert double_the_difference([-1, -2, 0]) == 0",
+    "assert double_the_difference([9, -2]) == 81",
+    "assert double_the_difference([0]) == 0",
+    "assert double_the_difference([]) == 0",
+    "assert double_the_difference([1.5, 3.7, 2.2, 0]) == 0",
+    "assert double_the_difference([-3, -5, -7]) == 98",
+    "assert double_the_difference([1, 3, 5, 7, 9]) == 200",
+    "assert double_the_difference([10, 20, 30]) == 0",
+    "assert double_the_difference([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]) == 285",
+    "assert double_the_difference([-1, -2, -3, -4, -5, -6, -7, -8, -9, -10]) == 0",
+    "assert double_the_difference([1, 3, 5, 7, 9, 11, 13, 15]) == 500",
+    "assert double_the_difference([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]) == 820",
+    "assert double_the_difference([1.1, 2.2, 3.3, 4.4, 5.5, 6.6, 7.7, 8.8, 9.9, 10.1]) == 0"
+  ],
+  "raw": "```python\nassert double_the_difference([1, 3, 2, 0]) == 10\nassert double_the_difference([-1, -2, 0]) == 0\nassert double_the_difference([9, -2]) == 81\nassert double_the_difference([0]) == 0\nassert double_the_difference([]) == 0\nassert double_the_difference([1.5, 3.7, 2.2, 0]) == 0\nassert double_the_difference([-3, -5, -7]) == 98\nassert double_the_difference([1, 3, 5, 7, 9]) == 200\nassert double_the_difference([10, 20, 30]) == 0\nassert double_the_difference([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]) == 285\nassert double_the_difference([-1, -2, -3, -4, -5, -6, -7, -8, -9, -10]) == 0\nassert double_the_difference([1, 3, 5, 7, 9, 11, 13, 15]) == 500\nassert double_the_difference([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]) == 820\nassert double_the_difference([1.1, 2.2, 3.3, 4.4, 5.5, 6.6, 7.7, 8.8, 9.9, 10.1]) == 0\n```",
+  "prompt_tokens": 260,
+  "completion_tokens": 405
+}

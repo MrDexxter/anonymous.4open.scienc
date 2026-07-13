@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/100",
+  "asserts": [
+    "assert make_a_pile(1) == [1]",
+    "assert make_a_pile(2) == [2, 4]",
+    "assert make_a_pile(3) == [3, 5, 7]",
+    "assert make_a_pile(4) == [4, 6, 8, 10]",
+    "assert make_a_pile(5) == [5, 7, 9, 11, 13]",
+    "assert make_a_pile(6) == [6, 8, 10, 12, 14, 16]",
+    "assert make_a_pile(7) == [7, 9, 11, 13, 15, 17, 19]",
+    "assert make_a_pile(8) == [8, 10, 12, 14, 16, 18, 20, 22]",
+    "assert make_a_pile(9) == [9, 11, 13, 15, 17, 19, 21, 23, 25]",
+    "assert make_a_pile(10) == [10, 12, 14, 16, 18, 20, 22, 24, 26, 28]",
+    "assert make_a_pile(11) == [11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31]",
+    "assert make_a_pile(12) == [12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34]",
+    "assert make_a_pile(13) == [13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 37]",
+    "assert make_a_pile(14) == [14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40]",
+    "assert make_a_pile(15) == [15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43]"
+  ],
+  "raw": "```python\nassert make_a_pile(1) == [1]\nassert make_a_pile(2) == [2, 4]\nassert make_a_pile(3) == [3, 5, 7]\nassert make_a_pile(4) == [4, 6, 8, 10]\nassert make_a_pile(5) == [5, 7, 9, 11, 13]\nassert make_a_pile(6) == [6, 8, 10, 12, 14, 16]\nassert make_a_pile(7) == [7, 9, 11, 13, 15, 17, 19]\nassert make_a_pile(8) == [8, 10, 12, 14, 16, 18, 20, 22]\nassert make_a_pile(9) == [9, 11, 13, 15, 17, 19, 21, 23, 25]\nassert make_a_pile(10) == [10, 12, 14, 16, 18, 20, 22, 24, 26, 28]\nassert make_a_pile(11) == [11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31]\nassert make_a_pile(12) == [12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34]\nassert make_a_pile(13) == [13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 37]\nassert make_a_pile(14) == [14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40]\nassert make_a_pile(15) == [15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43]\n```",
+  "prompt_tokens": 255,
+  "completion_tokens": 608
+}

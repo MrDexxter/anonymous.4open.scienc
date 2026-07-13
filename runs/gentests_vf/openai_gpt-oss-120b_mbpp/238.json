@@ -1,0 +1,23 @@
+{
+  "task_id": "238",
+  "asserts": [
+    "assert number_of_substrings(\"\") == 0",
+    "assert number_of_substrings(\"a\") == 1",
+    "assert number_of_substrings(\"ab\") == 3",
+    "assert number_of_substrings(\"aa\") == 3",
+    "assert number_of_substrings(\"abc\") == 6",
+    "assert number_of_substrings(\"abcd\") == 10",
+    "assert number_of_substrings(\"abca\") == 10",
+    "assert number_of_substrings(\"aaaaa\") == 15",
+    "assert number_of_substrings(\"12345\") == 15",
+    "assert number_of_substrings(\"!@#\") == 6",
+    "assert number_of_substrings(\"   \") == 6",
+    "assert number_of_substrings(\"\\n\\t\") == 3",
+    "assert number_of_substrings(\"\ud83d\ude00\ud83d\ude01\ud83d\ude02\") == 6",
+    "assert number_of_substrings(\"abcdefghij\") == 55",
+    "assert number_of_substrings(\"a\"*20) == 210"
+  ],
+  "raw": "```python\nassert number_of_substrings(\"\") == 0\nassert number_of_substrings(\"a\") == 1\nassert number_of_substrings(\"ab\") == 3\nassert number_of_substrings(\"aa\") == 3\nassert number_of_substrings(\"abc\") == 6\nassert number_of_substrings(\"abcd\") == 10\nassert number_of_substrings(\"abca\") == 10\nassert number_of_substrings(\"aaaaa\") == 15\nassert number_of_substrings(\"12345\") == 15\nassert number_of_substrings(\"!@#\") == 6\nassert number_of_substrings(\"   \") == 6\nassert number_of_substrings(\"\\n\\t\") == 3\nassert number_of_substrings(\"\ud83d\ude00\ud83d\ude01\ud83d\ude02\") == 6\nassert number_of_substrings(\"abcdefghij\") == 55\nassert number_of_substrings(\"a\"*20) == 210\n```",
+  "prompt_tokens": 219,
+  "completion_tokens": 824
+}

@@ -1,0 +1,10 @@
+{
+  "task_id": "445",
+  "asserts": [
+    "assert index_multiplication((), ()) == ()",
+    "assert index_multiplication(((2, 5),), ((3, 4),)) == ((6, 20),)"
+  ],
+  "raw": "```python\nassert index_multiplication(((1, 3), (4, 5), (2, 9), (1, 10)),\n                           ((6, 7), (3, 9), (1, 1), (7, 3))) == ((6, 21), (12, 45), (2, 9), (7, 30))\n\nassert index_multiplication((), ()) == ()\n\nassert index_multiplication(((2, 5),), ((3, 4),)) == ((6, 20),)\n\nassert index_multiplication(((-1, 2), (3, -4)),\n                           ((5, -6), (-7, 8))) == ((-5, -12), (-21, -32))\n\nassert index_multiplication(((0, 5), (7, 0)),\n                           ((9, 0), (0, 3))) == ((0, 0), (0, 0))\n\nassert index_multiplication(((1.5, 2.0), (3.5, 4.5)),\n                           ((2.0, 0.5), (1.0, 2.0))) == ((3.0, 1.0), (3.5, 9.0))\n\nassert index_multiplication(((1000, 2000), (3000, 4000)),\n                           ((5, 6), (7, 8))) == ((5000, 12000), (21000, 32000))\n\nassert index_multiplication(((1, 2, 3), (4, 5, 6)),\n                           ((7, 8, 9), (10, 11, 12))) == ((7, 16, 27), (40, 55, 72))\n\nassert index_multiplication(((True, False), (False, True)),\n                           ((2, 3), (4, 5))) == ((2, 0), (0, 5))\n\nassert index_multiplication(((-100, -200), (300, -400)),\n                           ((-5, 6), (-7, -8))) == ((500, -1200), (-2100, 3200))\n\nassert index_multiplication(((2,), (3,)),\n                           ((4,), (5,))) == ((8,), (15,))\n\nassert index_multiplication(((2, 2), (3, 3)),\n                           ((2, 2), (3, 3))) == ((4, 4), (9, 9))\n\nassert index_multiplication(((0, 0, 0), (1, 2, 3)),\n                           ((5, 6, 7), (0, 0, 0))) == ((0, 0, 0), (0, 0, 0))\n\nassert index_multiplication(((9, 8), (7, 6)),\n                           ((1, 1), (1, 1))) == ((9, 8), (7, 6))\n\nassert index_multiplication(((-1, 0, 2), (3, -4, 5)),\n                           ((0, 5, -2), (-3, 0, 6))) == ((0, 0, -4), (-9, 0, 30))\n```",
+  "prompt_tokens": 285,
+  "completion_tokens": 1926
+}

@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/22",
+  "asserts": [
+    "assert filter_integers([]) == []",
+    "assert filter_integers([1, 2, 3, 4, 5]) == [1, 2, 3, 4, 5]",
+    "assert filter_integers(['hello', 'world']) == []",
+    "assert filter_integers([True, False, None]) == []",
+    "assert filter_integers([0, -1, 100]) == [0, -1, 100]",
+    "assert filter_integers([1.0, 2.5, 3.7, 4]) == [4]",
+    "assert filter_integers(['1', '2', '3', '4']) == []",
+    "assert filter_integers([{}, {}, {}]) == []",
+    "assert filter_integers([[1], [2], [3]]) == []",
+    "assert filter_integers([[], [], []]) == []",
+    "assert filter_integers(['a', 3.14, 5, 'b', 6.28, 7]) == [5, 7]",
+    "assert filter_integers([None, 'none', 0, 1, '1', 2.0]) == [0, 1]",
+    "assert filter_integers([complex(1, 2), complex(3, 4)]) == []",
+    "assert filter_integers([int('1'), int('2'), int('3')]) == [1, 2, 3]"
+  ],
+  "raw": "```python\nassert filter_integers([]) == []\nassert filter_integers([1, 2, 3, 4, 5]) == [1, 2, 3, 4, 5]\nassert filter_integers(['hello', 'world']) == []\nassert filter_integers([True, False, None]) == []\nassert filter_integers([0, -1, 100]) == [0, -1, 100]\nassert filter_integers([1.0, 2.5, 3.7, 4]) == [4]\nassert filter_integers(['1', '2', '3', '4']) == []\nassert filter_integers([{}, {}, {}]) == []\nassert filter_integers([[1], [2], [3]]) == []\nassert filter_integers([[], [], []]) == []\nassert filter_integers(['a', 3.14, 5, 'b', 6.28, 7]) == [5, 7]\nassert filter_integers([None, 'none', 0, 1, '1', 2.0]) == [0, 1]\nassert filter_integers([complex(1, 2), complex(3, 4)]) == []\nassert filter_integers([int('1'), int('2'), int('3')]) == [1, 2, 3]\n```",
+  "prompt_tokens": 213,
+  "completion_tokens": 296
+}

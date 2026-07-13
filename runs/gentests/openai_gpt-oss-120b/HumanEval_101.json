@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/101",
+  "asserts": [
+    "assert words_string(\"\") == []",
+    "assert words_string(\"   \") == []",
+    "assert words_string(\",\") == []",
+    "assert words_string(\"apple,banana,cherry\") == [\"apple\", \"banana\", \"cherry\"]",
+    "assert words_string(\"apple, banana, cherry\") == [\"apple\", \"banana\", \"cherry\"]",
+    "assert words_string(\"apple banana cherry\") == [\"apple\", \"banana\", \"cherry\"]",
+    "assert words_string(\"apple,banana cherry\") == [\"apple\", \"banana\", \"cherry\"]",
+    "assert words_string(\"  hello , world , test  \") == [\"hello\", \"world\", \"test\"]",
+    "assert words_string(\"a,,b,,c\") == [\"a\", \"b\", \"c\"]",
+    "assert words_string(\"one, two three,four\") == [\"one\", \"two\", \"three\", \"four\"]",
+    "assert words_string(\"1,2, 3 4\") == [\"1\", \"2\", \"3\", \"4\"]",
+    "assert words_string(\"well-known, test-case\") == [\"well-known\", \"test-case\"]",
+    "assert words_string(\"caf\u00e9, na\u00efve\") == [\"caf\u00e9\", \"na\u00efve\"]",
+    "assert words_string(\"x,y,z\") == [\"x\", \"y\", \"z\"]",
+    "assert words_string(\"x, y, z\") == [\"x\", \"y\", \"z\"]"
+  ],
+  "raw": "```python\nassert words_string(\"\") == []\nassert words_string(\"   \") == []\nassert words_string(\",\") == []\nassert words_string(\"apple,banana,cherry\") == [\"apple\", \"banana\", \"cherry\"]\nassert words_string(\"apple, banana, cherry\") == [\"apple\", \"banana\", \"cherry\"]\nassert words_string(\"apple banana cherry\") == [\"apple\", \"banana\", \"cherry\"]\nassert words_string(\"apple,banana cherry\") == [\"apple\", \"banana\", \"cherry\"]\nassert words_string(\"  hello , world , test  \") == [\"hello\", \"world\", \"test\"]\nassert words_string(\"a,,b,,c\") == [\"a\", \"b\", \"c\"]\nassert words_string(\"one, two three,four\") == [\"one\", \"two\", \"three\", \"four\"]\nassert words_string(\"1,2, 3 4\") == [\"1\", \"2\", \"3\", \"4\"]\nassert words_string(\"well-known, test-case\") == [\"well-known\", \"test-case\"]\nassert words_string(\"caf\u00e9, na\u00efve\") == [\"caf\u00e9\", \"na\u00efve\"]\nassert words_string(\"x,y,z\") == [\"x\", \"y\", \"z\"]\nassert words_string(\"x, y, z\") == [\"x\", \"y\", \"z\"]\n```",
+  "prompt_tokens": 292,
+  "completion_tokens": 1097
+}

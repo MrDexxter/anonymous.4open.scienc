@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/7",
+  "asserts": [
+    "assert filter_by_substring(['hello', 'world', 'help', 'hold'], 'he') == ['hello', 'help']",
+    "assert filter_by_substring(['apple', 'banana', 'cherry', 'date'], 'a') == ['apple', 'banana', 'date']",
+    "assert filter_by_substring(['python', 'java', 'c++', 'javascript'], 'java') == ['java', 'javascript']",
+    "assert filter_by_substring(['one', 'two', 'three', 'four'], 'z') == []",
+    "assert filter_by_substring([''], '') == ['']",
+    "assert filter_by_substring(['a', 'b', 'c', 'd'], 'a') == ['a']",
+    "assert filter_by_substring(['substring', 'testing', 'functionality'], 'test') == ['testing']",
+    "assert filter_by_substring(['123', '456', '789', '123456'], '123') == ['123', '123456']",
+    "assert filter_by_substring(['case', 'Case', 'CASE'], 'case') == ['case']",
+    "assert filter_by_substring(['case', 'Case', 'CASE'], 'Case') == ['Case']",
+    "assert filter_by_substring(['case', 'Case', 'CASE'], 'CASE') == ['CASE']",
+    "assert filter_by_substring(['overlap', 'lapping', 'lapped'], 'lap') == ['overlap', 'lapping', 'lapped']",
+    "assert filter_by_substring(['unique', 'unicorn', 'unity'], 'uni') == ['unique', 'unicorn', 'unity']",
+    "assert filter_by_substring(['longer', 'longest', 'length'], 'long') == ['longer', 'longest']",
+    "assert filter_by_substring(['special', 'characters', '!', '@', '#'], '!') == ['!']"
+  ],
+  "raw": "```python\nassert filter_by_substring(['hello', 'world', 'help', 'hold'], 'he') == ['hello', 'help']\nassert filter_by_substring(['apple', 'banana', 'cherry', 'date'], 'a') == ['apple', 'banana', 'date']\nassert filter_by_substring(['python', 'java', 'c++', 'javascript'], 'java') == ['java', 'javascript']\nassert filter_by_substring(['one', 'two', 'three', 'four'], 'z') == []\nassert filter_by_substring([''], '') == ['']\nassert filter_by_substring(['a', 'b', 'c', 'd'], 'a') == ['a']\nassert filter_by_substring(['substring', 'testing', 'functionality'], 'test') == ['testing']\nassert filter_by_substring(['123', '456', '789', '123456'], '123') == ['123', '123456']\nassert filter_by_substring(['case', 'Case', 'CASE'], 'case') == ['case']\nassert filter_by_substring(['case', 'Case', 'CASE'], 'Case') == ['Case']\nassert filter_by_substring(['case', 'Case', 'CASE'], 'CASE') == ['CASE']\nassert filter_by_substring(['overlap', 'lapping', 'lapped'], 'lap') == ['overlap', 'lapping', 'lapped']\nassert filter_by_substring(['unique', 'unicorn', 'unity'], 'uni') == ['unique', 'unicorn', 'unity']\nassert filter_by_substring(['longer', 'longest', 'length'], 'long') == ['longer', 'longest']\nassert filter_by_substring(['special', 'characters', '!', '@', '#'], '!') == ['!']\n```",
+  "prompt_tokens": 216,
+  "completion_tokens": 387
+}

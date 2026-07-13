@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/138",
+  "asserts": [
+    "assert is_equal_to_sum_even(4) == False",
+    "assert is_equal_to_sum_even(6) == False",
+    "assert is_equal_to_sum_even(8) == True",
+    "assert is_equal_to_sum_even(9) == False",
+    "assert is_equal_to_sum_even(10) == True",
+    "assert is_equal_to_sum_even(11) == False",
+    "assert is_equal_to_sum_even(12) == True",
+    "assert is_equal_to_sum_even(13) == False",
+    "assert is_equal_to_sum_even(14) == True",
+    "assert is_equal_to_sum_even(15) == False",
+    "assert is_equal_to_sum_even(16) == True",
+    "assert is_equal_to_sum_even(17) == False",
+    "assert is_equal_to_sum_even(18) == True",
+    "assert is_equal_to_sum_even(0) == False",
+    "assert is_equal_to_sum_even(1000) == True"
+  ],
+  "raw": "```python\nassert is_equal_to_sum_even(4) == False\nassert is_equal_to_sum_even(6) == False\nassert is_equal_to_sum_even(8) == True\nassert is_equal_to_sum_even(9) == False\nassert is_equal_to_sum_even(10) == True\nassert is_equal_to_sum_even(11) == False\nassert is_equal_to_sum_even(12) == True\nassert is_equal_to_sum_even(13) == False\nassert is_equal_to_sum_even(14) == True\nassert is_equal_to_sum_even(15) == False\nassert is_equal_to_sum_even(16) == True\nassert is_equal_to_sum_even(17) == False\nassert is_equal_to_sum_even(18) == True\nassert is_equal_to_sum_even(0) == False\nassert is_equal_to_sum_even(1000) == True\n```",
+  "prompt_tokens": 259,
+  "completion_tokens": 2014
+}

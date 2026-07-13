@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/153",
+  "asserts": [
+    "assert Strongest_Extension('my_class', ['AA', 'Be', 'CC']) == 'my_class.AA'",
+    "assert Strongest_Extension('Widget', ['Xyzzy', 'Baz', 'Qux']) == 'Widget.Xyzzy'",
+    "assert Strongest_Extension('BaseClass', ['Ext1', 'Ext2', 'Ext3']) == 'BaseClass.Ext1'",
+    "assert Strongest_Extension('Framework', ['Core', 'Utils', 'Extensions']) == 'Framework.Core'",
+    "assert Strongest_Extension('DataModel', ['ORM', 'SQL', 'NoSQL']) == 'DataModel.SQL'",
+    "assert Strongest_Extension('API', ['REST', 'GraphQL', 'SOAP']) == 'API.REST'",
+    "assert Strongest_Extension('UI', ['MVVM', 'React', 'Angular']) == 'UI.MVVM'",
+    "assert Strongest_Extension('Algorithm', ['QuickSort', 'MergeSort', 'HeapSort']) == 'Algorithm.QuickSort'",
+    "assert Strongest_Extension('Database', ['MySQL', 'PostgreSQL', 'MongoDB']) == 'Database.PostgreSQL'",
+    "assert Strongest_Extension('Network', ['TCP', 'UDP', 'HTTP']) == 'Network.HTTP'",
+    "assert Strongest_Extension('Graphics', ['OpenGL', 'DirectX', 'Vulkan']) == 'Graphics.OpenGL'",
+    "assert Strongest_Extension('MachineLearning', ['TensorFlow', 'PyTorch', 'Keras']) == 'MachineLearning.TensorFlow'",
+    "assert Strongest_Extension('Physics', ['Einstein', 'Newton', 'Galileo']) == 'Physics.Einstein'",
+    "assert Strongest_Extension('Chemistry', ['Bohr', 'Dalton', 'Lavoisier']) == 'Chemistry.Dalton'"
+  ],
+  "raw": "```python\nassert Strongest_Extension('my_class', ['AA', 'Be', 'CC']) == 'my_class.AA'\nassert Strongest_Extension('Widget', ['Xyzzy', 'Baz', 'Qux']) == 'Widget.Xyzzy'\nassert Strongest_Extension('BaseClass', ['Ext1', 'Ext2', 'Ext3']) == 'BaseClass.Ext1'\nassert Strongest_Extension('Framework', ['Core', 'Utils', 'Extensions']) == 'Framework.Core'\nassert Strongest_Extension('DataModel', ['ORM', 'SQL', 'NoSQL']) == 'DataModel.SQL'\nassert Strongest_Extension('API', ['REST', 'GraphQL', 'SOAP']) == 'API.REST'\nassert Strongest_Extension('UI', ['MVVM', 'React', 'Angular']) == 'UI.MVVM'\nassert Strongest_Extension('Algorithm', ['QuickSort', 'MergeSort', 'HeapSort']) == 'Algorithm.QuickSort'\nassert Strongest_Extension('Database', ['MySQL', 'PostgreSQL', 'MongoDB']) == 'Database.PostgreSQL'\nassert Strongest_Extension('Network', ['TCP', 'UDP', 'HTTP']) == 'Network.HTTP'\nassert Strongest_Extension('Graphics', ['OpenGL', 'DirectX', 'Vulkan']) == 'Graphics.OpenGL'\nassert Strongest_Extension('MachineLearning', ['TensorFlow', 'PyTorch', 'Keras']) == 'MachineLearning.TensorFlow'\nassert Strongest_Extension('Physics', ['Einstein', 'Newton', 'Galileo']) == 'Physics.Einstein'\nassert Strongest_Extension('Chemistry', ['Bohr', 'Dalton', 'Lavoisier']) == 'Chemistry.Dalton'\n```",
+  "prompt_tokens": 400,
+  "completion_tokens": 365
+}

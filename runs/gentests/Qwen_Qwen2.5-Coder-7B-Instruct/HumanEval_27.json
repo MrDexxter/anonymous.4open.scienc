@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/27",
+  "asserts": [
+    "assert flip_case('Hello') == 'hELLO'",
+    "assert flip_case('WORLD') == 'world'",
+    "assert flip_case('Python3.8') == 'pYTHON3.8'",
+    "assert flip_case('12345') == '12345'",
+    "assert flip_case('') == ''",
+    "assert flip_case('aBcDeFgHiJkLmNoPqRsTuVwXyZ') == 'AbCdEfGhIjKlMnOpQrStUvWxYz'",
+    "assert flip_case('The Quick Brown Fox') == 'tHE qUICK bROWN fOX'",
+    "assert flip_case('Lorem Ipsum Dolor Sit Amet') == 'lOREM iPSUM dOLOR sIT aMET'",
+    "assert flip_case('consectetur adipiscing elit') == 'CONSECTETUR ADIPISCING ELIT'",
+    "assert flip_case('Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.') == 'sED DO EIUSMOD TEMPOR INCIDidunt UT LABore ET DOLore MAGNA ALIQUA.'",
+    "assert flip_case('Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.') == 'uT ENIM AD MINIM VENIAM, QUIs NOstrUD EXERCITATION ULLAMCO LABORIS NISI UT ALIQUIP EX EA COMMODO CONSEQUAT.'",
+    "assert flip_case('Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.') == 'dUIS AUTE IRURE DOLOR IN REPREHENDERIT IN VOLUPTATE VELITE ESSE CILLUM DOLore EU FUGIat NULLA PARIATUR.'",
+    "assert flip_case('Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.') == 'eXCEPTEUR SINT OCAECAt CUPIDATAT NON PROIDENT, SUNt IN CULPA QUI OFFICIA DESERUNT MOLLIT ANIM ID EST LABORUM.'",
+    "assert flip_case('Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.') == 'lOREM iPSUM DOLOR sIT aMET, cONSECTETUR adipiscING eLIT, sED DO eiUSMOD TEMPOR INCIDidunt UT LABore ET DOLore MAGNA ALIQUA.'",
+    "assert flip_case('Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. But this sentence has mixed case letters.') == 'lOREM iPSUM dOLOR sIT aMET, cONSECTETUR adipiscING eLIT, sED DO eiUSMOD TEMPOR INCIDidunt UT LABore ET DOLore MAGNA ALIQUA. bUT tHIS sENTENCE hAS mIXED CASE lETTERS.'"
+  ],
+  "raw": "```python\nassert flip_case('Hello') == 'hELLO'\nassert flip_case('WORLD') == 'world'\nassert flip_case('Python3.8') == 'pYTHON3.8'\nassert flip_case('12345') == '12345'\nassert flip_case('') == ''\nassert flip_case('aBcDeFgHiJkLmNoPqRsTuVwXyZ') == 'AbCdEfGhIjKlMnOpQrStUvWxYz'\nassert flip_case('The Quick Brown Fox') == 'tHE qUICK bROWN fOX'\nassert flip_case('Lorem Ipsum Dolor Sit Amet') == 'lOREM iPSUM dOLOR sIT aMET'\nassert flip_case('consectetur adipiscing elit') == 'CONSECTETUR ADIPISCING ELIT'\nassert flip_case('Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.') == 'sED DO EIUSMOD TEMPOR INCIDidunt UT LABore ET DOLore MAGNA ALIQUA.'\nassert flip_case('Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.') == 'uT ENIM AD MINIM VENIAM, QUIs NOstrUD EXERCITATION ULLAMCO LABORIS NISI UT ALIQUIP EX EA COMMODO CONSEQUAT.'\nassert flip_case('Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.') == 'dUIS AUTE IRURE DOLOR IN REPREHENDERIT IN VOLUPTATE VELITE ESSE CILLUM DOLore EU FUGIat NULLA PARIATUR.'\nassert flip_case('Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.') == 'eXCEPTEUR SINT OCAECAt CUPIDATAT NON PROIDENT, SUNt IN CULPA QUI OFFICIA DESERUNT MOLLIT ANIM ID EST LABORUM.'\nassert flip_case('Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.') == 'lOREM iPSUM DOLOR sIT aMET, cONSECTETUR adipiscING eLIT, sED DO eiUSMOD TEMPOR INCIDidunt UT LABore ET DOLore MAGNA ALIQUA.'\nassert flip_case('Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. But this sentence has mixed case letters.') == 'lOREM iPSUM dOLOR sIT aMET, cONSECTETUR adipiscING eLIT, sED DO eiUSMOD TEMPOR INCIDidunt UT LABore ET DOLore MAGNA ALIQUA. bUT tHIS sENTENCE hAS mIXED CASE lETTERS.'\n```",
+  "prompt_tokens": 167,
+  "completion_tokens": 646
+}

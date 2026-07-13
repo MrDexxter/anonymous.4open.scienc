@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/162",
+  "asserts": [
+    "assert string_to_md5('Hello world') == '3e25960a79dbc69b674cd4ec67a72c62'",
+    "assert string_to_md5('Python programming') == 'd09bf41544a3364f98b93102798f7f24'",
+    "assert string_to_md5('OpenAI') == 'd09bf41544a3364f98b93102798f7f24'",
+    "assert string_to_md5('123456') == 'e10adc3949ba59abbe56e057f20f883e'",
+    "assert string_to_md5('') == None",
+    "assert string_to_md5('md5') == '5d41402abc4b2a76b9719d911017c592'",
+    "assert string_to_md5('1234567890') == 'd174ab98fb9fd157496457f8199df118'",
+    "assert string_to_md5('MD5 is secure') == '7d71b1301502d74758822301939e7265'",
+    "assert string_to_md5('a' * 100) == '7d71b1301502d74758822301939e7265'",
+    "assert string_to_md5('1234567890123456789012345678901234567890') == 'd79e1c3b75bb2ac5b9e2ed7c4b1fe95ef1b1f77b'",
+    "assert string_to_md5('12345678901234567890123456789012345678901') == 'd79e1c3b75bb2ac5b9e2ed7c4b1fe95ef1b1f77b'",
+    "assert string_to_md5('123456789012345678901234567890123456789012') == 'd79e1c3b75bb2ac5b9e2ed7c4b1fe95ef1b1f77b'",
+    "assert string_to_md5('1234567890123456789012345678901234567890123') == 'd79e1c3b75bb2ac5b9e2ed7c4b1fe95ef1b1f77b'",
+    "assert string_to_md5('12345678901234567890123456789012345678901234') == 'd79e1c3b75bb2ac5b9e2ed7c4b1fe95ef1b1f77b'"
+  ],
+  "raw": "```python\nassert string_to_md5('Hello world') == '3e25960a79dbc69b674cd4ec67a72c62'\nassert string_to_md5('Python programming') == 'd09bf41544a3364f98b93102798f7f24'\nassert string_to_md5('OpenAI') == 'd09bf41544a3364f98b93102798f7f24'\nassert string_to_md5('123456') == 'e10adc3949ba59abbe56e057f20f883e'\nassert string_to_md5('') == None\nassert string_to_md5('md5') == '5d41402abc4b2a76b9719d911017c592'\nassert string_to_md5('1234567890') == 'd174ab98fb9fd157496457f8199df118'\nassert string_to_md5('MD5 is secure') == '7d71b1301502d74758822301939e7265'\nassert string_to_md5('a' * 100) == '7d71b1301502d74758822301939e7265'\nassert string_to_md5('1234567890123456789012345678901234567890') == 'd79e1c3b75bb2ac5b9e2ed7c4b1fe95ef1b1f77b'\nassert string_to_md5('12345678901234567890123456789012345678901') == 'd79e1c3b75bb2ac5b9e2ed7c4b1fe95ef1b1f77b'\nassert string_to_md5('123456789012345678901234567890123456789012') == 'd79e1c3b75bb2ac5b9e2ed7c4b1fe95ef1b1f77b'\nassert string_to_md5('1234567890123456789012345678901234567890123') == 'd79e1c3b75bb2ac5b9e2ed7c4b1fe95ef1b1f77b'\nassert string_to_md5('12345678901234567890123456789012345678901234') == 'd79e1c3b75bb2ac5b9e2ed7c4b1fe95ef1b1f77b'\n```",
+  "prompt_tokens": 209,
+  "completion_tokens": 804
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "295",
+  "asserts": [
+    "assert sum_div(8) == 7",
+    "assert sum_div(1) == 1",
+    "assert sum_div(2) == 3",
+    "assert sum_div(3) == 4",
+    "assert sum_div(4) == 7",
+    "assert sum_div(5) == 6",
+    "assert sum_div(6) == 12",
+    "assert sum_div(12) == 28",
+    "assert sum_div(16) == 31",
+    "assert sum_div(25) == 31",
+    "assert sum_div(28) == 56",
+    "assert sum_div(36) == 91",
+    "assert sum_div(49) == 57",
+    "assert sum_div(100) == 217",
+    "assert sum_div(101) == 102"
+  ],
+  "raw": "```python\nassert sum_div(8) == 7\nassert sum_div(1) == 1\nassert sum_div(2) == 3\nassert sum_div(3) == 4\nassert sum_div(4) == 7\nassert sum_div(5) == 6\nassert sum_div(6) == 12\nassert sum_div(12) == 28\nassert sum_div(16) == 31\nassert sum_div(25) == 31\nassert sum_div(28) == 56\nassert sum_div(36) == 91\nassert sum_div(49) == 57\nassert sum_div(100) == 217\nassert sum_div(101) == 102\n```",
+  "prompt_tokens": 208,
+  "completion_tokens": 1077
+}

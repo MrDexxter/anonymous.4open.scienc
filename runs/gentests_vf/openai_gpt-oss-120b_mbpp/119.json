@@ -1,0 +1,23 @@
+{
+  "task_id": "119",
+  "asserts": [
+    "assert search([1,1,2,2,3]) == 3",
+    "assert search([2,3,3,4,4]) == 2",
+    "assert search([0,0,1]) == 1",
+    "assert search([1,1,2,3,3,4,4]) == 2",
+    "assert search([-5,-5,-3,-3,-1]) == -1",
+    "assert search([1000000,1000000,1000001]) == 1000001",
+    "assert search([42]) == 42",
+    "assert search([5,5,6,6,7]) == 7",
+    "assert search([8,9,9,10,10]) == 8",
+    "assert search([1,1,2,2,3,3,4,5,5,6,6]) == 4",
+    "assert search([11,11,12,13,13,14,14]) == 12",
+    "assert search([15,15,16,16,17,18,18]) == 17",
+    "assert search([0,0,1,1,2,2,3]) == 3",
+    "assert search([-3,-3,-2,-1,-1]) == -2",
+    "assert search([999999,999999,1000000,1000000,1000001]) == 1000001"
+  ],
+  "raw": "```python\nassert search([1,1,2,2,3]) == 3\nassert search([2,3,3,4,4]) == 2\nassert search([0,0,1]) == 1\nassert search([1,1,2,3,3,4,4]) == 2\nassert search([-5,-5,-3,-3,-1]) == -1\nassert search([1000000,1000000,1000001]) == 1000001\nassert search([42]) == 42\nassert search([5,5,6,6,7]) == 7\nassert search([8,9,9,10,10]) == 8\nassert search([1,1,2,2,3,3,4,5,5,6,6]) == 4\nassert search([11,11,12,13,13,14,14]) == 12\nassert search([15,15,16,16,17,18,18]) == 17\nassert search([0,0,1,1,2,2,3]) == 3\nassert search([-3,-3,-2,-1,-1]) == -2\nassert search([999999,999999,1000000,1000000,1000001]) == 1000001\n```",
+  "prompt_tokens": 217,
+  "completion_tokens": 1650
+}

@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/125",
+  "asserts": [
+    "assert split_words(\"Hello world!\") == [\"Hello\", \"world!\"]",
+    "assert split_words(\"Hello,world!\") == [\"Hello\", \"world!\"]",
+    "assert split_words(\"abcdef\") == 3",
+    "assert split_words(\"\") == 0",
+    "assert split_words(\"a,b,c\") == [\"a\", \"b\", \"c\"]",
+    "assert split_words(\"123\") == 0",
+    "assert split_words(\"aAa\") == 0",
+    "assert split_words(\"abcdefg\") == 4",
+    "assert split_words(\"xyz\") == 2",
+    "assert split_words(\"Hello World!\") == [\"Hello\", \"World!\"]",
+    "assert split_words(\"Hello,World!\") == [\"Hello\", \"World!\"]",
+    "assert split_words(\"Hello,World,Test\") == [\"Hello\", \"World\", \"Test\"]",
+    "assert split_words(\"Hello,World,Test,Example\") == [\"Hello\", \"World\", \"Test\", \"Example\"]",
+    "assert split_words(\"Hello,World,Test,Example,One\") == [\"Hello\", \"World\", \"Test\", \"Example\", \"One\"]"
+  ],
+  "raw": "```python\nassert split_words(\"Hello world!\") == [\"Hello\", \"world!\"]\nassert split_words(\"Hello,world!\") == [\"Hello\", \"world!\"]\nassert split_words(\"abcdef\") == 3\nassert split_words(\"\") == 0\nassert split_words(\"a,b,c\") == [\"a\", \"b\", \"c\"]\nassert split_words(\"123\") == 0\nassert split_words(\"aAa\") == 0\nassert split_words(\"abcdefg\") == 4\nassert split_words(\"xyz\") == 2\nassert split_words(\"Hello World!\") == [\"Hello\", \"World!\"]\nassert split_words(\"Hello,World!\") == [\"Hello\", \"World!\"]\nassert split_words(\"Hello,World,Test\") == [\"Hello\", \"World\", \"Test\"]\nassert split_words(\"Hello,World,Test,Example\") == [\"Hello\", \"World\", \"Test\", \"Example\"]\nassert split_words(\"Hello,World,Test,Example,One\") == [\"Hello\", \"World\", \"Test\", \"Example\", \"One\"]\n```",
+  "prompt_tokens": 260,
+  "completion_tokens": 223
+}

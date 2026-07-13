@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/136",
+  "asserts": [
+    "assert largest_smallest_integers([5, 2, 9]) == (None, 2)",
+    "assert largest_smallest_integers([-3, -10, -1]) == (-1, None)",
+    "assert largest_smallest_integers([-5, 3, -2, 4]) == (-2, 3)",
+    "assert largest_smallest_integers([0, 0]) == (None, None)",
+    "assert largest_smallest_integers([]) == (None, None)",
+    "assert largest_smallest_integers([-7]) == (-7, None)",
+    "assert largest_smallest_integers([8]) == (None, 8)",
+    "assert largest_smallest_integers([-4, -4, 2, 2]) == (-4, 2)",
+    "assert largest_smallest_integers([-1, 0, 1]) == (-1, 1)",
+    "assert largest_smallest_integers([-1000, 500, -200, 300]) == (-200, 300)",
+    "assert largest_smallest_integers([-1, 1]) == (-1, 1)",
+    "assert largest_smallest_integers([-10, 10]) == (-10, 10)",
+    "assert largest_smallest_integers([-5, -3, 5, 7]) == (-3, 5)",
+    "assert largest_smallest_integers([-2, -2, 3, 3, 3]) == (-2, 3)",
+    "assert largest_smallest_integers([1, 2, 3, -1, -2, -3]) == (-1, 1)"
+  ],
+  "raw": "```python\nassert largest_smallest_integers([5, 2, 9]) == (None, 2)\nassert largest_smallest_integers([-3, -10, -1]) == (-1, None)\nassert largest_smallest_integers([-5, 3, -2, 4]) == (-2, 3)\nassert largest_smallest_integers([0, 0]) == (None, None)\nassert largest_smallest_integers([]) == (None, None)\nassert largest_smallest_integers([-7]) == (-7, None)\nassert largest_smallest_integers([8]) == (None, 8)\nassert largest_smallest_integers([-4, -4, 2, 2]) == (-4, 2)\nassert largest_smallest_integers([-1, 0, 1]) == (-1, 1)\nassert largest_smallest_integers([-1000, 500, -200, 300]) == (-200, 300)\nassert largest_smallest_integers([-1, 1]) == (-1, 1)\nassert largest_smallest_integers([-10, 10]) == (-10, 10)\nassert largest_smallest_integers([-5, -3, 5, 7]) == (-3, 5)\nassert largest_smallest_integers([-2, -2, 3, 3, 3]) == (-2, 3)\nassert largest_smallest_integers([1, 2, 3, -1, -2, -3]) == (-1, 1)\n```",
+  "prompt_tokens": 326,
+  "completion_tokens": 1252
+}

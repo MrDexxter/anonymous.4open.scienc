@@ -1,0 +1,22 @@
+# Manually maintained from Nscale billing. USD per 1M tokens.
+# Source: https://www.nscale.com/product/serverless (fetched 2026-06-02).
+# Update before scaling to full runs.
+models:
+  Qwen/Qwen2.5-Coder-3B-Instruct:
+    input_per_1m: 0.01
+    output_per_1m: 0.03
+  Qwen/Qwen2.5-Coder-7B-Instruct:
+    input_per_1m: 0.01
+    output_per_1m: 0.03
+  Qwen/Qwen2.5-Coder-32B-Instruct:
+    input_per_1m: 0.06
+    output_per_1m: 0.20
+  openai/gpt-oss-20b:
+    input_per_1m: 0.05
+    output_per_1m: 0.20
+  openai/gpt-oss-120b:
+    input_per_1m: 0.1
+    output_per_1m: 0.4
+  # Prices below NOT yet confirmed on the Nscale pricing page (2026-06-02); tokens
+  # are captured so cost is recomputable once confirmed. Accuracy-only in the sweep.
+  # Qwen/Qwen3-32B, meta-llama/Llama-3.3-70B-Instruct, deepseek-ai/DeepSeek-R1-Distill-Qwen-32B

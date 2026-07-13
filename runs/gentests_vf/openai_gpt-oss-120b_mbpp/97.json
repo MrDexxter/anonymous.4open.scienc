@@ -1,0 +1,23 @@
+{
+  "task_id": "97",
+  "asserts": [
+    "assert frequency_lists([[1, 2, 3, 2], [4, 5, 6, 2], [7, 8, 9, 5]]) == {1: 1, 2: 3, 3: 1, 4: 1, 5: 2, 6: 1, 7: 1, 8: 1, 9: 1}",
+    "assert frequency_lists([]) == {}",
+    "assert frequency_lists([[], [], []]) == {}",
+    "assert frequency_lists([[1, 1, 1, 1]]) == {1: 4}",
+    "assert frequency_lists([[-1, -2, -1], [0, -2, 0]]) == {-1: 2, -2: 2, 0: 2}",
+    "assert frequency_lists([['a', 'b', 'a'], ['c', 'b']]) == {'a': 2, 'b': 2, 'c': 1}",
+    "assert frequency_lists([[True, False, True], [False, False]]) == {True: 2, False: 3}",
+    "assert frequency_lists([[(1, 2), (3, 4)], [(1, 2), (1, 2)]]) == {(1, 2): 3, (3, 4): 1}",
+    "assert frequency_lists([[None, None], [0]]) == {None: 2, 0: 1}",
+    "assert frequency_lists([[10**6, 10**6], [10**6 - 1]]) == {1000000: 2, 999999: 1}",
+    "assert frequency_lists([[]]) == {}",
+    "assert frequency_lists([[1, 2], [2, 3, 4], [4]]) == {1: 1, 2: 2, 3: 1, 4: 2}",
+    "assert frequency_lists([[5, 5], [5, 5], [5]]) == {5: 5}",
+    "assert frequency_lists([['x'], ['y', 'x', 'z']]) == {'x': 2, 'y': 1, 'z': 1}",
+    "assert frequency_lists([[0], [0, 0, 0], []]) == {0: 4}"
+  ],
+  "raw": "```python\nassert frequency_lists([[1, 2, 3, 2], [4, 5, 6, 2], [7, 8, 9, 5]]) == {1: 1, 2: 3, 3: 1, 4: 1, 5: 2, 6: 1, 7: 1, 8: 1, 9: 1}\nassert frequency_lists([]) == {}\nassert frequency_lists([[], [], []]) == {}\nassert frequency_lists([[1, 1, 1, 1]]) == {1: 4}\nassert frequency_lists([[-1, -2, -1], [0, -2, 0]]) == {-1: 2, -2: 2, 0: 2}\nassert frequency_lists([['a', 'b', 'a'], ['c', 'b']]) == {'a': 2, 'b': 2, 'c': 1}\nassert frequency_lists([[True, False, True], [False, False]]) == {True: 2, False: 3}\nassert frequency_lists([[(1, 2), (3, 4)], [(1, 2), (1, 2)]]) == {(1, 2): 3, (3, 4): 1}\nassert frequency_lists([[None, None], [0]]) == {None: 2, 0: 1}\nassert frequency_lists([[10**6, 10**6], [10**6 - 1]]) == {1000000: 2, 999999: 1}\nassert frequency_lists([[]]) == {}\nassert frequency_lists([[1, 2], [2, 3, 4], [4]]) == {1: 1, 2: 2, 3: 1, 4: 2}\nassert frequency_lists([[5, 5], [5, 5], [5]]) == {5: 5}\nassert frequency_lists([['x'], ['y', 'x', 'z']]) == {'x': 2, 'y': 1, 'z': 1}\nassert frequency_lists([[0], [0, 0, 0], []]) == {0: 4}\n```",
+  "prompt_tokens": 300,
+  "completion_tokens": 1690
+}

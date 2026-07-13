@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/122",
+  "asserts": [
+    "assert add_elements([111, 21, 3, 4000, 5, 6, 7, 8, 9], 4) == 24",
+    "assert add_elements([10, 20, 30, 40, 50], 5) == 150",
+    "assert add_elements([1, 2, 3, 4, 5, 6, 7, 8, 9], 9) == 45",
+    "assert add_elements([99, 1, 100, 3, 4], 3) == 100",
+    "assert add_elements([10, 22, 33, 44, 55], 2) == 30",
+    "assert add_elements([123, 456, 789, 10, 11], 5) == 10",
+    "assert add_elements([100, 200, 300, 4, 5], 1) == 0",
+    "assert add_elements([-10, -20, -30, -4, -5], 5) == -100",
+    "assert add_elements([0, 0, 0, 0, 0], 5) == 0",
+    "assert add_elements([10, 20, 30, 40, 50], 1) == 10",
+    "assert add_elements([9, 8, 7, 6, 5], 5) == 35",
+    "assert add_elements([1000, 2000, 30, 40, 50], 3) == 30",
+    "assert add_elements([1, 2, 3, 4, 5], 0) == 0",
+    "assert add_elements([100, 200, 300], 3) == 0"
+  ],
+  "raw": "```python\nassert add_elements([111, 21, 3, 4000, 5, 6, 7, 8, 9], 4) == 24\nassert add_elements([10, 20, 30, 40, 50], 5) == 150\nassert add_elements([1, 2, 3, 4, 5, 6, 7, 8, 9], 9) == 45\nassert add_elements([99, 1, 100, 3, 4], 3) == 100\nassert add_elements([10, 22, 33, 44, 55], 2) == 30\nassert add_elements([123, 456, 789, 10, 11], 5) == 10\nassert add_elements([100, 200, 300, 4, 5], 1) == 0\nassert add_elements([-10, -20, -30, -4, -5], 5) == -100\nassert add_elements([0, 0, 0, 0, 0], 5) == 0\nassert add_elements([10, 20, 30, 40, 50], 1) == 10\nassert add_elements([9, 8, 7, 6, 5], 5) == 35\nassert add_elements([1000, 2000, 30, 40, 50], 3) == 30\nassert add_elements([1, 2, 3, 4, 5], 0) == 0\nassert add_elements([100, 200, 300], 3) == 0\n```",
+  "prompt_tokens": 256,
+  "completion_tokens": 442
+}

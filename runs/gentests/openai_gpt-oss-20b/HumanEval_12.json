@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/12",
+  "asserts": [
+    "assert longest([]) == None",
+    "assert longest(['hello']) == 'hello'",
+    "assert longest(['a', 'bb', 'ccc']) == 'ccc'",
+    "assert longest(['abc', 'def', 'ghi']) == 'abc'",
+    "assert longest(['abcd', 'efgh', 'ij']) == 'abcd'",
+    "assert longest(['', 'a', '']) == 'a'",
+    "assert longest(['', '']) == ''",
+    "assert longest(['\u00e1', '\u00df', '\u00e9']) == '\u00e1'",
+    "assert longest(['Apple', 'banana', 'Cherry']) == 'banana'",
+    "assert longest([' ', '  ', '   ']) == '   '",
+    "assert longest(['123', '45', '6789']) == '6789'",
+    "assert longest(['@#$', '%^&', '*()!']) == '*()!'",
+    "assert longest(['short', 'a'*100, 'medium']) == 'a'*100",
+    "assert longest(['zzz', 'yyy', 'xxx']) == 'zzz'",
+    "assert longest(['', 'longstring', 'longstring']) == 'longstring'"
+  ],
+  "raw": "```python\nassert longest([]) == None\nassert longest(['hello']) == 'hello'\nassert longest(['a', 'bb', 'ccc']) == 'ccc'\nassert longest(['abc', 'def', 'ghi']) == 'abc'\nassert longest(['abcd', 'efgh', 'ij']) == 'abcd'\nassert longest(['', 'a', '']) == 'a'\nassert longest(['', '']) == ''\nassert longest(['\u00e1', '\u00df', '\u00e9']) == '\u00e1'\nassert longest(['Apple', 'banana', 'Cherry']) == 'banana'\nassert longest([' ', '  ', '   ']) == '   '\nassert longest(['123', '45', '6789']) == '6789'\nassert longest(['@#$', '%^&', '*()!']) == '*()!'\nassert longest(['short', 'a'*100, 'medium']) == 'a'*100\nassert longest(['zzz', 'yyy', 'xxx']) == 'zzz'\nassert longest(['', 'longstring', 'longstring']) == 'longstring'\n```",
+  "prompt_tokens": 276,
+  "completion_tokens": 796
+}

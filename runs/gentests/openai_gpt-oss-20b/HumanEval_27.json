@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/27",
+  "asserts": [
+    "assert flip_case('Hello') == 'hELLO'",
+    "assert flip_case('abc') == 'ABC'",
+    "assert flip_case('XYZ') == 'xyz'",
+    "assert flip_case('aBcDeF') == 'AbCdEf'",
+    "assert flip_case('') == ''",
+    "assert flip_case('12345') == '12345'",
+    "assert flip_case('a1B2') == 'A1b2'",
+    "assert flip_case('!@#') == '!@#'",
+    "assert flip_case('Hello, World!') == 'hELLO, wORLD!'",
+    "assert flip_case('\u00f1\u00e1\u00c9') == '\u00d1\u00c1\u00e9'",
+    "assert flip_case('Test123!@#') == 'tEST123!@#'",
+    "assert flip_case('The quick brown fox jumps over the lazy dog') == 'tHE QUICK BROWN FOX JUMPS OVER tHE LAZY DOG'",
+    "assert flip_case('Line1\\nLine2\\tEND') == 'lINE1\\nlINE2\\tend'",
+    "assert flip_case('Hello \ud83d\ude0a') == 'hELLO \ud83d\ude0a'",
+    "assert flip_case('\u00df') == 'SS'"
+  ],
+  "raw": "```python\nassert flip_case('Hello') == 'hELLO'\nassert flip_case('abc') == 'ABC'\nassert flip_case('XYZ') == 'xyz'\nassert flip_case('aBcDeF') == 'AbCdEf'\nassert flip_case('') == ''\nassert flip_case('12345') == '12345'\nassert flip_case('a1B2') == 'A1b2'\nassert flip_case('!@#') == '!@#'\nassert flip_case('Hello, World!') == 'hELLO, wORLD!'\nassert flip_case('\u00f1\u00e1\u00c9') == '\u00d1\u00c1\u00e9'\nassert flip_case('Test123!@#') == 'tEST123!@#'\nassert flip_case('The quick brown fox jumps over the lazy dog') == 'tHE QUICK BROWN FOX JUMPS OVER tHE LAZY DOG'\nassert flip_case('Line1\\nLine2\\tEND') == 'lINE1\\nlINE2\\tend'\nassert flip_case('Hello \ud83d\ude0a') == 'hELLO \ud83d\ude0a'\nassert flip_case('\u00df') == 'SS'\n```",
+  "prompt_tokens": 224,
+  "completion_tokens": 1520
+}

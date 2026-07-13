@@ -1,0 +1,23 @@
+{
+  "task_id": "268",
+  "asserts": [
+    "assert find_star_num(1) == 1",
+    "assert find_star_num(2) == 13",
+    "assert find_star_num(3) == 37",
+    "assert find_star_num(4) == 73",
+    "assert find_star_num(5) == 121",
+    "assert find_star_num(6) == 181",
+    "assert find_star_num(7) == 253",
+    "assert find_star_num(8) == 337",
+    "assert find_star_num(9) == 433",
+    "assert find_star_num(10) == 541",
+    "assert find_star_num(11) == 661",
+    "assert find_star_num(20) == 2281",
+    "assert find_star_num(100) == 59401",
+    "assert find_star_num(1000) == 5994001",
+    "assert find_star_num(12345) == 914320081"
+  ],
+  "raw": "```python\nassert find_star_num(1) == 1\nassert find_star_num(2) == 13\nassert find_star_num(3) == 37\nassert find_star_num(4) == 73\nassert find_star_num(5) == 121\nassert find_star_num(6) == 181\nassert find_star_num(7) == 253\nassert find_star_num(8) == 337\nassert find_star_num(9) == 433\nassert find_star_num(10) == 541\nassert find_star_num(11) == 661\nassert find_star_num(20) == 2281\nassert find_star_num(100) == 59401\nassert find_star_num(1000) == 5994001\nassert find_star_num(12345) == 914320081\n```",
+  "prompt_tokens": 209,
+  "completion_tokens": 1292
+}

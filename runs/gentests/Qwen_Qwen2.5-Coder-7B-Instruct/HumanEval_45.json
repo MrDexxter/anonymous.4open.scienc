@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/45",
+  "asserts": [
+    "assert triangle_area(5, 3) == 7.5",
+    "assert triangle_area(10, 2) == 10.0",
+    "assert triangle_area(8, 4.5) == 18.0",
+    "assert triangle_area(6, 6) == 18.0",
+    "assert triangle_area(1, 1) == 0.5",
+    "assert triangle_area(0, 5) == 0.0",
+    "assert triangle_area(5, 0) == 0.0",
+    "assert triangle_area(-5, -3) == 7.5",
+    "assert triangle_area(-10, 2) == -10.0",
+    "assert triangle_area(8, -4.5) == -18.0",
+    "assert triangle_area(6, -6) == -18.0",
+    "assert triangle_area(0, 0) == 0.0",
+    "assert triangle_area(float('inf'), float('inf')) == float('inf')",
+    "assert triangle_area(float('-inf'), float('-inf')) == float('-inf')",
+    "assert triangle_area(float('nan'), float('nan')) == float('nan')"
+  ],
+  "raw": "```python\nassert triangle_area(5, 3) == 7.5\nassert triangle_area(10, 2) == 10.0\nassert triangle_area(8, 4.5) == 18.0\nassert triangle_area(6, 6) == 18.0\nassert triangle_area(1, 1) == 0.5\nassert triangle_area(0, 5) == 0.0\nassert triangle_area(5, 0) == 0.0\nassert triangle_area(-5, -3) == 7.5\nassert triangle_area(-10, 2) == -10.0\nassert triangle_area(8, -4.5) == -18.0\nassert triangle_area(6, -6) == -18.0\nassert triangle_area(0, 0) == 0.0\nassert triangle_area(float('inf'), float('inf')) == float('inf')\nassert triangle_area(float('-inf'), float('-inf')) == float('-inf')\nassert triangle_area(float('nan'), float('nan')) == float('nan')\n```",
+  "prompt_tokens": 165,
+  "completion_tokens": 245
+}

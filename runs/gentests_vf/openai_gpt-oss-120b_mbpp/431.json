@@ -1,0 +1,23 @@
+{
+  "task_id": "431",
+  "asserts": [
+    "assert common_element([1, 2, 3, 4, 5], [5, 6, 7, 8, 9]) == True",
+    "assert common_element(['a', 'b', 'c'], ['x', 'y', 'z']) == False",
+    "assert common_element([], []) == False",
+    "assert common_element([1, 2, 3], []) == False",
+    "assert common_element([], [1, 2, 3]) == False",
+    "assert common_element([True, False], [0, 1]) == True",
+    "assert common_element([None, 'test'], [None, 'other']) == True",
+    "assert common_element([1, 2, 2, 3], [4, 2, 5]) == True",
+    "assert common_element([1000000, 2000000], [3000000, 4000000]) == False",
+    "assert common_element(['apple', 'banana'], ['BANANA', 'apple']) == True",
+    "assert common_element([('a', 1)], [('a', 1), ('b', 2)]) == True",
+    "assert common_element([1.0, 2.0], [2, 3]) == True",
+    "assert common_element([frozenset({1, 2})], [frozenset({2, 3})]) == True",
+    "assert common_element([{'a': 1}], [{'a': 1}]) == True",
+    "assert common_element([0], [False]) == True"
+  ],
+  "raw": "```python\nassert common_element([1, 2, 3, 4, 5], [5, 6, 7, 8, 9]) == True\nassert common_element(['a', 'b', 'c'], ['x', 'y', 'z']) == False\nassert common_element([], []) == False\nassert common_element([1, 2, 3], []) == False\nassert common_element([], [1, 2, 3]) == False\nassert common_element([True, False], [0, 1]) == True\nassert common_element([None, 'test'], [None, 'other']) == True\nassert common_element([1, 2, 2, 3], [4, 2, 5]) == True\nassert common_element([1000000, 2000000], [3000000, 4000000]) == False\nassert common_element(['apple', 'banana'], ['BANANA', 'apple']) == True\nassert common_element([('a', 1)], [('a', 1), ('b', 2)]) == True\nassert common_element([1.0, 2.0], [2, 3]) == True\nassert common_element([frozenset({1, 2})], [frozenset({2, 3})]) == True\nassert common_element([{'a': 1}], [{'a': 1}]) == True\nassert common_element([0], [False]) == True\n```",
+  "prompt_tokens": 232,
+  "completion_tokens": 1233
+}

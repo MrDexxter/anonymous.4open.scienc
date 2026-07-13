@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/69",
+  "asserts": [
+    "assert search([4, 1, 2, 2, 3, 1]) == 2",
+    "assert search([1, 2, 2, 3, 3, 3, 4, 4, 4]) == 3",
+    "assert search([5, 5, 4, 4, 4]) == -1",
+    "assert search([1, 1, 2, 2, 2, 3, 3, 3, 3]) == 3",
+    "assert search([6, 6, 6, 7, 7, 8, 8, 8, 8, 8]) == 8",
+    "assert search([9, 9, 9, 9, 10, 10, 10, 10, 10, 10]) == 10",
+    "assert search([1, 2, 3, 4, 5]) == -1",
+    "assert search([10, 10, 10, 10, 10, 11, 11, 11, 11, 11, 11]) == 11",
+    "assert search([1, 1, 1, 2, 2, 3]) == 1",
+    "assert search([2, 2, 3, 3, 3, 4, 4, 4, 4]) == 3",
+    "assert search([7, 7, 7, 7, 8, 8, 9, 9, 9, 9, 9]) == 9",
+    "assert search([1, 1, 1, 1, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3]) == 1",
+    "assert search([1, 2, 2, 3, 3, 3, 4, 4, 4, 4]) == 3",
+    "assert search([5, 5, 5, 6, 6, 6, 6]) == 6"
+  ],
+  "raw": "```python\nassert search([4, 1, 2, 2, 3, 1]) == 2\nassert search([1, 2, 2, 3, 3, 3, 4, 4, 4]) == 3\nassert search([5, 5, 4, 4, 4]) == -1\nassert search([1, 1, 2, 2, 2, 3, 3, 3, 3]) == 3\nassert search([6, 6, 6, 7, 7, 8, 8, 8, 8, 8]) == 8\nassert search([9, 9, 9, 9, 10, 10, 10, 10, 10, 10]) == 10\nassert search([1, 2, 3, 4, 5]) == -1\nassert search([10, 10, 10, 10, 10, 11, 11, 11, 11, 11, 11]) == 11\nassert search([1, 1, 1, 2, 2, 3]) == 1\nassert search([2, 2, 3, 3, 3, 4, 4, 4, 4]) == 3\nassert search([7, 7, 7, 7, 8, 8, 9, 9, 9, 9, 9]) == 9\nassert search([1, 1, 1, 1, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3]) == 1\nassert search([1, 2, 2, 3, 3, 3, 4, 4, 4, 4]) == 3\nassert search([5, 5, 5, 6, 6, 6, 6]) == 6\n```",
+  "prompt_tokens": 282,
+  "completion_tokens": 477
+}

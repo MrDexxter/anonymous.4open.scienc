@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/30",
+  "asserts": [
+    "assert get_positive([]) == []",
+    "assert get_positive([-1, -2, -3]) == []",
+    "assert get_positive([1, 2, 3]) == [1, 2, 3]",
+    "assert get_positive([0, -1, 2]) == [2]",
+    "assert get_positive([-10, -20, 30, 40]) == [30, 40]",
+    "assert get_positive([100, 200, 300, 400]) == [100, 200, 300, 400]",
+    "assert get_positive([-100, -200, -300, -400]) == []",
+    "assert get_positive([1, -1, 1, -1, 1]) == [1, 1, 1]",
+    "assert get_positive([-2, 3, -5, 7, -11, 13]) == [3, 7, 13]",
+    "assert get_positive([0, 0, 0, 0]) == []",
+    "assert get_positive([1.5, -2.5, 3.5, -4.5]) == [1.5, 3.5]",
+    "assert get_positive([-10, 0, 10, -20, 20]) == [10, 20]",
+    "assert get_positive([10**6, -10**6, 10**-6, -10**-6]) == [10**6, 10**-6]",
+    "assert get_positive(['a', -1, 'b', 2, 'c']) == ['b', 2]"
+  ],
+  "raw": "```python\nassert get_positive([]) == []\nassert get_positive([-1, -2, -3]) == []\nassert get_positive([1, 2, 3]) == [1, 2, 3]\nassert get_positive([0, -1, 2]) == [2]\nassert get_positive([-10, -20, 30, 40]) == [30, 40]\nassert get_positive([100, 200, 300, 400]) == [100, 200, 300, 400]\nassert get_positive([-100, -200, -300, -400]) == []\nassert get_positive([1, -1, 1, -1, 1]) == [1, 1, 1]\nassert get_positive([-2, 3, -5, 7, -11, 13]) == [3, 7, 13]\nassert get_positive([0, 0, 0, 0]) == []\nassert get_positive([1.5, -2.5, 3.5, -4.5]) == [1.5, 3.5]\nassert get_positive([-10, 0, 10, -20, 20]) == [10, 20]\nassert get_positive([10**6, -10**6, 10**-6, -10**-6]) == [10**6, 10**-6]\nassert get_positive(['a', -1, 'b', 2, 'c']) == ['b', 2]\n```",
+  "prompt_tokens": 237,
+  "completion_tokens": 373
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "411",
+  "asserts": [
+    "assert snake_to_camel('android_tv') == 'AndroidTv'",
+    "assert snake_to_camel('hello_world') == 'HelloWorld'",
+    "assert snake_to_camel('snake') == 'Snake'",
+    "assert snake_to_camel('multiple_words_here') == 'MultipleWordsHere'",
+    "assert snake_to_camel('alreadyCamel') == 'Alreadycamel'",
+    "assert snake_to_camel('') == ''",
+    "assert snake_to_camel('_leading') == 'Leading'",
+    "assert snake_to_camel('trailing_') == 'Trailing'",
+    "assert snake_to_camel('__double__underscores__') == 'DoubleUnderscores'",
+    "assert snake_to_camel('numbers_123_test') == 'Numbers123Test'",
+    "assert snake_to_camel('mixedCASE_input') == 'MixedcaseInput'",
+    "assert snake_to_camel('UPPER_CASE') == 'UpperCase'",
+    "assert snake_to_camel('a_b_c') == 'ABC'",
+    "assert snake_to_camel('snake_case_with_\u00df') == 'SnakeCaseWith\u00df'",
+    "assert snake_to_camel('emoji_\ud83d\ude00_test') == 'Emoji\ud83d\ude00Test'"
+  ],
+  "raw": "```python\nassert snake_to_camel('android_tv') == 'AndroidTv'\nassert snake_to_camel('hello_world') == 'HelloWorld'\nassert snake_to_camel('snake') == 'Snake'\nassert snake_to_camel('multiple_words_here') == 'MultipleWordsHere'\nassert snake_to_camel('alreadyCamel') == 'Alreadycamel'\nassert snake_to_camel('') == ''\nassert snake_to_camel('_leading') == 'Leading'\nassert snake_to_camel('trailing_') == 'Trailing'\nassert snake_to_camel('__double__underscores__') == 'DoubleUnderscores'\nassert snake_to_camel('numbers_123_test') == 'Numbers123Test'\nassert snake_to_camel('mixedCASE_input') == 'MixedcaseInput'\nassert snake_to_camel('UPPER_CASE') == 'UpperCase'\nassert snake_to_camel('a_b_c') == 'ABC'\nassert snake_to_camel('snake_case_with_\u00df') == 'SnakeCaseWith\u00df'\nassert snake_to_camel('emoji_\ud83d\ude00_test') == 'Emoji\ud83d\ude00Test'\n```",
+  "prompt_tokens": 218,
+  "completion_tokens": 763
+}

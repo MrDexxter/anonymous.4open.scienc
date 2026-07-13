@@ -1,0 +1,23 @@
+{
+  "task_id": "86",
+  "asserts": [
+    "assert centered_hexagonal_number(0) == 1",
+    "assert centered_hexagonal_number(1) == 1",
+    "assert centered_hexagonal_number(2) == 7",
+    "assert centered_hexagonal_number(3) == 19",
+    "assert centered_hexagonal_number(4) == 37",
+    "assert centered_hexagonal_number(5) == 61",
+    "assert centered_hexagonal_number(10) == 271",
+    "assert centered_hexagonal_number(11) == 331",
+    "assert centered_hexagonal_number(12) == 397",
+    "assert centered_hexagonal_number(20) == 1141",
+    "assert centered_hexagonal_number(100) == 29701",
+    "assert centered_hexagonal_number(500) == 748501",
+    "assert centered_hexagonal_number(1000) == 2997001",
+    "assert centered_hexagonal_number(12345) == 457160041",
+    "assert centered_hexagonal_number(99999) == 29999100007"
+  ],
+  "raw": "```python\nassert centered_hexagonal_number(0) == 1\nassert centered_hexagonal_number(1) == 1\nassert centered_hexagonal_number(2) == 7\nassert centered_hexagonal_number(3) == 19\nassert centered_hexagonal_number(4) == 37\nassert centered_hexagonal_number(5) == 61\nassert centered_hexagonal_number(10) == 271\nassert centered_hexagonal_number(11) == 331\nassert centered_hexagonal_number(12) == 397\nassert centered_hexagonal_number(20) == 1141\nassert centered_hexagonal_number(100) == 29701\nassert centered_hexagonal_number(500) == 748501\nassert centered_hexagonal_number(1000) == 2997001\nassert centered_hexagonal_number(12345) == 457160041\nassert centered_hexagonal_number(99999) == 29999100007\n```",
+  "prompt_tokens": 213,
+  "completion_tokens": 1605
+}

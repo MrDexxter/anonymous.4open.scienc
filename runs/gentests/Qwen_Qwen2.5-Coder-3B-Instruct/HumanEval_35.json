@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/35",
+  "asserts": [
+    "assert max_element([1, 2, 3]) == 3",
+    "assert max_element([5, 3, -5, 2, -3, 3, 9, 0, 123, 1, -10]) == 123",
+    "assert max_element([-1, -2, -3]) == -1",
+    "assert max_element([0, 0, 0]) == 0",
+    "assert max_element([100]) == 100",
+    "assert max_element([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]) == 10",
+    "assert max_element([-10, -20, -30, -40, -50]) == -10",
+    "assert max_element([1.5, 2.5, 3.5]) == 3.5",
+    "assert max_element([1.1, 2.2, 3.3, 4.4, 5.5]) == 5.5",
+    "assert max_element(['a', 'b', 'c']) == 'c'",
+    "assert max_element(['apple', 'banana', 'cherry']) == 'cherry'",
+    "assert max_element([True, False]) == True",
+    "assert max_element([False, False]) == False",
+    "assert max_element([]) == None"
+  ],
+  "raw": "```python\nassert max_element([1, 2, 3]) == 3\nassert max_element([5, 3, -5, 2, -3, 3, 9, 0, 123, 1, -10]) == 123\nassert max_element([-1, -2, -3]) == -1\nassert max_element([0, 0, 0]) == 0\nassert max_element([100]) == 100\nassert max_element([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]) == 10\nassert max_element([-10, -20, -30, -40, -50]) == -10\nassert max_element([1.5, 2.5, 3.5]) == 3.5\nassert max_element([1.1, 2.2, 3.3, 4.4, 5.5]) == 5.5\nassert max_element(['a', 'b', 'c']) == 'c'\nassert max_element(['apple', 'banana', 'cherry']) == 'cherry'\nassert max_element([True, False]) == True\nassert max_element([False, False]) == False\nassert max_element([]) == None\n```",
+  "prompt_tokens": 206,
+  "completion_tokens": 301
+}

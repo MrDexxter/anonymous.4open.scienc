@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/14",
+  "asserts": [
+    "assert all_prefixes('abc') == ['a', 'ab', 'abc']",
+    "assert all_prefixes('a') == ['a']",
+    "assert all_prefixes('') == []",
+    "assert all_prefixes('abcd') == ['a', 'ab', 'abc', 'abcd']",
+    "assert all_prefixes('xy') == ['x', 'xy']",
+    "assert all_prefixes('z') == ['z']",
+    "assert all_prefixes('hello world') == ['h', 'he', 'hel', 'hell', 'hello', 'hello ', 'hello w', 'hello wo', 'hello wor', 'hello worl', 'hello world']",
+    "assert all_prefixes('12345') == ['1', '12', '123', '1234', '12345']",
+    "assert all_prefixes('!@#$%') == ['!', '!@', '!@#', '!@#$', '!@#$%', '!@#$%%']",
+    "assert all_prefixes('testcase') == ['t', 'te', 'tes', 'test', 'testc', 'testca', 'testcas', 'testcase']",
+    "assert all_prefixes('1') == ['1']",
+    "assert all_prefixes('A') == ['A']",
+    "assert all_prefixes(' ') == [' ']",
+    "assert all_prefixes('\\n') == ['\\n']"
+  ],
+  "raw": "```python\nassert all_prefixes('abc') == ['a', 'ab', 'abc']\nassert all_prefixes('a') == ['a']\nassert all_prefixes('') == []\nassert all_prefixes('abcd') == ['a', 'ab', 'abc', 'abcd']\nassert all_prefixes('xy') == ['x', 'xy']\nassert all_prefixes('z') == ['z']\nassert all_prefixes('hello world') == ['h', 'he', 'hel', 'hell', 'hello', 'hello ', 'hello w', 'hello wo', 'hello wor', 'hello worl', 'hello world']\nassert all_prefixes('12345') == ['1', '12', '123', '1234', '12345']\nassert all_prefixes('!@#$%') == ['!', '!@', '!@#', '!@#$', '!@#$%', '!@#$%%']\nassert all_prefixes('testcase') == ['t', 'te', 'tes', 'test', 'testc', 'testca', 'testcas', 'testcase']\nassert all_prefixes('1') == ['1']\nassert all_prefixes('A') == ['A']\nassert all_prefixes(' ') == [' ']\nassert all_prefixes('\\n') == ['\\n']\n```",
+  "prompt_tokens": 180,
+  "completion_tokens": 285
+}

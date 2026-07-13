@@ -1,0 +1,11 @@
+{
+  "task_id": "HumanEval/57",
+  "asserts": [
+    "assert monotonic([]) == True",
+    "assert monotonic([42]) == True",
+    "assert monotonic([1, 5])"
+  ],
+  "raw": "```python\nassert monotonic([]) == True\nassert monotonic([42]) == True\nassert monotonic([1, 5])",
+  "prompt_tokens": 263,
+  "completion_tokens": 1024
+}

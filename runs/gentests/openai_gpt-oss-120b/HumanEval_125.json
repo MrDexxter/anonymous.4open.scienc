@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/125",
+  "asserts": [
+    "assert split_words(\"Hello world!\") == [\"Hello\", \"world!\"]",
+    "assert split_words(\"  The   quick brown   fox  \") == [\"The\", \"quick\", \"brown\", \"fox\"]",
+    "assert split_words(\"line1\\tline2\\nline3\") == [\"line1\", \"line2\", \"line3\"]",
+    "assert split_words(\"a,b c,d\") == [\"a,b\", \"c,d\"]",
+    "assert split_words(\"apple,banana,cherry\") == [\"apple\", \"banana\", \"cherry\"]",
+    "assert split_words(\",start,end,\") == [\"\", \"start\", \"end\", \"\"]",
+    "assert split_words(\"one,,two,,,three\") == [\"one\", \"\", \"two\", \"\", \"\", \"three\"]",
+    "assert split_words(\"abcdefghijklmnopqrstuvwxyz\") == 13",
+    "assert split_words(\"AbCdEfGhIjK\") == 5",
+    "assert split_words(\"acegikmoqsuwy\") == 0",
+    "assert split_words(\"\") == 0",
+    "assert split_words(\"123!@#\") == 0",
+    "assert split_words(\"Hello, world! How are you?\") == [\"Hello,\", \"world!\", \"How\", \"are\", \"you?\"]",
+    "assert split_words(\"   \\t  \\n  \") == []",
+    "assert split_words(\"a, b, c\") == [\"a,\", \"b,\", \"c\"]"
+  ],
+  "raw": "```python\nassert split_words(\"Hello world!\") == [\"Hello\", \"world!\"]\nassert split_words(\"  The   quick brown   fox  \") == [\"The\", \"quick\", \"brown\", \"fox\"]\nassert split_words(\"line1\\tline2\\nline3\") == [\"line1\", \"line2\", \"line3\"]\nassert split_words(\"a,b c,d\") == [\"a,b\", \"c,d\"]\nassert split_words(\"apple,banana,cherry\") == [\"apple\", \"banana\", \"cherry\"]\nassert split_words(\",start,end,\") == [\"\", \"start\", \"end\", \"\"]\nassert split_words(\"one,,two,,,three\") == [\"one\", \"\", \"two\", \"\", \"\", \"three\"]\nassert split_words(\"abcdefghijklmnopqrstuvwxyz\") == 13\nassert split_words(\"AbCdEfGhIjK\") == 5\nassert split_words(\"acegikmoqsuwy\") == 0\nassert split_words(\"\") == 0\nassert split_words(\"123!@#\") == 0\nassert split_words(\"Hello, world! How are you?\") == [\"Hello,\", \"world!\", \"How\", \"are\", \"you?\"]\nassert split_words(\"   \\t  \\n  \") == []\nassert split_words(\"a, b, c\") == [\"a,\", \"b,\", \"c\"]\n```",
+  "prompt_tokens": 316,
+  "completion_tokens": 1533
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "285",
+  "asserts": [
+    "assert text_match_two_three(\"abb\") == True",
+    "assert text_match_two_three(\"abbb\") == True",
+    "assert text_match_two_three(\"a\") == False",
+    "assert text_match_two_three(\"ab\") == False",
+    "assert text_match_two_three(\"abbbb\") == True",
+    "assert text_match_two_three(\"cabbd\") == True",
+    "assert text_match_two_three(\"cabbc\") == True",
+    "assert text_match_two_three(\"ababb\") == True",
+    "assert text_match_two_three(\"ababa\") == False",
+    "assert text_match_two_three(\"\") == False",
+    "assert text_match_two_three(\"ABBB\") == False",
+    "assert text_match_two_three(\"a bb\") == False",
+    "assert text_match_two_three(\"baabb\") == True",
+    "assert text_match_two_three(\"abbbab\") == True",
+    "assert text_match_two_three(\"ac\") == False"
+  ],
+  "raw": "```python\nassert text_match_two_three(\"abb\") == True\nassert text_match_two_three(\"abbb\") == True\nassert text_match_two_three(\"a\") == False\nassert text_match_two_three(\"ab\") == False\nassert text_match_two_three(\"abbbb\") == True\nassert text_match_two_three(\"cabbd\") == True\nassert text_match_two_three(\"cabbc\") == True\nassert text_match_two_three(\"ababb\") == True\nassert text_match_two_three(\"ababa\") == False\nassert text_match_two_three(\"\") == False\nassert text_match_two_three(\"ABBB\") == False\nassert text_match_two_three(\"a bb\") == False\nassert text_match_two_three(\"baabb\") == True\nassert text_match_two_three(\"abbbab\") == True\nassert text_match_two_three(\"ac\") == False\n```",
+  "prompt_tokens": 224,
+  "completion_tokens": 1306
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/78",
+  "asserts": [
+    "assert hex_key(\"\") == 0",
+    "assert hex_key(\"0\") == 0",
+    "assert hex_key(\"2\") == 1",
+    "assert hex_key(\"B\") == 1",
+    "assert hex_key(\"D\") == 1",
+    "assert hex_key(\"123456789ABCDEF0\") == 6",
+    "assert hex_key(\"FFFFFFFF\") == 0",
+    "assert hex_key(\"222222\") == 6",
+    "assert hex_key(\"ABED1A33\") == 4",
+    "assert hex_key(\"2020\") == 2",
+    "assert hex_key(\"7B7D7B\") == 6",
+    "assert hex_key(\"ABCDE\") == 2",
+    "assert hex_key(\"13579BDF\") == 5",
+    "assert hex_key(\"0000\") == 0",
+    "assert hex_key(\"123ABCDEF\") == 4"
+  ],
+  "raw": "```python\nassert hex_key(\"\") == 0\nassert hex_key(\"0\") == 0\nassert hex_key(\"2\") == 1\nassert hex_key(\"B\") == 1\nassert hex_key(\"D\") == 1\nassert hex_key(\"123456789ABCDEF0\") == 6\nassert hex_key(\"FFFFFFFF\") == 0\nassert hex_key(\"222222\") == 6\nassert hex_key(\"ABED1A33\") == 4\nassert hex_key(\"2020\") == 2\nassert hex_key(\"7B7D7B\") == 6\nassert hex_key(\"ABCDE\") == 2\nassert hex_key(\"13579BDF\") == 5\nassert hex_key(\"0000\") == 0\nassert hex_key(\"123ABCDEF\") == 4\n```",
+  "prompt_tokens": 475,
+  "completion_tokens": 741
+}

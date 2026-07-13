@@ -1,0 +1,23 @@
+{
+  "task_id": "102",
+  "asserts": [
+    "assert snake_to_camel('python_program') == 'PythonProgram'",
+    "assert snake_to_camel('snake_case') == 'SnakeCase'",
+    "assert snake_to_camel('convert_this_string') == 'ConvertThisString'",
+    "assert snake_to_camel('alreadyCamel') == 'Alreadycamel'",
+    "assert snake_to_camel('multiple___underscores') == 'MultipleUnderscores'",
+    "assert snake_to_camel('_leading_underscore') == 'LeadingUnderscore'",
+    "assert snake_to_camel('trailing_underscore_') == 'TrailingUnderscore'",
+    "assert snake_to_camel('') == ''",
+    "assert snake_to_camel('_') == ''",
+    "assert snake_to_camel('a_b_c') == 'ABC'",
+    "assert snake_to_camel('number_123_test') == 'Number123Test'",
+    "assert snake_to_camel('UPPER_CASE') == 'UpperCase'",
+    "assert snake_to_camel('mixED_caSe_input') == 'MixedCaseInput'",
+    "assert snake_to_camel('long_string_with_many_parts_to_test') == 'LongStringWithManyPartsToTest'",
+    "assert snake_to_camel('snake_case_with_\u00dfpecial') == 'SnakeCaseWith\u00dfpecial'"
+  ],
+  "raw": "```python\nassert snake_to_camel('python_program') == 'PythonProgram'\nassert snake_to_camel('snake_case') == 'SnakeCase'\nassert snake_to_camel('convert_this_string') == 'ConvertThisString'\nassert snake_to_camel('alreadyCamel') == 'Alreadycamel'\nassert snake_to_camel('multiple___underscores') == 'MultipleUnderscores'\nassert snake_to_camel('_leading_underscore') == 'LeadingUnderscore'\nassert snake_to_camel('trailing_underscore_') == 'TrailingUnderscore'\nassert snake_to_camel('') == ''\nassert snake_to_camel('_') == ''\nassert snake_to_camel('a_b_c') == 'ABC'\nassert snake_to_camel('number_123_test') == 'Number123Test'\nassert snake_to_camel('UPPER_CASE') == 'UpperCase'\nassert snake_to_camel('mixED_caSe_input') == 'MixedCaseInput'\nassert snake_to_camel('long_string_with_many_parts_to_test') == 'LongStringWithManyPartsToTest'\nassert snake_to_camel('snake_case_with_\u00dfpecial') == 'SnakeCaseWith\u00dfpecial'\n```",
+  "prompt_tokens": 216,
+  "completion_tokens": 828
+}

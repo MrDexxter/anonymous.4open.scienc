@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/161",
+  "asserts": [
+    "assert solve(\"1234\") == \"4321\"",
+    "assert solve(\"ab\") == \"AB\"",
+    "assert solve(\"#a@C\") == \"#A@c\"",
+    "assert solve(\"Hello World!\") == \"hELLO wORLD!\"",
+    "assert solve(\"Python3.8\") == \"pYTHON3.8\"",
+    "assert solve(\"1234!@#$\") == \"$#@!4321\"",
+    "assert solve(\"ALLCAPS\") == \"allcaps\"",
+    "assert solve(\"lowercase\") == \"LOWERCASE\"",
+    "assert solve(\"1234567890\") == \"0987654321\"",
+    "assert solve(\"\") == \"\"",
+    "assert solve(\" \") == \" \"",
+    "assert solve(\"123#4$5%\") == \"%5$4#321\"",
+    "assert solve(\"aBcDeFgHiJ\") == \"AbCdEfGhIj\"",
+    "assert solve(\"12345abcde\") == \"eDCBA54321\"",
+    "assert solve(\"ABCDE12345\") == \"abcde12345\""
+  ],
+  "raw": "```python\nassert solve(\"1234\") == \"4321\"\nassert solve(\"ab\") == \"AB\"\nassert solve(\"#a@C\") == \"#A@c\"\nassert solve(\"Hello World!\") == \"hELLO wORLD!\"\nassert solve(\"Python3.8\") == \"pYTHON3.8\"\nassert solve(\"1234!@#$\") == \"$#@!4321\"\nassert solve(\"ALLCAPS\") == \"allcaps\"\nassert solve(\"lowercase\") == \"LOWERCASE\"\nassert solve(\"1234567890\") == \"0987654321\"\nassert solve(\"\") == \"\"\nassert solve(\" \") == \" \"\nassert solve(\"123#4$5%\") == \"%5$4#321\"\nassert solve(\"aBcDeFgHiJ\") == \"AbCdEfGhIj\"\nassert solve(\"12345abcde\") == \"eDCBA54321\"\nassert solve(\"ABCDE12345\") == \"abcde12345\"\n```",
+  "prompt_tokens": 228,
+  "completion_tokens": 241
+}

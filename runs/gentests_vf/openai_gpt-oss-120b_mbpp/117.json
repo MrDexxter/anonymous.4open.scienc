@@ -1,0 +1,23 @@
+{
+  "task_id": "117",
+  "asserts": [
+    "assert list_to_float([(\"3\", \"4\"), (\"1\", \"26.45\"), (\"7.32\", \"8\"), (\"4\", \"8\")]) == [(3.0, 4.0), (1.0, 26.45), (7.32, 8.0), (4.0, 8.0)]",
+    "assert list_to_float([]) == []",
+    "assert list_to_float([(1, 2), (3, 4)]) == [(1.0, 2.0), (3.0, 4.0)]",
+    "assert list_to_float([(1.5, 2.5)]) == [(1.5, 2.5)]",
+    "assert list_to_float([(True, False), (None, \"5\")]) == [(1.0, 0.0), (None, 5.0)]",
+    "assert list_to_float([(\"  7 \", \"\\t8\\n\")]) == [(7.0, 8.0)]",
+    "assert list_to_float([(\"1e3\", \"2E-2\")]) == [(1000.0, 0.02)]",
+    "assert list_to_float([(\"-3\", \"-4.5\")]) == [(-3.0, -4.5)]",
+    "assert list_to_float([(\"12345678901234567890\", \"0\")]) == [(12345678901234567890.0, 0.0)]",
+    "assert list_to_float([[\"1\", \"2\"], [\"3.5\", \"4.0\"]]) == [(1.0, 2.0), (3.5, 4.0)]",
+    "assert list_to_float([(1, \"2\", 3.0)]) == [(1.0, 2.0, 3.0)]",
+    "assert list_to_float([(\"abc\", \"5\")]) == [(\"abc\", 5.0)]",
+    "assert list_to_float([(\"1,000\", \"2\")]) == [(\"1,000\", 2.0)]",
+    "assert list_to_float([(\"True\", \"False\")]) == [(\"True\", \"False\")]",
+    "assert list_to_float([(\"0\", None), (\"-0.0\", \"   0   \")]) == [(0.0, None), (-0.0, 0.0)]"
+  ],
+  "raw": "```python\nassert list_to_float([(\"3\", \"4\"), (\"1\", \"26.45\"), (\"7.32\", \"8\"), (\"4\", \"8\")]) == [(3.0, 4.0), (1.0, 26.45), (7.32, 8.0), (4.0, 8.0)]\nassert list_to_float([]) == []\nassert list_to_float([(1, 2), (3, 4)]) == [(1.0, 2.0), (3.0, 4.0)]\nassert list_to_float([(1.5, 2.5)]) == [(1.5, 2.5)]\nassert list_to_float([(True, False), (None, \"5\")]) == [(1.0, 0.0), (None, 5.0)]\nassert list_to_float([(\"  7 \", \"\\t8\\n\")]) == [(7.0, 8.0)]\nassert list_to_float([(\"1e3\", \"2E-2\")]) == [(1000.0, 0.02)]\nassert list_to_float([(\"-3\", \"-4.5\")]) == [(-3.0, -4.5)]\nassert list_to_float([(\"12345678901234567890\", \"0\")]) == [(12345678901234567890.0, 0.0)]\nassert list_to_float([[\"1\", \"2\"], [\"3.5\", \"4.0\"]]) == [(1.0, 2.0), (3.5, 4.0)]\nassert list_to_float([(1, \"2\", 3.0)]) == [(1.0, 2.0, 3.0)]\nassert list_to_float([(\"abc\", \"5\")]) == [(\"abc\", 5.0)]\nassert list_to_float([(\"1,000\", \"2\")]) == [(\"1,000\", 2.0)]\nassert list_to_float([(\"True\", \"False\")]) == [(\"True\", \"False\")]\nassert list_to_float([(\"0\", None), (\"-0.0\", \"   0   \")]) == [(0.0, None), (-0.0, 0.0)]\n```",
+  "prompt_tokens": 281,
+  "completion_tokens": 1354
+}

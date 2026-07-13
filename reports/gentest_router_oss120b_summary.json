@@ -1,0 +1,10 @@
+{
+  "n_instances": 489,
+  "anchor_acc": 0.9304703476482618,
+  "selection_oracle": 0.8997955010224948,
+  "signal_precision": 0.9610461880912632,
+  "signal_recall": 0.8962117280747276,
+  "testgen_cost_run": 0.1108956,
+  "asserts_per_problem_mean": 14.668711656441717,
+  "validated_per_problem_mean": 13.83435582822086
+}

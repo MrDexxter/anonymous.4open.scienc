@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/125",
+  "asserts": [
+    "assert split_words(\"Hello world!\") == [\"Hello\", \"world!\"]",
+    "assert split_words(\"Hello,world!\") == [\"Hello\", \"world!\"]",
+    "assert split_words(\"abcdef\") == 3",
+    "assert split_words(\"xyz\") == 1",
+    "assert split_words(\"a,b,c,d,e,f\") == [\"a\", \"b\", \"c\", \"d\", \"e\", \"f\"]",
+    "assert split_words(\"no,spaces,or,commas\") == 7",
+    "assert split_words(\"\") == 0",
+    "assert split_words(\"A quick brown fox\") == [\"A\", \"quick\", \"brown\", \"fox\"]",
+    "assert split_words(\"A,quick,brown,fox\") == [\"A\", \"quick\", \"brown\", \"fox\"]",
+    "assert split_words(\"odd,order,letters\") == 4",
+    "assert split_words(\"even order letters\") == [\"even\", \"order\", \"letters\"]",
+    "assert split_words(\"singleword\") == 3",
+    "assert split_words(\"SINGLEWORD\") == 0",
+    "assert split_words(\"123 456 789\") == [\"123\", \"456\", \"789\"]",
+    "assert split_words(\"123,456,789\") == [\"123\", \"456\", \"789\"]"
+  ],
+  "raw": "```python\nassert split_words(\"Hello world!\") == [\"Hello\", \"world!\"]\nassert split_words(\"Hello,world!\") == [\"Hello\", \"world!\"]\nassert split_words(\"abcdef\") == 3\nassert split_words(\"xyz\") == 1\nassert split_words(\"a,b,c,d,e,f\") == [\"a\", \"b\", \"c\", \"d\", \"e\", \"f\"]\nassert split_words(\"no,spaces,or,commas\") == 7\nassert split_words(\"\") == 0\nassert split_words(\"A quick brown fox\") == [\"A\", \"quick\", \"brown\", \"fox\"]\nassert split_words(\"A,quick,brown,fox\") == [\"A\", \"quick\", \"brown\", \"fox\"]\nassert split_words(\"odd,order,letters\") == 4\nassert split_words(\"even order letters\") == [\"even\", \"order\", \"letters\"]\nassert split_words(\"singleword\") == 3\nassert split_words(\"SINGLEWORD\") == 0\nassert split_words(\"123 456 789\") == [\"123\", \"456\", \"789\"]\nassert split_words(\"123,456,789\") == [\"123\", \"456\", \"789\"]\n```",
+  "prompt_tokens": 260,
+  "completion_tokens": 277
+}

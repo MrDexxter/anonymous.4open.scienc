@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/101",
+  "asserts": [
+    "assert words_string(\"Hi, my name is John\") == [\"Hi\", \"my\", \"name\", \"is\", \"John\"]",
+    "assert words_string(\"One, two, three, four, five, six\") == [\"One\", \"two\", \"three\", \"four\", \"five\", \"six\"]",
+    "assert words_string(\"Hello,World!\") == [\"Hello\", \"World!\"]",
+    "assert words_string(\"Python,is,awesome\") == [\"Python\", \"is\", \"awesome\"]",
+    "assert words_string(\"\") == []",
+    "assert words_string(\"SingleWord\") == [\"SingleWord\"]",
+    "assert words_string(\"   Leading and trailing spaces   \") == [\"Leading\", \"and\", \"trailing\", \"spaces\"]",
+    "assert words_string(\",,,,\") == []",
+    "assert words_string(\"NoSpacesHere\") == [\"NoSpacesHere\"]",
+    "assert words_string(\"Multiple,commas,,separated,,words\") == [\"Multiple\", \"commas\", \"separated\", \"words\"]",
+    "assert words_string(\"123,456,789\") == [\"123\", \"456\", \"789\"]",
+    "assert words_string(\"With, special, characters!@#\") == [\"With\", \"special\", \"characters!@#\"]",
+    "assert words_string(\"  Mixed, case, words  \") == [\"Mixed\", \"case\", \"words\"]",
+    "assert words_string(\"Tabs\\tand\\nnewlines\") == [\"Tabs\", \"and\", \"newlines\"]",
+    "assert words_string(\"Multiple\\ttabs\\tand\\nnewlines\\nagain\") == [\"Multiple\", \"tabs\", \"and\", \"newlines\", \"again\"]"
+  ],
+  "raw": "```python\nassert words_string(\"Hi, my name is John\") == [\"Hi\", \"my\", \"name\", \"is\", \"John\"]\nassert words_string(\"One, two, three, four, five, six\") == [\"One\", \"two\", \"three\", \"four\", \"five\", \"six\"]\nassert words_string(\"Hello,World!\") == [\"Hello\", \"World!\"]\nassert words_string(\"Python,is,awesome\") == [\"Python\", \"is\", \"awesome\"]\nassert words_string(\"\") == []\nassert words_string(\"SingleWord\") == [\"SingleWord\"]\nassert words_string(\"   Leading and trailing spaces   \") == [\"Leading\", \"and\", \"trailing\", \"spaces\"]\nassert words_string(\",,,,\") == []\nassert words_string(\"NoSpacesHere\") == [\"NoSpacesHere\"]\nassert words_string(\"Multiple,commas,,separated,,words\") == [\"Multiple\", \"commas\", \"separated\", \"words\"]\nassert words_string(\"123,456,789\") == [\"123\", \"456\", \"789\"]\nassert words_string(\"With, special, characters!@#\") == [\"With\", \"special\", \"characters!@#\"]\nassert words_string(\"  Mixed, case, words  \") == [\"Mixed\", \"case\", \"words\"]\nassert words_string(\"Tabs\\tand\\nnewlines\") == [\"Tabs\", \"and\", \"newlines\"]\nassert words_string(\"Multiple\\ttabs\\tand\\nnewlines\\nagain\") == [\"Multiple\", \"tabs\", \"and\", \"newlines\", \"again\"]\n```",
+  "prompt_tokens": 235,
+  "completion_tokens": 330
+}

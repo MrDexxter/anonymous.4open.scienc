@@ -1,0 +1,23 @@
+{
+  "task_id": "279",
+  "asserts": [
+    "assert is_num_decagonal(1) == 1",
+    "assert is_num_decagonal(2) == 10",
+    "assert is_num_decagonal(3) == 27",
+    "assert is_num_decagonal(4) == 52",
+    "assert is_num_decagonal(5) == 85",
+    "assert is_num_decagonal(7) == 175",
+    "assert is_num_decagonal(8) == 232",
+    "assert is_num_decagonal(10) == 370",
+    "assert is_num_decagonal(0) == 0",
+    "assert is_num_decagonal(20) == 1540",
+    "assert is_num_decagonal(100) == 39700",
+    "assert is_num_decagonal(999) == 3989007",
+    "assert is_num_decagonal(12345) == 609559065",
+    "assert is_num_decagonal(1_000_000) == 3999997000000",
+    "assert is_num_decagonal(-2) == 22"
+  ],
+  "raw": "```python\nassert is_num_decagonal(1) == 1\nassert is_num_decagonal(2) == 10\nassert is_num_decagonal(3) == 27\nassert is_num_decagonal(4) == 52\nassert is_num_decagonal(5) == 85\nassert is_num_decagonal(7) == 175\nassert is_num_decagonal(8) == 232\nassert is_num_decagonal(10) == 370\nassert is_num_decagonal(0) == 0\nassert is_num_decagonal(20) == 1540\nassert is_num_decagonal(100) == 39700\nassert is_num_decagonal(999) == 3989007\nassert is_num_decagonal(12345) == 609559065\nassert is_num_decagonal(1_000_000) == 3999997000000\nassert is_num_decagonal(-2) == 22\n```",
+  "prompt_tokens": 212,
+  "completion_tokens": 1233
+}

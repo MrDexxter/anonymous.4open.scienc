@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/38",
+  "asserts": [
+    "assert decode_cyclic(\"abc\") == \"abc\"",
+    "assert decode_cyclic(\"xyz\") == \"xyz\"",
+    "assert decode_cyclic(\"a\") == \"a\"",
+    "assert decode_cyclic(\"\") == \"\"",
+    "assert decode_cyclic(\"ab\") == \"ab\"",
+    "assert decode_cyclic(\"abcd\") == \"abcd\"",
+    "assert decode_cyclic(\"abcde\") == \"abcde\"",
+    "assert decode_cyclic(\"abcdef\") == \"abcdef\"",
+    "assert decode_cyclic(\"abcdefg\") == \"abcdefg\"",
+    "assert decode_cyclic(\"abcdefgh\") == \"abcdefgh\"",
+    "assert decode_cyclic(\"abcdefghi\") == \"abcdefghi\"",
+    "assert decode_cyclic(\"abcdefghij\") == \"abcdefghij\"",
+    "assert decode_cyclic(\"abcdefghijk\") == \"abcdefghijk\"",
+    "assert decode_cyclic(\"abcdefghijkl\") == \"abcdefghijkl\""
+  ],
+  "raw": "```python\nassert decode_cyclic(\"abc\") == \"abc\"\nassert decode_cyclic(\"xyz\") == \"xyz\"\nassert decode_cyclic(\"a\") == \"a\"\nassert decode_cyclic(\"\") == \"\"\nassert decode_cyclic(\"ab\") == \"ab\"\nassert decode_cyclic(\"abcd\") == \"abcd\"\nassert decode_cyclic(\"abcde\") == \"abcde\"\nassert decode_cyclic(\"abcdef\") == \"abcdef\"\nassert decode_cyclic(\"abcdefg\") == \"abcdefg\"\nassert decode_cyclic(\"abcdefgh\") == \"abcdefgh\"\nassert decode_cyclic(\"abcdefghi\") == \"abcdefghi\"\nassert decode_cyclic(\"abcdefghij\") == \"abcdefghij\"\nassert decode_cyclic(\"abcdefghijk\") == \"abcdefghijk\"\nassert decode_cyclic(\"abcdefghijkl\") == \"abcdefghijkl\"\n```",
+  "prompt_tokens": 279,
+  "completion_tokens": 169
+}

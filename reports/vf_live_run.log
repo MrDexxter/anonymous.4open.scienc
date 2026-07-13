@@ -1,0 +1,17 @@
+VF-LIVE: 163 problems × 3 seeds; authored asserts available for 162/163
+
+==============================================================================
+VERIFICATION-FIRST LIVE PIPELINE (HumanEval, big-model-authored asserts as feedback)
+==============================================================================
+  pass@1            = 0.9427 ± 0.0054   per-seed [0.9448, 0.9509, 0.9325]
+  explorer ORACLE   = 0.7178 ± 0.0162   per-seed [0.6933, 0.7485, 0.7117]
+    (logged smoke-feedback pipeline oracle = 0.8998 — KEY CONTRAST)
+  big-model calls   = 40.5%   (198/489 escalated, 291/489 accepted)
+  cost/run          = $0.0274
+  false-accepts     = 9/291 accepted (3.1%)
+
+  per-instance McNemar (exact):
+    VF-live vs baseline                                 n=489 vf_only=22 other_only=7 net=+15 p=0.0081 [SIGNIFICANT]
+    VF-live vs pipeline(smoke-feedback,always-synth)    n=489 vf_only=13 other_only=7 net=+6 p=0.2632 [n.s.]
+
+wrote reports/vf_live_results.json + reports/vf_live_instances.jsonl

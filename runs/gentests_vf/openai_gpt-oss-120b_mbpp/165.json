@@ -1,0 +1,23 @@
+{
+  "task_id": "165",
+  "asserts": [
+    "assert count_char_position(\"\") == 0",
+    "assert count_char_position(\"a\") == 1",
+    "assert count_char_position(\"b\") == 0",
+    "assert count_char_position(\"AbCdEfGhIjK\") == 11",
+    "assert count_char_position(\"zyx\") == 0",
+    "assert count_char_position(\"abcxyz\") == 3",
+    "assert count_char_position(\"mnopqr\") == 0",
+    "assert count_char_position(\"aBcDeFgHiJkLmNoPqRsTuVwXyZ\") == 26",
+    "assert count_char_position(\"aaaaa\") == 1",
+    "assert count_char_position(\"bbbbbb\") == 1",
+    "assert count_char_position(\"ab1c2d3e\") == 2",
+    "assert count_char_position(\"The quick brown fox jumps over the lazy dog\") == 0",
+    "assert count_char_position(\"1234567890\") == 0",
+    "assert count_char_position(\"abcdefghijklmnopqrstuvwxyz\") == 26",
+    "assert count_char_position(\"bcdefghijklmnopqrstuvwxyza\") == 0"
+  ],
+  "raw": "```python\nassert count_char_position(\"\") == 0\nassert count_char_position(\"a\") == 1\nassert count_char_position(\"b\") == 0\nassert count_char_position(\"AbCdEfGhIjK\") == 11\nassert count_char_position(\"zyx\") == 0\nassert count_char_position(\"abcxyz\") == 3\nassert count_char_position(\"mnopqr\") == 0\nassert count_char_position(\"aBcDeFgHiJkLmNoPqRsTuVwXyZ\") == 26\nassert count_char_position(\"aaaaa\") == 1\nassert count_char_position(\"bbbbbb\") == 1\nassert count_char_position(\"ab1c2d3e\") == 2\nassert count_char_position(\"The quick brown fox jumps over the lazy dog\") == 0\nassert count_char_position(\"1234567890\") == 0\nassert count_char_position(\"abcdefghijklmnopqrstuvwxyz\") == 26\nassert count_char_position(\"bcdefghijklmnopqrstuvwxyza\") == 0\n```",
+  "prompt_tokens": 230,
+  "completion_tokens": 2061
+}

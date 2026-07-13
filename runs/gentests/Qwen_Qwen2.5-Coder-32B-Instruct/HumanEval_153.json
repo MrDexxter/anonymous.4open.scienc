@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/153",
+  "asserts": [
+    "assert Strongest_Extension('Slices', ['SErviNGSliCes', 'Cheese', 'StuFfed']) == 'Slices.SErviNGSliCes'",
+    "assert Strongest_Extension('my_class', ['AA', 'Be', 'CC']) == 'my_class.AA'",
+    "assert Strongest_Extension('BaseClass', ['Ext', 'EXT', 'ext']) == 'BaseClass.EXT'",
+    "assert Strongest_Extension('Widget', ['ToolKit', 'GUI', 'Component']) == 'Widget.GUI'",
+    "assert Strongest_Extension('Component', ['Decorator', 'WRAPPER', 'Mixin']) == 'Component.WRAPPER'",
+    "assert Strongest_Extension('Module', ['Function', 'CLASS', 'method']) == 'Module.CLASS'",
+    "assert Strongest_Extension('System', ['CORE', 'Interface', 'Protocol']) == 'System.CORE'",
+    "assert Strongest_Extension('Network', ['TCP', 'udp', 'IPV6']) == 'Network.TCP'",
+    "assert Strongest_Extension('Application', ['Logic', 'UI', 'Data']) == 'Application.UI'",
+    "assert Strongest_Extension('Framework', ['MVC', 'RESTful', 'GraphQL']) == 'Framework.MVC'",
+    "assert Strongest_Extension('Library', ['ALGORITHM', 'datastructure', 'Utility']) == 'Library.ALGORITHM'",
+    "assert Strongest_Extension('Service', ['API', 'Endpoint', 'Middleware']) == 'Service.API'",
+    "assert Strongest_Extension('Database', ['SQL', 'NoSql', 'GraphQl']) == 'Database.SQL'",
+    "assert Strongest_Extension('Engine', ['Physics', 'RENDER', 'AI']) == 'Engine.RENDER'",
+    "assert Strongest_Extension('Plugin', ['Hook', 'FILTER', 'Extension']) == 'Plugin.FILTER'"
+  ],
+  "raw": "```python\nassert Strongest_Extension('Slices', ['SErviNGSliCes', 'Cheese', 'StuFfed']) == 'Slices.SErviNGSliCes'\nassert Strongest_Extension('my_class', ['AA', 'Be', 'CC']) == 'my_class.AA'\nassert Strongest_Extension('BaseClass', ['Ext', 'EXT', 'ext']) == 'BaseClass.EXT'\nassert Strongest_Extension('Widget', ['ToolKit', 'GUI', 'Component']) == 'Widget.GUI'\nassert Strongest_Extension('Component', ['Decorator', 'WRAPPER', 'Mixin']) == 'Component.WRAPPER'\nassert Strongest_Extension('Module', ['Function', 'CLASS', 'method']) == 'Module.CLASS'\nassert Strongest_Extension('System', ['CORE', 'Interface', 'Protocol']) == 'System.CORE'\nassert Strongest_Extension('Network', ['TCP', 'udp', 'IPV6']) == 'Network.TCP'\nassert Strongest_Extension('Application', ['Logic', 'UI', 'Data']) == 'Application.UI'\nassert Strongest_Extension('Framework', ['MVC', 'RESTful', 'GraphQL']) == 'Framework.MVC'\nassert Strongest_Extension('Library', ['ALGORITHM', 'datastructure', 'Utility']) == 'Library.ALGORITHM'\nassert Strongest_Extension('Service', ['API', 'Endpoint', 'Middleware']) == 'Service.API'\nassert Strongest_Extension('Database', ['SQL', 'NoSql', 'GraphQl']) == 'Database.SQL'\nassert Strongest_Extension('Engine', ['Physics', 'RENDER', 'AI']) == 'Engine.RENDER'\nassert Strongest_Extension('Plugin', ['Hook', 'FILTER', 'Extension']) == 'Plugin.FILTER'\n```",
+  "prompt_tokens": 400,
+  "completion_tokens": 379
+}

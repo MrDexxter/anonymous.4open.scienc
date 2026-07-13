@@ -1,0 +1,23 @@
+{
+  "task_id": "235",
+  "asserts": [
+    "assert even_bit_set_number(0) == 0",
+    "assert even_bit_set_number(2) == 2",
+    "assert even_bit_set_number(3) == 3",
+    "assert even_bit_set_number(4) == 6",
+    "assert even_bit_set_number(5) == 7",
+    "assert even_bit_set_number(6) == 6",
+    "assert even_bit_set_number(7) == 7",
+    "assert even_bit_set_number(8) == 10",
+    "assert even_bit_set_number(9) == 11",
+    "assert even_bit_set_number(10) == 10",
+    "assert even_bit_set_number(12) == 14",
+    "assert even_bit_set_number(13) == 15",
+    "assert even_bit_set_number(32) == 42",
+    "assert even_bit_set_number(64) == 106",
+    "assert even_bit_set_number(256) == 426"
+  ],
+  "raw": "```python\nassert even_bit_set_number(0) == 0\nassert even_bit_set_number(2) == 2\nassert even_bit_set_number(3) == 3\nassert even_bit_set_number(4) == 6\nassert even_bit_set_number(5) == 7\nassert even_bit_set_number(6) == 6\nassert even_bit_set_number(7) == 7\nassert even_bit_set_number(8) == 10\nassert even_bit_set_number(9) == 11\nassert even_bit_set_number(10) == 10\nassert even_bit_set_number(12) == 14\nassert even_bit_set_number(13) == 15\nassert even_bit_set_number(32) == 42\nassert even_bit_set_number(64) == 106\nassert even_bit_set_number(256) == 426\n```",
+  "prompt_tokens": 215,
+  "completion_tokens": 2641
+}

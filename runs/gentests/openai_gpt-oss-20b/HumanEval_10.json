@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/10",
+  "asserts": [
+    "assert make_palindrome('') == ''",
+    "assert make_palindrome('a') == 'a'",
+    "assert make_palindrome('aa') == 'aa'",
+    "assert make_palindrome('ab') == 'aba'",
+    "assert make_palindrome('abc') == 'abcba'",
+    "assert make_palindrome('abca') == 'abcacba'",
+    "assert make_palindrome('abcb') == 'abcbcba'",
+    "assert make_palindrome('abcdc') == 'abcdcba'",
+    "assert make_palindrome('abccba') == 'abccba'",
+    "assert make_palindrome('abcba') == 'abcba'",
+    "assert make_palindrome('aabaa') == 'aabaa'",
+    "assert make_palindrome('abcd') == 'abcdcba'",
+    "assert make_palindrome('abcde') == 'abcdedcba'",
+    "assert make_palindrome('aaaa') == 'aaaa'",
+    "assert make_palindrome('ababa') == 'ababa'"
+  ],
+  "raw": "```python\nassert make_palindrome('') == ''\nassert make_palindrome('a') == 'a'\nassert make_palindrome('aa') == 'aa'\nassert make_palindrome('ab') == 'aba'\nassert make_palindrome('abc') == 'abcba'\nassert make_palindrome('abca') == 'abcacba'\nassert make_palindrome('abcb') == 'abcbcba'\nassert make_palindrome('abcdc') == 'abcdcba'\nassert make_palindrome('abccba') == 'abccba'\nassert make_palindrome('abcba') == 'abcba'\nassert make_palindrome('aabaa') == 'aabaa'\nassert make_palindrome('abcd') == 'abcdcba'\nassert make_palindrome('abcde') == 'abcdedcba'\nassert make_palindrome('aaaa') == 'aaaa'\nassert make_palindrome('ababa') == 'ababa'\n```",
+  "prompt_tokens": 318,
+  "completion_tokens": 1847
+}

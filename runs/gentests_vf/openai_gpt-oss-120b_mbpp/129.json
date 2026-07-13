@@ -1,0 +1,21 @@
+{
+  "task_id": "129",
+  "asserts": [
+    "assert magic_square_test([[7, 12, 1, 14], [2, 13, 8, 11], [16, 3, 10, 5], [9, 6, 15, 4]]) == True",
+    "assert magic_square_test([[4, 9, 2], [3, 5, 7], [8, 1, 6]]) == True",
+    "assert magic_square_test([[42]]) == True",
+    "assert magic_square_test([[5, 5], [5, 5]]) == True",
+    "assert magic_square_test([[1, 2], [3, 4]]) == False",
+    "assert magic_square_test([[4, 9, 2], [3, 5, 7], [8, 1, 7]]) == False",
+    "assert magic_square_test([[7, 12, 1, 14], [2, 13, 8, 11], [16, 3, 10, 5], [9, 6, 15, 0]]) == False",
+    "assert magic_square_test([[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12]]) == False",
+    "assert magic_square_test([[1, 3], [3, 1]]) == False",
+    "assert magic_square_test([[-4, -9, -2], [-3, -5, -7], [-8, -1, -6]]) == True",
+    "assert magic_square_test([[1, 2, 3]]) == False",
+    "assert magic_square_test([[5, 5, 5], [5, 5, 5], [5, 5, 5]]) == True",
+    "assert magic_square_test([[1], [2]]) == False"
+  ],
+  "raw": "```python\nassert magic_square_test([[7, 12, 1, 14], [2, 13, 8, 11], [16, 3, 10, 5], [9, 6, 15, 4]]) == True\nassert magic_square_test([[4, 9, 2], [3, 5, 7], [8, 1, 6]]) == True\nassert magic_square_test([[42]]) == True\nassert magic_square_test([[5, 5], [5, 5]]) == True\nassert magic_square_test([[1, 2], [3, 4]]) == False\nassert magic_square_test([[4, 9, 2], [3, 5, 7], [8, 1, 7]]) == False\nassert magic_square_test([[7, 12, 1, 14], [2, 13, 8, 11], [16, 3, 10, 5], [9, 6, 15, 0]]) == False\nassert magic_square_test([[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12]]) == False\nassert magic_square_test([[17, 24, 1, 8, 15],\n                         [23, 5, 7, 14, 16],\n                         [4, 6, 13, 20, 22],\n                         [10, 12, 19, 21, 3],\n                         [11, 18, 25, 2, 9]]) == True\nassert magic_square_test([[1, 3], [3, 1]]) == False\nassert magic_square_test([[-4, -9, -2], [-3, -5, -7], [-8, -1, -6]]) == True\nassert magic_square_test([[-3, 2, -9, 4],\n                         [-8, 3, -2, 1],\n                         [6, -7, 0, -5],\n                         [-1, -4, 5, -6]]) == True\nassert magic_square_test([[1, 2, 3]]) == False\nassert magic_square_test([[5, 5, 5], [5, 5, 5], [5, 5, 5]]) == True\nassert magic_square_test([[1], [2]]) == False\n```",
+  "prompt_tokens": 255,
+  "completion_tokens": 3227
+}

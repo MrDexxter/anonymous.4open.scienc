@@ -1,0 +1,21 @@
+{
+  "task_id": "HumanEval/77",
+  "asserts": [
+    "assert iscube(1) == True",
+    "assert iscube(2) == False",
+    "assert iscube(-1) == True",
+    "assert iscube(64) == True",
+    "assert iscube(0) == True",
+    "assert iscube(180) == False",
+    "assert iscube(125) == True",
+    "assert iscube(-27) == True",
+    "assert iscube(1729) == True",
+    "assert iscube(-64) == True",
+    "assert iscube(216) == True",
+    "assert iscube(-1000) == True",
+    "assert iscube(1728) == True"
+  ],
+  "raw": "```python\nassert iscube(1) == True\nassert iscube(2) == False\nassert iscube(-1) == True\nassert iscube(64) == True\nassert iscube(0) == True\nassert iscube(180) == False\nassert iscube(125) == True\nassert iscube(-27) == True\nassert iscube(1729) == True\nassert iscube(-64) == True\nassert iscube(216) == True\nassert iscube(1)000 == True\nassert iscube(-1000) == True\nassert iscube(1728) == True\n```",
+  "prompt_tokens": 232,
+  "completion_tokens": 152
+}

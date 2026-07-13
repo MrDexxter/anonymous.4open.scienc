@@ -1,0 +1,24 @@
+{
+  "task_id": "305",
+  "asserts": [
+    "assert start_withp([\"Python PHP\", \"Java JavaScript\", \"c c++\"]) == ('Python', 'PHP')",
+    "assert start_withp([\"panda pig\"]) == ('panda', 'pig')",
+    "assert start_withp([\"apple\", \"pear plum\"]) == ('pear', 'plum')",
+    "assert start_withp([\"p-apple p+banana\"]) == ('p-apple', 'p+banana')",
+    "assert start_withp([\"Python php\"]) == ('Python', 'php')",
+    "assert start_withp([\"p1 p2 p3 p4\"]) == ('p1', 'p2')",
+    "assert start_withp([\"cat\", \"pencil\", \"puzzle\", \"dog\"]) == ('pencil', 'puzzle')",
+    "assert start_withp([\"  pStart   pEnd  \"]) == ('pStart', 'pEnd')",
+    "assert start_withp([\"\", \"pAlpha pBeta\", \"\"]) == ('pAlpha', 'pBeta')",
+    "assert start_withp([\"pOne\\npTwo\"]) == ('pOne', 'pTwo')",
+    "assert start_withp([\"p123 p456\"]) == ('p123', 'p456')",
+    "assert start_withp([\"a b c\", \"d e\", \"pFirst pSecond\"]) == ('pFirst', 'pSecond')",
+    "assert start_withp([\"x y Pupper Poppy\"]) == ('Pupper', 'Poppy')",
+    "assert start_withp([\"pdup pdup pother\"]) == ('pdup', 'pdup')",
+    "assert start_withp([\"p-quote p's\"]) == (\"p-quote\", \"p's\")",
+    "assert start_withp([\"a\",\"b\",\"c\",\"pOne\",\"d\",\"pTwo\",\"e\",\"f\"]) == ('pOne', 'pTwo')"
+  ],
+  "raw": "```python\nassert start_withp([\"Python PHP\", \"Java JavaScript\", \"c c++\"]) == ('Python', 'PHP')\nassert start_withp([\"panda pig\"]) == ('panda', 'pig')\nassert start_withp([\"apple\", \"pear plum\"]) == ('pear', 'plum')\nassert start_withp([\"p-apple p+banana\"]) == ('p-apple', 'p+banana')\nassert start_withp([\"Python php\"]) == ('Python', 'php')\nassert start_withp([\"p1 p2 p3 p4\"]) == ('p1', 'p2')\nassert start_withp([\"cat\", \"pencil\", \"puzzle\", \"dog\"]) == ('pencil', 'puzzle')\nassert start_withp([\"  pStart   pEnd  \"]) == ('pStart', 'pEnd')\nassert start_withp([\"\", \"pAlpha pBeta\", \"\"]) == ('pAlpha', 'pBeta')\nassert start_withp([\"pOne\\npTwo\"]) == ('pOne', 'pTwo')\nassert start_withp([\"p123 p456\"]) == ('p123', 'p456')\nassert start_withp([\"a b c\", \"d e\", \"pFirst pSecond\"]) == ('pFirst', 'pSecond')\nassert start_withp([\"x y Pupper Poppy\"]) == ('Pupper', 'Poppy')\nassert start_withp([\"pdup pdup pother\"]) == ('pdup', 'pdup')\nassert start_withp([\"p-quote p's\"]) == (\"p-quote\", \"p's\")\nassert start_withp([\"a\",\"b\",\"c\",\"pOne\",\"d\",\"pTwo\",\"e\",\"f\"]) == ('pOne', 'pTwo')\n```",
+  "prompt_tokens": 230,
+  "completion_tokens": 1351
+}

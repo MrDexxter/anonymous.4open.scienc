@@ -1,0 +1,28 @@
+pipeline instances: 489  unique problems: 163
+
+[1/4] generating ~15 asserts per problem (SLM=openai/gpt-oss-120b) ...
+      asserts/problem: mean=14.7 min=0 max=17  testgen_cost(489-equiv)=$0.3327
+[2/4] validating generated tests against canonical solution ...
+      validated asserts/problem: mean=13.8 min=0 max=15  dropped 136 wrong asserts (5.7%)
+[3/4] running logged candidates against generated tests ...
+[4/4] simulating routers ...
+
+SIGNAL QUALITY — predictor: candidate passes ALL canonical-validated generated tests
+  precision=0.961 (of candidates flagged correct, 96.1% truly pass hidden) <- false-confidence = 3.9%
+  recall=0.896   tp=1727 fp=70 fn=200 tn=1915
+
+ROUTER VARIANTS  (anchor always-synth acc=0.9305 cost/run=$0.0797 | baseline acc=0.9120 cost/run=$0.0387)
+  [oracle ceiling skip-if-hidden-correct ≈ 0.953 @ ~10% big | selection-oracle=0.8998]
+
+  -- canonical-validated pool (UPPER BOUND; needs reference solution) --
+  validated, skip if top passes ALL              acc=0.9448 (+1.43pp) big=12.1%  cost/run=$0.1383  skips: good=412 bad=18
+  validated, skip if >=2 pass ALL                acc=0.9407 (+1.02pp) big=20.4%  cost/run=$0.1443  skips: good=374 bad=15
+  validated, skip if >=3 pass ALL                acc=0.9366 (+0.61pp) big=30.3%  cost/run=$0.1508  skips: good=329 bad=12
+  -- consensus-filtered pool (DEPLOYABLE; no reference solution) --
+  consensus-filtered, skip if top passes ALL     acc=0.8282 (-10.22pp) big= 4.7%  cost/run=$0.1327  skips: good=383 bad=83
+  consensus-filtered, skip if >=2 pass ALL       acc=0.8323 (-9.82pp) big= 5.9%  cost/run=$0.1335  skips: good=379 bad=81
+  -- raw pool (DEPLOYABLE, no filter) --
+  RAW (no filter), skip if top passes ALL        acc=0.9448 (+1.43pp) big=24.3%  cost/run=$0.1457  skips: good=355 bad=15
+  RAW (no filter), skip if >=2 pass ALL          acc=0.9448 (+1.43pp) big=32.9%  cost/run=$0.1520  skips: good=318 bad=10
+
+wrote reports/gentest_router_summary.json

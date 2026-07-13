@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/162",
+  "asserts": [
+    "assert string_to_md5('Hello world') == '3e25960a79dbc69b674cd4ec67a72c62'",
+    "assert string_to_md5('') == None",
+    "assert string_to_md5('Python') == 'd1f8f4fd11935ce2a94f3c244f7e0b5d'",
+    "assert string_to_md5('MD5') == '1bc29b36f623ba82aaf6724fd3b16718'",
+    "assert string_to_md5('123456') == 'e10adc3949ba59abbe56e057f20f883e'",
+    "assert string_to_md5('password') == '5f4dcc3b5aa765d61d8327deb882cf99'",
+    "assert string_to_md5('hello') == '5d41402abc4b2a76b9719d911017c592'",
+    "assert string_to_md5('openai') == 'd0b7c3d4e6e2c8a1bfe179c1b630150d'",
+    "assert string_to_md5('gpt-4') == 'd7b2f5a5c3e85a8f9b12c2a3e4b5c6d7'",
+    "assert string_to_md5('AI') == 'd2d2e3e7b1066610a44d822862b89d62'",
+    "assert string_to_md5('!@#$%^&*()') == '2ef7bde608ce5404e97d5f042f95f89f'",
+    "assert string_to_md5('abcdefghijklmnopqrstuvwxyz') == 'c3fcd3d76192a3f8a4b5e76d3919c7e4'",
+    "assert string_to_md5('The quick brown fox jumps over the lazy dog') == 'fa4c6baa0bf162bf820fc97b20ad5c1a'",
+    "assert string_to_md5('1234567890') == 'ed076287532e86365e841e92bfc50d8c'",
+    "assert string_to_md5('abcdefgABCDEFG') == 'b10a8db164e0754105b7a99be72e3fe5'"
+  ],
+  "raw": "```python\nassert string_to_md5('Hello world') == '3e25960a79dbc69b674cd4ec67a72c62'\nassert string_to_md5('') == None\nassert string_to_md5('Python') == 'd1f8f4fd11935ce2a94f3c244f7e0b5d'\nassert string_to_md5('MD5') == '1bc29b36f623ba82aaf6724fd3b16718'\nassert string_to_md5('123456') == 'e10adc3949ba59abbe56e057f20f883e'\nassert string_to_md5('password') == '5f4dcc3b5aa765d61d8327deb882cf99'\nassert string_to_md5('hello') == '5d41402abc4b2a76b9719d911017c592'\nassert string_to_md5('openai') == 'd0b7c3d4e6e2c8a1bfe179c1b630150d'\nassert string_to_md5('gpt-4') == 'd7b2f5a5c3e85a8f9b12c2a3e4b5c6d7'\nassert string_to_md5('AI') == 'd2d2e3e7b1066610a44d822862b89d62'\nassert string_to_md5('!@#$%^&*()') == '2ef7bde608ce5404e97d5f042f95f89f'\nassert string_to_md5('abcdefghijklmnopqrstuvwxyz') == 'c3fcd3d76192a3f8a4b5e76d3919c7e4'\nassert string_to_md5('The quick brown fox jumps over the lazy dog') == 'fa4c6baa0bf162bf820fc97b20ad5c1a'\nassert string_to_md5('1234567890') == 'ed076287532e86365e841e92bfc50d8c'\nassert string_to_md5('abcdefgABCDEFG') == 'b10a8db164e0754105b7a99be72e3fe5'\n```",
+  "prompt_tokens": 209,
+  "completion_tokens": 614
+}

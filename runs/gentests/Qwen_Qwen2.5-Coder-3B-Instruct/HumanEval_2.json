@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/2",
+  "asserts": [
+    "assert truncate_number(3.5) == 0.5",
+    "assert truncate_number(2.999) == 0.999",
+    "assert truncate_number(4.0) == 0.0",
+    "assert truncate_number(1.01) == 0.01",
+    "assert truncate_number(0.99999) == 0.99999",
+    "assert truncate_number(5.0) == 0.0",
+    "assert truncate_number(10.0) == 0.0",
+    "assert truncate_number(0.0) == 0.0",
+    "assert truncate_number(-1.5) == -0.5  # Edge case with negative number",
+    "assert truncate_number(1.11111) == 0.11111  # Precision test",
+    "assert truncate_number(7.87654) == 0.87654  # Precision test",
+    "assert truncate_number(0.123456) == 0.123456  # Precision test",
+    "assert truncate_number(100.0) == 0.0  # Large number test",
+    "assert truncate_number(0.1) == 0.1  # Small number test"
+  ],
+  "raw": "```python\nassert truncate_number(3.5) == 0.5\nassert truncate_number(2.999) == 0.999\nassert truncate_number(4.0) == 0.0\nassert truncate_number(1.01) == 0.01\nassert truncate_number(0.99999) == 0.99999\nassert truncate_number(5.0) == 0.0\nassert truncate_number(10.0) == 0.0\nassert truncate_number(0.0) == 0.0\nassert truncate_number(-1.5) == -0.5  # Edge case with negative number\nassert truncate_number(1.11111) == 0.11111  # Precision test\nassert truncate_number(7.87654) == 0.87654  # Precision test\nassert truncate_number(0.123456) == 0.123456  # Precision test\nassert truncate_number(100.0) == 0.0  # Large number test\nassert truncate_number(0.1) == 0.1  # Small number test\n```",
+  "prompt_tokens": 204,
+  "completion_tokens": 273
+}

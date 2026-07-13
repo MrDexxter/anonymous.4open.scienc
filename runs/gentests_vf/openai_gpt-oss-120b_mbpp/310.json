@@ -1,0 +1,23 @@
+{
+  "task_id": "310",
+  "asserts": [
+    "assert string_to_tuple(\"python 3.0\") == ('p', 'y', 't', 'h', 'o', 'n', '3', '.', '0')",
+    "assert string_to_tuple(\"\") == ()",
+    "assert string_to_tuple(\"   \") == ()",
+    "assert string_to_tuple(\"  hi  \") == ('h', 'i')",
+    "assert string_to_tuple(\"a b c\") == ('a', 'b', 'c')",
+    "assert string_to_tuple(\"\\tabc\") == ('\\t', 'a', 'b', 'c')",
+    "assert string_to_tuple(\"line1\\nline2\") == ('l', 'i', 'n', 'e', '1', '\\n', 'l', 'i', 'n', 'e', '2')",
+    "assert string_to_tuple(\"caf\u00e9\") == ('c', 'a', 'f', '\u00e9')",
+    "assert string_to_tuple(\"\ud83d\ude00\ud83d\ude03\") == ('\ud83d\ude00', '\ud83d\ude03')",
+    "assert string_to_tuple(\"123 456\") == ('1', '2', '3', '4', '5', '6')",
+    "assert string_to_tuple(\"!@ #$%\") == ('!', '@', '#', '$', '%')",
+    "assert string_to_tuple(\"AbC dEf\") == ('A', 'b', 'C', 'd', 'E', 'f')",
+    "assert string_to_tuple(\"\\\"'\") == ('\"', \"'\")",
+    "assert string_to_tuple(\"The quick brown fox\") == ('T', 'h', 'e', 'q', 'u', 'i', 'c', 'k', 'b', 'r', 'o', 'w', 'n', 'f', 'o', 'x')",
+    "assert string_to_tuple(\"aaa   bbb\") == ('a', 'a', 'a', 'b', 'b', 'b')"
+  ],
+  "raw": "```python\nassert string_to_tuple(\"python 3.0\") == ('p', 'y', 't', 'h', 'o', 'n', '3', '.', '0')\nassert string_to_tuple(\"\") == ()\nassert string_to_tuple(\"   \") == ()\nassert string_to_tuple(\"  hi  \") == ('h', 'i')\nassert string_to_tuple(\"a b c\") == ('a', 'b', 'c')\nassert string_to_tuple(\"\\tabc\") == ('\\t', 'a', 'b', 'c')\nassert string_to_tuple(\"line1\\nline2\") == ('l', 'i', 'n', 'e', '1', '\\n', 'l', 'i', 'n', 'e', '2')\nassert string_to_tuple(\"caf\u00e9\") == ('c', 'a', 'f', '\u00e9')\nassert string_to_tuple(\"\ud83d\ude00\ud83d\ude03\") == ('\ud83d\ude00', '\ud83d\ude03')\nassert string_to_tuple(\"123 456\") == ('1', '2', '3', '4', '5', '6')\nassert string_to_tuple(\"!@ #$%\") == ('!', '@', '#', '$', '%')\nassert string_to_tuple(\"AbC dEf\") == ('A', 'b', 'C', 'd', 'E', 'f')\nassert string_to_tuple(\"\\\"'\") == ('\"', \"'\")\nassert string_to_tuple(\"The quick brown fox\") == ('T', 'h', 'e', 'q', 'u', 'i', 'c', 'k', 'b', 'r', 'o', 'w', 'n', 'f', 'o', 'x')\nassert string_to_tuple(\"aaa   bbb\") == ('a', 'a', 'a', 'b', 'b', 'b')\n```",
+  "prompt_tokens": 237,
+  "completion_tokens": 1847
+}

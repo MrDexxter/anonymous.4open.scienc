@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/150",
+  "asserts": [
+    "assert x_or_y(2, 10, 20) == 10",
+    "assert x_or_y(4, 10, 20) == 20",
+    "assert x_or_y(1, 'prime', 'not') == 'not'",
+    "assert x_or_y(0, 'yes', 'no') == 'no'",
+    "assert x_or_y(-5, 100, 200) == 200",
+    "assert x_or_y(7919, 5, 7) == 5",
+    "assert x_or_y(8000, 5, 7) == 7",
+    "assert x_or_y(13, -1, -2) == -1",
+    "assert x_or_y(14, -1, -2) == -2",
+    "assert x_or_y(17, True, False) == True",
+    "assert x_or_y(18, True, False) == False",
+    "assert x_or_y(23, [1, 2], (3, 4)) == [1, 2]",
+    "assert x_or_y(24, [1, 2], (3, 4)) == (3, 4)",
+    "assert x_or_y(9973, None, \"none\") == None",
+    "assert x_or_y(9974, None, \"none\") == \"none\""
+  ],
+  "raw": "```python\nassert x_or_y(2, 10, 20) == 10\nassert x_or_y(4, 10, 20) == 20\nassert x_or_y(1, 'prime', 'not') == 'not'\nassert x_or_y(0, 'yes', 'no') == 'no'\nassert x_or_y(-5, 100, 200) == 200\nassert x_or_y(7919, 5, 7) == 5\nassert x_or_y(8000, 5, 7) == 7\nassert x_or_y(13, -1, -2) == -1\nassert x_or_y(14, -1, -2) == -2\nassert x_or_y(17, True, False) == True\nassert x_or_y(18, True, False) == False\nassert x_or_y(23, [1, 2], (3, 4)) == [1, 2]\nassert x_or_y(24, [1, 2], (3, 4)) == (3, 4)\nassert x_or_y(9973, None, \"none\") == None\nassert x_or_y(9974, None, \"none\") == \"none\"\n```",
+  "prompt_tokens": 264,
+  "completion_tokens": 870
+}

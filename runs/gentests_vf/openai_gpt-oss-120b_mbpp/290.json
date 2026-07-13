@@ -1,0 +1,23 @@
+{
+  "task_id": "290",
+  "asserts": [
+    "assert max_length([[0], [1, 3], [5, 7], [9, 11], [13, 15, 17]]) == (3, [13, 15, 17])",
+    "assert max_length([[42]]) == (1, [42])",
+    "assert max_length([[1, 2], [3, 4], [5, 6]]) == (2, [1, 2])",
+    "assert max_length([[], [1], [2, 3]]) == (2, [2, 3])",
+    "assert max_length([['a', 'b', 'c'], [1, 2], [True, False, None]]) == (3, ['a', 'b', 'c'])",
+    "assert max_length([list(range(1000)), list(range(500))]) == (1000, list(range(1000)))",
+    "assert max_length([[], []]) == (0, [])",
+    "assert max_length([]) == (0, [])",
+    "assert max_length([[1, 2, 3, 4], [5, 6], []]) == (4, [1, 2, 3, 4])",
+    "assert max_length([[1], [2, 3], [4, 5]]) == (2, [2, 3])",
+    "assert max_length([[1, 2, 3], [4, 5], [6]]) == (3, [1, 2, 3])",
+    "assert max_length([[1, 2], [3, 4, 5, 6], [7, 8, 9]]) == (4, [3, 4, 5, 6])",
+    "assert max_length([[1, 2, 3, 4, 5], [6, 7, 8], [9]]) == (5, [1, 2, 3, 4, 5])",
+    "assert max_length([[[1, 2]], [3, 4, 5]]) == (3, [3, 4, 5])",
+    "assert max_length([[None], [None, None], [None, None, None]]) == (3, [None, None, None])"
+  ],
+  "raw": "```python\nassert max_length([[0], [1, 3], [5, 7], [9, 11], [13, 15, 17]]) == (3, [13, 15, 17])\nassert max_length([[42]]) == (1, [42])\nassert max_length([[1, 2], [3, 4], [5, 6]]) == (2, [1, 2])\nassert max_length([[], [1], [2, 3]]) == (2, [2, 3])\nassert max_length([['a', 'b', 'c'], [1, 2], [True, False, None]]) == (3, ['a', 'b', 'c'])\nassert max_length([list(range(1000)), list(range(500))]) == (1000, list(range(1000)))\nassert max_length([[], []]) == (0, [])\nassert max_length([]) == (0, [])\nassert max_length([[1, 2, 3, 4], [5, 6], []]) == (4, [1, 2, 3, 4])\nassert max_length([[1], [2, 3], [4, 5]]) == (2, [2, 3])\nassert max_length([[1, 2, 3], [4, 5], [6]]) == (3, [1, 2, 3])\nassert max_length([[1, 2], [3, 4, 5, 6], [7, 8, 9]]) == (4, [3, 4, 5, 6])\nassert max_length([[1, 2, 3, 4, 5], [6, 7, 8], [9]]) == (5, [1, 2, 3, 4, 5])\nassert max_length([[[1, 2]], [3, 4, 5]]) == (3, [3, 4, 5])\nassert max_length([[None], [None, None], [None, None, None]]) == (3, [None, None, None])\n```",
+  "prompt_tokens": 246,
+  "completion_tokens": 1437
+}

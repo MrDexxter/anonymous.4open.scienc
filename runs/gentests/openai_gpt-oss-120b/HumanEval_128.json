@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/128",
+  "asserts": [
+    "assert prod_signs([1, 2, 2, -4]) == -9",
+    "assert prod_signs([0, 1]) == 0",
+    "assert prod_signs([]) == None",
+    "assert prod_signs([5]) == 5",
+    "assert prod_signs([-7]) == -7",
+    "assert prod_signs([0]) == 0",
+    "assert prod_signs([3, 4, 5]) == 12",
+    "assert prod_signs([-1, -2, -3]) == -6",
+    "assert prod_signs([-1, -2]) == 3",
+    "assert prod_signs([2, -3, 0, 4]) == 0",
+    "assert prod_signs([1000000, -2000000, 3000000]) == -6000000",
+    "assert prod_signs([0, 0, 0]) == 0",
+    "assert prod_signs([-5, -6, 7]) == 18",
+    "assert prod_signs([-1, 2, -3, 4, -5]) == -15",
+    "assert prod_signs([0, -1, -2]) == 0"
+  ],
+  "raw": "```python\nassert prod_signs([1, 2, 2, -4]) == -9\nassert prod_signs([0, 1]) == 0\nassert prod_signs([]) == None\nassert prod_signs([5]) == 5\nassert prod_signs([-7]) == -7\nassert prod_signs([0]) == 0\nassert prod_signs([3, 4, 5]) == 12\nassert prod_signs([-1, -2, -3]) == -6\nassert prod_signs([-1, -2]) == 3\nassert prod_signs([2, -3, 0, 4]) == 0\nassert prod_signs([1000000, -2000000, 3000000]) == -6000000\nassert prod_signs([0, 0, 0]) == 0\nassert prod_signs([-5, -6, 7]) == 18\nassert prod_signs([-1, 2, -3, 4, -5]) == -15\nassert prod_signs([0, -1, -2]) == 0\n```",
+  "prompt_tokens": 300,
+  "completion_tokens": 1627
+}

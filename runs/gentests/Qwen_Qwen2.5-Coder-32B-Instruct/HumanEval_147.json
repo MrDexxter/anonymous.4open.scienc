@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/147",
+  "asserts": [
+    "assert get_max_triples(1) == 0",
+    "assert get_max_triples(2) == 0",
+    "assert get_max_triples(3) == 1",
+    "assert get_max_triples(4) == 1",
+    "assert get_max_triples(5) == 1",
+    "assert get_max_triples(6) == 4",
+    "assert get_max_triples(7) == 4",
+    "assert get_max_triples(8) == 10",
+    "assert get_max_triples(9) == 10",
+    "assert get_max_triples(10) == 20",
+    "assert get_max_triples(11) == 20",
+    "assert get_max_triples(12) == 35",
+    "assert get_max_triples(13) == 35",
+    "assert get_max_triples(14) == 56",
+    "assert get_max_triples(15) == 56"
+  ],
+  "raw": "```python\nassert get_max_triples(1) == 0\nassert get_max_triples(2) == 0\nassert get_max_triples(3) == 1\nassert get_max_triples(4) == 1\nassert get_max_triples(5) == 1\nassert get_max_triples(6) == 4\nassert get_max_triples(7) == 4\nassert get_max_triples(8) == 10\nassert get_max_triples(9) == 10\nassert get_max_triples(10) == 20\nassert get_max_triples(11) == 20\nassert get_max_triples(12) == 35\nassert get_max_triples(13) == 35\nassert get_max_triples(14) == 56\nassert get_max_triples(15) == 56\n```",
+  "prompt_tokens": 291,
+  "completion_tokens": 199
+}

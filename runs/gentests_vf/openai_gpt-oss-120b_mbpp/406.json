@@ -1,0 +1,23 @@
+{
+  "task_id": "406",
+  "asserts": [
+    "assert find_Parity(0) == False",
+    "assert find_Parity(1) == True",
+    "assert find_Parity(2) == True",
+    "assert find_Parity(3) == False",
+    "assert find_Parity(4) == True",
+    "assert find_Parity(5) == False",
+    "assert find_Parity(7) == True",
+    "assert find_Parity(8) == True",
+    "assert find_Parity(15) == False",
+    "assert find_Parity(16) == True",
+    "assert find_Parity(31) == True",
+    "assert find_Parity(1023) == False",
+    "assert find_Parity(1024) == True",
+    "assert find_Parity(123456) == False",
+    "assert find_Parity(2**20 - 1) == False"
+  ],
+  "raw": "```python\nassert find_Parity(0) == False\nassert find_Parity(1) == True\nassert find_Parity(2) == True\nassert find_Parity(3) == False\nassert find_Parity(4) == True\nassert find_Parity(5) == False\nassert find_Parity(7) == True\nassert find_Parity(8) == True\nassert find_Parity(15) == False\nassert find_Parity(16) == True\nassert find_Parity(31) == True\nassert find_Parity(1023) == False\nassert find_Parity(1024) == True\nassert find_Parity(123456) == False\nassert find_Parity(2**20 - 1) == False\n```",
+  "prompt_tokens": 213,
+  "completion_tokens": 1120
+}

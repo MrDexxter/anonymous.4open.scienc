@@ -1,0 +1,23 @@
+{
+  "task_id": "88",
+  "asserts": [
+    "assert freq_count([]) == {}",
+    "assert freq_count([42]) == {42: 1}",
+    "assert freq_count([7, 7, 7, 7]) == {7: 4}",
+    "assert freq_count([1, 2, 2, 3, 3, 3]) == {1: 1, 2: 2, 3: 3}",
+    "assert freq_count([-1, -1, 0, 0, 0, 5]) == {-1: 2, 0: 3, 5: 1}",
+    "assert freq_count([0, 0, 0, 0]) == {0: 4}",
+    "assert freq_count(['a', 'b', 'a', 'c', 'b', 'b']) == {'a': 2, 'b': 3, 'c': 1}",
+    "assert freq_count([1, '1', 1, '1', 2]) == {1: 2, '1': 2, 2: 1}",
+    "assert freq_count([(1, 2), (1, 2), (3, 4)]) == {(1, 2): 2, (3, 4): 1}",
+    "assert freq_count([True, False, True, False, False]) == {True: 2, False: 3}",
+    "assert freq_count([None, None, 1]) == {None: 2, 1: 1}",
+    "assert freq_count([1000000, 1000000, 999999]) == {1000000: 2, 999999: 1}",
+    "assert freq_count([5, 1, 5, 2, 1, 5, 2, 2]) == {5: 3, 1: 2, 2: 3}",
+    "assert freq_count(['x', 'y', 'z', 'x', 'y', 'x']) == {'x': 3, 'y': 2, 'z': 1}",
+    "assert freq_count([frozenset({1}), frozenset({1}), frozenset({2})]) == {frozenset({1}): 2, frozenset({2}): 1}"
+  ],
+  "raw": "```python\nassert freq_count([]) == {}\nassert freq_count([42]) == {42: 1}\nassert freq_count([7, 7, 7, 7]) == {7: 4}\nassert freq_count([1, 2, 2, 3, 3, 3]) == {1: 1, 2: 2, 3: 3}\nassert freq_count([-1, -1, 0, 0, 0, 5]) == {-1: 2, 0: 3, 5: 1}\nassert freq_count([0, 0, 0, 0]) == {0: 4}\nassert freq_count(['a', 'b', 'a', 'c', 'b', 'b']) == {'a': 2, 'b': 3, 'c': 1}\nassert freq_count([1, '1', 1, '1', 2]) == {1: 2, '1': 2, 2: 1}\nassert freq_count([(1, 2), (1, 2), (3, 4)]) == {(1, 2): 2, (3, 4): 1}\nassert freq_count([True, False, True, False, False]) == {True: 2, False: 3}\nassert freq_count([None, None, 1]) == {None: 2, 1: 1}\nassert freq_count([1000000, 1000000, 999999]) == {1000000: 2, 999999: 1}\nassert freq_count([5, 1, 5, 2, 1, 5, 2, 2]) == {5: 3, 1: 2, 2: 3}\nassert freq_count(['x', 'y', 'z', 'x', 'y', 'x']) == {'x': 3, 'y': 2, 'z': 1}\nassert freq_count([frozenset({1}), frozenset({1}), frozenset({2})]) == {frozenset({1}): 2, frozenset({2}): 1}\n```",
+  "prompt_tokens": 266,
+  "completion_tokens": 1135
+}

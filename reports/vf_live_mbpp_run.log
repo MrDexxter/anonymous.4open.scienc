@@ -1,0 +1,17 @@
+VF-LIVE [mbpp]: authoring/loading openai/gpt-oss-120b asserts for 257 problems ...
+VF-LIVE [mbpp]: 257 problems × 3 seeds; asserts for 257/257; authoring $0.0577/run
+
+================================================================================
+VERIFICATION-FIRST LIVE PIPELINE [mbpp] — big-model-authored asserts as feedback
+================================================================================
+  pass@1          = 0.8949 ± 0.0022   per-seed [0.8911, 0.8988, 0.8949]
+  explorer ORACLE = 0.6200 ± 0.0113   per-seed [0.5992, 0.6226, 0.6381]
+  big-model calls = 56.0%   accepted 339/771, escalated 432/771
+  cost/run        = $0.0526 (loop+synth) + $0.0577 (authoring) = $0.1103 full
+  acceptance precision = 0.9705  false-accepts=10/339
+
+  per-instance McNemar (exact):
+    VF-live vs baseline                     n=771 vf_only=18 other_only=35 net=-17 p=0.0270 [SIGNIFICANT]
+    VF-live vs pipeline(always-synth)       n=771 vf_only=6 other_only=40 net=-34 p=0.0000 [SIGNIFICANT]
+
+wrote reports/vf_live_mbpp_results.json + reports/vf_live_mbpp_instances.jsonl

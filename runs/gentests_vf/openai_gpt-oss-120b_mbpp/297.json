@@ -1,0 +1,23 @@
+{
+  "task_id": "297",
+  "asserts": [
+    "assert flatten_list([]) == []",
+    "assert flatten_list([1, 2, 3]) == [1, 2, 3]",
+    "assert flatten_list([[1, 2], 3]) == [1, 2, 3]",
+    "assert flatten_list([[[[1]]]]) == [1]",
+    "assert flatten_list([1, [2, [3, [4]], 5], 6]) == [1, 2, 3, 4, 5, 6]",
+    "assert flatten_list([[], [[], []], []]) == []",
+    "assert flatten_list([0, [1, [2, [3, [4, [5]]]]]]) == [0, 1, 2, 3, 4, 5]",
+    "assert flatten_list(['a', ['b', ['c']], 'd']) == ['a', 'b', 'c', 'd']",
+    "assert flatten_list([True, [False, [True]]]) == [True, False, True]",
+    "assert flatten_list([None, [None, [1, None]]]) == [None, None, 1, None]",
+    "assert flatten_list([{'a': 1}, [{'b': 2}]]) == [{'a': 1}, {'b': 2}]",
+    "assert flatten_list([[[1, 2], 3], 4]) == [1, 2, 3, 4]",
+    "assert flatten_list([[[[[]]]]]) == []",
+    "assert flatten_list([1, [2, [], [3, []]], 4]) == [1, 2, 3, 4]",
+    "assert flatten_list([[[[1, [2]], 3]], 4]) == [1, 2, 3, 4]"
+  ],
+  "raw": "```python\nassert flatten_list([]) == []\n\nassert flatten_list([1, 2, 3]) == [1, 2, 3]\n\nassert flatten_list([[1, 2], 3]) == [1, 2, 3]\n\nassert flatten_list([[[[1]]]]) == [1]\n\nassert flatten_list([1, [2, [3, [4]], 5], 6]) == [1, 2, 3, 4, 5, 6]\n\nassert flatten_list([[], [[], []], []]) == []\n\nassert flatten_list([0, [1, [2, [3, [4, [5]]]]]]) == [0, 1, 2, 3, 4, 5]\n\nassert flatten_list(['a', ['b', ['c']], 'd']) == ['a', 'b', 'c', 'd']\n\nassert flatten_list([True, [False, [True]]]) == [True, False, True]\n\nassert flatten_list([None, [None, [1, None]]]) == [None, None, 1, None]\n\nassert flatten_list([{'a': 1}, [{'b': 2}]]) == [{'a': 1}, {'b': 2}]\n\nassert flatten_list([[[1, 2], 3], 4]) == [1, 2, 3, 4]\n\nassert flatten_list([[[[[]]]]]) == []\n\nassert flatten_list([1, [2, [], [3, []]], 4]) == [1, 2, 3, 4]\n\nassert flatten_list([[[[1, [2]], 3]], 4]) == [1, 2, 3, 4]\n```",
+  "prompt_tokens": 278,
+  "completion_tokens": 879
+}

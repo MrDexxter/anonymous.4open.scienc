@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/15",
+  "asserts": [
+    "assert string_sequence(0) == '0'",
+    "assert string_sequence(1) == '0 1'",
+    "assert string_sequence(2) == '0 1 2'",
+    "assert string_sequence(3) == '0 1 2 3'",
+    "assert string_sequence(4) == '0 1 2 3 4'",
+    "assert string_sequence(5) == '0 1 2 3 4 5'",
+    "assert string_sequence(10) == '0 1 2 3 4 5 6 7 8 9 10'",
+    "assert string_sequence(20) == '0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20'",
+    "assert string_sequence(50) == '0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50'",
+    "assert string_sequence(100) == ' '.join(map(str, range(101)))",
+    "assert string_sequence(200) == ' '.join(map(str, range(201)))",
+    "assert string_sequence(500) == ' '.join(map(str, range(501)))",
+    "assert string_sequence(1000) == ' '.join(map(str, range(1001)))",
+    "assert string_sequence(9999) == ' '.join(map(str, range(10000)))"
+  ],
+  "raw": "```python\nassert string_sequence(0) == '0'\nassert string_sequence(1) == '0 1'\nassert string_sequence(2) == '0 1 2'\nassert string_sequence(3) == '0 1 2 3'\nassert string_sequence(4) == '0 1 2 3 4'\nassert string_sequence(5) == '0 1 2 3 4 5'\nassert string_sequence(10) == '0 1 2 3 4 5 6 7 8 9 10'\nassert string_sequence(20) == '0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20'\nassert string_sequence(50) == '0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50'\nassert string_sequence(100) == ' '.join(map(str, range(101)))\nassert string_sequence(200) == ' '.join(map(str, range(201)))\nassert string_sequence(500) == ' '.join(map(str, range(501)))\nassert string_sequence(1000) == ' '.join(map(str, range(1001)))\nassert string_sequence(9999) == ' '.join(map(str, range(10000)))\n```",
+  "prompt_tokens": 244,
+  "completion_tokens": 1966
+}

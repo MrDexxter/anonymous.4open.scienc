@@ -1,0 +1,23 @@
+{
+  "task_id": "105",
+  "asserts": [
+    "assert count([]) == 0",
+    "assert count([True]) == 1",
+    "assert count([False]) == 0",
+    "assert count([True, True, True]) == 3",
+    "assert count([False, False, False]) == 0",
+    "assert count([True, False, True, False, True]) == 3",
+    "assert count([True, 1, \"True\", None]) == 1",
+    "assert count([0, False, [], {}, ()]) == 0",
+    "assert count([True, (5 > 2), (2 > 5)]) == 2",
+    "assert count([bool(0), bool(1), bool(-1)]) == 2",
+    "assert count([True] * 100) == 100",
+    "assert count([False] * 50 + [True] * 25) == 25",
+    "assert count([True, False, None, True, 0, 1, \"True\", True]) == 3",
+    "assert count([True, [True], {True: 1}, (True,)]) == 1",
+    "assert count([True, False, True, True, False, True, False, True, False, True]) == 6"
+  ],
+  "raw": "```python\nassert count([]) == 0\nassert count([True]) == 1\nassert count([False]) == 0\nassert count([True, True, True]) == 3\nassert count([False, False, False]) == 0\nassert count([True, False, True, False, True]) == 3\nassert count([True, 1, \"True\", None]) == 1\nassert count([0, False, [], {}, ()]) == 0\nassert count([True, (5 > 2), (2 > 5)]) == 2\nassert count([bool(0), bool(1), bool(-1)]) == 2\nassert count([True] * 100) == 100\nassert count([False] * 50 + [True] * 25) == 25\nassert count([True, False, None, True, 0, 1, \"True\", True]) == 3\nassert count([True, [True], {True: 1}, (True,)]) == 1\nassert count([True, False, True, True, False, True, False, True, False, True]) == 6\n```",
+  "prompt_tokens": 211,
+  "completion_tokens": 1027
+}

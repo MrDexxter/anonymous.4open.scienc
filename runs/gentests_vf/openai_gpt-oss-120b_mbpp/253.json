@@ -1,0 +1,23 @@
+{
+  "task_id": "253",
+  "asserts": [
+    "assert count_integer([1, 2, 'abc', 1.2]) == 2",
+    "assert count_integer([]) == 0",
+    "assert count_integer([5, -3, 0, 12]) == 4",
+    "assert count_integer([3.14, -2.71, 0.0]) == 0",
+    "assert count_integer(['x', 'y', 'z']) == 0",
+    "assert count_integer([7, '8', 9.0, 10, 'eleven']) == 2",
+    "assert count_integer([{'key': 'value'}, (1, 2), [3], 4]) == 1",
+    "assert count_integer([1000000001, -1000000002]) == 2",
+    "assert count_integer([0.0, 0, 0.0]) == 1",
+    "assert count_integer([1, 2, 3, '4', 5.0, 6]) == 4",
+    "assert count_integer([{'a'}, frozenset([2]), (3, 4), 5]) == 1",
+    "assert count_integer([complex(2, 0), 3, 4 + 0j]) == 2",
+    "assert count_integer([[1, 2], 3, [4], 5]) == 2",
+    "assert count_integer([1, 1, 1, 1]) == 4",
+    "assert count_integer([b'123', 7, bytearray(b'45'), 8]) == 2"
+  ],
+  "raw": "```python\nassert count_integer([1, 2, 'abc', 1.2]) == 2\nassert count_integer([]) == 0\nassert count_integer([5, -3, 0, 12]) == 4\nassert count_integer([3.14, -2.71, 0.0]) == 0\nassert count_integer(['x', 'y', 'z']) == 0\nassert count_integer([7, '8', 9.0, 10, 'eleven']) == 2\nassert count_integer([{'key': 'value'}, (1, 2), [3], 4]) == 1\nassert count_integer([1000000001, -1000000002]) == 2\nassert count_integer([0.0, 0, 0.0]) == 1\nassert count_integer([1, 2, 3, '4', 5.0, 6]) == 4\nassert count_integer([{'a'}, frozenset([2]), (3, 4), 5]) == 1\nassert count_integer([complex(2, 0), 3, 4 + 0j]) == 2\nassert count_integer([[1, 2], 3, [4], 5]) == 2\nassert count_integer([1, 1, 1, 1]) == 4\nassert count_integer([b'123', 7, bytearray(b'45'), 8]) == 2\n```",
+  "prompt_tokens": 219,
+  "completion_tokens": 1778
+}

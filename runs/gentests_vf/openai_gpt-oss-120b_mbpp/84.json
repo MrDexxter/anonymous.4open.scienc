@@ -1,0 +1,23 @@
+{
+  "task_id": "84",
+  "asserts": [
+    "assert sequence(1) == 0",
+    "assert sequence(2) == 1",
+    "assert sequence(3) == 1",
+    "assert sequence(4) == 2",
+    "assert sequence(5) == 2",
+    "assert sequence(6) == 3",
+    "assert sequence(7) == 4",
+    "assert sequence(8) == 4",
+    "assert sequence(9) == 5",
+    "assert sequence(10) == 6",
+    "assert sequence(15) == 10",
+    "assert sequence(20) == 14",
+    "assert sequence(25) == 17",
+    "assert sequence(30) == 21",
+    "assert sequence(50) == 34"
+  ],
+  "raw": "```python\nassert sequence(1) == 0\nassert sequence(2) == 1\nassert sequence(3) == 1\nassert sequence(4) == 2\nassert sequence(5) == 2\nassert sequence(6) == 3\nassert sequence(7) == 4\nassert sequence(8) == 4\nassert sequence(9) == 5\nassert sequence(10) == 6\nassert sequence(15) == 10\nassert sequence(20) == 14\nassert sequence(25) == 17\nassert sequence(30) == 21\nassert sequence(50) == 34\n```",
+  "prompt_tokens": 208,
+  "completion_tokens": 2528
+}

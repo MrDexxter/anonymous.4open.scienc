@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/108",
+  "asserts": [
+    "assert count_nums([]) == 0",
+    "assert count_nums([-1, 11, -11]) == 1",
+    "assert count_nums([1, 1, 2]) == 3",
+    "assert count_nums([-123, 456, -789]) == 2",
+    "assert count_nums([0, 0, 0]) == 0",
+    "assert count_nums([10, -10, 100, -100]) == 2",
+    "assert count_nums([-1, -2, -3, -4, -5]) == 0",
+    "assert count_nums([12, 34, 56, 78, 90]) == 5",
+    "assert count_nums([-12, -34, -56, -78, -90]) == 0",
+    "assert count_nums([123, 456, 789, 101112]) == 4",
+    "assert count_nums([-123, -456, -789, -101112]) == 0",
+    "assert count_nums([111, 222, 333, 444]) == 4",
+    "assert count_nums([-111, -222, -333, -444]) == 0",
+    "assert count_nums([1, -1, 2, -2, 3, -3]) == 3",
+    "assert count_nums([-1000, 1000, -1001, 1001]) == 0"
+  ],
+  "raw": "```python\nassert count_nums([]) == 0\nassert count_nums([-1, 11, -11]) == 1\nassert count_nums([1, 1, 2]) == 3\nassert count_nums([-123, 456, -789]) == 2\nassert count_nums([0, 0, 0]) == 0\nassert count_nums([10, -10, 100, -100]) == 2\nassert count_nums([-1, -2, -3, -4, -5]) == 0\nassert count_nums([12, 34, 56, 78, 90]) == 5\nassert count_nums([-12, -34, -56, -78, -90]) == 0\nassert count_nums([123, 456, 789, 101112]) == 4\nassert count_nums([-123, -456, -789, -101112]) == 0\nassert count_nums([111, 222, 333, 444]) == 4\nassert count_nums([-111, -222, -333, -444]) == 0\nassert count_nums([1, -1, 2, -2, 3, -3]) == 3\nassert count_nums([-1000, 1000, -1001, 1001]) == 0\n```",
+  "prompt_tokens": 247,
+  "completion_tokens": 357
+}

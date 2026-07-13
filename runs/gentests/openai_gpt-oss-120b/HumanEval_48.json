@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/48",
+  "asserts": [
+    "assert is_palindrome('') == True",
+    "assert is_palindrome('a') == True",
+    "assert is_palindrome('aa') == True",
+    "assert is_palindrome('ab') == False",
+    "assert is_palindrome('racecar') == True",
+    "assert is_palindrome('Racecar') == False",
+    "assert is_palindrome('12321') == True",
+    "assert is_palindrome('123321') == True",
+    "assert is_palindrome('123456') == False",
+    "assert is_palindrome('A man, a plan, a canal, Panama') == False",
+    "assert is_palindrome('\ud83d\ude0a\ud83d\ude43\ud83d\ude0a') == True",
+    "assert is_palindrome('\ud83d\ude0a\ud83d\ude43\ud83d\ude22') == False",
+    "assert is_palindrome('   ') == True",
+    "assert is_palindrome('ab ba') == False",
+    "assert is_palindrome('abccba') == True"
+  ],
+  "raw": "```python\nassert is_palindrome('') == True\nassert is_palindrome('a') == True\nassert is_palindrome('aa') == True\nassert is_palindrome('ab') == False\nassert is_palindrome('racecar') == True\nassert is_palindrome('Racecar') == False\nassert is_palindrome('12321') == True\nassert is_palindrome('123321') == True\nassert is_palindrome('123456') == False\nassert is_palindrome('A man, a plan, a canal, Panama') == False\nassert is_palindrome('\ud83d\ude0a\ud83d\ude43\ud83d\ude0a') == True\nassert is_palindrome('\ud83d\ude0a\ud83d\ude43\ud83d\ude22') == False\nassert is_palindrome('   ') == True\nassert is_palindrome('ab ba') == False\nassert is_palindrome('abccba') == True\n```",
+  "prompt_tokens": 249,
+  "completion_tokens": 582
+}

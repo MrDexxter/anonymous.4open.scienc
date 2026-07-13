@@ -1,0 +1,23 @@
+{
+  "task_id": "251",
+  "asserts": [
+    "assert insert_element(['Red', 'Green', 'Black'], 'c') == ['c', 'Red', 'c', 'Green', 'c', 'Black']",
+    "assert insert_element([], 'x') == []",
+    "assert insert_element(['only'], 0) == [0, 'only']",
+    "assert insert_element([1, 2, 3], 9) == [9, 1, 9, 2, 9, 3]",
+    "assert insert_element(['a', 'b'], None) == [None, 'a', None, 'b']",
+    "assert insert_element(['x', 'x', 'y'], 'x') == ['x', 'x', 'x', 'x', 'x', 'y']",
+    "assert insert_element([[1, 2], [3, 4]], 'sep') == ['sep', [1, 2], 'sep', [3, 4]]",
+    "assert insert_element([True, False], True) == [True, True, True, False]",
+    "assert insert_element(['a', 'b'], '') == ['', 'a', '', 'b']",
+    "assert insert_element([(1, 2), (3, 4)], (5, 6)) == [(5, 6), (1, 2), (5, 6), (3, 4)]",
+    "assert insert_element([1, 2, 3], [0]) == [[0], 1, [0], 2, [0], 3]",
+    "assert insert_element([1000, 2000], 999999) == [999999, 1000, 999999, 2000]",
+    "assert insert_element(['key'], {'a': 1}) == [{'a': 1}, 'key']",
+    "assert insert_element([[1], [2]], [9, 9]) == [[9, 9], [1], [9, 9], [2]]",
+    "assert insert_element([0, 1, 2], 0.5) == [0.5, 0, 0.5, 1, 0.5, 2]"
+  ],
+  "raw": "```python\nassert insert_element(['Red', 'Green', 'Black'], 'c') == ['c', 'Red', 'c', 'Green', 'c', 'Black']\nassert insert_element([], 'x') == []\nassert insert_element(['only'], 0) == [0, 'only']\nassert insert_element([1, 2, 3], 9) == [9, 1, 9, 2, 9, 3]\nassert insert_element(['a', 'b'], None) == [None, 'a', None, 'b']\nassert insert_element(['x', 'x', 'y'], 'x') == ['x', 'x', 'x', 'x', 'x', 'y']\nassert insert_element([[1, 2], [3, 4]], 'sep') == ['sep', [1, 2], 'sep', [3, 4]]\nassert insert_element([True, False], True) == [True, True, True, False]\nassert insert_element(['a', 'b'], '') == ['', 'a', '', 'b']\nassert insert_element([(1, 2), (3, 4)], (5, 6)) == [(5, 6), (1, 2), (5, 6), (3, 4)]\nassert insert_element([1, 2, 3], [0]) == [[0], 1, [0], 2, [0], 3]\nassert insert_element([1000, 2000], 999999) == [999999, 1000, 999999, 2000]\nassert insert_element(['key'], {'a': 1}) == [{'a': 1}, 'key']\nassert insert_element([[1], [2]], [9, 9]) == [[9, 9], [1], [9, 9], [2]]\nassert insert_element([0, 1, 2], 0.5) == [0.5, 0, 0.5, 1, 0.5, 2]\n```",
+  "prompt_tokens": 247,
+  "completion_tokens": 1429
+}

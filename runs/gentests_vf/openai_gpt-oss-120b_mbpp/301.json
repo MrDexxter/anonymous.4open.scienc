@@ -1,0 +1,23 @@
+{
+  "task_id": "301",
+  "asserts": [
+    "assert dict_depth({}) == 1",
+    "assert dict_depth({'x': 10, 'y': 'z'}) == 1",
+    "assert dict_depth({'a': {'b': 2}}) == 2",
+    "assert dict_depth({'a': {'b': {'c': 3}}}) == 3",
+    "assert dict_depth({'a': {'b': {}}}) == 3",
+    "assert dict_depth({'a': 1, 'b': {'c': 2, 'd': {'e': 3}}}) == 3",
+    "assert dict_depth({'a': {'b': {'c': {}}}, 'x': {'y': 1}}) == 4",
+    "assert dict_depth({'a': {'b': {'c': {'d': {}}}}}) == 5",
+    "assert dict_depth({'a': {'b': {'c': {'d': {'e': {}}}}}}) == 6",
+    "assert dict_depth({'a': {'b': {'c': {'d': {'e': {'f': {}}}}}}}) == 7",
+    "assert dict_depth({'a': None, 'b': True, 'c': {'d': False}}) == 2",
+    "assert dict_depth({1: {'2': {'3': {}}}}) == 4",
+    "assert dict_depth({'a': {}}) == 2",
+    "assert dict_depth({'a': {}, 'b': {'c': {}}}) == 3",
+    "assert dict_depth({'a': {'b': {'c': {'d': {'e': {'f': {'g': {}}}}}}}}) == 8"
+  ],
+  "raw": "```python\nassert dict_depth({}) == 1\nassert dict_depth({'x': 10, 'y': 'z'}) == 1\nassert dict_depth({'a': {'b': 2}}) == 2\nassert dict_depth({'a': {'b': {'c': 3}}}) == 3\nassert dict_depth({'a': {'b': {}}}) == 3\nassert dict_depth({'a': 1, 'b': {'c': 2, 'd': {'e': 3}}}) == 3\nassert dict_depth({'a': {'b': {'c': {}}}, 'x': {'y': 1}}) == 4\nassert dict_depth({'a': {'b': {'c': {'d': {}}}}}) == 5\nassert dict_depth({'a': {'b': {'c': {'d': {'e': {}}}}}}) == 6\nassert dict_depth({'a': {'b': {'c': {'d': {'e': {'f': {}}}}}}}) == 7\nassert dict_depth({'a': None, 'b': True, 'c': {'d': False}}) == 2\nassert dict_depth({1: {'2': {'3': {}}}}) == 4\nassert dict_depth({'a': {}}) == 2\nassert dict_depth({'a': {}, 'b': {'c': {}}}) == 3\nassert dict_depth({'a': {'b': {'c': {'d': {'e': {'f': {'g': {}}}}}}}}) == 8\n```",
+  "prompt_tokens": 219,
+  "completion_tokens": 1933
+}

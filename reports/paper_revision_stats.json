@@ -1,0 +1,730 @@
+{
+  "condition_ci": {
+    "humaneval::baseline": {
+      "pass_pooled": 0.9120654396728016,
+      "n_instances": 489,
+      "ci95": [
+        0.869120654396728,
+        0.950920245398773
+      ]
+    },
+    "mbpp::baseline": {
+      "pass_pooled": 0.9169909208819714,
+      "n_instances": 771,
+      "ci95": [
+        0.8858625162127107,
+        0.9468223086900129
+      ]
+    },
+    "humaneval::big_model_loop": {
+      "pass_pooled": 0.950920245398773,
+      "n_instances": 489,
+      "ci95": [
+        0.9161554192229039,
+        0.9815950920245399
+      ]
+    },
+    "mbpp::big_model_loop": {
+      "pass_pooled": 0.9351491569390402,
+      "n_instances": 771,
+      "ci95": [
+        0.9053177691309987,
+        0.9623865110246433
+      ]
+    },
+    "humaneval::pipeline::Qwen/Qwen2.5-Coder-3B-Instruct": {
+      "pass_pooled": 0.9304703476482618,
+      "n_instances": 489,
+      "ci95": [
+        0.8957055214723927,
+        0.9611451942740287
+      ]
+    },
+    "mbpp::pipeline::Qwen/Qwen2.5-Coder-3B-Instruct": {
+      "pass_pooled": 0.9221789883268483,
+      "n_instances": 771,
+      "ci95": [
+        0.8910505836575876,
+        0.9507133592736705
+      ]
+    },
+    "mbpp::pipeline::Qwen/Qwen2.5-Coder-7B-Instruct": {
+      "pass_pooled": 0.9390402075226978,
+      "n_instances": 771,
+      "ci95": [
+        0.9118028534370947,
+        0.9636835278858625
+      ]
+    },
+    "humaneval::slm_only": {
+      "pass_pooled": 0.7014314928425358,
+      "n_instances": 489,
+      "ci95": [
+        0.6462167689161554,
+        0.7566462167689162
+      ]
+    },
+    "mbpp::slm_only": {
+      "pass_pooled": 0.6549935149156939,
+      "n_instances": 771,
+      "ci95": [
+        0.6044098573281452,
+        0.7042801556420234
+      ]
+    }
+  },
+  "gates": {
+    "native 3B (MBPP)": {
+      "n": 771,
+      "oracle": 0.6316472114137484,
+      "accept_rate": 0.6731517509727627,
+      "accepts": 519,
+      "accept_precision": 0.9229287090558767,
+      "accept_precision_ci95": [
+        0.89674966807402,
+        0.9428927781276594
+      ],
+      "false_accepts": 40,
+      "false_accept_rate_of_accepts": 0.07707129094412331,
+      "escalations": 252,
+      "escalation_rate": 0.32684824902723736,
+      "false_escalations": 5,
+      "false_escalation_share_of_esc": 0.01984126984126984,
+      "false_escalation_ci95": [
+        0.008503930426446045,
+        0.045598295325738114
+      ],
+      "esc_subset_synth_acc": 0.8531746031746031,
+      "router_acc": 0.9001297016861219,
+      "router_acc_ci95": [
+        0.8769413295853234,
+        0.9193504544386629
+      ],
+      "candidate_raw_precision": 0.9197761194029851,
+      "wasted_synth_dollars_per_run": 0.0006008181216931212
+    },
+    "native 7B (MBPP)": {
+      "n": 771,
+      "oracle": 0.7717250324254216,
+      "accept_rate": 0.8015564202334631,
+      "accepts": 618,
+      "accept_precision": 0.9320388349514563,
+      "accept_precision_ci95": [
+        0.9094088474643572,
+        0.9493307415242213
+      ],
+      "false_accepts": 42,
+      "false_accept_rate_of_accepts": 0.06796116504854369,
+      "escalations": 153,
+      "escalation_rate": 0.19844357976653695,
+      "false_escalations": 16,
+      "false_escalation_share_of_esc": 0.10457516339869281,
+      "false_escalation_ci95": [
+        0.06539990814970786,
+        0.16312109648171647
+      ],
+      "esc_subset_synth_acc": 0.8758169934640523,
+      "router_acc": 0.920881971465629,
+      "router_acc_ci95": [
+        0.8996751271416296,
+        0.937915420397377
+      ],
+      "candidate_raw_precision": 0.934156378600823,
+      "wasted_synth_dollars_per_run": 0.001923750762527233
+    },
+    "native 3B (HumanEval)": {
+      "n": 489,
+      "oracle": 0.8997955010224948,
+      "accept_rate": 0.4233128834355828,
+      "accepts": 207,
+      "accept_precision": 0.855072463768116,
+      "accept_precision_ci95": [
+        0.8006469038814203,
+        0.8965589606159085
+      ],
+      "false_accepts": 30,
+      "false_accept_rate_of_accepts": 0.14492753623188406,
+      "escalations": 282,
+      "escalation_rate": 0.5766871165644172,
+      "false_escalations": 250,
+      "false_escalation_share_of_esc": 0.8865248226950354,
+      "false_escalation_ci95": [
+        0.8441953122809899,
+        0.9184648463523231
+      ],
+      "esc_subset_synth_acc": 0.9290780141843972,
+      "router_acc": 0.8977505112474438,
+      "router_acc_ci95": [
+        0.8677218504561195,
+        0.9215784034185533
+      ],
+      "candidate_raw_precision": 0.6876832844574781,
+      "wasted_synth_dollars_per_run": 0.028151684397163125
+    },
+    "VF 3B (HumanEval)": {
+      "n": 489,
+      "oracle": 0.7177914110429447,
+      "accept_rate": 0.5950920245398773,
+      "accepts": 291,
+      "accept_precision": 0.9690721649484536,
+      "accept_precision_ci95": [
+        0.9422756680146905,
+        0.9836452332421199
+      ],
+      "false_accepts": 9,
+      "false_accept_rate_of_accepts": 0.030927835051546393,
+      "escalations": 198,
+      "escalation_rate": 0.4049079754601227,
+      "false_escalations": 69,
+      "false_escalation_share_of_esc": 0.3484848484848485,
+      "false_escalation_ci95": [
+        0.28556912309314797,
+        0.41716807280700346
+      ],
+      "esc_subset_synth_acc": 0.9040404040404041,
+      "router_acc": 0.9427402862985685,
+      "router_acc_ci95": [
+        0.9184882278257461,
+        0.9600902038650851
+      ],
+      "wasted_synth_dollars_per_run": 0.009625733333333334
+    },
+    "VF 7B (HumanEval)": {
+      "n": 489,
+      "oracle": 0.7995910020449898,
+      "accept_rate": 0.6584867075664622,
+      "accepts": 322,
+      "accept_precision": 0.9596273291925466,
+      "accept_precision_ci95": [
+        0.9321600113599118,
+        0.9762568390361087
+      ],
+      "false_accepts": 13,
+      "false_accept_rate_of_accepts": 0.040372670807453416,
+      "escalations": 167,
+      "escalation_rate": 0.34151329243353784,
+      "false_escalations": 82,
+      "false_escalation_share_of_esc": 0.49101796407185627,
+      "false_escalation_ci95": [
+        0.41625455643288867,
+        0.566185317696129
+      ],
+      "esc_subset_synth_acc": 0.9041916167664671,
+      "router_acc": 0.9406952965235174,
+      "router_acc_ci95": [
+        0.9161259868172595,
+        0.9583943458819281
+      ],
+      "wasted_synth_dollars_per_run": 0.013429600000000002
+    },
+    "VF 3B (MBPP)": {
+      "n": 771,
+      "oracle": 0.6199740596627756,
+      "accept_rate": 0.4396887159533074,
+      "accepts": 339,
+      "accept_precision": 0.9705014749262537,
+      "accept_precision_ci95": [
+        0.9465591178841996,
+        0.9838997295835524
+      ],
+      "false_accepts": 10,
+      "false_accept_rate_of_accepts": 0.029498525073746312,
+      "escalations": 432,
+      "escalation_rate": 0.5603112840466926,
+      "false_escalations": 149,
+      "false_escalation_share_of_esc": 0.3449074074074074,
+      "false_escalation_ci95": [
+        0.30162683862069517,
+        0.39092201398997795
+      ],
+      "esc_subset_synth_acc": 0.8356481481481481,
+      "router_acc": 0.8949416342412452,
+      "router_acc_ci95": [
+        0.8713044574894366,
+        0.9146626356557948
+      ],
+      "wasted_synth_dollars_per_run": 0.014466666666666668
+    },
+    "VF 7B (MBPP)": {
+      "n": 771,
+      "oracle": 0.7535667963683528,
+      "accept_rate": 0.5110246433203631,
+      "accepts": 394,
+      "accept_precision": 0.9771573604060914,
+      "accept_precision_ci95": [
+        0.9571628270257129,
+        0.987936931270051
+      ],
+      "false_accepts": 9,
+      "false_accept_rate_of_accepts": 0.02284263959390863,
+      "escalations": 377,
+      "escalation_rate": 0.4889753566796368,
+      "false_escalations": 196,
+      "false_escalation_share_of_esc": 0.519893899204244,
+      "false_escalation_ci95": [
+        0.4695152291495885,
+        0.5698712244311128
+      ],
+      "esc_subset_synth_acc": 0.8541114058355438,
+      "router_acc": 0.9169909208819714,
+      "router_acc_ci95": [
+        0.8953872996901917,
+        0.9344597296897486
+      ],
+      "wasted_synth_dollars_per_run": 0.0212614
+    }
+  },
+  "boundary": {
+    "A_base_mbpp": 0.9169909208819714,
+    "A_base_humaneval": 0.9120654396728016,
+    "sbar_escalated_synth_acc": 0.8617283950617284,
+    "tau_star_mean": 0.588567853138124,
+    "kappa_accept_over_oracle": 1.0521819405380222,
+    "points": {
+      "HumanEval 3B": {
+        "oracle": 0.8997955010224948,
+        "gate_precision": 0.855072463768116,
+        "raw_candidate_precision": 0.6876832844574781
+      },
+      "MBPP 3B": {
+        "oracle": 0.6316472114137484,
+        "gate_precision": 0.9229287090558767,
+        "raw_candidate_precision": 0.9197761194029851
+      },
+      "MBPP 7B": {
+        "oracle": 0.7717250324254216,
+        "gate_precision": 0.9320388349514563,
+        "raw_candidate_precision": 0.934156378600823
+      }
+    }
+  },
+  "latency": {
+    "humaneval::baseline": {
+      "wall_median_s": 5.051213,
+      "wall_p95_s": 9.198234,
+      "wall_mean_s": 5.520538376278119,
+      "serving_median_s": 4.916215083965905,
+      "serving_p95_s": 9.108876668022774,
+      "serving_mean_s": 5.396922576597002,
+      "public_verify_mean_s": 0.0,
+      "hidden_scoring_mean_s": 0.12361579968111688,
+      "public_verify_share_of_serving": 0.0
+    },
+    "mbpp::baseline": {
+      "wall_median_s": 4.22315,
+      "wall_p95_s": 9.984186,
+      "wall_mean_s": 5.126812132295719,
+      "serving_median_s": 4.11187899986729,
+      "serving_p95_s": 9.869745166083112,
+      "serving_mean_s": 5.016744973861977,
+      "public_verify_mean_s": 0.0,
+      "hidden_scoring_mean_s": 0.11006715843374279,
+      "public_verify_share_of_serving": 0.0
+    },
+    "humaneval::big_model_loop": {
+      "wall_median_s": 107.49932,
+      "wall_p95_s": 164.423288,
+      "wall_mean_s": 112.36855977096114,
+      "serving_median_s": 107.07732904405303,
+      "serving_p95_s": 163.97161187622447,
+      "serving_mean_s": 111.95519546073388,
+      "public_verify_mean_s": 0.15005813049393418,
+      "hidden_scoring_mean_s": 0.41336431022726783,
+      "public_verify_share_of_serving": 0.0013403409272467767
+    },
+    "mbpp::big_model_loop": {
+      "wall_median_s": 97.158238,
+      "wall_p95_s": 163.618907,
+      "wall_mean_s": 104.22224204669261,
+      "serving_median_s": 96.77811008299324,
+      "serving_p95_s": 162.7321943749955,
+      "serving_mean_s": 103.70661362738929,
+      "public_verify_mean_s": 0.3963013060609407,
+      "hidden_scoring_mean_s": 0.5156284193033219,
+      "public_verify_share_of_serving": 0.0038213696523234668
+    },
+    "humaneval::pipeline::Qwen/Qwen2.5-Coder-3B-Instruct": {
+      "wall_median_s": 36.17848,
+      "wall_p95_s": 53.465651,
+      "wall_mean_s": 37.91609241513292,
+      "serving_median_s": 35.36295179102944,
+      "serving_p95_s": 51.59197966594558,
+      "serving_mean_s": 36.89055344929012,
+      "public_verify_mean_s": 0.41124673607065926,
+      "hidden_scoring_mean_s": 1.0255389658428047,
+      "public_verify_share_of_serving": 0.01114775186650318
+    },
+    "mbpp::pipeline::Qwen/Qwen2.5-Coder-3B-Instruct": {
+      "wall_median_s": 6.616331,
+      "wall_p95_s": 12.830874,
+      "wall_mean_s": 7.5930140285343715,
+      "serving_median_s": 6.510514709003106,
+      "serving_p95_s": 12.726899166031904,
+      "serving_mean_s": 7.456915548556212,
+      "public_verify_mean_s": 0.0813561796871148,
+      "hidden_scoring_mean_s": 0.1360984799781592,
+      "public_verify_share_of_serving": 0.010910165088682915
+    },
+    "mbpp::pipeline::Qwen/Qwen2.5-Coder-7B-Instruct": {
+      "wall_median_s": 6.8194,
+      "wall_p95_s": 14.972073,
+      "wall_mean_s": 7.903538255512322,
+      "serving_median_s": 6.729848291990623,
+      "serving_p95_s": 14.815587166938371,
+      "serving_mean_s": 7.759320653532768,
+      "public_verify_mean_s": 0.08855052692386842,
+      "hidden_scoring_mean_s": 0.1442176019795536,
+      "public_verify_share_of_serving": 0.011412149449391801
+    },
+    "humaneval::slm_only": {
+      "wall_median_s": 33.949861,
+      "wall_p95_s": 47.395177,
+      "wall_mean_s": 35.055299944785276,
+      "serving_median_s": 33.178169706002194,
+      "serving_p95_s": 45.92032091600085,
+      "serving_mean_s": 34.11584028593945,
+      "public_verify_mean_s": 0.33559864645285564,
+      "hidden_scoring_mean_s": 0.9394596588458263,
+      "public_verify_share_of_serving": 0.009837032992300933
+    },
+    "mbpp::slm_only": {
+      "wall_median_s": 3.418008,
+      "wall_p95_s": 5.478886,
+      "wall_mean_s": 3.714980575875486,
+      "serving_median_s": 3.320595708976619,
+      "serving_p95_s": 5.330733124960907,
+      "serving_mean_s": 3.556400921965118,
+      "public_verify_mean_s": 0.08186234475715005,
+      "hidden_scoring_mean_s": 0.1585796539103685,
+      "public_verify_share_of_serving": 0.023018311645222597
+    },
+    "_workers_per_run": null
+  },
+  "failure_modes": {
+    "humaneval::big_model_loop": {
+      "problems_with_failures": 13,
+      "mean_distinct_error_types": 1.0,
+      "max_distinct_error_types": 1,
+      "top_error_types": [
+        [
+          "RuntimeError",
+          72
+        ],
+        [
+          "no parseable code",
+          3
+        ],
+        [
+          "BlockingIOError",
+          1
+        ]
+      ]
+    },
+    "mbpp::big_model_loop": {
+      "problems_with_failures": 129,
+      "mean_distinct_error_types": 1.2093023255813953,
+      "max_distinct_error_types": 3,
+      "top_error_types": [
+        [
+          "definition-time crash",
+          103
+        ],
+        [
+          "wrong output (assert)",
+          101
+        ],
+        [
+          "no parseable code",
+          28
+        ],
+        [
+          "RuntimeError",
+          4
+        ],
+        [
+          "TypeError",
+          4
+        ],
+        [
+          "ValueError",
+          2
+        ],
+        [
+          "RecursionError",
+          1
+        ],
+        [
+          "NameError",
+          1
+        ]
+      ]
+    },
+    "humaneval::pipeline::Qwen/Qwen2.5-Coder-3B-Instruct": {
+      "problems_with_failures": 177,
+      "mean_distinct_error_types": 1.4067796610169492,
+      "max_distinct_error_types": 4,
+      "top_error_types": [
+        [
+          "definition-time crash",
+          159
+        ],
+        [
+          "RuntimeError",
+          94
+        ],
+        [
+          "RecursionError",
+          34
+        ],
+        [
+          "NameError",
+          33
+        ],
+        [
+          "TypeError",
+          20
+        ],
+        [
+          "ValueError",
+          8
+        ],
+        [
+          "IndexError",
+          8
+        ],
+        [
+          "KeyError",
+          4
+        ]
+      ]
+    },
+    "mbpp::pipeline::Qwen/Qwen2.5-Coder-3B-Instruct": {
+      "problems_with_failures": 271,
+      "mean_distinct_error_types": 1.018450184501845,
+      "max_distinct_error_types": 2,
+      "top_error_types": [
+        [
+          "definition-time crash",
+          196
+        ],
+        [
+          "wrong output (assert)",
+          67
+        ],
+        [
+          "RuntimeError",
+          7
+        ],
+        [
+          "TypeError",
+          5
+        ],
+        [
+          "NameError",
+          4
+        ],
+        [
+          "IndexError",
+          2
+        ],
+        [
+          "no parseable code",
+          1
+        ],
+        [
+          "ValueError",
+          1
+        ]
+      ]
+    },
+    "mbpp::pipeline::Qwen/Qwen2.5-Coder-7B-Instruct": {
+      "problems_with_failures": 220,
+      "mean_distinct_error_types": 1.0727272727272728,
+      "max_distinct_error_types": 2,
+      "top_error_types": [
+        [
+          "wrong output (assert)",
+          182
+        ],
+        [
+          "definition-time crash",
+          32
+        ],
+        [
+          "TypeError",
+          13
+        ],
+        [
+          "NameError",
+          10
+        ],
+        [
+          "RuntimeError",
+          7
+        ],
+        [
+          "no parseable code",
+          4
+        ],
+        [
+          "IndexError",
+          2
+        ],
+        [
+          "RecursionError",
+          2
+        ]
+      ]
+    },
+    "humaneval::slm_only": {
+      "problems_with_failures": 174,
+      "mean_distinct_error_types": 1.4367816091954022,
+      "max_distinct_error_types": 3,
+      "top_error_types": [
+        [
+          "definition-time crash",
+          156
+        ],
+        [
+          "RuntimeError",
+          93
+        ],
+        [
+          "NameError",
+          37
+        ],
+        [
+          "RecursionError",
+          31
+        ],
+        [
+          "TypeError",
+          23
+        ],
+        [
+          "IndexError",
+          8
+        ],
+        [
+          "MemoryError",
+          7
+        ],
+        [
+          "ValueError",
+          3
+        ]
+      ]
+    },
+    "mbpp::slm_only": {
+      "problems_with_failures": 264,
+      "mean_distinct_error_types": 1.018939393939394,
+      "max_distinct_error_types": 2,
+      "top_error_types": [
+        [
+          "definition-time crash",
+          188
+        ],
+        [
+          "wrong output (assert)",
+          70
+        ],
+        [
+          "RuntimeError",
+          7
+        ],
+        [
+          "TypeError",
+          5
+        ],
+        [
+          "NameError",
+          3
+        ],
+        [
+          "IndexError",
+          1
+        ],
+        [
+          "no parseable code",
+          1
+        ],
+        [
+          "UnboundLocalError",
+          1
+        ]
+      ]
+    }
+  },
+  "writer_asserts": {
+    "3b": {
+      "total_asserts": 2243,
+      "wrong_asserts": 612,
+      "wrong_rate": 0.27284886312973694,
+      "wrong_rate_ci95": [
+        0.2548151131215419,
+        0.2916593691027502
+      ],
+      "router_acc": 0.9223,
+      "router_acc_ci95": [
+        0.8951346349775848,
+        0.9428628067968107
+      ]
+    },
+    "7b": {
+      "total_asserts": 2367,
+      "wrong_asserts": 637,
+      "wrong_rate": 0.26911702577101815,
+      "wrong_rate_ci95": [
+        0.2516347071080155,
+        0.28734756821565016
+      ],
+      "router_acc": 0.9243,
+      "router_acc_ci95": [
+        0.8974459057521111,
+        0.9446096350139281
+      ]
+    },
+    "32b": {
+      "total_asserts": 2463,
+      "wrong_asserts": 428,
+      "wrong_rate": 0.17377182298010557,
+      "wrong_rate_ci95": [
+        0.15931833926327454,
+        0.18924137369113653
+      ],
+      "router_acc": 0.9325,
+      "router_acc_ci95": [
+        0.9067409230412566,
+        0.9515470136913567
+      ]
+    },
+    "oss20b": {
+      "total_asserts": 2337,
+      "wrong_asserts": 152,
+      "wrong_rate": 0.06504065040650407,
+      "wrong_rate_ci95": [
+        0.05573915261197454,
+        0.07576978844580572
+      ],
+      "router_acc": 0.9325,
+      "router_acc_ci95": [
+        0.9067409230412566,
+        0.9515470136913567
+      ]
+    },
+    "oss120b": {
+      "total_asserts": 2391,
+      "wrong_asserts": 136,
+      "wrong_rate": 0.056879966541196154,
+      "wrong_rate_ci95": [
+        0.04828715917839579,
+        0.06689440439557921
+      ],
+      "router_acc": 0.9448,
+      "router_acc_ci95": [
+        0.920857474216433,
+        0.9617790564660418
+      ]
+    }
+  }
+}

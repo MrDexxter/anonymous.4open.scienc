@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/43",
+  "asserts": [
+    "assert pairs_sum_to_zero([]) == False",
+    "assert pairs_sum_to_zero([0]) == False",
+    "assert pairs_sum_to_zero([0, 0]) == True",
+    "assert pairs_sum_to_zero([5, -5]) == True",
+    "assert pairs_sum_to_zero([1, 2, -3, 4, -1]) == True",
+    "assert pairs_sum_to_zero([10, 20, 30]) == False",
+    "assert pairs_sum_to_zero([-2, -4, -6, 2]) == True",
+    "assert pairs_sum_to_zero([1, 1, -1]) == True",
+    "assert pairs_sum_to_zero([7, -3, 3, -7]) == True",
+    "assert pairs_sum_to_zero([1000000, -1000000]) == True",
+    "assert pairs_sum_to_zero([1, 2, 3, -4, 5]) == False",
+    "assert pairs_sum_to_zero([0, 1, -1, 2, -2]) == True",
+    "assert pairs_sum_to_zero([2, 2, 2, -2]) == True",
+    "assert pairs_sum_to_zero([-10, -20, -30, -40]) == False",
+    "assert pairs_sum_to_zero([3, 3, 3, 3]) == False"
+  ],
+  "raw": "```python\nassert pairs_sum_to_zero([]) == False\nassert pairs_sum_to_zero([0]) == False\nassert pairs_sum_to_zero([0, 0]) == True\nassert pairs_sum_to_zero([5, -5]) == True\nassert pairs_sum_to_zero([1, 2, -3, 4, -1]) == True\nassert pairs_sum_to_zero([10, 20, 30]) == False\nassert pairs_sum_to_zero([-2, -4, -6, 2]) == True\nassert pairs_sum_to_zero([1, 1, -1]) == True\nassert pairs_sum_to_zero([7, -3, 3, -7]) == True\nassert pairs_sum_to_zero([1000000, -1000000]) == True\nassert pairs_sum_to_zero([1, 2, 3, -4, 5]) == False\nassert pairs_sum_to_zero([0, 1, -1, 2, -2]) == True\nassert pairs_sum_to_zero([2, 2, 2, -2]) == True\nassert pairs_sum_to_zero([-10, -20, -30, -40]) == False\nassert pairs_sum_to_zero([3, 3, 3, 3]) == False\n```",
+  "prompt_tokens": 337,
+  "completion_tokens": 748
+}

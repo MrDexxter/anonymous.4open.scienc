@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/28",
+  "asserts": [
+    "assert concatenate([]) == ''",
+    "assert concatenate(['hello']) == 'hello'",
+    "assert concatenate(['a', 'b']) == 'ab'",
+    "assert concatenate(['a', 'b', 'c']) == 'abc'",
+    "assert concatenate(['', 'a', '']) == 'a'",
+    "assert concatenate([' ', ' ', ' ']) == '   '",
+    "assert concatenate(['a', ' ', 'b']) == 'a b'",
+    "assert concatenate(['line1\\n', 'line2']) == 'line1\\nline2'",
+    "assert concatenate(['\\t', 'a']) == '\\ta'",
+    "assert concatenate(['\ud83d\ude00', '\ud83d\ude03']) == '\ud83d\ude00\ud83d\ude03'",
+    "assert concatenate(['1', '2', '3']) == '123'",
+    "assert concatenate(['x']*5) == 'xxxxx'",
+    "assert concatenate(['He said \"hi\"', ' and']) == 'He said \"hi\" and'",
+    "assert concatenate(['C:\\\\\\\\', 'path']) == 'C:\\\\path'",
+    "assert concatenate(['a', '\\0', 'b']) == 'a\\0b'"
+  ],
+  "raw": "```python\nassert concatenate([]) == ''\nassert concatenate(['hello']) == 'hello'\nassert concatenate(['a', 'b']) == 'ab'\nassert concatenate(['a', 'b', 'c']) == 'abc'\nassert concatenate(['', 'a', '']) == 'a'\nassert concatenate([' ', ' ', ' ']) == '   '\nassert concatenate(['a', ' ', 'b']) == 'a b'\nassert concatenate(['line1\\n', 'line2']) == 'line1\\nline2'\nassert concatenate(['\\t', 'a']) == '\\ta'\nassert concatenate(['\ud83d\ude00', '\ud83d\ude03']) == '\ud83d\ude00\ud83d\ude03'\nassert concatenate(['1', '2', '3']) == '123'\nassert concatenate(['x']*5) == 'xxxxx'\nassert concatenate(['He said \"hi\"', ' and']) == 'He said \"hi\" and'\nassert concatenate(['C:\\\\\\\\', 'path']) == 'C:\\\\path'\nassert concatenate(['a', '\\0', 'b']) == 'a\\0b'\n```",
+  "prompt_tokens": 231,
+  "completion_tokens": 2840
+}

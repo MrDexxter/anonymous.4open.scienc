@@ -1,0 +1,23 @@
+{
+  "task_id": "16",
+  "asserts": [
+    "assert text_lowercase_underscore(\"aab_cbbbc\") == True",
+    "assert text_lowercase_underscore(\"abc_def\") == True",
+    "assert text_lowercase_underscore(\"a_b_c\") == True",
+    "assert text_lowercase_underscore(\"z\") == False",
+    "assert text_lowercase_underscore(\"_abc\") == False",
+    "assert text_lowercase_underscore(\"abc_\") == False",
+    "assert text_lowercase_underscore(\"ab__cd\") == False",
+    "assert text_lowercase_underscore(\"Abc_def\") == False",
+    "assert text_lowercase_underscore(\"abc_Def\") == False",
+    "assert text_lowercase_underscore(\"abc123_def\") == False",
+    "assert text_lowercase_underscore(\"abc-def\") == False",
+    "assert text_lowercase_underscore(\"\") == False",
+    "assert text_lowercase_underscore(\"abc def\") == False",
+    "assert text_lowercase_underscore(\"\u00e1bc_def\") == False",
+    "assert text_lowercase_underscore(\"abc_def_ghi_jkl\") == True"
+  ],
+  "raw": "```python\nassert text_lowercase_underscore(\"aab_cbbbc\") == True\nassert text_lowercase_underscore(\"abc_def\") == True\nassert text_lowercase_underscore(\"a_b_c\") == True\nassert text_lowercase_underscore(\"z\") == False\nassert text_lowercase_underscore(\"_abc\") == False\nassert text_lowercase_underscore(\"abc_\") == False\nassert text_lowercase_underscore(\"ab__cd\") == False\nassert text_lowercase_underscore(\"Abc_def\") == False\nassert text_lowercase_underscore(\"abc_Def\") == False\nassert text_lowercase_underscore(\"abc123_def\") == False\nassert text_lowercase_underscore(\"abc-def\") == False\nassert text_lowercase_underscore(\"\") == False\nassert text_lowercase_underscore(\"abc def\") == False\nassert text_lowercase_underscore(\"\u00e1bc_def\") == False\nassert text_lowercase_underscore(\"abc_def_ghi_jkl\") == True\n```",
+  "prompt_tokens": 231,
+  "completion_tokens": 776
+}

@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/0",
+  "asserts": [
+    "assert has_close_elements([1.0, 2.0, 3.0], 0.5) == False",
+    "assert has_close_elements([1.0, 2.8, 3.0, 4.0, 5.0, 2.0], 0.3) == True",
+    "assert has_close_elements([10.0, 20.0, 30.0, 40.0], 9.99) == False",
+    "assert has_close_elements([0.1, 0.2, 0.3, 0.4], 0.15) == True",
+    "assert has_close_elements([100.0, 200.0, 300.0], 100.01) == False",
+    "assert has_close_elements([-1.0, -2.0, -3.0], 0.5) == False",
+    "assert has_close_elements([-1.0, -2.8, -3.0, -4.0, -5.0, -2.0], 0.3) == True",
+    "assert has_close_elements([0.0, 0.0, 0.0], 0.01) == True",
+    "assert has_close_elements([1.0], 0.1) == False",
+    "assert has_close_elements([], 0.1) == False",
+    "assert has_close_elements([1.0, 1.0], 0.1) == True",
+    "assert has_close_elements([1.0, 2.0, 3.0, 4.0, 5.0, 6.0], 0.0) == False",
+    "assert has_close_elements([1.0, 2.0, 3.0, 4.0, 5.0, 6.0], 0.5) == False",
+    "assert has_close_elements([1.0, 1.5, 2.0, 2.5, 3.0], 0.5) == True"
+  ],
+  "raw": "```python\nassert has_close_elements([1.0, 2.0, 3.0], 0.5) == False\nassert has_close_elements([1.0, 2.8, 3.0, 4.0, 5.0, 2.0], 0.3) == True\nassert has_close_elements([10.0, 20.0, 30.0, 40.0], 9.99) == False\nassert has_close_elements([0.1, 0.2, 0.3, 0.4], 0.15) == True\nassert has_close_elements([100.0, 200.0, 300.0], 100.01) == False\nassert has_close_elements([-1.0, -2.0, -3.0], 0.5) == False\nassert has_close_elements([-1.0, -2.8, -3.0, -4.0, -5.0, -2.0], 0.3) == True\nassert has_close_elements([0.0, 0.0, 0.0], 0.01) == True\nassert has_close_elements([1.0], 0.1) == False\nassert has_close_elements([], 0.1) == False\nassert has_close_elements([1.0, 1.0], 0.1) == True\nassert has_close_elements([1.0, 2.0, 3.0, 4.0, 5.0, 6.0], 0.0) == False\nassert has_close_elements([1.0, 2.0, 3.0, 4.0, 5.0, 6.0], 0.5) == False\nassert has_close_elements([1.0, 1.5, 2.0, 2.5, 3.0], 0.5) == True\n```",
+  "prompt_tokens": 245,
+  "completion_tokens": 450
+}

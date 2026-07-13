@@ -1,0 +1,23 @@
+{
+  "task_id": "11",
+  "asserts": [
+    "assert remove_Occ(\"hello\", \"l\") == \"heo\"",
+    "assert remove_Occ(\"world\", \"z\") == \"world\"",
+    "assert remove_Occ(\"python\", \"y\") == \"pthon\"",
+    "assert remove_Occ(\"aaaaa\", \"a\") == \"aaa\"",
+    "assert remove_Occ(\"abca\", \"a\") == \"bc\"",
+    "assert remove_Occ(\"banana\", \"a\") == \"bnan\"",
+    "assert remove_Occ(\"xyzx\", \"x\") == \"yz\"",
+    "assert remove_Occ(\"\", \"a\") == \"\"",
+    "assert remove_Occ(\"a\", \"a\") == \"\"",
+    "assert remove_Occ(\"b\", \"a\") == \"b\"",
+    "assert remove_Occ(\"caf\u00e9\u00e9\", \"\u00e9\") == \"caf\"",
+    "assert remove_Occ(\"AaAa\", \"a\") == \"AA\"",
+    "assert remove_Occ(\"a b c a\", \" \") == \"ab ca\"",
+    "assert remove_Occ(\"xxabcxx\", \"x\") == \"xabcx\"",
+    "assert remove_Occ(\"abccba\", \"c\") == \"abba\""
+  ],
+  "raw": "```python\nassert remove_Occ(\"hello\", \"l\") == \"heo\"\nassert remove_Occ(\"world\", \"z\") == \"world\"\nassert remove_Occ(\"python\", \"y\") == \"pthon\"\nassert remove_Occ(\"aaaaa\", \"a\") == \"aaa\"\nassert remove_Occ(\"abca\", \"a\") == \"bc\"\nassert remove_Occ(\"banana\", \"a\") == \"bnan\"\nassert remove_Occ(\"xyzx\", \"x\") == \"yz\"\nassert remove_Occ(\"\", \"a\") == \"\"\nassert remove_Occ(\"a\", \"a\") == \"\"\nassert remove_Occ(\"b\", \"a\") == \"b\"\nassert remove_Occ(\"caf\u00e9\u00e9\", \"\u00e9\") == \"caf\"\nassert remove_Occ(\"AaAa\", \"a\") == \"AA\"\nassert remove_Occ(\"a b c a\", \" \") == \"ab ca\"\nassert remove_Occ(\"xxabcxx\", \"x\") == \"xabcx\"\nassert remove_Occ(\"abccba\", \"c\") == \"abba\"\n```",
+  "prompt_tokens": 218,
+  "completion_tokens": 1736
+}

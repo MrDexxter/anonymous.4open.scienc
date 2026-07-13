@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/23",
+  "asserts": [
+    "assert strlen('') == 0",
+    "assert strlen('a') == 1",
+    "assert strlen('ab') == 2",
+    "assert strlen('abc') == 3",
+    "assert strlen('abcd') == 4",
+    "assert strlen('abcde') == 5",
+    "assert strlen('abcdef') == 6",
+    "assert strlen('hello world') == 11",
+    "assert strlen('1234567890') == 10",
+    "assert strlen('!@#$%^&*()') == 10",
+    "assert strlen(' ') == 1",
+    "assert strlen('\\n') == 1",
+    "assert strlen('    ') == 4",
+    "assert strlen('\\t') == 1",
+    "assert strlen('a\\nb\\tc') == 5"
+  ],
+  "raw": "```python\nassert strlen('') == 0\nassert strlen('a') == 1\nassert strlen('ab') == 2\nassert strlen('abc') == 3\nassert strlen('abcd') == 4\nassert strlen('abcde') == 5\nassert strlen('abcdef') == 6\nassert strlen('hello world') == 11\nassert strlen('1234567890') == 10\nassert strlen('!@#$%^&*()') == 10\nassert strlen(' ') == 1\nassert strlen('\\n') == 1\nassert strlen('    ') == 4\nassert strlen('\\t') == 1\nassert strlen('a\\nb\\tc') == 5\n```",
+  "prompt_tokens": 160,
+  "completion_tokens": 162
+}

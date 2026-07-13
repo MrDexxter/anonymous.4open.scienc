@@ -1,0 +1,34 @@
+{
+  "writer": "openai/gpt-oss-120b",
+  "min_consensus": 1,
+  "router_acc": 0.9447852760736196,
+  "n": 489,
+  "skips": {
+    "good": 355,
+    "bad": 15,
+    "routed": 119
+  },
+  "mcnemar": {
+    "pipeline(always-synth)": {
+      "n_paired": 489,
+      "a_only": 10,
+      "b_only": 3,
+      "net": 7,
+      "p_value": 0.09228515625
+    },
+    "baseline": {
+      "n_paired": 489,
+      "a_only": 25,
+      "b_only": 9,
+      "net": 16,
+      "p_value": 0.00904118549078703
+    },
+    "big_model_loop": {
+      "n_paired": 489,
+      "a_only": 6,
+      "b_only": 9,
+      "net": -3,
+      "p_value": 0.60723876953125
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/29",
+  "asserts": [
+    "assert filter_by_prefix([], 'a') == []",
+    "assert filter_by_prefix(['abc', 'bcd', 'cde', 'array'], 'a') == ['abc', 'array']",
+    "assert filter_by_prefix(['apple', 'apricot', 'banana', 'apartment'], 'ap') == ['apple', 'apricot', 'apartment']",
+    "assert filter_by_prefix(['test', 'testing', 'tested', 'toast'], 'test') == ['test', 'testing', 'tested']",
+    "assert filter_by_prefix(['hello', 'world', 'HELLO'], 'h') == ['hello']",
+    "assert filter_by_prefix(['', 'a', 'ab', 'abc'], '') == ['', 'a', 'ab', 'abc']",
+    "assert filter_by_prefix(['', 'a', 'ab', 'abc'], 'a') == ['a', 'ab', 'abc']",
+    "assert filter_by_prefix(['na\u00efve', 'na\u00efvet\u00e9', 'naive'], 'na\u00ef') == ['na\u00efve', 'na\u00efvet\u00e9']",
+    "assert filter_by_prefix(['foo-bar', 'foobar', 'foo'], 'foo-') == ['foo-bar']",
+    "assert filter_by_prefix(['  leading', 'leading', '  '], '  ') == ['  leading', '  ']",
+    "assert filter_by_prefix(['repeat', 'repeat', 'unique'], 'rep') == ['repeat', 'repeat']",
+    "assert filter_by_prefix(['longprefixstring', 'short'], 'longprefixstring') == ['longprefixstring']",
+    "assert filter_by_prefix(['match', 'mismatch', 'matching', 'matcher'], 'match') == ['match', 'matching', 'matcher']",
+    "assert filter_by_prefix(['123', '0123', 'abc123'], '1') == ['123']",
+    "assert filter_by_prefix(['\ud83d\ude00smile', '\ud83d\ude00', 'smile\ud83d\ude00'], '\ud83d\ude00') == ['\ud83d\ude00smile', '\ud83d\ude00']"
+  ],
+  "raw": "```python\nassert filter_by_prefix([], 'a') == []\nassert filter_by_prefix(['abc', 'bcd', 'cde', 'array'], 'a') == ['abc', 'array']\nassert filter_by_prefix(['apple', 'apricot', 'banana', 'apartment'], 'ap') == ['apple', 'apricot', 'apartment']\nassert filter_by_prefix(['test', 'testing', 'tested', 'toast'], 'test') == ['test', 'testing', 'tested']\nassert filter_by_prefix(['hello', 'world', 'HELLO'], 'h') == ['hello']\nassert filter_by_prefix(['', 'a', 'ab', 'abc'], '') == ['', 'a', 'ab', 'abc']\nassert filter_by_prefix(['', 'a', 'ab', 'abc'], 'a') == ['a', 'ab', 'abc']\nassert filter_by_prefix(['na\u00efve', 'na\u00efvet\u00e9', 'naive'], 'na\u00ef') == ['na\u00efve', 'na\u00efvet\u00e9']\nassert filter_by_prefix(['foo-bar', 'foobar', 'foo'], 'foo-') == ['foo-bar']\nassert filter_by_prefix(['  leading', 'leading', '  '], '  ') == ['  leading', '  ']\nassert filter_by_prefix(['repeat', 'repeat', 'unique'], 'rep') == ['repeat', 'repeat']\nassert filter_by_prefix(['longprefixstring', 'short'], 'longprefixstring') == ['longprefixstring']\nassert filter_by_prefix(['match', 'mismatch', 'matching', 'matcher'], 'match') == ['match', 'matching', 'matcher']\nassert filter_by_prefix(['123', '0123', 'abc123'], '1') == ['123']\nassert filter_by_prefix(['\ud83d\ude00smile', '\ud83d\ude00', 'smile\ud83d\ude00'], '\ud83d\ude00') == ['\ud83d\ude00smile', '\ud83d\ude00']\n```",
+  "prompt_tokens": 265,
+  "completion_tokens": 969
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/158",
+  "asserts": [
+    "assert find_max([\"name\", \"of\", \"string\"]) == \"string\"",
+    "assert find_max([\"name\", \"enam\", \"game\"]) == \"enam\"",
+    "assert find_max([\"aaaaaaa\", \"bb\", \"cc\"]) == \"aaaaaaa\"",
+    "assert find_max([\"apple\", \"banana\", \"cherry\"]) == \"banana\"",
+    "assert find_max([\"hello\", \"world\", \"python\"]) == \"python\"",
+    "assert find_max([\"abc\", \"abcd\", \"abcde\"]) == \"abcde\"",
+    "assert find_max([\"a\", \"b\", \"c\"]) == \"a\"",
+    "assert find_max([\"zzz\", \"yyy\", \"xxx\"]) == \"xxx\"",
+    "assert find_max([]) == \"\"",
+    "assert find_max([\"single\"]) == \"single\"",
+    "assert find_max([\"same\", \"same\", \"same\"]) == \"same\"",
+    "assert find_max([\"unique\", \"unicorn\", \"unity\"]) == \"unique\"",
+    "assert find_max([\"test\", \"sett\", \"tset\"]) == \"sett\"",
+    "assert find_max([\"max\", \"mix\", \"maxi\"]) == \"maxi\"",
+    "assert find_max([\"lexicographical\", \"order\", \"example\"]) == \"lexicographical\""
+  ],
+  "raw": "```python\nassert find_max([\"name\", \"of\", \"string\"]) == \"string\"\nassert find_max([\"name\", \"enam\", \"game\"]) == \"enam\"\nassert find_max([\"aaaaaaa\", \"bb\", \"cc\"]) == \"aaaaaaa\"\nassert find_max([\"apple\", \"banana\", \"cherry\"]) == \"banana\"\nassert find_max([\"hello\", \"world\", \"python\"]) == \"python\"\nassert find_max([\"abc\", \"abcd\", \"abcde\"]) == \"abcde\"\nassert find_max([\"a\", \"b\", \"c\"]) == \"a\"\nassert find_max([\"zzz\", \"yyy\", \"xxx\"]) == \"xxx\"\nassert find_max([]) == \"\"\nassert find_max([\"single\"]) == \"single\"\nassert find_max([\"same\", \"same\", \"same\"]) == \"same\"\nassert find_max([\"unique\", \"unicorn\", \"unity\"]) == \"unique\"\nassert find_max([\"test\", \"sett\", \"tset\"]) == \"sett\"\nassert find_max([\"max\", \"mix\", \"maxi\"]) == \"maxi\"\nassert find_max([\"lexicographical\", \"order\", \"example\"]) == \"lexicographical\"\n```",
+  "prompt_tokens": 239,
+  "completion_tokens": 245
+}

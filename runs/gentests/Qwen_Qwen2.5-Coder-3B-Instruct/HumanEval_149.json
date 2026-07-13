@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/149",
+  "asserts": [
+    "assert sorted_list_sum([\"aa\", \"a\", \"aaa\"]) == [\"aa\"]",
+    "assert sorted_list_sum([\"ab\", \"a\", \"aaa\", \"cd\"]) == [\"ab\", \"cd\"]",
+    "assert sorted_list_sum([\"hello\", \"hi\", \"hey\", \"hola\"]) == [\"hi\", \"hey\", \"hola\"]",
+    "assert sorted_list_sum([\"one\", \"two\", \"three\", \"four\"]) == [\"two\", \"four\", \"one\", \"three\"]",
+    "assert sorted_list_sum([\"same\", \"size\", \"words\"]) == [\"same\", \"size\", \"words\"]",
+    "assert sorted_list_sum([\"a\", \"b\", \"c\", \"d\", \"e\", \"f\"]) == [\"a\", \"b\", \"c\", \"d\", \"e\", \"f\"]",
+    "assert sorted_list_sum([\"odd\", \"even\", \"odd\", \"even\"]) == [\"even\", \"even\"]",
+    "assert sorted_list_sum([\"equal\", \"equal\", \"equal\", \"equal\"]) == [\"equal\", \"equal\", \"equal\", \"equal\"]",
+    "assert sorted_list_sum([\"short\", \"longer\", \"longest\"]) == [\"short\", \"longer\", \"longest\"]",
+    "assert sorted_list_sum([\"same\", \"length\", \"words\", \"here\"]) == [\"here\", \"same\", \"words\"]",
+    "assert sorted_list_sum([\"only\", \"one\", \"word\"]) == [\"only\", \"one\", \"word\"]",
+    "assert sorted_list_sum([]) == []",
+    "assert sorted_list_sum([\"single\"]) == [\"single\"]",
+    "assert sorted_list_sum([\"\", \"double\", \"triple\"]) == [\"double\", \"triple\"]"
+  ],
+  "raw": "```python\nassert sorted_list_sum([\"aa\", \"a\", \"aaa\"]) == [\"aa\"]\nassert sorted_list_sum([\"ab\", \"a\", \"aaa\", \"cd\"]) == [\"ab\", \"cd\"]\nassert sorted_list_sum([\"hello\", \"hi\", \"hey\", \"hola\"]) == [\"hi\", \"hey\", \"hola\"]\nassert sorted_list_sum([\"one\", \"two\", \"three\", \"four\"]) == [\"two\", \"four\", \"one\", \"three\"]\nassert sorted_list_sum([\"same\", \"size\", \"words\"]) == [\"same\", \"size\", \"words\"]\nassert sorted_list_sum([\"a\", \"b\", \"c\", \"d\", \"e\", \"f\"]) == [\"a\", \"b\", \"c\", \"d\", \"e\", \"f\"]\nassert sorted_list_sum([\"odd\", \"even\", \"odd\", \"even\"]) == [\"even\", \"even\"]\nassert sorted_list_sum([\"equal\", \"equal\", \"equal\", \"equal\"]) == [\"equal\", \"equal\", \"equal\", \"equal\"]\nassert sorted_list_sum([\"short\", \"longer\", \"longest\"]) == [\"short\", \"longer\", \"longest\"]\nassert sorted_list_sum([\"same\", \"length\", \"words\", \"here\"]) == [\"here\", \"same\", \"words\"]\nassert sorted_list_sum([\"only\", \"one\", \"word\"]) == [\"only\", \"one\", \"word\"]\nassert sorted_list_sum([]) == []\nassert sorted_list_sum([\"single\"]) == [\"single\"]\nassert sorted_list_sum([\"\", \"double\", \"triple\"]) == [\"double\", \"triple\"]\n```",
+  "prompt_tokens": 308,
+  "completion_tokens": 334
+}

@@ -1,0 +1,22 @@
+{
+  "task_id": "115",
+  "asserts": [
+    "assert empty_dit([{}, {}, {}]) == True",
+    "assert empty_dit([]) == True",
+    "assert empty_dit([{'a': 1}]) == False",
+    "assert empty_dit([{}, {'b': 2}, {}]) == False",
+    "assert empty_dit([{'a': []}, {}]) == False",
+    "assert empty_dit([{}, {}, {'c': None}]) == False",
+    "assert empty_dit([{'x': {}}, {}]) == False",
+    "assert empty_dit([{}, {}, {}, {}]) == True",
+    "assert empty_dit([{'a': 1}, {'b': 2}]) == False",
+    "assert empty_dit([{}, {}, {'a': 1, 'b': 2}]) == False",
+    "assert empty_dit([{'a': {}}]) == False",
+    "assert empty_dit([{}, {}, {}, {'': ''}]) == False",
+    "assert empty_dit([{'a': 0}]) == False",
+    "assert empty_dit([{}, {'a': []}, {}, {'b': {}}]) == False"
+  ],
+  "raw": "```python\nassert empty_dit([{}, {}, {}]) == True\nassert empty_dit([]) == True\nassert empty_dit([{'a': 1}]) == False\nassert empty_dit([{}, {'b': 2}, {}]) == False\nassert empty_dit([{'a': []}, {}]) == False\nassert empty_dit([{}, {}, {'c': None}]) == False\nassert empty_dit([{'x': {}}, {}]) == False\nassert empty_dit([{}, {}, {}, {}]) == True\nassert empty_dit([{'a': 1}, {'b': 2}]) == False\nassert empty_dit([{}, {}, {'a': 1, 'b': 2}]) == False\nassert empty_dit([{'a': {}}]) == False\nassert empty_dit([{}, {}, {}, {'': ''}]) == False\nassert empty_dit([{'a': 0}]) == False\nassert empty_dit([{}, {}, {}, {}]) == True\nassert empty_dit([{}, {'a': []}, {}, {'b': {}}]) == False\n```",
+  "prompt_tokens": 215,
+  "completion_tokens": 778
+}

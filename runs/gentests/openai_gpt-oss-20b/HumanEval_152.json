@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/152",
+  "asserts": [
+    "assert compare([5,10,15], [5,10,15]) == [0,0,0]",
+    "assert compare([1,2,3], [4,5,6]) == [3,3,3]",
+    "assert compare([0,5,0,0,0,4], [4,1,1,0,0,-2]) == [4,4,1,0,0,6]",
+    "assert compare([1,2,3,4,5,1], [1,2,3,4,2,-2]) == [0,0,0,0,3,3]",
+    "assert compare([], []) == []",
+    "assert compare([42], [42]) == [0]",
+    "assert compare([10], [0]) == [10]",
+    "assert compare([-5,-10,-15], [-5,-20,-15]) == [0,10,0]",
+    "assert compare([3,-4,7], [3,-6,7]) == [0,2,0]",
+    "assert compare([1000000, -1000000], [999999, -999999]) == [1,1]",
+    "assert compare([7,7,7], [7,8,6]) == [0,1,1]",
+    "assert compare([0,0,0], [1,2,3]) == [1,2,3]",
+    "assert compare([0,5,0], [0,0,5]) == [0,5,5]",
+    "assert compare([2,4,6], [5,7,9]) == [3,3,3]"
+  ],
+  "raw": "```python\nassert compare([5,10,15], [5,10,15]) == [0,0,0]\nassert compare([1,2,3], [4,5,6]) == [3,3,3]\nassert compare([0,5,0,0,0,4], [4,1,1,0,0,-2]) == [4,4,1,0,0,6]\nassert compare([1,2,3,4,5,1], [1,2,3,4,2,-2]) == [0,0,0,0,3,3]\nassert compare([], []) == []\nassert compare([42], [42]) == [0]\nassert compare([10], [0]) == [10]\nassert compare([-5,-10,-15], [-5,-20,-15]) == [0,10,0]\nassert compare([3,-4,7], [3,-6,7]) == [0,2,0]\nassert compare([1000000, -1000000], [999999, -999999]) == [1,1]\nassert compare([7,7,7], [7,8,6]) == [0,1,1]\nassert compare([0,0,0], [1,2,3]) == [1,2,3]\nassert compare([0,5,0], [0,0,5]) == [0,5,5]\nassert compare([2,4,6], [5,7,9]) == [3,3,3]\n```",
+  "prompt_tokens": 404,
+  "completion_tokens": 998
+}

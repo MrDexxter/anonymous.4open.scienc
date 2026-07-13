@@ -1,0 +1,23 @@
+{
+  "task_id": "294",
+  "asserts": [
+    "assert max_val([1, 2, 3]) == 3",
+    "assert max_val([10, -5, 0]) == 10",
+    "assert max_val([3.5, 2.2, 4.8]) == 4.8",
+    "assert max_val([5, 2.5, 3]) == 5",
+    "assert max_val(['a', 'b', 'c']) == None",
+    "assert max_val([]) == None",
+    "assert max_val([100, '100', 99]) == 100",
+    "assert max_val([-10, -20, -5]) == -5",
+    "assert max_val([float('inf'), 1000]) == float('inf')",
+    "assert max_val([float('-inf'), -999]) == -999",
+    "assert max_val([2**30, 2**31, 2**29]) == 2**31",
+    "assert max_val([3, 3.0, 3.0001]) == 3.0001",
+    "assert max_val(['Python', 3, 2, 4, 5, 'version']) == 5",
+    "assert max_val([{'a':1}, [1,2], (3,4), 7]) == 7",
+    "assert max_val([0.0, -0.1, 0]) == 0.0"
+  ],
+  "raw": "```python\nassert max_val([1, 2, 3]) == 3\nassert max_val([10, -5, 0]) == 10\nassert max_val([3.5, 2.2, 4.8]) == 4.8\nassert max_val([5, 2.5, 3]) == 5\nassert max_val(['a', 'b', 'c']) == None\nassert max_val([]) == None\nassert max_val([100, '100', 99]) == 100\nassert max_val([-10, -20, -5]) == -5\nassert max_val([float('inf'), 1000]) == float('inf')\nassert max_val([float('-inf'), -999]) == -999\nassert max_val([2**30, 2**31, 2**29]) == 2**31\nassert max_val([3, 3.0, 3.0001]) == 3.0001\nassert max_val(['Python', 3, 2, 4, 5, 'version']) == 5\nassert max_val([{'a':1}, [1,2], (3,4), 7]) == 7\nassert max_val([0.0, -0.1, 0]) == 0.0\n```",
+  "prompt_tokens": 223,
+  "completion_tokens": 1410
+}

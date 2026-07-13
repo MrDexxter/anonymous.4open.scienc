@@ -1,0 +1,12 @@
+{
+  "task_id": "HumanEval/113",
+  "asserts": [
+    "assert odd_count(['1234567']) == [\"the number of odd elements 4n the str4ng 4 of the 4nput.\"]",
+    "assert odd_count(['0', '2', '4', '6', '8']) == [\"the number of odd elements 0n the str0ng 0 of the 0nput.\"]",
+    "assert odd_count(['13579']) == [\"the number of odd elements 5n the str5ng 5 of the 5nput.\"]",
+    "assert odd_count(['']) == [\"the number of odd elements 0n the str0ng 0 of the 0nput.\"]"
+  ],
+  "raw": "```python\nassert odd_count(['1234567']) == [\"the number of odd elements 4n the str4ng 4 of the 4nput.\"]\nassert odd_count(['3',\"11111111\"]) == [\"the number of odd elements 1n the str1ng 1 of the 1nput.\",\n                                         \"the number of odd elements 8n the str8ng 8 of the 8nput.\"]\nassert odd_count(['123', '456', '789']) == [\"the number of odd elements 2n the str2ng 2 of the 2nput.\",\n                                            \"the number of odd elements 1n the str1ng 1 of the 1nput.\",\n                                            \"the number of odd elements 3n the str3ng 3 of the 3nput.\"]\nassert odd_count(['0', '2', '4', '6', '8']) == [\"the number of odd elements 0n the str0ng 0 of the 0nput.\"]\nassert odd_count(['13579']) == [\"the number of odd elements 5n the str5ng 5 of the 5nput.\"]\nassert odd_count(['']) == [\"the number of odd elements 0n the str0ng 0 of the 0nput.\"]\nassert odd_count(['111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+  "prompt_tokens": 301,
+  "completion_tokens": 1024
+}

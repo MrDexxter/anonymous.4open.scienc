@@ -1,0 +1,23 @@
+{
+  "task_id": "232",
+  "asserts": [
+    "assert set(larg_nnum([10, 20, 50, 70, 90, 20, 50, 40, 60, 80, 100], 2)) == set([100, 90])",
+    "assert set(larg_nnum([3, 1, 4, 1, 5, 9, 2], 1)) == set([9])",
+    "assert set(larg_nnum([7, 7, 3, 5, 5], 5)) == set([7, 7, 3, 5, 5])",
+    "assert set(larg_nnum([1, 2, 3], 0)) == set()",
+    "assert set(larg_nnum([-10, -20, -5, -15, -30], 3)) == set([-5, -10, -15])",
+    "assert set(larg_nnum([8, 6, 8, 2, 8, 4], 2)) == set([8, 8])",
+    "assert set(larg_nnum([1.5, 3.2, 2.8, 4.0, 0.9], 3)) == set([4.0, 3.2, 2.8])",
+    "assert set(larg_nnum([2, 5.5, 3, 5.5, 1], 2)) == set([5.5, 5.5])",
+    "assert set(larg_nnum([42, 42, 42, 42], 2)) == set([42, 42])",
+    "assert set(larg_nnum([12, 4, 7, 9, 3, 15, 6], 3)) == set([15, 12, 9])",
+    "assert set(larg_nnum([10**12, 10**15, 10**9, 10**14], 2)) == set([10**15, 10**14])",
+    "assert set(larg_nnum([99], 1)) == set([99])",
+    "assert set(larg_nnum([99], 0)) == set()",
+    "assert set(larg_nnum([\"apple\", \"orange\", \"banana\", \"pear\"], 2)) == set([\"pear\", \"orange\"])",
+    "assert set(larg_nnum([-3, 7, -1, 5, 2, -8, 4], 4)) == set([7, 5, 4, 2])"
+  ],
+  "raw": "```python\n# Basic example from the prompt\nassert set(larg_nnum([10, 20, 50, 70, 90, 20, 50, 40, 60, 80, 100], 2)) == set([100, 90])\n\n# Single largest element\nassert set(larg_nnum([3, 1, 4, 1, 5, 9, 2], 1)) == set([9])\n\n# n equals the length of the list (duplicates preserved)\nassert set(larg_nnum([7, 7, 3, 5, 5], 5)) == set([7, 7, 3, 5, 5])\n\n# n = 0 should return an empty list\nassert set(larg_nnum([1, 2, 3], 0)) == set()\n\n# List with negative numbers\nassert set(larg_nnum([-10, -20, -5, -15, -30], 3)) == set([-5, -10, -15])\n\n# Multiple occurrences of the maximum value\nassert set(larg_nnum([8, 6, 8, 2, 8, 4], 2)) == set([8, 8])\n\n# List containing floats\nassert set(larg_nnum([1.5, 3.2, 2.8, 4.0, 0.9], 3)) == set([4.0, 3.2, 2.8])\n\n# Mixed ints and floats\nassert set(larg_nnum([2, 5.5, 3, 5.5, 1], 2)) == set([5.5, 5.5])\n\n# All elements are identical\nassert set(larg_nnum([42, 42, 42, 42], 2)) == set([42, 42])\n\n# Unsorted list, n = 3\nassert set(larg_nnum([12, 4, 7, 9, 3, 15, 6], 3)) == set([15, 12, 9])\n\n# Very large numbers\nassert set(larg_nnum([10**12, 10**15, 10**9, 10**14], 2)) == set([10**15, 10**14])\n\n# Single\u2011element list, n = 1\nassert set(larg_nnum([99], 1)) == set([99])\n\n# Single\u2011element list, n = 0\nassert set(larg_nnum([99], 0)) == set()\n\n# List of strings (lexicographic order)\nassert set(larg_nnum([\"apple\", \"orange\", \"banana\", \"pear\"], 2)) == set([\"pear\", \"orange\"])\n\n# List with both positive and negative numbers, n = 4\nassert set(larg_nnum([-3, 7, -1, 5, 2, -8, 4], 4)) == set([7, 5, 4, 2])\n```",
+  "prompt_tokens": 256,
+  "completion_tokens": 1346
+}

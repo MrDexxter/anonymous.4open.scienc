@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/103",
+  "asserts": [
+    "assert rounded_avg(1, 5) == \"0b11\"",
+    "assert rounded_avg(7, 5) == -1",
+    "assert rounded_avg(10, 20) == \"0b1111\"",
+    "assert rounded_avg(20, 33) == \"0b11010\"",
+    "assert rounded_avg(1, 1) == \"0b1\"",
+    "assert rounded_avg(2, 2) == \"0b10\"",
+    "assert rounded_avg(1, 2) == \"0b10\"",
+    "assert rounded_avg(2, 3) == \"0b10\"",
+    "assert rounded_avg(3, 4) == \"0b100\"",
+    "assert rounded_avg(3, 5) == \"0b100\"",
+    "assert rounded_avg(1, 10) == \"0b110\"",
+    "assert rounded_avg(1000000, 1000000) == \"0b11110100001001000000\"",
+    "assert rounded_avg(999999, 1000001) == \"0b11110100001001000000\"",
+    "assert rounded_avg(1, 1000000) == \"0b111101000010010000\"",
+    "assert rounded_avg(4, 7) == \"0b110\""
+  ],
+  "raw": "```python\nassert rounded_avg(1, 5) == \"0b11\"\nassert rounded_avg(7, 5) == -1\nassert rounded_avg(10, 20) == \"0b1111\"\nassert rounded_avg(20, 33) == \"0b11010\"\nassert rounded_avg(1, 1) == \"0b1\"\nassert rounded_avg(2, 2) == \"0b10\"\nassert rounded_avg(1, 2) == \"0b10\"\nassert rounded_avg(2, 3) == \"0b10\"\nassert rounded_avg(3, 4) == \"0b100\"\nassert rounded_avg(3, 5) == \"0b100\"\nassert rounded_avg(1, 10) == \"0b110\"\nassert rounded_avg(1000000, 1000000) == \"0b11110100001001000000\"\nassert rounded_avg(999999, 1000001) == \"0b11110100001001000000\"\nassert rounded_avg(1, 1000000) == \"0b111101000010010000\"\nassert rounded_avg(4, 7) == \"0b110\"\n```",
+  "prompt_tokens": 316,
+  "completion_tokens": 3208
+}

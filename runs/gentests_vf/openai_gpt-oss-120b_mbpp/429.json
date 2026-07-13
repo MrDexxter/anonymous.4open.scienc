@@ -1,0 +1,23 @@
+{
+  "task_id": "429",
+  "asserts": [
+    "assert and_tuples((10, 4, 6, 9), (5, 2, 3, 3)) == (0, 0, 2, 1)",
+    "assert and_tuples((0, 0, 0), (0, 0, 0)) == (0, 0, 0)",
+    "assert and_tuples((0, 1, 2), (3, 0, 5)) == (0, 0, 0)",
+    "assert and_tuples((1, 1, 1), (1, 1, 1)) == (1, 1, 1)",
+    "assert and_tuples((15, 8, 7), (1, 2, 3)) == (1, 0, 3)",
+    "assert and_tuples((-1, -2, -3), (1, 2, 3)) == (1, 2, 1)",
+    "assert and_tuples((1024, 2048, 4096), (512, 2048, 8192)) == (0, 2048, 0)",
+    "assert and_tuples((7,), (3,)) == (3,)",
+    "assert and_tuples((), ()) == ()",
+    "assert and_tuples((True, False, True), (False, True, True)) == (0, 0, 1)",
+    "assert and_tuples((255, 0b101010, 0b1111), (0b11110000, 0b010101, 0b0011)) == (240, 0, 3)",
+    "assert and_tuples((-5, 0, 6), (2, -1, -8)) == (2, 0, 0)",
+    "assert and_tuples((-1024, -2048), (1024, 2048)) == (0, 0)",
+    "assert and_tuples((1, 2**30, 2**31 - 1), (2**30 - 1, 2**30, 0)) == (1, 1073741824, 0)",
+    "assert and_tuples((123456789, 987654321), (111111111, 222222222)) == (105475225, 164416256)"
+  ],
+  "raw": "```python\nassert and_tuples((10, 4, 6, 9), (5, 2, 3, 3)) == (0, 0, 2, 1)\nassert and_tuples((0, 0, 0), (0, 0, 0)) == (0, 0, 0)\nassert and_tuples((0, 1, 2), (3, 0, 5)) == (0, 0, 0)\nassert and_tuples((1, 1, 1), (1, 1, 1)) == (1, 1, 1)\nassert and_tuples((15, 8, 7), (1, 2, 3)) == (1, 0, 3)\nassert and_tuples((-1, -2, -3), (1, 2, 3)) == (1, 2, 1)\nassert and_tuples((1024, 2048, 4096), (512, 2048, 8192)) == (0, 2048, 0)\nassert and_tuples((7,), (3,)) == (3,)\nassert and_tuples((), ()) == ()\nassert and_tuples((True, False, True), (False, True, True)) == (0, 0, 1)\nassert and_tuples((255, 0b101010, 0b1111), (0b11110000, 0b010101, 0b0011)) == (240, 0, 3)\nassert and_tuples((-5, 0, 6), (2, -1, -8)) == (2, 0, 0)\nassert and_tuples((-1024, -2048), (1024, 2048)) == (0, 0)\nassert and_tuples((1, 2**30, 2**31 - 1), (2**30 - 1, 2**30, 0)) == (1, 1073741824, 0)\nassert and_tuples((123456789, 987654321), (111111111, 222222222)) == (105475225, 164416256)\n```",
+  "prompt_tokens": 244,
+  "completion_tokens": 1990
+}

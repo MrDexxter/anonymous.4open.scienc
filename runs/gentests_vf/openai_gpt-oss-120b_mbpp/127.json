@@ -1,0 +1,23 @@
+{
+  "task_id": "127",
+  "asserts": [
+    "assert multiply_int(10, 20) == 200",
+    "assert multiply_int(0, 5) == 0",
+    "assert multiply_int(-3, 7) == -21",
+    "assert multiply_int(-4, -6) == 24",
+    "assert multiply_int(1, -1) == -1",
+    "assert multiply_int(123456789, 0) == 0",
+    "assert multiply_int(99999999, 2) == 199999998",
+    "assert multiply_int(-1, -1) == 1",
+    "assert multiply_int(7, 1) == 7",
+    "assert multiply_int(-15, 0) == 0",
+    "assert multiply_int(1024, 32) == 32768",
+    "assert multiply_int(12345, 6789) == 83810205",
+    "assert multiply_int(-12345, 6789) == -83810205",
+    "assert multiply_int(10**12, 3) == 3000000000000",
+    "assert multiply_int(-10**6, -10**6) == 1000000000000"
+  ],
+  "raw": "```python\nassert multiply_int(10, 20) == 200\nassert multiply_int(0, 5) == 0\nassert multiply_int(-3, 7) == -21\nassert multiply_int(-4, -6) == 24\nassert multiply_int(1, -1) == -1\nassert multiply_int(123456789, 0) == 0\nassert multiply_int(99999999, 2) == 199999998\nassert multiply_int(-1, -1) == 1\nassert multiply_int(7, 1) == 7\nassert multiply_int(-15, 0) == 0\nassert multiply_int(1024, 32) == 32768\nassert multiply_int(12345, 6789) == 83810205\nassert multiply_int(-12345, 6789) == -83810205\nassert multiply_int(10**12, 3) == 3000000000000\nassert multiply_int(-10**6, -10**6) == 1000000000000\n```",
+  "prompt_tokens": 203,
+  "completion_tokens": 818
+}

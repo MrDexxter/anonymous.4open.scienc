@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/149",
+  "asserts": [
+    "assert sorted_list_sum([]) == []",
+    "assert sorted_list_sum([\"a\", \"b\", \"c\"]) == []",
+    "assert sorted_list_sum([\"aa\", \"bb\", \"cc\"]) == [\"aa\", \"bb\", \"cc\"]",
+    "assert sorted_list_sum([\"abcd\", \"ef\", \"ghij\", \"k\"]) == [\"ef\", \"abcd\", \"ghij\"]",
+    "assert sorted_list_sum([\"test\", \"code\", \"python\", \"java\"]) == [\"code\", \"java\", \"test\", \"python\"]",
+    "assert sorted_list_sum([\"hello\", \"world\", \"hi\", \"bye\"]) == [\"hi\"]",
+    "assert sorted_list_sum([\"aa\", \"a\", \"aaa\", \"bbbb\", \"cc\"]) == [\"aa\", \"cc\", \"bbbb\"]",
+    "assert sorted_list_sum([\"aa\", \"aa\", \"bb\", \"bb\", \"c\"]) == [\"aa\", \"aa\", \"bb\", \"bb\"]",
+    "assert sorted_list_sum([\"Ab\", \"aB\", \"AB\", \"ab\", \"cd\"]) == [\"AB\", \"Ab\", \"aB\", \"ab\", \"cd\"]",
+    "assert sorted_list_sum([\"a b\", \"ab\", \"abc d\", \"ef\"]) == [\"ab\", \"ef\"]",
+    "assert sorted_list_sum([\"abcdefgh\", \"ijklmnop\", \"qr\", \"stuv\"]) == [\"qr\", \"stuv\", \"abcdefgh\", \"ijklmnop\"]",
+    "assert sorted_list_sum([\"one\", \"three\", \"seven\"]) == []",
+    "assert sorted_list_sum([\"hello!\"]) == [\"hello!\"]",
+    "assert sorted_list_sum([\"hi!\"]) == []",
+    "assert sorted_list_sum([\"12\", \"1234\", \"567\", \"89\"]) == [\"12\", \"89\", \"1234\"]"
+  ],
+  "raw": "```python\nassert sorted_list_sum([]) == []\n\nassert sorted_list_sum([\"a\", \"b\", \"c\"]) == []\n\nassert sorted_list_sum([\"aa\", \"bb\", \"cc\"]) == [\"aa\", \"bb\", \"cc\"]\n\nassert sorted_list_sum([\"abcd\", \"ef\", \"ghij\", \"k\"]) == [\"ef\", \"abcd\", \"ghij\"]\n\nassert sorted_list_sum([\"test\", \"code\", \"python\", \"java\"]) == [\"code\", \"java\", \"test\", \"python\"]\n\nassert sorted_list_sum([\"hello\", \"world\", \"hi\", \"bye\"]) == [\"hi\"]\n\nassert sorted_list_sum([\"aa\", \"a\", \"aaa\", \"bbbb\", \"cc\"]) == [\"aa\", \"cc\", \"bbbb\"]\n\nassert sorted_list_sum([\"aa\", \"aa\", \"bb\", \"bb\", \"c\"]) == [\"aa\", \"aa\", \"bb\", \"bb\"]\n\nassert sorted_list_sum([\"Ab\", \"aB\", \"AB\", \"ab\", \"cd\"]) == [\"AB\", \"Ab\", \"aB\", \"ab\", \"cd\"]\n\nassert sorted_list_sum([\"a b\", \"ab\", \"abc d\", \"ef\"]) == [\"ab\", \"ef\"]\n\nassert sorted_list_sum([\"abcdefgh\", \"ijklmnop\", \"qr\", \"stuv\"]) == [\"qr\", \"stuv\", \"abcdefgh\", \"ijklmnop\"]\n\nassert sorted_list_sum([\"one\", \"three\", \"seven\"]) == []\n\nassert sorted_list_sum([\"hello!\"]) == [\"hello!\"]\n\nassert sorted_list_sum([\"hi!\"]) == []\n\nassert sorted_list_sum([\"12\", \"1234\", \"567\", \"89\"]) == [\"12\", \"89\", \"1234\"]\n```",
+  "prompt_tokens": 365,
+  "completion_tokens": 1254
+}

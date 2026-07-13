@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/149",
+  "asserts": [
+    "assert sorted_list_sum([\"hello\", \"world\", \"hi\", \"code\"]) == [\"hi\", \"code\", \"world\"]",
+    "assert sorted_list_sum([\"apple\", \"pear\", \"banana\", \"kiwi\"]) == [\"pear\", \"kiwi\", \"apple\", \"banana\"]",
+    "assert sorted_list_sum([\"one\", \"two\", \"three\", \"four\", \"five\"]) == [\"four\", \"five\", \"three\"]",
+    "assert sorted_list_sum([\"cat\", \"dog\", \"bird\", \"fish\", \"ant\"]) == [\"ant\", \"dog\", \"bird\", \"fish\"]",
+    "assert sorted_list_sum([\"sun\", \"moon\", \"star\", \"comet\", \"planet\"]) == [\"moon\", \"star\", \"comet\", \"planet\"]",
+    "assert sorted_list_sum([\"red\", \"blue\", \"green\", \"yellow\", \"purple\"]) == [\"red\", \"blue\", \"green\", \"yellow\", \"purple\"]",
+    "assert sorted_list_sum([\"big\", \"small\", \"tiny\", \"huge\", \"enormous\"]) == [\"tiny\", \"small\", \"big\", \"huge\", \"enormous\"]",
+    "assert sorted_list_sum([\"short\", \"longer\", \"longest\", \"medium\"]) == [\"short\", \"medium\", \"longer\", \"longest\"]",
+    "assert sorted_list_sum([\"alpha\", \"beta\", \"gamma\", \"delta\", \"epsilon\"]) == [\"beta\", \"delta\", \"alpha\", \"gamma\", \"epsilon\"]",
+    "assert sorted_list_sum([\"odd\", \"even\", \"one\", \"two\", \"three\"]) == [\"even\", \"one\", \"two\", \"three\"]",
+    "assert sorted_list_sum([\"one\", \"two\", \"three\", \"four\", \"five\", \"six\"]) == [\"one\", \"two\", \"four\", \"five\", \"six\"]",
+    "assert sorted_list_sum([\"a\", \"ab\", \"abc\", \"abcd\", \"abcde\"]) == [\"ab\", \"abcd\"]",
+    "assert sorted_list_sum([\"it\", \"is\", \"a\", \"nice\", \"day\"]) == [\"it\", \"is\", \"day\", \"nice\"]",
+    "assert sorted_list_sum([\"do\", \"or\", \"do\", \"not\"]) == [\"do\", \"do\", \"not\", \"or\"]"
+  ],
+  "raw": "```python\nassert sorted_list_sum([\"hello\", \"world\", \"hi\", \"code\"]) == [\"hi\", \"code\", \"world\"]\nassert sorted_list_sum([\"apple\", \"pear\", \"banana\", \"kiwi\"]) == [\"pear\", \"kiwi\", \"apple\", \"banana\"]\nassert sorted_list_sum([\"one\", \"two\", \"three\", \"four\", \"five\"]) == [\"four\", \"five\", \"three\"]\nassert sorted_list_sum([\"cat\", \"dog\", \"bird\", \"fish\", \"ant\"]) == [\"ant\", \"dog\", \"bird\", \"fish\"]\nassert sorted_list_sum([\"sun\", \"moon\", \"star\", \"comet\", \"planet\"]) == [\"moon\", \"star\", \"comet\", \"planet\"]\nassert sorted_list_sum([\"red\", \"blue\", \"green\", \"yellow\", \"purple\"]) == [\"red\", \"blue\", \"green\", \"yellow\", \"purple\"]\nassert sorted_list_sum([\"big\", \"small\", \"tiny\", \"huge\", \"enormous\"]) == [\"tiny\", \"small\", \"big\", \"huge\", \"enormous\"]\nassert sorted_list_sum([\"short\", \"longer\", \"longest\", \"medium\"]) == [\"short\", \"medium\", \"longer\", \"longest\"]\nassert sorted_list_sum([\"alpha\", \"beta\", \"gamma\", \"delta\", \"epsilon\"]) == [\"beta\", \"delta\", \"alpha\", \"gamma\", \"epsilon\"]\nassert sorted_list_sum([\"odd\", \"even\", \"one\", \"two\", \"three\"]) == [\"even\", \"one\", \"two\", \"three\"]\nassert sorted_list_sum([\"one\", \"two\", \"three\", \"four\", \"five\", \"six\"]) == [\"one\", \"two\", \"four\", \"five\", \"six\"]\nassert sorted_list_sum([\"a\", \"ab\", \"abc\", \"abcd\", \"abcde\"]) == [\"ab\", \"abcd\"]\nassert sorted_list_sum([\"it\", \"is\", \"a\", \"nice\", \"day\"]) == [\"it\", \"is\", \"day\", \"nice\"]\nassert sorted_list_sum([\"do\", \"or\", \"do\", \"not\"]) == [\"do\", \"do\", \"not\", \"or\"]\n```",
+  "prompt_tokens": 308,
+  "completion_tokens": 457
+}

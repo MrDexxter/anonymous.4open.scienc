@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/141",
+  "asserts": [
+    "assert file_name_check(\"example.txt\") == 'Yes'",
+    "assert file_name_check(\"Abc123.exe\") == 'Yes'",
+    "assert file_name_check(\"a1b2c3.txt\") == 'Yes'",
+    "assert file_name_check(\"a1b2c3d.txt\") == 'No'      # more than three digits",
+    "assert file_name_check(\"1example.dll\") == 'No'    # does not start with a letter",
+    "assert file_name_check(\"example.doc\") == 'No'     # unsupported extension",
+    "assert file_name_check(\"exampletxt\") == 'No'      # missing dot",
+    "assert file_name_check(\"example..txt\") == 'No'    # more than one dot",
+    "assert file_name_check(\".example.txt\") == 'No'    # empty prefix before dot",
+    "assert file_name_check(\"example.\") == 'No'        # empty extension after dot",
+    "assert file_name_check(\"ex ample.txt\") == 'Yes'   # spaces are allowed in the name",
+    "assert file_name_check(\"EXAMPLE.TXT\") == 'No'     # extension case-sensitive",
+    "assert file_name_check(\"a.txt\") == 'Yes'          # minimal valid name",
+    "assert file_name_check(\"ab.c.d.exe\") == 'No'      # multiple dots",
+    "assert file_name_check(\"a1b2.txt\") == 'Yes'       # two digits, within limit"
+  ],
+  "raw": "```python\nassert file_name_check(\"example.txt\") == 'Yes'\nassert file_name_check(\"Abc123.exe\") == 'Yes'\nassert file_name_check(\"a1b2c3.txt\") == 'Yes'\nassert file_name_check(\"a1b2c3d.txt\") == 'No'      # more than three digits\nassert file_name_check(\"1example.dll\") == 'No'    # does not start with a letter\nassert file_name_check(\"example.doc\") == 'No'     # unsupported extension\nassert file_name_check(\"exampletxt\") == 'No'      # missing dot\nassert file_name_check(\"example..txt\") == 'No'    # more than one dot\nassert file_name_check(\".example.txt\") == 'No'    # empty prefix before dot\nassert file_name_check(\"example.\") == 'No'        # empty extension after dot\nassert file_name_check(\"ex ample.txt\") == 'Yes'   # spaces are allowed in the name\nassert file_name_check(\"EXAMPLE.TXT\") == 'No'     # extension case-sensitive\nassert file_name_check(\"a.txt\") == 'Yes'          # minimal valid name\nassert file_name_check(\"ab.c.d.exe\") == 'No'      # multiple dots\nassert file_name_check(\"a1b2.txt\") == 'Yes'       # two digits, within limit\n```",
+  "prompt_tokens": 392,
+  "completion_tokens": 1086
+}

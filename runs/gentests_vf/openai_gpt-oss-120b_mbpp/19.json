@@ -1,0 +1,23 @@
+{
+  "task_id": "19",
+  "asserts": [
+    "assert test_duplicate(([1, 2, 3, 4, 5])) == False",
+    "assert test_duplicate(([1, 2, 3, 2])) == True",
+    "assert test_duplicate(([])) == False",
+    "assert test_duplicate(([42])) == False",
+    "assert test_duplicate(([0, 0, 0, 0])) == True",
+    "assert test_duplicate(([-1, -2, -3, -4, -5])) == False",
+    "assert test_duplicate(([-1, -2, -3, -2])) == True",
+    "assert test_duplicate(([1000000, 2000000, 3000000])) == False",
+    "assert test_duplicate(([1000000, 2000000, 1000000])) == True",
+    "assert test_duplicate(([1, 2, 3, 4, 5, 6, 7, 8, 9, 10])) == False",
+    "assert test_duplicate(([1, 2, 3, 4, 5, 6, 7, 8, 9, 1])) == True",
+    "assert test_duplicate(([1, 0, True, False])) == True",
+    "assert test_duplicate(([1, 2, 3, 4, 5, 5, 5])) == True",
+    "assert test_duplicate(([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15])) == False",
+    "assert test_duplicate(([9, 8, 7, 6, 5, 4, 3, 2, 1, 0, -1, -2, -3, -4, -5, -6, -7, -8, -9, -10])) == False"
+  ],
+  "raw": "```python\nassert test_duplicate(([1, 2, 3, 4, 5])) == False\nassert test_duplicate(([1, 2, 3, 2])) == True\nassert test_duplicate(([])) == False\nassert test_duplicate(([42])) == False\nassert test_duplicate(([0, 0, 0, 0])) == True\nassert test_duplicate(([-1, -2, -3, -4, -5])) == False\nassert test_duplicate(([-1, -2, -3, -2])) == True\nassert test_duplicate(([1000000, 2000000, 3000000])) == False\nassert test_duplicate(([1000000, 2000000, 1000000])) == True\nassert test_duplicate(([1, 2, 3, 4, 5, 6, 7, 8, 9, 10])) == False\nassert test_duplicate(([1, 2, 3, 4, 5, 6, 7, 8, 9, 1])) == True\nassert test_duplicate(([1, 0, True, False])) == True\nassert test_duplicate(([1, 2, 3, 4, 5, 5, 5])) == True\nassert test_duplicate(([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15])) == False\nassert test_duplicate(([9, 8, 7, 6, 5, 4, 3, 2, 1, 0, -1, -2, -3, -4, -5, -6, -7, -8, -9, -10])) == False\n```",
+  "prompt_tokens": 218,
+  "completion_tokens": 1091
+}

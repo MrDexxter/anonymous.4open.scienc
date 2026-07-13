@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/112",
+  "asserts": [
+    "assert reverse_delete(\"abcde\", \"ae\") == ('bcd', False)",
+    "assert reverse_delete(\"abcdef\", \"b\") == ('acdef', False)",
+    "assert reverse_delete(\"abcdedcba\", \"ab\") == ('cdedc', True)",
+    "assert reverse_delete(\"\", \"a\") == ('', True)",
+    "assert reverse_delete(\"aaaa\", \"a\") == ('', True)",
+    "assert reverse_delete(\"abcdefg\", \"xyz\") == ('abcdefg', False)",
+    "assert reverse_delete(\"racecar\", \"r\") == ('aceca', False)",
+    "assert reverse_delete(\"madam\", \"d\") == ('mam', True)",
+    "assert reverse_delete(\"step on no pets\", \" \") == ('steponnopets', True)",
+    "assert reverse_delete(\"no lemon no melon\", \" \") == ('nolemonnomelon', True)",
+    "assert reverse_delete(\"hello world\", \"dlrow\") == ('heo wor', False)",
+    "assert reverse_delete(\"A man a plan a canal Panama\", \" \") == ('amanaplanacanalPanama', False)",
+    "assert reverse_delete(\"Was it a car or a cat I saw\", \" \") == ('Wastitacaroracatisaw', False)",
+    "assert reverse_delete(\"No 'x' in Nixon\", \" \") == (\"NixoninNixon\", False)"
+  ],
+  "raw": "```python\nassert reverse_delete(\"abcde\", \"ae\") == ('bcd', False)\nassert reverse_delete(\"abcdef\", \"b\") == ('acdef', False)\nassert reverse_delete(\"abcdedcba\", \"ab\") == ('cdedc', True)\nassert reverse_delete(\"\", \"a\") == ('', True)\nassert reverse_delete(\"aaaa\", \"a\") == ('', True)\nassert reverse_delete(\"abcdefg\", \"xyz\") == ('abcdefg', False)\nassert reverse_delete(\"racecar\", \"r\") == ('aceca', False)\nassert reverse_delete(\"madam\", \"d\") == ('mam', True)\nassert reverse_delete(\"step on no pets\", \" \") == ('steponnopets', True)\nassert reverse_delete(\"no lemon no melon\", \" \") == ('nolemonnomelon', True)\nassert reverse_delete(\"hello world\", \"dlrow\") == ('heo wor', False)\nassert reverse_delete(\"A man a plan a canal Panama\", \" \") == ('amanaplanacanalPanama', False)\nassert reverse_delete(\"Was it a car or a cat I saw\", \" \") == ('Wastitacaroracatisaw', False)\nassert reverse_delete(\"No 'x' in Nixon\", \" \") == (\"NixoninNixon\", False)\n```",
+  "prompt_tokens": 281,
+  "completion_tokens": 273
+}

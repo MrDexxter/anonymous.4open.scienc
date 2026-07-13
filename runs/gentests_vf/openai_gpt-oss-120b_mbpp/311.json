@@ -1,0 +1,23 @@
+{
+  "task_id": "311",
+  "asserts": [
+    "assert set_left_most_unset_bit(0) == 1",
+    "assert set_left_most_unset_bit(1) == 3",
+    "assert set_left_most_unset_bit(2) == 3",
+    "assert set_left_most_unset_bit(3) == 7",
+    "assert set_left_most_unset_bit(4) == 6",
+    "assert set_left_most_unset_bit(5) == 7",
+    "assert set_left_most_unset_bit(6) == 7",
+    "assert set_left_most_unset_bit(7) == 15",
+    "assert set_left_most_unset_bit(8) == 12",
+    "assert set_left_most_unset_bit(9) == 13",
+    "assert set_left_most_unset_bit(10) == 14",
+    "assert set_left_most_unset_bit(15) == 31",
+    "assert set_left_most_unset_bit(16) == 24",
+    "assert set_left_most_unset_bit(42) == 58",
+    "assert set_left_most_unset_bit(479) == 511"
+  ],
+  "raw": "```python\nassert set_left_most_unset_bit(0) == 1\nassert set_left_most_unset_bit(1) == 3\nassert set_left_most_unset_bit(2) == 3\nassert set_left_most_unset_bit(3) == 7\nassert set_left_most_unset_bit(4) == 6\nassert set_left_most_unset_bit(5) == 7\nassert set_left_most_unset_bit(6) == 7\nassert set_left_most_unset_bit(7) == 15\nassert set_left_most_unset_bit(8) == 12\nassert set_left_most_unset_bit(9) == 13\nassert set_left_most_unset_bit(10) == 14\nassert set_left_most_unset_bit(15) == 31\nassert set_left_most_unset_bit(16) == 24\nassert set_left_most_unset_bit(42) == 58\nassert set_left_most_unset_bit(479) == 511\n```",
+  "prompt_tokens": 222,
+  "completion_tokens": 2215
+}

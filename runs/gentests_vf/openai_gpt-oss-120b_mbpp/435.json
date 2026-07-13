@@ -1,0 +1,23 @@
+{
+  "task_id": "435",
+  "asserts": [
+    "assert last_Digit(0) == 0",
+    "assert last_Digit(5) == 5",
+    "assert last_Digit(10) == 0",
+    "assert last_Digit(99) == 9",
+    "assert last_Digit(100) == 0",
+    "assert last_Digit(123456789) == 9",
+    "assert last_Digit(9876543210) == 0",
+    "assert last_Digit(2147483647) == 7",
+    "assert last_Digit(9223372036854775807) == 7",
+    "assert last_Digit(1111111111111111111111111111111111111111111111111111111111111111) == 1",
+    "assert last_Digit(123000) == 0",
+    "assert last_Digit(7) == 7",
+    "assert last_Digit(80808080) == 0",
+    "assert last_Digit(13579) == 9",
+    "assert last_Digit(24680) == 0"
+  ],
+  "raw": "```python\nassert last_Digit(0) == 0\nassert last_Digit(5) == 5\nassert last_Digit(10) == 0\nassert last_Digit(99) == 9\nassert last_Digit(100) == 0\nassert last_Digit(123456789) == 9\nassert last_Digit(9876543210) == 0\nassert last_Digit(2147483647) == 7\nassert last_Digit(9223372036854775807) == 7\nassert last_Digit(1111111111111111111111111111111111111111111111111111111111111111) == 1\nassert last_Digit(123000) == 0\nassert last_Digit(7) == 7\nassert last_Digit(80808080) == 0\nassert last_Digit(13579) == 9\nassert last_Digit(24680) == 0\n```",
+  "prompt_tokens": 212,
+  "completion_tokens": 719
+}

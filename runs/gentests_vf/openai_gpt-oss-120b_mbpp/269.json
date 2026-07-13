@@ -1,0 +1,23 @@
+{
+  "task_id": "269",
+  "asserts": [
+    "assert ascii_value('A') == 65",
+    "assert ascii_value('a') == 97",
+    "assert ascii_value('0') == 48",
+    "assert ascii_value('9') == 57",
+    "assert ascii_value('Z') == 90",
+    "assert ascii_value('z') == 122",
+    "assert ascii_value(' ') == 32",
+    "assert ascii_value('!') == 33",
+    "assert ascii_value('~') == 126",
+    "assert ascii_value('`') == 96",
+    "assert ascii_value('{') == 123",
+    "assert ascii_value('}') == 125",
+    "assert ascii_value('\\\\') == 92",
+    "assert ascii_value('\\n') == 10",
+    "assert ascii_value('\\t') == 9"
+  ],
+  "raw": "```python\nassert ascii_value('A') == 65\nassert ascii_value('a') == 97\nassert ascii_value('0') == 48\nassert ascii_value('9') == 57\nassert ascii_value('Z') == 90\nassert ascii_value('z') == 122\nassert ascii_value(' ') == 32\nassert ascii_value('!') == 33\nassert ascii_value('~') == 126\nassert ascii_value('`') == 96\nassert ascii_value('{') == 123\nassert ascii_value('}') == 125\nassert ascii_value('\\\\') == 92\nassert ascii_value('\\n') == 10\nassert ascii_value('\\t') == 9\n```",
+  "prompt_tokens": 206,
+  "completion_tokens": 598
+}

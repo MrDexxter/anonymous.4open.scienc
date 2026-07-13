@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/23",
+  "asserts": [
+    "assert strlen('') == 0",
+    "assert strlen('abc') == 3",
+    "assert strlen('x') == 1",
+    "assert strlen(' ') == 1",
+    "assert strlen('\\t') == 1",
+    "assert strlen('\\n') == 1",
+    "assert strlen(' \\t\\n') == 3",
+    "assert strlen('!@#') == 3",
+    "assert strlen('123456') == 6",
+    "assert strlen('abc123!@#') == 9",
+    "assert strlen('\u00f1\u00e1\u00e9\u00ed\u00f3\u00fa') == 6",
+    "assert strlen('\ud83d\udc96') == 1",
+    "assert strlen('\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67') == 5",
+    "assert strlen('e\\u0301') == 2",
+    "assert strlen('\\u200b') == 1"
+  ],
+  "raw": "```python\nassert strlen('') == 0\nassert strlen('abc') == 3\nassert strlen('x') == 1\nassert strlen(' ') == 1\nassert strlen('\\t') == 1\nassert strlen('\\n') == 1\nassert strlen(' \\t\\n') == 3\nassert strlen('!@#') == 3\nassert strlen('123456') == 6\nassert strlen('abc123!@#') == 9\nassert strlen('\u00f1\u00e1\u00e9\u00ed\u00f3\u00fa') == 6\nassert strlen('\ud83d\udc96') == 1\nassert strlen('\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67') == 5\nassert strlen('e\\u0301') == 2\nassert strlen('\\u200b') == 1\n```",
+  "prompt_tokens": 217,
+  "completion_tokens": 1870
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "77",
+  "asserts": [
+    "assert is_Diff(0) == True",
+    "assert is_Diff(1) == False",
+    "assert is_Diff(11) == True",
+    "assert is_Diff(22) == True",
+    "assert is_Diff(10) == False",
+    "assert is_Diff(12345) == False",
+    "assert is_Diff(121) == True",
+    "assert is_Diff(-22) == True",
+    "assert is_Diff(-23) == False",
+    "assert is_Diff(1358024679) == True",
+    "assert is_Diff(1234567) == False",
+    "assert is_Diff(999999999999999999) == True",
+    "assert is_Diff(100000000000000001) == True",
+    "assert is_Diff(100000000000000002) == False",
+    "assert is_Diff(9876543210) == False"
+  ],
+  "raw": "```python\nassert is_Diff(0) == True\nassert is_Diff(1) == False\nassert is_Diff(11) == True\nassert is_Diff(22) == True\nassert is_Diff(10) == False\nassert is_Diff(12345) == False\nassert is_Diff(121) == True\nassert is_Diff(-22) == True\nassert is_Diff(-23) == False\nassert is_Diff(1358024679) == True\nassert is_Diff(1234567) == False\nassert is_Diff(999999999999999999) == True\nassert is_Diff(100000000000000001) == True\nassert is_Diff(100000000000000002) == False\nassert is_Diff(9876543210) == False\n```",
+  "prompt_tokens": 213,
+  "completion_tokens": 1245
+}

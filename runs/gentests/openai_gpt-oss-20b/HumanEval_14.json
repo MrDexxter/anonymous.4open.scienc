@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/14",
+  "asserts": [
+    "assert all_prefixes('abc') == ['a', 'ab', 'abc']",
+    "assert all_prefixes('x') == ['x']",
+    "assert all_prefixes('') == []",
+    "assert all_prefixes('aaa') == ['a', 'aa', 'aaa']",
+    "assert all_prefixes('AbC') == ['A', 'Ab', 'AbC']",
+    "assert all_prefixes('12345') == ['1', '12', '123', '1234', '12345']",
+    "assert all_prefixes('a b') == ['a', 'a ', 'a b']",
+    "assert all_prefixes('hello!') == ['h', 'he', 'hel', 'hell', 'hello', 'hello!']",
+    "assert all_prefixes('\u4f60\u597d') == ['\u4f60', '\u4f60\u597d']",
+    "assert all_prefixes('na\u00efve') == ['n', 'na', 'nai', 'na\u00ef', 'na\u00efv', 'na\u00efve']",
+    "assert all_prefixes('abcdefghij') == ['a', 'ab', 'abc', 'abcd', 'abcde', 'abcdef', 'abcdefg', 'abcdefgh', 'abcdefghi', 'abcdefghij']",
+    "assert all_prefixes('a\\nb') == ['a', 'a\\n', 'a\\nb']",
+    "assert all_prefixes('a\\tb') == ['a', 'a\\t', 'a\\tb']",
+    "assert all_prefixes('\ud83d\ude42\ud83d\ude43') == ['\ud83d\ude42', '\ud83d\ude42\ud83d\ude43']",
+    "assert all_prefixes('   ') == [' ', '  ', '   ']"
+  ],
+  "raw": "```python\nassert all_prefixes('abc') == ['a', 'ab', 'abc']\nassert all_prefixes('x') == ['x']\nassert all_prefixes('') == []\nassert all_prefixes('aaa') == ['a', 'aa', 'aaa']\nassert all_prefixes('AbC') == ['A', 'Ab', 'AbC']\nassert all_prefixes('12345') == ['1', '12', '123', '1234', '12345']\nassert all_prefixes('a b') == ['a', 'a ', 'a b']\nassert all_prefixes('hello!') == ['h', 'he', 'hel', 'hell', 'hello', 'hello!']\nassert all_prefixes('\u4f60\u597d') == ['\u4f60', '\u4f60\u597d']\nassert all_prefixes('na\u00efve') == ['n', 'na', 'nai', 'na\u00ef', 'na\u00efv', 'na\u00efve']\nassert all_prefixes('abcdefghij') == ['a', 'ab', 'abc', 'abcd', 'abcde', 'abcdef', 'abcdefg', 'abcdefgh', 'abcdefghi', 'abcdefghij']\nassert all_prefixes('a\\nb') == ['a', 'a\\n', 'a\\nb']\nassert all_prefixes('a\\tb') == ['a', 'a\\t', 'a\\tb']\nassert all_prefixes('\ud83d\ude42\ud83d\ude43') == ['\ud83d\ude42', '\ud83d\ude42\ud83d\ude43']\nassert all_prefixes('   ') == [' ', '  ', '   ']\n```",
+  "prompt_tokens": 236,
+  "completion_tokens": 1634
+}

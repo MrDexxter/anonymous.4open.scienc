@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/105",
+  "asserts": [
+    "assert by_length([2, 1, 1, 4, 5, 8, 2, 3]) == [\"Eight\", \"Five\", \"Four\", \"Three\", \"Two\", \"Two\", \"One\", \"One\"]",
+    "assert by_length([]) == []",
+    "assert by_length([1, -1, 55]) == [\"One\"]",
+    "assert by_length([9, 7, 6, 5, 4, 3, 2, 1]) == [\"Nine\", \"Eight\", \"Seven\", \"Six\", \"Five\", \"Four\", \"Three\", \"Two\", \"One\"]",
+    "assert by_length([10, 11, 12]) == []",
+    "assert by_length([1, 2, 3, 4, 5, 6, 7, 8, 9]) == [\"Nine\", \"Eight\", \"Seven\", \"Six\", \"Five\", \"Four\", \"Three\", \"Two\", \"One\"]",
+    "assert by_length([5, 3, 1, 9, 7, 2, 8, 4, 6]) == [\"Nine\", \"Eight\", \"Seven\", \"Six\", \"Five\", \"Four\", \"Three\", \"Two\", \"One\"]",
+    "assert by_length([3, 3, 3, 3, 3]) == [\"Three\", \"Three\", \"Three\", \"Three\", \"Three\"]",
+    "assert by_length([1, 9, 1, 9, 1, 9]) == [\"Nine\", \"Nine\", \"Nine\", \"One\", \"One\", \"One\"]",
+    "assert by_length([0, -5, 10, 15]) == []",
+    "assert by_length([5]) == [\"Five\"]",
+    "assert by_length([9, 0, 8, -1, 7, 10, 6, 11, 4]) == [\"Nine\", \"Eight\", \"Seven\", \"Six\", \"Four\"]",
+    "assert by_length([1, 2, 3, 4, 5, 6, 7, 8, 9, 0, -1, 10]) == [\"Nine\", \"Eight\", \"Seven\", \"Six\", \"Five\", \"Four\", \"Three\", \"Two\", \"One\"]",
+    "assert by_length([9, 9, 9, 9, 9, 9, 9, 9, 9]) == [\"Nine\", \"Nine\", \"Nine\", \"Nine\", \"Nine\", \"Nine\", \"Nine\", \"Nine\", \"Nine\"]",
+    "assert by_length([1, 2, 3, 4, 5, 6, 7, 8, 9, 1, 2, 3, 4, 5, 6, 7, 8, 9]) == [\"Nine\", \"Nine\", \"Eight\", \"Eight\", \"Seven\", \"Seven\", \"Six\", \"Six\", \"Five\", \"Five\", \"Four\", \"Four\", \"Three\", \"Three\", \"Two\", \"Two\", \"One\", \"One\"]"
+  ],
+  "raw": "```python\nassert by_length([2, 1, 1, 4, 5, 8, 2, 3]) == [\"Eight\", \"Five\", \"Four\", \"Three\", \"Two\", \"Two\", \"One\", \"One\"]\nassert by_length([]) == []\nassert by_length([1, -1, 55]) == [\"One\"]\nassert by_length([9, 7, 6, 5, 4, 3, 2, 1]) == [\"Nine\", \"Eight\", \"Seven\", \"Six\", \"Five\", \"Four\", \"Three\", \"Two\", \"One\"]\nassert by_length([10, 11, 12]) == []\nassert by_length([1, 2, 3, 4, 5, 6, 7, 8, 9]) == [\"Nine\", \"Eight\", \"Seven\", \"Six\", \"Five\", \"Four\", \"Three\", \"Two\", \"One\"]\nassert by_length([5, 3, 1, 9, 7, 2, 8, 4, 6]) == [\"Nine\", \"Eight\", \"Seven\", \"Six\", \"Five\", \"Four\", \"Three\", \"Two\", \"One\"]\nassert by_length([3, 3, 3, 3, 3]) == [\"Three\", \"Three\", \"Three\", \"Three\", \"Three\"]\nassert by_length([1, 9, 1, 9, 1, 9]) == [\"Nine\", \"Nine\", \"Nine\", \"One\", \"One\", \"One\"]\nassert by_length([0, -5, 10, 15]) == []\nassert by_length([5]) == [\"Five\"]\nassert by_length([9, 0, 8, -1, 7, 10, 6, 11, 4]) == [\"Nine\", \"Eight\", \"Seven\", \"Six\", \"Four\"]\nassert by_length([1, 2, 3, 4, 5, 6, 7, 8, 9, 0, -1, 10]) == [\"Nine\", \"Eight\", \"Seven\", \"Six\", \"Five\", \"Four\", \"Three\", \"Two\", \"One\"]\nassert by_length([9, 9, 9, 9, 9, 9, 9, 9, 9]) == [\"Nine\", \"Nine\", \"Nine\", \"Nine\", \"Nine\", \"Nine\", \"Nine\", \"Nine\", \"Nine\"]\nassert by_length([1, 2, 3, 4, 5, 6, 7, 8, 9, 1, 2, 3, 4, 5, 6, 7, 8, 9]) == [\"Nine\", \"Nine\", \"Eight\", \"Eight\", \"Seven\", \"Seven\", \"Six\", \"Six\", \"Five\", \"Five\", \"Four\", \"Four\", \"Three\", \"Three\", \"Two\", \"Two\", \"One\", \"One\"]\n```",
+  "prompt_tokens": 398,
+  "completion_tokens": 658
+}

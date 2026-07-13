@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/134",
+  "asserts": [
+    "assert check_if_last_char_is_a_letter(\"apple pi e\") == True",
+    "assert check_if_last_char_is_a_letter(\"apple pie\") == False",
+    "assert check_if_last_char_is_a_letter(\"apple pi e \") == False",
+    "assert check_if_last_char_is_a_letter(\"\") == False",
+    "assert check_if_last_char_is_a_letter(\"e\") == True",
+    "assert check_if_last_char_is_a_letter(\"ab\") == False",
+    "assert check_if_last_char_is_a_letter(\"a\") == True",
+    "assert check_if_last_char_is_a_letter(\" a\") == True",
+    "assert check_if_last_char_is_a_letter(\"a \") == False",
+    "assert check_if_last_char_is_a_letter(\"hello a\") == True",
+    "assert check_if_last_char_is_a_letter(\"hello a!\") == False",
+    "assert check_if_last_char_is_a_letter(\"HELLO A\") == True",
+    "assert check_if_last_char_is_a_letter(\"hello, A\") == True",
+    "assert check_if_last_char_is_a_letter(\"   \") == False",
+    "assert check_if_last_char_is_a_letter(\"123\") == False"
+  ],
+  "raw": "```python\nassert check_if_last_char_is_a_letter(\"apple pi e\") == True\nassert check_if_last_char_is_a_letter(\"apple pie\") == False\nassert check_if_last_char_is_a_letter(\"apple pi e \") == False\nassert check_if_last_char_is_a_letter(\"\") == False\nassert check_if_last_char_is_a_letter(\"e\") == True\nassert check_if_last_char_is_a_letter(\"ab\") == False\nassert check_if_last_char_is_a_letter(\"a\") == True\nassert check_if_last_char_is_a_letter(\" a\") == True\nassert check_if_last_char_is_a_letter(\"a \") == False\nassert check_if_last_char_is_a_letter(\"hello a\") == True\nassert check_if_last_char_is_a_letter(\"hello a!\") == False\nassert check_if_last_char_is_a_letter(\"HELLO A\") == True\nassert check_if_last_char_is_a_letter(\"hello, A\") == True\nassert check_if_last_char_is_a_letter(\"   \") == False\nassert check_if_last_char_is_a_letter(\"123\") == False\n```",
+  "prompt_tokens": 323,
+  "completion_tokens": 1713
+}

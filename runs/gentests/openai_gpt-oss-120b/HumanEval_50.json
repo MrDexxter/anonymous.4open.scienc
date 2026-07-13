@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/50",
+  "asserts": [
+    "assert decode_shift(\"\") == \"\"",
+    "assert decode_shift(\"f\") == \"a\"",
+    "assert decode_shift(\"e\") == \"z\"",
+    "assert decode_shift(\"mjqqt\") == \"hello\"",
+    "assert decode_shift(\"zab\") == \"uvw\"",
+    "assert decode_shift(\"fghijklmnopqrstuvwxyzabcde\") == \"abcdefghijklmnopqrstuvwxyz\"",
+    "assert decode_shift(\"fffff\") == \"aaaaa\"",
+    "assert decode_shift(\"qjajq\") == \"level\"",
+    "assert decode_shift(\"cde\") == \"xyz\"",
+    "assert decode_shift(\"r\"*50) == \"m\"*50",
+    "assert decode_shift(\"ymjvznhpgwtbsktc\") == \"thequickbrownfox\"",
+    "assert decode_shift(\"uvwxy\") == \"pqrst\"",
+    "assert decode_shift(\"pqrst\") == \"klmno\"",
+    "assert decode_shift(\"eeeee\") == \"zzzzzz\"",
+    "assert decode_shift(\"fhjlnp\") == \"acegik\""
+  ],
+  "raw": "```python\nassert decode_shift(\"\") == \"\"\nassert decode_shift(\"f\") == \"a\"\nassert decode_shift(\"e\") == \"z\"\nassert decode_shift(\"mjqqt\") == \"hello\"\nassert decode_shift(\"zab\") == \"uvw\"\nassert decode_shift(\"fghijklmnopqrstuvwxyzabcde\") == \"abcdefghijklmnopqrstuvwxyz\"\nassert decode_shift(\"fffff\") == \"aaaaa\"\nassert decode_shift(\"qjajq\") == \"level\"\nassert decode_shift(\"cde\") == \"xyz\"\nassert decode_shift(\"r\"*50) == \"m\"*50\nassert decode_shift(\"ymjvznhpgwtbsktc\") == \"thequickbrownfox\"\nassert decode_shift(\"uvwxy\") == \"pqrst\"\nassert decode_shift(\"pqrst\") == \"klmno\"\nassert decode_shift(\"eeeee\") == \"zzzzzz\"\nassert decode_shift(\"fhjlnp\") == \"acegik\"\n```",
+  "prompt_tokens": 266,
+  "completion_tokens": 1586
+}

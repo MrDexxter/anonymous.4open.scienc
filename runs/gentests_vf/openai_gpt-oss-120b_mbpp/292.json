@@ -1,0 +1,23 @@
+{
+  "task_id": "292",
+  "asserts": [
+    "assert find(10, 3) == 3",
+    "assert find(9, 3) == 3",
+    "assert find(8, 3) == 2",
+    "assert find(-10, 3) == -4",
+    "assert find(10, -3) == -4",
+    "assert find(-10, -3) == 3",
+    "assert find(0, 5) == 0",
+    "assert find(5, 5) == 1",
+    "assert find(5, 2) == 2",
+    "assert find(5, -2) == -3",
+    "assert find(-5, 2) == -3",
+    "assert find(7, 7) == 1",
+    "assert find(100, 10) == 10",
+    "assert find(100, 99) == 1",
+    "assert find(123456789, 10000) == 12345"
+  ],
+  "raw": "```python\nassert find(10, 3) == 3\nassert find(9, 3) == 3\nassert find(8, 3) == 2\nassert find(-10, 3) == -4\nassert find(10, -3) == -4\nassert find(-10, -3) == 3\nassert find(0, 5) == 0\nassert find(5, 5) == 1\nassert find(5, 2) == 2\nassert find(5, -2) == -3\nassert find(-5, 2) == -3\nassert find(7, 7) == 1\nassert find(100, 10) == 10\nassert find(100, 99) == 1\nassert find(123456789, 10000) == 12345\n```",
+  "prompt_tokens": 212,
+  "completion_tokens": 687
+}

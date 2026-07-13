@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/86",
+  "asserts": [
+    "assert anti_shuffle('') == ''",
+    "assert anti_shuffle('Hi') == 'Hi'",
+    "assert anti_shuffle('hello') == 'ehllo'",
+    "assert anti_shuffle('Hello World!!!') == 'Hello !!!Wdlor'",
+    "assert anti_shuffle('foo bar! baz') == 'foo !abr abz'",
+    "assert anti_shuffle('a  b') == 'a  b'",
+    "assert anti_shuffle('  Hi  ') == '  Hi  '",
+    "assert anti_shuffle('1a2b3c') == '123abc'",
+    "assert anti_shuffle('bA') == 'Ab'",
+    "assert anti_shuffle('   ') == '   '",
+    "assert anti_shuffle('a\\tb') == '\\tab'",
+    "assert anti_shuffle('!Hi') == '!Hi'",
+    "assert anti_shuffle('!!!') == '!!!'",
+    "assert anti_shuffle('#$%abc') == '#$%abc'",
+    "assert anti_shuffle('Hello, World!') == ',Hello !Wdlor'"
+  ],
+  "raw": "```python\nassert anti_shuffle('') == ''\nassert anti_shuffle('Hi') == 'Hi'\nassert anti_shuffle('hello') == 'ehllo'\nassert anti_shuffle('Hello World!!!') == 'Hello !!!Wdlor'\nassert anti_shuffle('foo bar! baz') == 'foo !abr abz'\nassert anti_shuffle('a  b') == 'a  b'\nassert anti_shuffle('  Hi  ') == '  Hi  '\nassert anti_shuffle('1a2b3c') == '123abc'\nassert anti_shuffle('bA') == 'Ab'\nassert anti_shuffle('   ') == '   '\nassert anti_shuffle('a\\tb') == '\\tab'\nassert anti_shuffle('!Hi') == '!Hi'\nassert anti_shuffle('!!!') == '!!!'\nassert anti_shuffle('#$%abc') == '#$%abc'\nassert anti_shuffle('Hello, World!') == ',Hello !Wdlor'\n```",
+  "prompt_tokens": 304,
+  "completion_tokens": 2994
+}

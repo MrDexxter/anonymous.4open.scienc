@@ -1,0 +1,8 @@
+_base: configs/default.yaml
+pipeline: pipeline
+# Keep-or-fix synthesizer: the big model confirms a fully-correct candidate (KEEP n,
+# ~3 output tokens) or rewrites (FIX), capped at fix_max_tokens to curb verbose rewrites.
+# Recovers candidates the always-rewrite synthesizer destroys; cuts output on KEEPs.
+selector:
+  mode: keep_or_fix
+  fix_max_tokens: 1536

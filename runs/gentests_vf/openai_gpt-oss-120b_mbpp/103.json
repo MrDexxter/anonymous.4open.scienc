@@ -1,0 +1,23 @@
+{
+  "task_id": "103",
+  "asserts": [
+    "assert eulerian_num(0, 0) == 1",
+    "assert eulerian_num(1, 0) == 1",
+    "assert eulerian_num(2, 0) == 1",
+    "assert eulerian_num(2, 1) == 1",
+    "assert eulerian_num(3, 0) == 1",
+    "assert eulerian_num(3, 1) == 4",
+    "assert eulerian_num(3, 2) == 1",
+    "assert eulerian_num(4, 2) == 11",
+    "assert eulerian_num(5, 2) == 66",
+    "assert eulerian_num(5, 3) == 26",
+    "assert eulerian_num(6, 3) == 302",
+    "assert eulerian_num(7, 3) == 2416",
+    "assert eulerian_num(8, 4) == 15619",
+    "assert eulerian_num(9, 1) == 502",
+    "assert eulerian_num(9, 4) == 156190"
+  ],
+  "raw": "```python\nassert eulerian_num(0, 0) == 1\nassert eulerian_num(1, 0) == 1\nassert eulerian_num(2, 0) == 1\nassert eulerian_num(2, 1) == 1\nassert eulerian_num(3, 0) == 1\nassert eulerian_num(3, 1) == 4\nassert eulerian_num(3, 2) == 1\nassert eulerian_num(4, 2) == 11\nassert eulerian_num(5, 2) == 66\nassert eulerian_num(5, 3) == 26\nassert eulerian_num(6, 3) == 302\nassert eulerian_num(7, 3) == 2416\nassert eulerian_num(8, 4) == 15619\nassert eulerian_num(9, 1) == 502\nassert eulerian_num(9, 4) == 156190\n```",
+  "prompt_tokens": 218,
+  "completion_tokens": 1739
+}

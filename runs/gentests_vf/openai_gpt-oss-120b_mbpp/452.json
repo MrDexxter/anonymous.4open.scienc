@@ -1,0 +1,23 @@
+{
+  "task_id": "452",
+  "asserts": [
+    "assert loss_amount(1000, 1500) == 500",
+    "assert loss_amount(1500, 1200) == 0",
+    "assert loss_amount(2000, 2000) == 0",
+    "assert loss_amount(0, 0) == 0",
+    "assert loss_amount(0, 500) == 500",
+    "assert loss_amount(500, 0) == 0",
+    "assert loss_amount(-100, -200) == 0",
+    "assert loss_amount(-300, -100) == 200",
+    "assert loss_amount(0.5, 1.0) == 0.5",
+    "assert loss_amount(1.0, 0.5) == 0",
+    "assert loss_amount(1000000, 1000001) == 1",
+    "assert loss_amount(999999999, 1000000000) == 1",
+    "assert loss_amount(5, 5) == 0",
+    "assert loss_amount(9, 10) == 1",
+    "assert loss_amount(10, 9) == 0"
+  ],
+  "raw": "```python\nassert loss_amount(1000, 1500) == 500\nassert loss_amount(1500, 1200) == 0\nassert loss_amount(2000, 2000) == 0\nassert loss_amount(0, 0) == 0\nassert loss_amount(0, 500) == 500\nassert loss_amount(500, 0) == 0\nassert loss_amount(-100, -200) == 0\nassert loss_amount(-300, -100) == 200\nassert loss_amount(0.5, 1.0) == 0.5\nassert loss_amount(1.0, 0.5) == 0\nassert loss_amount(1000000, 1000001) == 1\nassert loss_amount(999999999, 1000000000) == 1\nassert loss_amount(5, 5) == 0\nassert loss_amount(9, 10) == 1\nassert loss_amount(10, 9) == 0\n```",
+  "prompt_tokens": 218,
+  "completion_tokens": 1500
+}

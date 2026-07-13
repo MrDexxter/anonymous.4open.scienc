@@ -1,0 +1,23 @@
+{
+  "task_id": "227",
+  "asserts": [
+    "assert min_of_three(10, 20, 0) == 0",
+    "assert min_of_three(-5, -10, -3) == -10",
+    "assert min_of_three(5, 5, 5) == 5",
+    "assert min_of_three(100, 0, 1000) == 0",
+    "assert min_of_three(-1, 0, 1) == -1",
+    "assert min_of_three(3.5, 2.5, 4.5) == 2.5",
+    "assert min_of_three(2.5, 2.5, 3.5) == 2.5",
+    "assert min_of_three(0, 0, -1) == -1",
+    "assert min_of_three(999999999, 888888888, 777777777) == 777777777",
+    "assert min_of_three(-1000, 500, -2000) == -2000",
+    "assert min_of_three(1, -1, -1) == -1",
+    "assert min_of_three(0.0, -0.0, 1) == -0.0",
+    "assert min_of_three(2147483647, -2147483648, 0) == -2147483648",
+    "assert min_of_three(5, -5, 5) == -5",
+    "assert min_of_three(-3, -3, -2) == -3"
+  ],
+  "raw": "```python\nassert min_of_three(10, 20, 0) == 0\nassert min_of_three(-5, -10, -3) == -10\nassert min_of_three(5, 5, 5) == 5\nassert min_of_three(100, 0, 1000) == 0\nassert min_of_three(-1, 0, 1) == -1\nassert min_of_three(3.5, 2.5, 4.5) == 2.5\nassert min_of_three(2.5, 2.5, 3.5) == 2.5\nassert min_of_three(0, 0, -1) == -1\nassert min_of_three(999999999, 888888888, 777777777) == 777777777\nassert min_of_three(-1000, 500, -2000) == -2000\nassert min_of_three(1, -1, -1) == -1\nassert min_of_three(0.0, -0.0, 1) == -0.0\nassert min_of_three(2147483647, -2147483648, 0) == -2147483648\nassert min_of_three(5, -5, 5) == -5\nassert min_of_three(-3, -3, -2) == -3\n```",
+  "prompt_tokens": 210,
+  "completion_tokens": 983
+}

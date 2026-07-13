@@ -1,0 +1,23 @@
+{
+  "task_id": "92",
+  "asserts": [
+    "assert is_undulating(1212121) == True",
+    "assert is_undulating(121) == True",
+    "assert is_undulating(212) == True",
+    "assert is_undulating(989898) == True",
+    "assert is_undulating(1010101010) == True",
+    "assert is_undulating(12121212) == True",
+    "assert is_undulating(5656565656565) == True",
+    "assert is_undulating(10) == False",
+    "assert is_undulating(7) == False",
+    "assert is_undulating(4444) == False",
+    "assert is_undulating(1001) == False",
+    "assert is_undulating(0) == False",
+    "assert is_undulating(-1212) == False",
+    "assert is_undulating(123123) == False",
+    "assert is_undulating(123454321) == False"
+  ],
+  "raw": "```python\nassert is_undulating(1212121) == True\nassert is_undulating(121) == True\nassert is_undulating(212) == True\nassert is_undulating(989898) == True\nassert is_undulating(1010101010) == True\nassert is_undulating(12121212) == True\nassert is_undulating(5656565656565) == True\nassert is_undulating(10) == False\nassert is_undulating(7) == False\nassert is_undulating(4444) == False\nassert is_undulating(1001) == False\nassert is_undulating(0) == False\nassert is_undulating(-1212) == False\nassert is_undulating(123123) == False\nassert is_undulating(123454321) == False\n```",
+  "prompt_tokens": 217,
+  "completion_tokens": 677
+}

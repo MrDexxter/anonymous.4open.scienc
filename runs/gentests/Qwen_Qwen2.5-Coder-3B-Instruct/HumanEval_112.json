@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/112",
+  "asserts": [
+    "assert reverse_delete(\"abcde\", \"ae\") == ('bcd', False)",
+    "assert reverse_delete(\"abcdef\", \"b\") == ('acdef', False)",
+    "assert reverse_delete(\"abcdedcba\", \"ab\") == ('cdedc', True)",
+    "assert reverse_delete(\"racecar\", \"r\") == ('aceca', True)",
+    "assert reverse_delete(\"madam\", \"d\") == ('mam', True)",
+    "assert reverse_delete(\"hello\", \"l\") == ('heo', False)",
+    "assert reverse_delete(\"world\", \"w\") == ('orld', False)",
+    "assert reverse_delete(\"noon\", \"n\") == ('oo', True)",
+    "assert reverse_delete(\"step on no pets\", \" \") == ('steponnopets', False)",
+    "assert reverse_delete(\"aabbcc\", \"a\") == ('bbcc', False)",
+    "assert reverse_delete(\"abcdefg\", \"z\") == ('abcdefg', True)",
+    "assert reverse_delete(\"\", \"a\") == ('', True)",
+    "assert reverse_delete(\"a\", \"a\") == ('', True)",
+    "assert reverse_delete(\"ab\", \"ab\") == ('', True)",
+    "assert reverse_delete(\"abba\", \"a\") == ('bb', True)"
+  ],
+  "raw": "```python\nassert reverse_delete(\"abcde\", \"ae\") == ('bcd', False)\nassert reverse_delete(\"abcdef\", \"b\") == ('acdef', False)\nassert reverse_delete(\"abcdedcba\", \"ab\") == ('cdedc', True)\nassert reverse_delete(\"racecar\", \"r\") == ('aceca', True)\nassert reverse_delete(\"madam\", \"d\") == ('mam', True)\nassert reverse_delete(\"hello\", \"l\") == ('heo', False)\nassert reverse_delete(\"world\", \"w\") == ('orld', False)\nassert reverse_delete(\"noon\", \"n\") == ('oo', True)\nassert reverse_delete(\"step on no pets\", \" \") == ('steponnopets', False)\nassert reverse_delete(\"aabbcc\", \"a\") == ('bbcc', False)\nassert reverse_delete(\"abcdefg\", \"z\") == ('abcdefg', True)\nassert reverse_delete(\"\", \"a\") == ('', True)\nassert reverse_delete(\"a\", \"a\") == ('', True)\nassert reverse_delete(\"ab\", \"ab\") == ('', True)\nassert reverse_delete(\"abba\", \"a\") == ('bb', True)\n```",
+  "prompt_tokens": 281,
+  "completion_tokens": 247
+}

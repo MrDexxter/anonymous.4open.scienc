@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/157",
+  "asserts": [
+    "assert right_angle_triangle(3, 4, 5) == True",
+    "assert right_angle_triangle(5, 3, 4) == True",
+    "assert right_angle_triangle(6, 8, 10) == True",
+    "assert right_angle_triangle(1, 1, 2**0.5) == True",
+    "assert right_angle_triangle(2**0.5, 1, 1) == True",
+    "assert right_angle_triangle(0.3, 0.4, 0.5) == True",
+    "assert right_angle_triangle(0.5, 0.4, 0.3) == True",
+    "assert right_angle_triangle(7, 24, 25) == True",
+    "assert right_angle_triangle(1, 2, 3) == False",
+    "assert right_angle_triangle(2, 2, 3) == False",
+    "assert right_angle_triangle(10, 10, 10) == False",
+    "assert right_angle_triangle(-3, 4, 5) == False",
+    "assert right_angle_triangle(0, 4, 5) == False",
+    "assert right_angle_triangle(1.5, 2.0, 2.5) == False",
+    "assert right_angle_triangle(3000, 4000, 5000) == True"
+  ],
+  "raw": "```python\nassert right_angle_triangle(3, 4, 5) == True\nassert right_angle_triangle(5, 3, 4) == True\nassert right_angle_triangle(6, 8, 10) == True\nassert right_angle_triangle(1, 1, 2**0.5) == True\nassert right_angle_triangle(2**0.5, 1, 1) == True\nassert right_angle_triangle(0.3, 0.4, 0.5) == True\nassert right_angle_triangle(0.5, 0.4, 0.3) == True\nassert right_angle_triangle(7, 24, 25) == True\nassert right_angle_triangle(1, 2, 3) == False\nassert right_angle_triangle(2, 2, 3) == False\nassert right_angle_triangle(10, 10, 10) == False\nassert right_angle_triangle(-3, 4, 5) == False\nassert right_angle_triangle(0, 4, 5) == False\nassert right_angle_triangle(1.5, 2.0, 2.5) == False\nassert right_angle_triangle(3000, 4000, 5000) == True\n```",
+  "prompt_tokens": 286,
+  "completion_tokens": 959
+}

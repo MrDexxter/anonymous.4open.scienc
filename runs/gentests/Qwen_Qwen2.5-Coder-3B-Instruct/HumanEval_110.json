@@ -1,0 +1,21 @@
+{
+  "task_id": "HumanEval/110",
+  "asserts": [
+    "assert exchange([2, 4, 6, 8], [1, 3, 5, 7]) == \"YES\"",
+    "assert exchange([1, 3, 5, 7], [2, 4, 6, 8]) == \"YES\"",
+    "assert exchange([1, 2, 3, 4], [1, 2, 3, 4]) == \"YES\"",
+    "assert exchange([1, 2, 3, 4], [1, 5, 3, 4]) == \"NO\"",
+    "assert exchange([1, 3, 5, 7], [1, 3, 5, 7]) == \"NO\"",
+    "assert exchange([2, 4, 6, 8], [2, 4, 6, 8]) == \"YES\"",
+    "assert exchange([1, 2, 3, 4], [2, 4, 6, 8]) == \"YES\"",
+    "assert exchange([1, 2, 3, 4], [1, 2, 3, 5]) == \"NO\"",
+    "assert exchange([1, 2, 3, 4], [1, 2, 3, 7]) == \"NO\"",
+    "assert exchange([1, 2, 3, 4], [1, 2, 3, 9]) == \"NO\"",
+    "assert exchange([1, 2, 3, 4], [1, 2, 3, 11]) == \"NO\"",
+    "assert exchange([1, 2, 3, 4], [1, 2, 3, 13]) == \"NO\"",
+    "assert exchange([1, 2, 3, 4], [1, 2, 3, 15]) == \"NO\""
+  ],
+  "raw": "```python\nassert exchange([2, 4, 6, 8], [1, 3, 5, 7]) == \"YES\"\nassert exchange([1, 3, 5, 7], [2, 4, 6, 8]) == \"YES\"\nassert exchange([1, 2, 3, 4], [1, 2, 3, 4]) == \"YES\"\nassert exchange([1, 2, 3, 4], [1, 5, 3, 4]) == \"NO\"\nassert exchange([1, 3, 5, 7], [1, 3, 5, 7]) == \"NO\"\nassert exchange([2, 4, 6, 8], [2, 4, 6, 8]) == \"YES\"\nassert exchange([1, 2, 3, 4], [2, 4, 6, 8]) == \"YES\"\nassert exchange([1, 2, 3, 4], [1, 2, 3, 5]) == \"NO\"\nassert exchange([1, 2, 3, 4], [1, 2, 3, 7]) == \"NO\"\nassert exchange([1, 2, 3, 4], [1, 2, 3, 9]) == \"NO\"\nassert exchange([1, 2, 3, 4], [1, 2, 3, 11]) == \"NO\"\nassert exchange([1, 2, 3, 4], [1, 2, 3, 13]) == \"NO\"\nassert exchange([1, 2, 3, 4], [1, 2, 3, 15]) == \"NO\"\n```",
+  "prompt_tokens": 314,
+  "completion_tokens": 398
+}

@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/14",
+  "asserts": [
+    "assert all_prefixes('') == []",
+    "assert all_prefixes('a') == ['a']",
+    "assert all_prefixes('ab') == ['a', 'ab']",
+    "assert all_prefixes('abc') == ['a', 'ab', 'abc']",
+    "assert all_prefixes('abcd') == ['a', 'ab', 'abc', 'abcd']",
+    "assert all_prefixes('abcde') == ['a', 'ab', 'abc', 'abcd', 'abcde']",
+    "assert all_prefixes('abcdef') == ['a', 'ab', 'abc', 'abcd', 'abcde', 'abcdef']",
+    "assert all_prefixes('abcdefg') == ['a', 'ab', 'abc', 'abcd', 'abcde', 'abcdef', 'abcdefg']",
+    "assert all_prefixes('abcdefgh') == ['a', 'ab', 'abc', 'abcd', 'abcde', 'abcdef', 'abcdefg', 'abcdefgh']",
+    "assert all_prefixes('abcdefghi') == ['a', 'ab', 'abc', 'abcd', 'abcde', 'abcdef', 'abcdefg', 'abcdefgh', 'abcdefghi']",
+    "assert all_prefixes('abcdefghijklmnopqrstuvwxyz') == ['a', 'ab', 'abc', 'abcd', 'abcde', 'abcdef', 'abcdefg', 'abcdefgh', 'abcdefghi', 'abcdefghij', 'abcdefghijk', 'abcdefghijkl', 'abcdefghijklm', 'abcdefghijklmn', 'abcdefghijklmnop', 'abcdefghijklmnopq', 'abcdefghijklmnopqr', 'abcdefghijklmnopqrs', 'abcdefghijklmnopqrst', 'abcdefghijklmnopqrstu', 'abcdefghijklmnopqrstuv', 'abcdefghijklmnopqrstuvw', 'abcdefghijklmnopqrstuvwx', 'abcdefghijklmnopqrstuvwxy', 'abcdefghijklmnopqrstuvwxyz']",
+    "assert all_prefixes('a' * 100) == ['a'] * 100",
+    "assert all_prefixes('b' * 100) == ['b'] * 100",
+    "assert all_prefixes('c' * 100) == ['c'] * 100"
+  ],
+  "raw": "```python\nassert all_prefixes('') == []\nassert all_prefixes('a') == ['a']\nassert all_prefixes('ab') == ['a', 'ab']\nassert all_prefixes('abc') == ['a', 'ab', 'abc']\nassert all_prefixes('abcd') == ['a', 'ab', 'abc', 'abcd']\nassert all_prefixes('abcde') == ['a', 'ab', 'abc', 'abcd', 'abcde']\nassert all_prefixes('abcdef') == ['a', 'ab', 'abc', 'abcd', 'abcde', 'abcdef']\nassert all_prefixes('abcdefg') == ['a', 'ab', 'abc', 'abcd', 'abcde', 'abcdef', 'abcdefg']\nassert all_prefixes('abcdefgh') == ['a', 'ab', 'abc', 'abcd', 'abcde', 'abcdef', 'abcdefg', 'abcdefgh']\nassert all_prefixes('abcdefghi') == ['a', 'ab', 'abc', 'abcd', 'abcde', 'abcdef', 'abcdefg', 'abcdefgh', 'abcdefghi']\nassert all_prefixes('abcdefghijklmnopqrstuvwxyz') == ['a', 'ab', 'abc', 'abcd', 'abcde', 'abcdef', 'abcdefg', 'abcdefgh', 'abcdefghi', 'abcdefghij', 'abcdefghijk', 'abcdefghijkl', 'abcdefghijklm', 'abcdefghijklmn', 'abcdefghijklmnop', 'abcdefghijklmnopq', 'abcdefghijklmnopqr', 'abcdefghijklmnopqrs', 'abcdefghijklmnopqrst', 'abcdefghijklmnopqrstu', 'abcdefghijklmnopqrstuv', 'abcdefghijklmnopqrstuvw', 'abcdefghijklmnopqrstuvwx', 'abcdefghijklmnopqrstuvwxy', 'abcdefghijklmnopqrstuvwxyz']\nassert all_prefixes('a' * 100) == ['a'] * 100\nassert all_prefixes('b' * 100) == ['b'] * 100\nassert all_prefixes('c' * 100) == ['c'] * 100\n```",
+  "prompt_tokens": 180,
+  "completion_tokens": 408
+}

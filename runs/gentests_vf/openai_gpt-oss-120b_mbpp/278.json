@@ -1,0 +1,23 @@
+{
+  "task_id": "278",
+  "asserts": [
+    "assert count_first_elements((1, 5, 7, (4, 6), 10)) == 3",
+    "assert count_first_elements(((1, 2), 3, 4)) == 0",
+    "assert count_first_elements((1, 2, 3, 4)) == -1",
+    "assert count_first_elements(()) == -1",
+    "assert count_first_elements((1, (2, 3), (4, 5))) == 1",
+    "assert count_first_elements((1, 2, (), 4)) == 2",
+    "assert count_first_elements((1, 2, 3, (4, 5))) == 3",
+    "assert count_first_elements((1, (2,), 3)) == 1",
+    "assert count_first_elements(('a', [1, 2], (3, 4), {'x': 5})) == 2",
+    "assert count_first_elements((1, (2, (3, 4)), 5)) == 1",
+    "assert count_first_elements(('x', ('y', 'z'), 'w')) == 1",
+    "assert count_first_elements((1, (2, (3,)), 4)) == 1",
+    "assert count_first_elements((0, 1, 2, 3, 4, 5, 6, 7, 8, 9, (11, 12))) == 10",
+    "assert count_first_elements((True, False, (None,))) == 2",
+    "assert count_first_elements((1, 2, 3, 4, 5, (6,))) == 5"
+  ],
+  "raw": "```python\nassert count_first_elements((1, 5, 7, (4, 6), 10)) == 3\nassert count_first_elements(((1, 2), 3, 4)) == 0\nassert count_first_elements((1, 2, 3, 4)) == -1\nassert count_first_elements(()) == -1\nassert count_first_elements((1, (2, 3), (4, 5))) == 1\nassert count_first_elements((1, 2, (), 4)) == 2\nassert count_first_elements((1, 2, 3, (4, 5))) == 3\nassert count_first_elements((1, (2,), 3)) == 1\nassert count_first_elements(('a', [1, 2], (3, 4), {'x': 5})) == 2\nassert count_first_elements((1, (2, (3, 4)), 5)) == 1\nassert count_first_elements(('x', ('y', 'z'), 'w')) == 1\nassert count_first_elements((1, (2, (3,)), 4)) == 1\nassert count_first_elements((0, 1, 2, 3, 4, 5, 6, 7, 8, 9, (11, 12))) == 10\nassert count_first_elements((True, False, (None,))) == 2\nassert count_first_elements((1, 2, 3, 4, 5, (6,))) == 5\n```",
+  "prompt_tokens": 234,
+  "completion_tokens": 1415
+}

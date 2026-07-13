@@ -1,0 +1,23 @@
+{
+  "task_id": "123",
+  "asserts": [
+    "assert amicable_numbers_sum(1) == 0",
+    "assert amicable_numbers_sum(10) == 0",
+    "assert amicable_numbers_sum(219) == 0",
+    "assert amicable_numbers_sum(220) == 220",
+    "assert amicable_numbers_sum(284) == 504",
+    "assert amicable_numbers_sum(999) == 504",
+    "assert amicable_numbers_sum(1184) == 1688",
+    "assert amicable_numbers_sum(1210) == 2898",
+    "assert amicable_numbers_sum(2924) == 8442",
+    "assert amicable_numbers_sum(5000) == 8442",
+    "assert amicable_numbers_sum(5564) == 19026",
+    "assert amicable_numbers_sum(10000) == 31626",
+    "assert amicable_numbers_sum(15000) == 80106",
+    "assert amicable_numbers_sum(20000) == 115818",
+    "assert amicable_numbers_sum(100000) == 852810"
+  ],
+  "raw": "```python\nassert amicable_numbers_sum(1) == 0\nassert amicable_numbers_sum(10) == 0\nassert amicable_numbers_sum(219) == 0\nassert amicable_numbers_sum(220) == 220\nassert amicable_numbers_sum(284) == 504\nassert amicable_numbers_sum(999) == 504\nassert amicable_numbers_sum(1184) == 1688\nassert amicable_numbers_sum(1210) == 2898\nassert amicable_numbers_sum(2924) == 8442\nassert amicable_numbers_sum(5000) == 8442\nassert amicable_numbers_sum(5564) == 19026\nassert amicable_numbers_sum(10000) == 31626\nassert amicable_numbers_sum(15000) == 80106\nassert amicable_numbers_sum(20000) == 115818\nassert amicable_numbers_sum(100000) == 852810\n```",
+  "prompt_tokens": 216,
+  "completion_tokens": 2722
+}

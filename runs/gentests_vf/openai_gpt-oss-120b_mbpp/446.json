@@ -1,0 +1,23 @@
+{
+  "task_id": "446",
+  "asserts": [
+    "assert count_Occurrence(('a', 'a', 'c', 'b', 'd'), ['a', 'b']) == 3",
+    "assert count_Occurrence((), ['a', 'b']) == 0",
+    "assert count_Occurrence(('x', 'y'), []) == 0",
+    "assert count_Occurrence((), []) == 0",
+    "assert count_Occurrence(('x', 'y', 'z'), ['a', 'b']) == 0",
+    "assert count_Occurrence(('a', 'b', 'a', 'c', 'b', 'b'), ['a', 'b']) == 5",
+    "assert count_Occurrence(('a', 'b', 'a'), ['a', 'a', 'b']) == 3",
+    "assert count_Occurrence((1, '1', 2, '2', 1), [1, '2']) == 3",
+    "assert count_Occurrence((None, True, False, None), [None, False]) == 3",
+    "assert count_Occurrence((10**6, 10**6, -10**6), [10**6]) == 2",
+    "assert count_Occurrence((-1, -2, -1, -3), [-1, -3]) == 3",
+    "assert count_Occurrence(((1, 2), (3, 4), (1, 2)), [(1, 2)]) == 2",
+    "assert count_Occurrence(('x', 'x', 'x'), ['y']) == 0",
+    "assert count_Occurrence(('a',), ['a', 'a', 'a']) == 1",
+    "assert count_Occurrence(('a', 'b', 'c', 'a', 'b'), ['a', 'c']) == 3"
+  ],
+  "raw": "```python\nassert count_Occurrence(('a', 'a', 'c', 'b', 'd'), ['a', 'b']) == 3\nassert count_Occurrence((), ['a', 'b']) == 0\nassert count_Occurrence(('x', 'y'), []) == 0\nassert count_Occurrence((), []) == 0\nassert count_Occurrence(('x', 'y', 'z'), ['a', 'b']) == 0\nassert count_Occurrence(('a', 'b', 'a', 'c', 'b', 'b'), ['a', 'b']) == 5\nassert count_Occurrence(('a', 'b', 'a'), ['a', 'a', 'b']) == 3\nassert count_Occurrence((1, '1', 2, '2', 1), [1, '2']) == 3\nassert count_Occurrence((None, True, False, None), [None, False]) == 3\nassert count_Occurrence((10**6, 10**6, -10**6), [10**6]) == 2\nassert count_Occurrence((-1, -2, -1, -3), [-1, -3]) == 3\nassert count_Occurrence(((1, 2), (3, 4), (1, 2)), [(1, 2)]) == 2\nassert count_Occurrence(('x', 'x', 'x'), ['y']) == 0\nassert count_Occurrence(('a',), ['a', 'a', 'a']) == 1\nassert count_Occurrence(('a', 'b', 'c', 'a', 'b'), ['a', 'c']) == 3\n```",
+  "prompt_tokens": 238,
+  "completion_tokens": 1307
+}

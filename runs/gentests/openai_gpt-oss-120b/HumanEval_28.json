@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/28",
+  "asserts": [
+    "assert concatenate([]) == ''",
+    "assert concatenate(['a']) == 'a'",
+    "assert concatenate(['a', 'b', 'c']) == 'abc'",
+    "assert concatenate(['', '', '']) == ''",
+    "assert concatenate([' ', 'a', ' b']) == ' a b'",
+    "assert concatenate(['\u00f1', '\u00f6', '\u00e7']) == '\u00f1\u00f6\u00e7'",
+    "assert concatenate(['aaaaaaaaaa', 'bbbbb']) == 'aaaaaaaaaabbbbb'",
+    "assert concatenate(['line1', '\\n', 'line2']) == 'line1\\nline2'",
+    "assert concatenate(['123', '456']) == '123456'",
+    "assert concatenate(['Hello', 'World']) == 'HelloWorld'",
+    "assert concatenate(['x', 'x', 'x', 'x', 'x']) == 'xxxxx'",
+    "assert concatenate(['0','1','2','3','4','5','6','7','8','9','10','11','12','13','14','15','16','17','18','19']) == '012345678910111213141516171819'",
+    "assert concatenate([' ', '\\t', '\\n']) == ' \\t\\n'",
+    "assert concatenate(['\\\\', '\\\"', \"'\"]) == \"\\\\\\\"'\"",
+    "assert concatenate(['foo', '', 'bar']) == 'foobar'"
+  ],
+  "raw": "```python\nassert concatenate([]) == ''\nassert concatenate(['a']) == 'a'\nassert concatenate(['a', 'b', 'c']) == 'abc'\nassert concatenate(['', '', '']) == ''\nassert concatenate([' ', 'a', ' b']) == ' a b'\nassert concatenate(['\u00f1', '\u00f6', '\u00e7']) == '\u00f1\u00f6\u00e7'\nassert concatenate(['aaaaaaaaaa', 'bbbbb']) == 'aaaaaaaaaabbbbb'\nassert concatenate(['line1', '\\n', 'line2']) == 'line1\\nline2'\nassert concatenate(['123', '456']) == '123456'\nassert concatenate(['Hello', 'World']) == 'HelloWorld'\nassert concatenate(['x', 'x', 'x', 'x', 'x']) == 'xxxxx'\nassert concatenate(['0','1','2','3','4','5','6','7','8','9','10','11','12','13','14','15','16','17','18','19']) == '012345678910111213141516171819'\nassert concatenate([' ', '\\t', '\\n']) == ' \\t\\n'\nassert concatenate(['\\\\', '\\\"', \"'\"]) == \"\\\\\\\"'\"\nassert concatenate(['foo', '', 'bar']) == 'foobar'\n```",
+  "prompt_tokens": 231,
+  "completion_tokens": 1182
+}

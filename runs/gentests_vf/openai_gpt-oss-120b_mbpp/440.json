@@ -1,0 +1,24 @@
+{
+  "task_id": "440",
+  "asserts": [
+    "assert find_adverb_position(\"clearly!! we can see the sky\") == (0, 7, 'clearly')",
+    "assert find_adverb_position(\"He ran quickly to the store.\") == (7, 14, 'quickly')",
+    "assert find_adverb_position(\"Suddenly, the lights went out.\") == (0, 8, 'Suddenly')",
+    "assert find_adverb_position(\"We will always remember this day.\") == (8, 14, 'always')",
+    "assert find_adverb_position(\"She sings beautifully.\") == (10, 20, 'beautifully')",
+    "assert find_adverb_position(\"No adverb here.\") is None",
+    "assert find_adverb_position(\"He never, ever gave up.\") == (3, 8, 'never')",
+    "assert find_adverb_position(\"We will go home soon\") == (16, 20, 'soon')",
+    "assert find_adverb_position(\"She whispered softly, then left.\") == (14, 20, 'softly')",
+    "assert find_adverb_position(\"The cat moved silently.\") == (14, 22, 'silently')",
+    "assert find_adverb_position(\"Quickly, he solved the puzzle.\") == (0, 7, 'Quickly')",
+    "assert find_adverb_position(\"He ran fast!\") == (7, 11, 'fast')",
+    "assert find_adverb_position(\"She answered the question correctly.\") == (26, 35, 'correctly')",
+    "assert find_adverb_position(\"He was extremely happy.\") == (7, 16, 'extremely')",
+    "assert find_adverb_position(\"They arrived early, but the meeting was delayed.\") == (13, 18, 'early')",
+    "assert find_adverb_position(\"Unexpectedly, the cat jumped.\") == (0, 12, 'Unexpectedly')"
+  ],
+  "raw": "```python\nassert find_adverb_position(\"clearly!! we can see the sky\") == (0, 7, 'clearly')\nassert find_adverb_position(\"He ran quickly to the store.\") == (7, 14, 'quickly')\nassert find_adverb_position(\"Suddenly, the lights went out.\") == (0, 8, 'Suddenly')\nassert find_adverb_position(\"We will always remember this day.\") == (8, 14, 'always')\nassert find_adverb_position(\"She sings beautifully.\") == (10, 20, 'beautifully')\nassert find_adverb_position(\"No adverb here.\") is None\nassert find_adverb_position(\"He never, ever gave up.\") == (3, 8, 'never')\nassert find_adverb_position(\"We will go home soon\") == (16, 20, 'soon')\nassert find_adverb_position(\"She whispered softly, then left.\") == (14, 20, 'softly')\nassert find_adverb_position(\"The cat moved silently.\") == (14, 22, 'silently')\nassert find_adverb_position(\"Quickly, he solved the puzzle.\") == (0, 7, 'Quickly')\nassert find_adverb_position(\"He ran fast!\") == (7, 11, 'fast')\nassert find_adverb_position(\"She answered the question correctly.\") == (26, 35, 'correctly')\nassert find_adverb_position(\"He was extremely happy.\") == (7, 16, 'extremely')\nassert find_adverb_position(\"They arrived early, but the meeting was delayed.\") == (13, 18, 'early')\nassert find_adverb_position(\"Unexpectedly, the cat jumped.\") == (0, 12, 'Unexpectedly')\n```",
+  "prompt_tokens": 231,
+  "completion_tokens": 3126
+}

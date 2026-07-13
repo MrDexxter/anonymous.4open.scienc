@@ -1,0 +1,23 @@
+{
+  "task_id": "474",
+  "asserts": [
+    "assert replace_char(\"polygon\", 'y', 'l') == \"pollgon\"",
+    "assert replace_char(\"hello world\", 'o', '0') == \"hell0 w0rld\"",
+    "assert replace_char(\"aaaa\", 'a', 'b') == \"bbbb\"",
+    "assert replace_char(\"test\", 'x', 'y') == \"test\"",
+    "assert replace_char(\"\", 'a', 'b') == \"\"",
+    "assert replace_char(\"123123\", '1', '9') == \"923923\"",
+    "assert replace_char(\"CaseSensitive\", 'c', 'C') == \"CaseSensitive\"",
+    "assert replace_char(\"CaseSensitive\", 'C', 'c') == \"caseSensitive\"",
+    "assert replace_char(\"!@#!!@#\", '!', '?') == \"?@#??@#\"",
+    "assert replace_char(\"\ud83d\ude00\ud83d\ude00\ud83d\ude03\", '\ud83d\ude00', '\ud83d\ude0e') == \"\ud83d\ude0e\ud83d\ude0e\ud83d\ude03\"",
+    "assert replace_char(\"   spaces   \", ' ', '_') == \"___spaces___\"",
+    "assert replace_char(\"repeat\", 'e', 'e') == \"repeat\"",
+    "assert replace_char(\"boundary\", 'b', 'B') == \"Boundary\"",
+    "assert replace_char(\"12345\", '5', '0') == \"12340\"",
+    "assert replace_char(\"mix3dNumb3rs\", '3', 'X') == \"mixXdNumbXrs\""
+  ],
+  "raw": "```python\nassert replace_char(\"polygon\", 'y', 'l') == \"pollgon\"\nassert replace_char(\"hello world\", 'o', '0') == \"hell0 w0rld\"\nassert replace_char(\"aaaa\", 'a', 'b') == \"bbbb\"\nassert replace_char(\"test\", 'x', 'y') == \"test\"\nassert replace_char(\"\", 'a', 'b') == \"\"\nassert replace_char(\"123123\", '1', '9') == \"923923\"\nassert replace_char(\"CaseSensitive\", 'c', 'C') == \"CaseSensitive\"\nassert replace_char(\"CaseSensitive\", 'C', 'c') == \"caseSensitive\"\nassert replace_char(\"!@#!!@#\", '!', '?') == \"?@#??@#\"\nassert replace_char(\"\ud83d\ude00\ud83d\ude00\ud83d\ude03\", '\ud83d\ude00', '\ud83d\ude0e') == \"\ud83d\ude0e\ud83d\ude0e\ud83d\ude03\"\nassert replace_char(\"   spaces   \", ' ', '_') == \"___spaces___\"\nassert replace_char(\"repeat\", 'e', 'e') == \"repeat\"\nassert replace_char(\"boundary\", 'b', 'B') == \"Boundary\"\nassert replace_char(\"12345\", '5', '0') == \"12340\"\nassert replace_char(\"mix3dNumb3rs\", '3', 'X') == \"mixXdNumbXrs\"\n```",
+  "prompt_tokens": 210,
+  "completion_tokens": 1254
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "439",
+  "asserts": [
+    "assert multiple_to_single([11, 33, 50]) == 113350",
+    "assert multiple_to_single([5]) == 5",
+    "assert multiple_to_single([1, 23, 456]) == 123456",
+    "assert multiple_to_single([0, 0, 0]) == 0",
+    "assert multiple_to_single([10, 0, 5]) == 1005",
+    "assert multiple_to_single([99, 100]) == 99100",
+    "assert multiple_to_single([123456789, 0]) == 1234567890",
+    "assert multiple_to_single([999, 999, 999]) == 999999999",
+    "assert multiple_to_single([12345678901234567890, 1]) == 123456789012345678901",
+    "assert multiple_to_single([5, 0, 7]) == 507",
+    "assert multiple_to_single([7, 89, 0, 123]) == 7890123",
+    "assert multiple_to_single([1, 10, 100]) == 110100",
+    "assert multiple_to_single([0]) == 0",
+    "assert multiple_to_single([1, 2, 3, 4, 5]) == 12345",
+    "assert multiple_to_single([12, 34, 56, 78, 90]) == 1234567890"
+  ],
+  "raw": "```python\nassert multiple_to_single([11, 33, 50]) == 113350\nassert multiple_to_single([5]) == 5\nassert multiple_to_single([1, 23, 456]) == 123456\nassert multiple_to_single([0, 0, 0]) == 0\nassert multiple_to_single([10, 0, 5]) == 1005\nassert multiple_to_single([99, 100]) == 99100\nassert multiple_to_single([123456789, 0]) == 1234567890\nassert multiple_to_single([999, 999, 999]) == 999999999\nassert multiple_to_single([12345678901234567890, 1]) == 123456789012345678901\nassert multiple_to_single([5, 0, 7]) == 507\nassert multiple_to_single([7, 89, 0, 123]) == 7890123\nassert multiple_to_single([1, 10, 100]) == 110100\nassert multiple_to_single([0]) == 0\nassert multiple_to_single([1, 2, 3, 4, 5]) == 12345\nassert multiple_to_single([12, 34, 56, 78, 90]) == 1234567890\n```",
+  "prompt_tokens": 219,
+  "completion_tokens": 1080
+}

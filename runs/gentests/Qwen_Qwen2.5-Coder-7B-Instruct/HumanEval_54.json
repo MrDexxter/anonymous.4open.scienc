@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/54",
+  "asserts": [
+    "assert same_chars('', '') == True",
+    "assert same_chars('a', 'a') == True",
+    "assert same_chars('abc', 'cba') == True",
+    "assert same_chars('abc', 'abcd') == False",
+    "assert same_chars('abcd', 'abc') == False",
+    "assert same_chars('abcde', 'edcba') == True",
+    "assert same_chars('abcde', 'edcbaf') == False",
+    "assert same_chars('xyz', 'zyxw') == False",
+    "assert same_chars('xyz', 'zyx') == True",
+    "assert same_chars('xyza', 'zyxa') == True",
+    "assert same_chars('xyza', 'zyxb') == False",
+    "assert same_chars('aabbcc', 'abcabc') == True",
+    "assert same_chars('aabbcc', 'abcabcd') == False",
+    "assert same_chars('aabbcc', 'abcabcabc') == False",
+    "assert same_chars('aabbcc', 'abcabcabcabc') == False"
+  ],
+  "raw": "```python\nassert same_chars('', '') == True\nassert same_chars('a', 'a') == True\nassert same_chars('abc', 'cba') == True\nassert same_chars('abc', 'abcd') == False\nassert same_chars('abcd', 'abc') == False\nassert same_chars('abcde', 'edcba') == True\nassert same_chars('abcde', 'edcbaf') == False\nassert same_chars('xyz', 'zyxw') == False\nassert same_chars('xyz', 'zyx') == True\nassert same_chars('xyza', 'zyxa') == True\nassert same_chars('xyza', 'zyxb') == False\nassert same_chars('aabbcc', 'abcabc') == True\nassert same_chars('aabbcc', 'abcabcd') == False\nassert same_chars('aabbcc', 'abcabcabc') == False\nassert same_chars('aabbcc', 'abcabcabcabc') == False\n```",
+  "prompt_tokens": 259,
+  "completion_tokens": 208
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "57",
+  "asserts": [
+    "assert find_Max_Num([1, 2, 3]) == 321",
+    "assert find_Max_Num([0, 0, 0]) == 0",
+    "assert find_Max_Num([9, 5, 9, 1]) == 9951",
+    "assert find_Max_Num([4]) == 4",
+    "assert find_Max_Num([3, 3, 3]) == 333",
+    "assert find_Max_Num([0, 1, 0, 2]) == 2100",
+    "assert find_Max_Num([7, 8, 9, 1, 2]) == 98721",
+    "assert find_Max_Num([5, 4, 3, 2, 1]) == 54321",
+    "assert find_Max_Num([1, 0, 0, 0]) == 1000",
+    "assert find_Max_Num([9, 8, 7, 6, 5, 4, 3, 2, 1, 0]) == 9876543210",
+    "assert find_Max_Num([2, 2, 1, 1]) == 2211",
+    "assert find_Max_Num([0]) == 0",
+    "assert find_Max_Num([9, 9, 9, 9]) == 9999",
+    "assert find_Max_Num([6, 0, 6]) == 660",
+    "assert find_Max_Num([8, 5, 8, 5, 0]) == 88550"
+  ],
+  "raw": "```python\nassert find_Max_Num([1, 2, 3]) == 321\nassert find_Max_Num([0, 0, 0]) == 0\nassert find_Max_Num([9, 5, 9, 1]) == 9951\nassert find_Max_Num([4]) == 4\nassert find_Max_Num([3, 3, 3]) == 333\nassert find_Max_Num([0, 1, 0, 2]) == 2100\nassert find_Max_Num([7, 8, 9, 1, 2]) == 98721\nassert find_Max_Num([5, 4, 3, 2, 1]) == 54321\nassert find_Max_Num([1, 0, 0, 0]) == 1000\nassert find_Max_Num([9, 8, 7, 6, 5, 4, 3, 2, 1, 0]) == 9876543210\nassert find_Max_Num([2, 2, 1, 1]) == 2211\nassert find_Max_Num([0]) == 0\nassert find_Max_Num([9, 9, 9, 9]) == 9999\nassert find_Max_Num([6, 0, 6]) == 660\nassert find_Max_Num([8, 5, 8, 5, 0]) == 88550\n```",
+  "prompt_tokens": 222,
+  "completion_tokens": 1227
+}

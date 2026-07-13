@@ -1,0 +1,23 @@
+{
+  "task_id": "106",
+  "asserts": [
+    "assert add_lists([5, 6, 7], (9, 10)) == (9, 10, 5, 6, 7)",
+    "assert add_lists([], (1, 2, 3)) == (1, 2, 3)",
+    "assert add_lists([4, 5], ()) == (4, 5)",
+    "assert add_lists([], ()) == ()",
+    "assert add_lists(['a', 'b'], ('c', 'd')) == ('c', 'd', 'a', 'b')",
+    "assert add_lists([True, False], (None,)) == (None, True, False)",
+    "assert add_lists([1, 'x', 3.14], (0,)) == (0, 1, 'x', 3.14)",
+    "assert add_lists([[1, 2], [3]], (9,)) == (9, [1, 2], [3])",
+    "assert add_lists([8], ((1, 2),)) == ((1, 2), 8)",
+    "assert add_lists([None, None], (None,)) == (None, None, None)",
+    "assert add_lists([0], (None, True, 'test')) == (None, True, 'test', 0)",
+    "assert add_lists([False, True], (1,)) == (1, False, True)",
+    "assert add_lists([42], (False,)) == (False, 42)",
+    "assert add_lists([10**6, -10**6], (0,)) == (0, 1000000, -1000000)",
+    "assert add_lists([-1, -2, -3], (5, 6)) == (5, 6, -1, -2, -3)"
+  ],
+  "raw": "```python\nassert add_lists([5, 6, 7], (9, 10)) == (9, 10, 5, 6, 7)\nassert add_lists([], (1, 2, 3)) == (1, 2, 3)\nassert add_lists([4, 5], ()) == (4, 5)\nassert add_lists([], ()) == ()\nassert add_lists(['a', 'b'], ('c', 'd')) == ('c', 'd', 'a', 'b')\nassert add_lists([True, False], (None,)) == (None, True, False)\nassert add_lists([1, 'x', 3.14], (0,)) == (0, 1, 'x', 3.14)\nassert add_lists([[1, 2], [3]], (9,)) == (9, [1, 2], [3])\nassert add_lists([8], ((1, 2),)) == ((1, 2), 8)\nassert add_lists([None, None], (None,)) == (None, None, None)\nassert add_lists([0], (None, True, 'test')) == (None, True, 'test', 0)\nassert add_lists([False, True], (1,)) == (1, False, True)\nassert add_lists([42], (False,)) == (False, 42)\nassert add_lists([10**6, -10**6], (0,)) == (0, 1000000, -1000000)\nassert add_lists([-1, -2, -3], (5, 6)) == (5, 6, -1, -2, -3)\n```",
+  "prompt_tokens": 232,
+  "completion_tokens": 1281
+}

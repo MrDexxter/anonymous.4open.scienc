@@ -1,0 +1,23 @@
+{
+  "task_id": "468",
+  "asserts": [
+    "assert max_product([3, 100, 4, 5, 150, 6]) == 3000",
+    "assert max_product([1, 2, 3, 4]) == 24",
+    "assert max_product([9, 8, 7, 6]) == 9",
+    "assert max_product([2, 2, 3, 4]) == 24",
+    "assert max_product([5]) == 5",
+    "assert max_product([0, 1, 2, 3]) == 6",
+    "assert max_product([1, 2, 0, 3, 4]) == 12",
+    "assert max_product([-5, -4, -3, -2]) == 120",
+    "assert max_product([-3, -2, 5, 6]) == 180",
+    "assert max_product([1, 5, 2, 3, 4]) == 24",
+    "assert max_product([100, 200, 300, 1, 2]) == 6000000",
+    "assert max_product([9, 1, 2, 3, 4]) == 24",
+    "assert max_product([-5, -4, -3, -2, -1]) == -1",
+    "assert max_product([1, 2, 2, 3, 4]) == 24",
+    "assert max_product([-2, 0, -1, 1, 2]) == 2"
+  ],
+  "raw": "```python\nassert max_product([3, 100, 4, 5, 150, 6]) == 3000\nassert max_product([1, 2, 3, 4]) == 24\nassert max_product([9, 8, 7, 6]) == 9\nassert max_product([2, 2, 3, 4]) == 24\nassert max_product([5]) == 5\nassert max_product([0, 1, 2, 3]) == 6\nassert max_product([1, 2, 0, 3, 4]) == 12\nassert max_product([-5, -4, -3, -2]) == 120\nassert max_product([-3, -2, 5, 6]) == 180\nassert max_product([1, 5, 2, 3, 4]) == 24\nassert max_product([100, 200, 300, 1, 2]) == 6000000\nassert max_product([9, 1, 2, 3, 4]) == 24\nassert max_product([-5, -4, -3, -2, -1]) == -1\nassert max_product([1, 2, 2, 3, 4]) == 24\nassert max_product([-2, 0, -1, 1, 2]) == 2\n```",
+  "prompt_tokens": 232,
+  "completion_tokens": 2982
+}

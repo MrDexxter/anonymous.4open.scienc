@@ -1,0 +1,23 @@
+{
+  "task_id": "100",
+  "asserts": [
+    "assert next_smallest_palindrome(1) == 2",
+    "assert next_smallest_palindrome(8) == 9",
+    "assert next_smallest_palindrome(9) == 11",
+    "assert next_smallest_palindrome(10) == 11",
+    "assert next_smallest_palindrome(11) == 22",
+    "assert next_smallest_palindrome(12) == 22",
+    "assert next_smallest_palindrome(19) == 22",
+    "assert next_smallest_palindrome(99) == 101",
+    "assert next_smallest_palindrome(101) == 111",
+    "assert next_smallest_palindrome(123) == 131",
+    "assert next_smallest_palindrome(129) == 131",
+    "assert next_smallest_palindrome(199) == 202",
+    "assert next_smallest_palindrome(999) == 1001",
+    "assert next_smallest_palindrome(12321) == 12421",
+    "assert next_smallest_palindrome(99999) == 100001"
+  ],
+  "raw": "```python\nassert next_smallest_palindrome(1) == 2\nassert next_smallest_palindrome(8) == 9\nassert next_smallest_palindrome(9) == 11\nassert next_smallest_palindrome(10) == 11\nassert next_smallest_palindrome(11) == 22\nassert next_smallest_palindrome(12) == 22\nassert next_smallest_palindrome(19) == 22\nassert next_smallest_palindrome(99) == 101\nassert next_smallest_palindrome(101) == 111\nassert next_smallest_palindrome(123) == 131\nassert next_smallest_palindrome(129) == 131\nassert next_smallest_palindrome(199) == 202\nassert next_smallest_palindrome(999) == 1001\nassert next_smallest_palindrome(12321) == 12421\nassert next_smallest_palindrome(99999) == 100001\n```",
+  "prompt_tokens": 221,
+  "completion_tokens": 1040
+}

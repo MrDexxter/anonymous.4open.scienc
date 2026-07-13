@@ -1,0 +1,23 @@
+{
+  "task_id": "260",
+  "asserts": [
+    "assert newman_prime(0) == 1",
+    "assert newman_prime(1) == 1",
+    "assert newman_prime(2) == 3",
+    "assert newman_prime(3) == 7",
+    "assert newman_prime(4) == 17",
+    "assert newman_prime(5) == 41",
+    "assert newman_prime(6) == 99",
+    "assert newman_prime(7) == 239",
+    "assert newman_prime(8) == 577",
+    "assert newman_prime(9) == 1393",
+    "assert newman_prime(10) == 3363",
+    "assert newman_prime(11) == 8119",
+    "assert newman_prime(12) == 19601",
+    "assert newman_prime(13) == 47321",
+    "assert newman_prime(14) == 114243"
+  ],
+  "raw": "```python\nassert newman_prime(0) == 1\nassert newman_prime(1) == 1\nassert newman_prime(2) == 3\nassert newman_prime(3) == 7\nassert newman_prime(4) == 17\nassert newman_prime(5) == 41\nassert newman_prime(6) == 99\nassert newman_prime(7) == 239\nassert newman_prime(8) == 577\nassert newman_prime(9) == 1393\nassert newman_prime(10) == 3363\nassert newman_prime(11) == 8119\nassert newman_prime(12) == 19601\nassert newman_prime(13) == 47321\nassert newman_prime(14) == 114243\n```",
+  "prompt_tokens": 216,
+  "completion_tokens": 3089
+}

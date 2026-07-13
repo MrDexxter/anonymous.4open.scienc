@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/46",
+  "asserts": [
+    "assert fib4(0) == 0",
+    "assert fib4(1) == 0",
+    "assert fib4(2) == 2",
+    "assert fib4(3) == 0",
+    "assert fib4(4) == 2",
+    "assert fib4(5) == 4",
+    "assert fib4(6) == 8",
+    "assert fib4(7) == 14",
+    "assert fib4(8) == 26",
+    "assert fib4(9) == 50",
+    "assert fib4(10) == 94",
+    "assert fib4(11) == 178",
+    "assert fib4(12) == 336",
+    "assert fib4(13) == 640",
+    "assert fib4(14) == 1226"
+  ],
+  "raw": "```python\nassert fib4(0) == 0\nassert fib4(1) == 0\nassert fib4(2) == 2\nassert fib4(3) == 0\nassert fib4(4) == 2\nassert fib4(5) == 4\nassert fib4(6) == 8\nassert fib4(7) == 14\nassert fib4(8) == 26\nassert fib4(9) == 50\nassert fib4(10) == 94\nassert fib4(11) == 178\nassert fib4(12) == 336\nassert fib4(13) == 640\nassert fib4(14) == 1226\n```",
+  "prompt_tokens": 291,
+  "completion_tokens": 173
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/132",
+  "asserts": [
+    "assert is_nested('[[]]') == True",
+    "assert is_nested('[]]]]]]][[[[[]') == False",
+    "assert is_nested('[][]') == False",
+    "assert is_nested('[]') == False",
+    "assert is_nested('[[][]]') == True",
+    "assert is_nested('[[]][[') == True",
+    "assert is_nested('[[[[]]]]') == True",
+    "assert is_nested('[]][[]') == False",
+    "assert is_nested('[[[]]]') == True",
+    "assert is_nested('') == False",
+    "assert is_nested('[') == False",
+    "assert is_nested(']') == False",
+    "assert is_nested('[[[]') == False",
+    "assert is_nested('[]]]') == False",
+    "assert is_nested('[[]][][[]]') == True"
+  ],
+  "raw": "```python\nassert is_nested('[[]]') == True\nassert is_nested('[]]]]]]][[[[[]') == False\nassert is_nested('[][]') == False\nassert is_nested('[]') == False\nassert is_nested('[[][]]') == True\nassert is_nested('[[]][[') == True\nassert is_nested('[[[[]]]]') == True\nassert is_nested('[]][[]') == False\nassert is_nested('[[[]]]') == True\nassert is_nested('') == False\nassert is_nested('[') == False\nassert is_nested(']') == False\nassert is_nested('[[[]') == False\nassert is_nested('[]]]') == False\nassert is_nested('[[]][][[]]') == True\n```",
+  "prompt_tokens": 252,
+  "completion_tokens": 163
+}

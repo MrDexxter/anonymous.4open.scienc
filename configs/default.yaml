@@ -1,0 +1,74 @@
+run:
+  output_dir: ./runs
+  sqlite_path: ./runs/index.sqlite
+  problems_in_parallel: 4
+  seed_bases: [1337, 1338, 1339]
+
+llm:
+  base_url_env: NSCALE_BASE_URL
+  api_key_env: NSCALE_API_KEY
+  timeout_s: 120
+
+explorer:
+  model: Qwen/Qwen2.5-Coder-3B-Instruct
+  temperature: 0.8
+  max_tokens: 2048
+  max_attempts: 8
+
+selector:
+  model: openai/gpt-oss-120b
+  temperature: 0.2
+  max_tokens: 4096
+  max_candidates: 8
+  best_failing_count: 2
+  mode: synthesize
+
+slm_only_synthesizer:
+  model: Qwen/Qwen2.5-Coder-3B-Instruct
+  temperature: 0.2
+  max_tokens: 2048
+
+baseline:
+  model: openai/gpt-oss-120b
+  temperature: 0.2
+  max_tokens: 4096
+
+strategies:
+  - greedy
+  - dynamic programming
+  - recursion with memoization
+  - mathematical identity / closed form
+  - brute force enumeration
+  - divide and conquer
+  - iterative simulation
+
+prompts:
+  feedback_max_chars_per_test: 400
+  feedback_total_token_cap: 1500
+  reprompt_on_parse_fail: true
+
+sandbox:
+  wall_timeout_s: 8
+  cpu_timeout_s: 6
+  memory_mb: 512
+  memory_enforcement: psutil_watchdog
+  psutil_poll_ms: 250
+  psutil_include_children: false
+
+benchmarks:
+  humaneval:
+    dataset: openai_humaneval
+    revision: 7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544  # pinned HF commit (resolved 2026-06-08)
+    split: test
+    snapshot_dir: data/cache/humaneval
+    skip_task_ids: ["HumanEval/32"]
+  mbpp:
+    dataset: google-research-datasets/mbpp
+    config: sanitized
+    revision: 4bb6404fdc6cacfda99d4ac4205087b89d32030c  # pinned HF commit (resolved 2026-06-08)
+    split: test
+    snapshot_dir: data/cache/mbpp_sanitized
+    skip_task_ids: []
+
+pricing_file: configs/pricing.yaml
+pricing_strict: true

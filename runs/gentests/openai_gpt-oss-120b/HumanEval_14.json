@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/14",
+  "asserts": [
+    "assert all_prefixes('abc') == ['a', 'ab', 'abc']",
+    "assert all_prefixes('') == []",
+    "assert all_prefixes('a') == ['a']",
+    "assert all_prefixes('hello') == ['h', 'he', 'hel', 'hell', 'hello']",
+    "assert all_prefixes('12345') == ['1', '12', '123', '1234', '12345']",
+    "assert all_prefixes('   ') == [' ', '  ', '   ']",
+    "assert all_prefixes('\ud83d\ude00\ud83d\ude01') == ['\ud83d\ude00', '\ud83d\ude00\ud83d\ude01']",
+    "assert all_prefixes('aaaaaaaaaa') == ['a', 'aa', 'aaa', 'aaaa', 'aaaaa', 'aaaaaa', 'aaaaaaa', 'aaaaaaaa', 'aaaaaaaaa', 'aaaaaaaaaa']",
+    "assert all_prefixes('ab\\nc') == ['a', 'ab', 'ab\\n', 'ab\\nc']",
+    "assert all_prefixes('!@#') == ['!', '!@', '!@#']",
+    "assert all_prefixes('abc abc') == ['a', 'ab', 'abc', 'abc ', 'abc a', 'abc ab', 'abc abc']",
+    "assert all_prefixes('0') == ['0']",
+    "assert all_prefixes('AaBb') == ['A', 'Aa', 'AaB', 'AaBb']",
+    "assert all_prefixes('r\u00e9sum\u00e9') == ['r', 'r\u00e9', 'r\u00e9s', 'r\u00e9su', 'r\u00e9sum', 'r\u00e9sum\u00e9']",
+    "assert all_prefixes('foo-bar') == ['f', 'fo', 'foo', 'foo-', 'foo-b', 'foo-ba', 'foo-bar']"
+  ],
+  "raw": "```python\nassert all_prefixes('abc') == ['a', 'ab', 'abc']\nassert all_prefixes('') == []\nassert all_prefixes('a') == ['a']\nassert all_prefixes('hello') == ['h', 'he', 'hel', 'hell', 'hello']\nassert all_prefixes('12345') == ['1', '12', '123', '1234', '12345']\nassert all_prefixes('   ') == [' ', '  ', '   ']\nassert all_prefixes('\ud83d\ude00\ud83d\ude01') == ['\ud83d\ude00', '\ud83d\ude00\ud83d\ude01']\nassert all_prefixes('aaaaaaaaaa') == ['a', 'aa', 'aaa', 'aaaa', 'aaaaa', 'aaaaaa', 'aaaaaaa', 'aaaaaaaa', 'aaaaaaaaa', 'aaaaaaaaaa']\nassert all_prefixes('ab\\nc') == ['a', 'ab', 'ab\\n', 'ab\\nc']\nassert all_prefixes('!@#') == ['!', '!@', '!@#']\nassert all_prefixes('abc abc') == ['a', 'ab', 'abc', 'abc ', 'abc a', 'abc ab', 'abc abc']\nassert all_prefixes('0') == ['0']\nassert all_prefixes('AaBb') == ['A', 'Aa', 'AaB', 'AaBb']\nassert all_prefixes('r\u00e9sum\u00e9') == ['r', 'r\u00e9', 'r\u00e9s', 'r\u00e9su', 'r\u00e9sum', 'r\u00e9sum\u00e9']\nassert all_prefixes('foo-bar') == ['f', 'fo', 'foo', 'foo-', 'foo-b', 'foo-ba', 'foo-bar']\n```",
+  "prompt_tokens": 236,
+  "completion_tokens": 978
+}

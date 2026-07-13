@@ -1,0 +1,23 @@
+{
+  "task_id": "94",
+  "asserts": [
+    "assert index_minimum([('Rash', 143), ('Manjeet', 200), ('Varsha', 100)]) == 'Varsha'",
+    "assert index_minimum([('Alice', 10)]) == 'Alice'",
+    "assert index_minimum([('Bob', 5), ('Charlie', 20)]) == 'Bob'",
+    "assert index_minimum([('Dave', 30), ('Eve', 15)]) == 'Eve'",
+    "assert index_minimum([('Fay', 50), ('Grace', 20), ('Heidi', 20), ('Ivan', 40)]) == 'Grace'",
+    "assert index_minimum([('Jack', -10), ('Kim', -20), ('Lee', -5)]) == 'Kim'",
+    "assert index_minimum([('Mia', 0), ('Nina', 0), ('Olivia', 5)]) == 'Mia'",
+    "assert index_minimum([('Paul', 2.5), ('Quinn', 2.4), ('Rita', 2.6)]) == 'Quinn'",
+    "assert index_minimum([('Sam', 999999999), ('Tara', 1000000000), ('Uma', 999999998)]) == 'Uma'",
+    "assert index_minimum([(1, 10), (2, 5), (3, 7)]) == 2",
+    "assert index_minimum([('V1', 1), ('V2', 2), ('V3', 3)]) == 'V1'",
+    "assert index_minimum([('W3', 3), ('W2', 2), ('W1', 1)]) == 'W1'",
+    "assert index_minimum([('X', 4), ('X', 4), ('Y', 5)]) == 'X'",
+    "assert index_minimum([('B', 5), ('C', 6), ('A', 1)]) == 'A'",
+    "assert index_minimum([('B1', 10), ('B2', 10), ('B3', 10)]) == 'B1'"
+  ],
+  "raw": "```python\nassert index_minimum([('Rash', 143), ('Manjeet', 200), ('Varsha', 100)]) == 'Varsha'\nassert index_minimum([('Alice', 10)]) == 'Alice'\nassert index_minimum([('Bob', 5), ('Charlie', 20)]) == 'Bob'\nassert index_minimum([('Dave', 30), ('Eve', 15)]) == 'Eve'\nassert index_minimum([('Fay', 50), ('Grace', 20), ('Heidi', 20), ('Ivan', 40)]) == 'Grace'\nassert index_minimum([('Jack', -10), ('Kim', -20), ('Lee', -5)]) == 'Kim'\nassert index_minimum([('Mia', 0), ('Nina', 0), ('Olivia', 5)]) == 'Mia'\nassert index_minimum([('Paul', 2.5), ('Quinn', 2.4), ('Rita', 2.6)]) == 'Quinn'\nassert index_minimum([('Sam', 999999999), ('Tara', 1000000000), ('Uma', 999999998)]) == 'Uma'\nassert index_minimum([(1, 10), (2, 5), (3, 7)]) == 2\nassert index_minimum([('V1', 1), ('V2', 2), ('V3', 3)]) == 'V1'\nassert index_minimum([('W3', 3), ('W2', 2), ('W1', 1)]) == 'W1'\nassert index_minimum([('X', 4), ('X', 4), ('Y', 5)]) == 'X'\nassert index_minimum([('B', 5), ('C', 6), ('A', 1)]) == 'A'\nassert index_minimum([('B1', 10), ('B2', 10), ('B3', 10)]) == 'B1'\n```",
+  "prompt_tokens": 242,
+  "completion_tokens": 1287
+}

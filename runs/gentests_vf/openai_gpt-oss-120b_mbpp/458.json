@@ -1,0 +1,23 @@
+{
+  "task_id": "458",
+  "asserts": [
+    "assert rectangle_area(10, 20) == 200",
+    "assert rectangle_area(0, 0) == 0",
+    "assert rectangle_area(0, 5) == 0",
+    "assert rectangle_area(5, 0) == 0",
+    "assert rectangle_area(1, 1) == 1",
+    "assert rectangle_area(2, 3) == 6",
+    "assert rectangle_area(3.5, 2) == 7.0",
+    "assert rectangle_area(7.2, 4.5) == 32.4",
+    "assert rectangle_area(1000000, 2) == 2000000",
+    "assert rectangle_area(123456, 789) == 97406784",
+    "assert rectangle_area(1.5, 2.5) == 3.75",
+    "assert rectangle_area(0.1, 0.2) == 0.02",
+    "assert rectangle_area(1e-9, 1e9) == 1.0",
+    "assert rectangle_area(5, 5) == 25",
+    "assert rectangle_area(99999, 99999) == 9999800001"
+  ],
+  "raw": "```python\nassert rectangle_area(10, 20) == 200\nassert rectangle_area(0, 0) == 0\nassert rectangle_area(0, 5) == 0\nassert rectangle_area(5, 0) == 0\nassert rectangle_area(1, 1) == 1\nassert rectangle_area(2, 3) == 6\nassert rectangle_area(3.5, 2) == 7.0\nassert rectangle_area(7.2, 4.5) == 32.4\nassert rectangle_area(1000000, 2) == 2000000\nassert rectangle_area(123456, 789) == 97406784\nassert rectangle_area(1.5, 2.5) == 3.75\nassert rectangle_area(0.1, 0.2) == 0.02\nassert rectangle_area(1e-9, 1e9) == 1.0\nassert rectangle_area(5, 5) == 25\nassert rectangle_area(99999, 99999) == 9999800001\n```",
+  "prompt_tokens": 206,
+  "completion_tokens": 1024
+}

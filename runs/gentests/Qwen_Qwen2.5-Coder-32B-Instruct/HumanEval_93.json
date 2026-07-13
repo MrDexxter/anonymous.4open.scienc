@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/93",
+  "asserts": [
+    "assert encode('test') == 'TGST'",
+    "assert encode('This is a message') == 'tHKS KS C MGSSCGG'",
+    "assert encode('HELLO') == 'jGNNQ'",
+    "assert encode('world') == 'WQRLD'",
+    "assert encode('Python') == 'pYTHQN'",
+    "assert encode('AEIOU') == 'CGKQW'",
+    "assert encode('aeiou') == 'cgkqw'",
+    "assert encode('') == ''",
+    "assert encode('b') == 'B'",
+    "assert encode('a') == 'C'",
+    "assert encode('A') == 'c'",
+    "assert encode('Z') == 'z'",
+    "assert encode('abcdefghijklmnopqrstuvwxyz') == 'cCdEfGhIjKlMnOpQrStUvWxYzAbCdE'",
+    "assert encode('ABCDEFGHIJKLMNOPQRSTUVWXYZ') == 'CcDeFgHiJkLmNoPqRsTuVwXyZaBcDeF'",
+    "assert encode('quick brown fox jumps over lazy dogs') == 'qWKCM bRWNX fQX jQMPW qWGR cQZY dQGS'"
+  ],
+  "raw": "```python\nassert encode('test') == 'TGST'\nassert encode('This is a message') == 'tHKS KS C MGSSCGG'\nassert encode('HELLO') == 'jGNNQ'\nassert encode('world') == 'WQRLD'\nassert encode('Python') == 'pYTHQN'\nassert encode('AEIOU') == 'CGKQW'\nassert encode('aeiou') == 'cgkqw'\nassert encode('') == ''\nassert encode('b') == 'B'\nassert encode('a') == 'C'\nassert encode('A') == 'c'\nassert encode('Z') == 'z'\nassert encode('abcdefghijklmnopqrstuvwxyz') == 'cCdEfGhIjKlMnOpQrStUvWxYzAbCdE'\nassert encode('ABCDEFGHIJKLMNOPQRSTUVWXYZ') == 'CcDeFgHiJkLmNoPqRsTuVwXyZaBcDeF'\nassert encode('quick brown fox jumps over lazy dogs') == 'qWKCM bRWNX fQX jQMPW qWGR cQZY dQGS'\n```",
+  "prompt_tokens": 226,
+  "completion_tokens": 241
+}

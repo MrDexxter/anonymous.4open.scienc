@@ -1,0 +1,23 @@
+{
+  "task_id": "128",
+  "asserts": [
+    "assert long_words(3, \"python is a programming language\") == ['python', 'programming', 'language']",
+    "assert long_words(0, \"a bb ccc\") == ['a', 'bb', 'ccc']",
+    "assert long_words(1, \"I am an AI\") == ['am', 'an', 'AI']",
+    "assert long_words(2, \"hello, world! this is great.\") == ['hello,', 'world!', 'this', 'great.']",
+    "assert long_words(4, \"test test testing\") == ['testing']",
+    "assert long_words(10, \"supercalifragilisticexpialidocious short\") == ['supercalifragilisticexpialidocious']",
+    "assert long_words(5, \"\") == []",
+    "assert long_words(5, \"   multiple   spaces   \") == ['multiple', 'spaces']",
+    "assert long_words(3, \"1234 567 89\") == ['1234']",
+    "assert long_words(3, \"Python PYTHON python\") == ['Python', 'PYTHON', 'python']",
+    "assert long_words(3, \"well-known unknown\") == ['well-known', 'unknown']",
+    "assert long_words(7, \"abcdefgh abcdefg abcdef\") == ['abcdefgh']",
+    "assert long_words(-1, \"a b\") == ['a', 'b']",
+    "assert long_words(2, \"line1\\nline2 line3\") == ['line1', 'line2', 'line3']",
+    "assert long_words(4, \"emoji \ud83d\ude0a\ud83d\ude0a\ud83d\ude0a\") == ['emoji']"
+  ],
+  "raw": "```python\nassert long_words(3, \"python is a programming language\") == ['python', 'programming', 'language']\nassert long_words(0, \"a bb ccc\") == ['a', 'bb', 'ccc']\nassert long_words(1, \"I am an AI\") == ['am', 'an', 'AI']\nassert long_words(2, \"hello, world! this is great.\") == ['hello,', 'world!', 'this', 'great.']\nassert long_words(4, \"test test testing\") == ['testing']\nassert long_words(10, \"supercalifragilisticexpialidocious short\") == ['supercalifragilisticexpialidocious']\nassert long_words(5, \"\") == []\nassert long_words(5, \"   multiple   spaces   \") == ['multiple', 'spaces']\nassert long_words(3, \"1234 567 89\") == ['1234']\nassert long_words(3, \"Python PYTHON python\") == ['Python', 'PYTHON', 'python']\nassert long_words(3, \"well-known unknown\") == ['well-known', 'unknown']\nassert long_words(7, \"abcdefgh abcdefg abcdef\") == ['abcdefgh']\nassert long_words(-1, \"a b\") == ['a', 'b']\nassert long_words(2, \"line1\\nline2 line3\") == ['line1', 'line2', 'line3']\nassert long_words(4, \"emoji \ud83d\ude0a\ud83d\ude0a\ud83d\ude0a\") == ['emoji']\n```",
+  "prompt_tokens": 224,
+  "completion_tokens": 1254
+}

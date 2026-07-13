@@ -1,0 +1,23 @@
+{
+  "task_id": "281",
+  "asserts": [
+    "assert all_unique([]) == True",
+    "assert all_unique([42]) == True",
+    "assert all_unique([1, 2, 3, 4, 5]) == True",
+    "assert all_unique([1, 2, 2, 3]) == False",
+    "assert all_unique(['a', 'b', 'c']) == True",
+    "assert all_unique(['a', 'b', 'a']) == False",
+    "assert all_unique([(1, 2), (3, 4), (1, 2)]) == False",
+    "assert all_unique([(1, 2), (3, 4)]) == True",
+    "assert all_unique([0, False]) == False",
+    "assert all_unique([0, True]) == True",
+    "assert all_unique([1.0, 2.0, 3.0]) == True",
+    "assert all_unique([1.0, 1, 2]) == False",
+    "assert all_unique(list(range(1000))) == True",
+    "assert all_unique(list(range(500)) + [250]) == False",
+    "assert all_unique(['', ' ', '']) == False"
+  ],
+  "raw": "```python\nassert all_unique([]) == True\nassert all_unique([42]) == True\nassert all_unique([1, 2, 3, 4, 5]) == True\nassert all_unique([1, 2, 2, 3]) == False\nassert all_unique(['a', 'b', 'c']) == True\nassert all_unique(['a', 'b', 'a']) == False\nassert all_unique([(1, 2), (3, 4), (1, 2)]) == False\nassert all_unique([(1, 2), (3, 4)]) == True\nassert all_unique([0, False]) == False\nassert all_unique([0, True]) == True\nassert all_unique([1.0, 2.0, 3.0]) == True\nassert all_unique([1.0, 1, 2]) == False\nassert all_unique(list(range(1000))) == True\nassert all_unique(list(range(500)) + [250]) == False\nassert all_unique(['', ' ', '']) == False\n```",
+  "prompt_tokens": 216,
+  "completion_tokens": 856
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "70",
+  "asserts": [
+    "assert get_equal([(11, 22, 33), (44, 55, 66)]) == True",
+    "assert get_equal([(1, 2), (3, 4)]) == True",
+    "assert get_equal([(1, 2, 3, 4), (5, 6, 7, 8), (9, 10, 11, 12)]) == True",
+    "assert get_equal([(1, 2, 3, 4, 5)]) == True",
+    "assert get_equal([]) == True",
+    "assert get_equal([(), (), ()]) == True",
+    "assert get_equal([(), (1,)]) == False",
+    "assert get_equal([(1, 2), (3, 4, 5)]) == False",
+    "assert get_equal([(1, 2), (3, 4), (5, 6, 7)]) == False",
+    "assert get_equal([tuple(range(100)), tuple(range(100, 200))]) == True",
+    "assert get_equal([((1, 2), (3, 4)), ((5, 6), (7, 8))]) == True",
+    "assert get_equal([([1, 2, 3],), ([4, 5, 6],)]) == True",
+    "assert get_equal([(), (), (), ()]) == True",
+    "assert get_equal([(0,), (1,), (2,)]) == True",
+    "assert get_equal([(1, 2, 3), (4, 5, 6), (7, 8, 9)]) == True"
+  ],
+  "raw": "```python\nassert get_equal([(11, 22, 33), (44, 55, 66)]) == True\nassert get_equal([(1, 2), (3, 4)]) == True\nassert get_equal([(1, 2, 3, 4), (5, 6, 7, 8), (9, 10, 11, 12)]) == True\nassert get_equal([(1, 2, 3, 4, 5)]) == True\nassert get_equal([]) == True\nassert get_equal([(), (), ()]) == True\nassert get_equal([(), (1,)]) == False\nassert get_equal([(1, 2), (3, 4, 5)]) == False\nassert get_equal([(1, 2), (3, 4), (5, 6, 7)]) == False\nassert get_equal([tuple(range(100)), tuple(range(100, 200))]) == True\nassert get_equal([((1, 2), (3, 4)), ((5, 6), (7, 8))]) == True\nassert get_equal([([1, 2, 3],), ([4, 5, 6],)]) == True\nassert get_equal([(), (), (), ()]) == True\nassert get_equal([(0,), (1,), (2,)]) == True\nassert get_equal([(1, 2, 3), (4, 5, 6), (7, 8, 9)]) == True\n```",
+  "prompt_tokens": 225,
+  "completion_tokens": 1167
+}

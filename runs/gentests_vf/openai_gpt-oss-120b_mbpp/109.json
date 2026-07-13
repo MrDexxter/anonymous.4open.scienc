@@ -1,0 +1,23 @@
+{
+  "task_id": "109",
+  "asserts": [
+    "assert odd_Equivalent(\"0\", 1) == 0",
+    "assert odd_Equivalent(\"1\", 1) == 1",
+    "assert odd_Equivalent(\"10\", 2) == 1",
+    "assert odd_Equivalent(\"101\", 3) == 2",
+    "assert odd_Equivalent(\"1111\", 4) == 4",
+    "assert odd_Equivalent(\"0000\", 4) == 0",
+    "assert odd_Equivalent(\"1001\", 5) == 3",
+    "assert odd_Equivalent(\"110\", 6) == 4",
+    "assert odd_Equivalent(\"0101\", 8) == 4",
+    "assert odd_Equivalent(\"001\", 3) == 1",
+    "assert odd_Equivalent(\"001\", 5) == 2",
+    "assert odd_Equivalent(\"1110\", 4) == 3",
+    "assert odd_Equivalent(\"101010\", 6) == 3",
+    "assert odd_Equivalent(\"1\", 0) == 0",
+    "assert odd_Equivalent(\"0\", 10) == 0"
+  ],
+  "raw": "```python\nassert odd_Equivalent(\"0\", 1) == 0\nassert odd_Equivalent(\"1\", 1) == 1\nassert odd_Equivalent(\"10\", 2) == 1\nassert odd_Equivalent(\"101\", 3) == 2\nassert odd_Equivalent(\"1111\", 4) == 4\nassert odd_Equivalent(\"0000\", 4) == 0\nassert odd_Equivalent(\"1001\", 5) == 3\nassert odd_Equivalent(\"110\", 6) == 4\nassert odd_Equivalent(\"0101\", 8) == 4\nassert odd_Equivalent(\"001\", 3) == 1\nassert odd_Equivalent(\"001\", 5) == 2\nassert odd_Equivalent(\"1110\", 4) == 3\nassert odd_Equivalent(\"101010\", 6) == 3\nassert odd_Equivalent(\"1\", 0) == 0\nassert odd_Equivalent(\"0\", 10) == 0\n```",
+  "prompt_tokens": 226,
+  "completion_tokens": 2203
+}

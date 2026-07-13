@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/66",
+  "asserts": [
+    "assert digitSum(\"\") == 0",
+    "assert digitSum(\"abAB\") == 131",
+    "assert digitSum(\"abcCd\") == 67",
+    "assert digitSum(\"helloE\") == 69",
+    "assert digitSum(\"woArBld\") == 131",
+    "assert digitSum(\"aAaaaXa\") == 153",
+    "assert digitSum(\"ABCDEFGHIJKLMNOPQRSTUVWXYZ\") == 2015",
+    "assert digitSum(\"AAA\") == 195",
+    "assert digitSum(\"123!@#ABC\") == 198",
+    "assert digitSum(\" A B C \") == 198",
+    "assert digitSum(\"aBcDeF\") == 204",
+    "assert digitSum(\"ZZzzZ\") == 270",
+    "assert digitSum(\"A\\nB\\tC\") == 198",
+    "assert digitSum(\"AB\" * 1000) == 131000",
+    "assert digitSum(\"lowercaseonly\") == 0"
+  ],
+  "raw": "```python\nassert digitSum(\"\") == 0\nassert digitSum(\"abAB\") == 131\nassert digitSum(\"abcCd\") == 67\nassert digitSum(\"helloE\") == 69\nassert digitSum(\"woArBld\") == 131\nassert digitSum(\"aAaaaXa\") == 153\nassert digitSum(\"ABCDEFGHIJKLMNOPQRSTUVWXYZ\") == 2015\nassert digitSum(\"AAA\") == 195\nassert digitSum(\"123!@#ABC\") == 198\nassert digitSum(\" A B C \") == 198\nassert digitSum(\"aBcDeF\") == 204\nassert digitSum(\"ZZzzZ\") == 270\nassert digitSum(\"A\\nB\\tC\") == 198\nassert digitSum(\"AB\" * 1000) == 131000\nassert digitSum(\"lowercaseonly\") == 0\n```",
+  "prompt_tokens": 287,
+  "completion_tokens": 1370
+}

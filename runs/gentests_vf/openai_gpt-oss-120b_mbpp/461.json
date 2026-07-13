@@ -1,0 +1,23 @@
+{
+  "task_id": "461",
+  "asserts": [
+    "assert upper_ctr('PYthon') == 1",
+    "assert upper_ctr('') == 0",
+    "assert upper_ctr('python') == 0",
+    "assert upper_ctr('PYTHON') == 6",
+    "assert upper_ctr('Hello World!') == 2",
+    "assert upper_ctr('123ABC!@#') == 3",
+    "assert upper_ctr('   ') == 0",
+    "assert upper_ctr('\\n\\t') == 0",
+    "assert upper_ctr('MiXeD CaSe 123') == 3",
+    "assert upper_ctr('\u00df') == 0",
+    "assert upper_ctr('\u00c4\u00d6\u00dc') == 3",
+    "assert upper_ctr('\u03b1\u03b2\u0393\u0394') == 2",
+    "assert upper_ctr('\ud83d\ude00A\ud83d\ude00b\ud83d\ude00C') == 2",
+    "assert upper_ctr('a'*100 + 'B'*5) == 5",
+    "assert upper_ctr('UPPER lower MIXED') == 10"
+  ],
+  "raw": "```python\nassert upper_ctr('PYthon') == 1\nassert upper_ctr('') == 0\nassert upper_ctr('python') == 0\nassert upper_ctr('PYTHON') == 6\nassert upper_ctr('Hello World!') == 2\nassert upper_ctr('123ABC!@#') == 3\nassert upper_ctr('   ') == 0\nassert upper_ctr('\\n\\t') == 0\nassert upper_ctr('MiXeD CaSe 123') == 3\nassert upper_ctr('\u00df') == 0\nassert upper_ctr('\u00c4\u00d6\u00dc') == 3\nassert upper_ctr('\u03b1\u03b2\u0393\u0394') == 2\nassert upper_ctr('\ud83d\ude00A\ud83d\ude00b\ud83d\ude00C') == 2\nassert upper_ctr('a'*100 + 'B'*5) == 5\nassert upper_ctr('UPPER lower MIXED') == 10\n```",
+  "prompt_tokens": 211,
+  "completion_tokens": 706
+}

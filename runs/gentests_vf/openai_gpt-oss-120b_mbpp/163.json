@@ -1,0 +1,23 @@
+{
+  "task_id": "163",
+  "asserts": [
+    "assert isclose(1.0, 1.0) == True",
+    "assert isclose(1.0, 1.000000001) == True",
+    "assert isclose(1.0, 1.000000002) == False",
+    "assert isclose(0.0, 0.0) == True",
+    "assert isclose(0.0, 1e-9, abs_tol=1e-8) == True",
+    "assert isclose(0.0, 1e-7, abs_tol=1e-8) == False",
+    "assert isclose(1e20, 1e20 + 1e12, rel_tol=1e-8) == True",
+    "assert isclose(1e20, 1e20 + 2e12, rel_tol=1e-8) == False",
+    "assert isclose(-100.0, -100.0001, rel_tol=1e-5) == True",
+    "assert isclose(-100.0, -100.001, rel_tol=1e-5) == False",
+    "assert isclose(float('inf'), float('inf')) == True",
+    "assert isclose(float('inf'), float('-inf')) == False",
+    "assert isclose(float('inf'), 1.0) == False",
+    "assert isclose(float('nan'), float('nan')) == False",
+    "assert isclose(1.2345, 1.2346, rel_tol=1e-4, abs_tol=1e-5) == True"
+  ],
+  "raw": "```python\nassert isclose(1.0, 1.0) == True\nassert isclose(1.0, 1.000000001) == True\nassert isclose(1.0, 1.000000002) == False\nassert isclose(0.0, 0.0) == True\nassert isclose(0.0, 1e-9, abs_tol=1e-8) == True\nassert isclose(0.0, 1e-7, abs_tol=1e-8) == False\nassert isclose(1e20, 1e20 + 1e12, rel_tol=1e-8) == True\nassert isclose(1e20, 1e20 + 2e12, rel_tol=1e-8) == False\nassert isclose(-100.0, -100.0001, rel_tol=1e-5) == True\nassert isclose(-100.0, -100.001, rel_tol=1e-5) == False\nassert isclose(float('inf'), float('inf')) == True\nassert isclose(float('inf'), float('-inf')) == False\nassert isclose(float('inf'), 1.0) == False\nassert isclose(float('nan'), float('nan')) == False\nassert isclose(1.2345, 1.2346, rel_tol=1e-4, abs_tol=1e-5) == True\n```",
+  "prompt_tokens": 227,
+  "completion_tokens": 2008
+}

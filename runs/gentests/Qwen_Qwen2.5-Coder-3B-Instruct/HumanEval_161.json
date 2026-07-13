@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/161",
+  "asserts": [
+    "assert solve(\"1234\") == \"4321\"",
+    "assert solve(\"ab\") == \"AB\"",
+    "assert solve(\"#a@C\") == \"#A@c\"",
+    "assert solve(\"Hello World!\") == \"hELLO wORLD!\"",
+    "assert solve(\"1234567890\") == \"0987654321\"",
+    "assert solve(\"Python3.8\") == \"pYTHON3.8\"",
+    "assert solve(\"aBcDeFgHiJ\") == \"AbCdEfGhIj\"",
+    "assert solve(\"123!@#$%^&*()\") == \")(*&^%$#@!321\"",
+    "assert solve(\"\") == \"\"",
+    "assert solve(\"a\") == \"A\"",
+    "assert solve(\"A\") == \"a\"",
+    "assert solve(\"123abcABC\") == \"123ABCabc\"",
+    "assert solve(\"No Letters Here!\") == \"nO lETTERS hERE!\"",
+    "assert solve(\"1234567890!@#$%^&*()_+\") == \")+*&^%$#@!9876543210\"",
+    "assert solve(\"MixEd CaSe 123\") == \"mIXeD cASE 123\""
+  ],
+  "raw": "```python\nassert solve(\"1234\") == \"4321\"\nassert solve(\"ab\") == \"AB\"\nassert solve(\"#a@C\") == \"#A@c\"\nassert solve(\"Hello World!\") == \"hELLO wORLD!\"\nassert solve(\"1234567890\") == \"0987654321\"\nassert solve(\"Python3.8\") == \"pYTHON3.8\"\nassert solve(\"aBcDeFgHiJ\") == \"AbCdEfGhIj\"\nassert solve(\"123!@#$%^&*()\") == \")(*&^%$#@!321\"\nassert solve(\"\") == \"\"\nassert solve(\"a\") == \"A\"\nassert solve(\"A\") == \"a\"\nassert solve(\"123abcABC\") == \"123ABCabc\"\nassert solve(\"No Letters Here!\") == \"nO lETTERS hERE!\"\nassert solve(\"1234567890!@#$%^&*()_+\") == \")+*&^%$#@!9876543210\"\nassert solve(\"MixEd CaSe 123\") == \"mIXeD cASE 123\"\n```",
+  "prompt_tokens": 228,
+  "completion_tokens": 272
+}

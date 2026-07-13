@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/36",
+  "asserts": [
+    "assert fizz_buzz(50) == 0",
+    "assert fizz_buzz(78) == 2",
+    "assert fizz_buzz(79) == 3",
+    "assert fizz_buzz(100) == 4",
+    "assert fizz_buzz(110) == 5",
+    "assert fizz_buzz(120) == 6",
+    "assert fizz_buzz(130) == 7",
+    "assert fizz_buzz(140) == 8",
+    "assert fizz_buzz(150) == 9",
+    "assert fizz_buzz(160) == 10",
+    "assert fizz_buzz(170) == 11",
+    "assert fizz_buzz(180) == 12",
+    "assert fizz_buzz(190) == 13",
+    "assert fizz_buzz(200) == 14"
+  ],
+  "raw": "```python\nassert fizz_buzz(50) == 0\nassert fizz_buzz(78) == 2\nassert fizz_buzz(79) == 3\nassert fizz_buzz(100) == 4\nassert fizz_buzz(110) == 5\nassert fizz_buzz(120) == 6\nassert fizz_buzz(130) == 7\nassert fizz_buzz(140) == 8\nassert fizz_buzz(150) == 9\nassert fizz_buzz(160) == 10\nassert fizz_buzz(170) == 11\nassert fizz_buzz(180) == 12\nassert fizz_buzz(190) == 13\nassert fizz_buzz(200) == 14\n```",
+  "prompt_tokens": 206,
+  "completion_tokens": 189
+}

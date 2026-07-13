@@ -1,0 +1,23 @@
+{
+  "task_id": "404",
+  "asserts": [
+    "assert minimum(1, 2) == 1",
+    "assert minimum(-5, -10) == -10",
+    "assert minimum(0, 0) == 0",
+    "assert minimum(3.14, 2.71) == 2.71",
+    "assert minimum(-2.5, 4.0) == -2.5",
+    "assert minimum(1000000, 999999) == 999999",
+    "assert minimum(-100, 100) == -100",
+    "assert minimum(5, 5) == 5",
+    "assert minimum(0.0, -1.0) == -1.0",
+    "assert minimum(2**31, -2**31) == -2**31",
+    "assert minimum(1e-10, 1e-9) == 1e-10",
+    "assert minimum(float('inf'), 1000) == 1000",
+    "assert minimum(float('-inf'), 0) == float('-inf')",
+    "assert minimum(7, -3) == -3",
+    "assert minimum(-0.0, 0.0) == -0.0"
+  ],
+  "raw": "```python\nassert minimum(1, 2) == 1\nassert minimum(-5, -10) == -10\nassert minimum(0, 0) == 0\nassert minimum(3.14, 2.71) == 2.71\nassert minimum(-2.5, 4.0) == -2.5\nassert minimum(1000000, 999999) == 999999\nassert minimum(-100, 100) == -100\nassert minimum(5, 5) == 5\nassert minimum(0.0, -1.0) == -1.0\nassert minimum(2**31, -2**31) == -2**31\nassert minimum(1e-10, 1e-9) == 1e-10\nassert minimum(float('inf'), 1000) == 1000\nassert minimum(float('-inf'), 0) == float('-inf')\nassert minimum(7, -3) == -3\nassert minimum(-0.0, 0.0) == -0.0\n```",
+  "prompt_tokens": 206,
+  "completion_tokens": 1130
+}

@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/95",
+  "asserts": [
+    "assert check_dict_case({\"a\":\"apple\", \"b\":\"banana\"}) == True",
+    "assert check_dict_case({\"a\":\"apple\", \"A\":\"banana\", \"B\":\"banana\"}) == False",
+    "assert check_dict_case({\"a\":\"apple\", 8:\"banana\", \"a\":\"apple\"}) == False",
+    "assert check_dict_case({\"Name\":\"John\", \"Age\":\"36\", \"City\":\"Houston\"}) == False",
+    "assert check_dict_case({\"STATE\":\"NC\", \"ZIP\":\"12345\" }) == True",
+    "assert check_dict_case({\"hello\":\"world\", \"foo\":\"bar\"}) == True",
+    "assert check_dict_case({\"HELLO\":\"WORLD\", \"FOO\":\"BAR\"}) == True",
+    "assert check_dict_case({\"Hello\":\"World\", \"Foo\":\"Bar\"}) == False",
+    "assert check_dict_case({}) == False",
+    "assert check_dict_case({\"key\":\"value\", \"anotherKey\":\"anotherValue\"}) == True",
+    "assert check_dict_case({\"KEY\":\"VALUE\", \"ANOTHERKEY\":\"ANOTHERVALUE\"}) == True",
+    "assert check_dict_case({\"key\":\"value\", 123:\"number\"}) == False",
+    "assert check_dict_case({123:\"number\", 456:\"anotherNumber\"}) == False",
+    "assert check_dict_case({\"123\":\"string\", \"456\":\"anotherString\"}) == False"
+  ],
+  "raw": "```python\nassert check_dict_case({\"a\":\"apple\", \"b\":\"banana\"}) == True\nassert check_dict_case({\"a\":\"apple\", \"A\":\"banana\", \"B\":\"banana\"}) == False\nassert check_dict_case({\"a\":\"apple\", 8:\"banana\", \"a\":\"apple\"}) == False\nassert check_dict_case({\"Name\":\"John\", \"Age\":\"36\", \"City\":\"Houston\"}) == False\nassert check_dict_case({\"STATE\":\"NC\", \"ZIP\":\"12345\" }) == True\nassert check_dict_case({\"hello\":\"world\", \"foo\":\"bar\"}) == True\nassert check_dict_case({\"HELLO\":\"WORLD\", \"FOO\":\"BAR\"}) == True\nassert check_dict_case({\"Hello\":\"World\", \"Foo\":\"Bar\"}) == False\nassert check_dict_case({}) == False\nassert check_dict_case({\"key\":\"value\", \"anotherKey\":\"anotherValue\"}) == True\nassert check_dict_case({\"KEY\":\"VALUE\", \"ANOTHERKEY\":\"ANOTHERVALUE\"}) == True\nassert check_dict_case({\"key\":\"value\", 123:\"number\"}) == False\nassert check_dict_case({123:\"number\", 456:\"anotherNumber\"}) == False\nassert check_dict_case({\"123\":\"string\", \"456\":\"anotherString\"}) == False\n```",
+  "prompt_tokens": 294,
+  "completion_tokens": 277
+}

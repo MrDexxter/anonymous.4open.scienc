@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/154",
+  "asserts": [
+    "assert cycpattern_check(\"abcd\", \"abd\") == False",
+    "assert cycpattern_check(\"hello\", \"ell\") == True",
+    "assert cycpattern_check(\"whassup\", \"psus\") == False",
+    "assert cycpattern_check(\"abab\", \"baa\") == True",
+    "assert cycpattern_check(\"efef\", \"eeff\") == False",
+    "assert cycpattern_check(\"himenss\", \"simen\") == True",
+    "assert cycpattern_check(\"\", \"a\") == False",
+    "assert cycpattern_check(\"a\", \"\") == False",
+    "assert cycpattern_check(\"a\", \"a\") == True",
+    "assert cycpattern_check(\"abcde\", \"cdeab\") == True",
+    "assert cycpattern_check(\"rotation\", \"tationro\") == True",
+    "assert cycpattern_check(\"test\", \"estt\") == True",
+    "assert cycpattern_check(\"pattern\", \"ternpat\") == True",
+    "assert cycpattern_check(\"pattern\", \"ternpatx\") == False"
+  ],
+  "raw": "```python\nassert cycpattern_check(\"abcd\", \"abd\") == False\nassert cycpattern_check(\"hello\", \"ell\") == True\nassert cycpattern_check(\"whassup\", \"psus\") == False\nassert cycpattern_check(\"abab\", \"baa\") == True\nassert cycpattern_check(\"efef\", \"eeff\") == False\nassert cycpattern_check(\"himenss\", \"simen\") == True\nassert cycpattern_check(\"\", \"a\") == False\nassert cycpattern_check(\"a\", \"\") == False\nassert cycpattern_check(\"a\", \"a\") == True\nassert cycpattern_check(\"abcde\", \"cdeab\") == True\nassert cycpattern_check(\"rotation\", \"tationro\") == True\nassert cycpattern_check(\"test\", \"estt\") == True\nassert cycpattern_check(\"pattern\", \"ternpat\") == True\nassert cycpattern_check(\"pattern\", \"ternpatx\") == False\n```",
+  "prompt_tokens": 251,
+  "completion_tokens": 202
+}

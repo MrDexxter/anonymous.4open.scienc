@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/64",
+  "asserts": [
+    "assert vowels_count(\"\") == 0",
+    "assert vowels_count(\"b\") == 0",
+    "assert vowels_count(\"a\") == 1",
+    "assert vowels_count(\"y\") == 1",
+    "assert vowels_count(\"Y\") == 1",
+    "assert vowels_count(\"abcde\") == 2",
+    "assert vowels_count(\"ACEDY\") == 3",
+    "assert vowels_count(\"hello\") == 2",
+    "assert vowels_count(\"helloy\") == 3",
+    "assert vowels_count(\"yay\") == 2",
+    "assert vowels_count(\"rhythms\") == 0",
+    "assert vowels_count(\"rhythmy\") == 1",
+    "assert vowels_count(\"aeiou\") == 5",
+    "assert vowels_count(\"AEIOU\") == 5",
+    "assert vowels_count(\"aey\") == 3"
+  ],
+  "raw": "```python\nassert vowels_count(\"\") == 0\nassert vowels_count(\"b\") == 0\nassert vowels_count(\"a\") == 1\nassert vowels_count(\"y\") == 1\nassert vowels_count(\"Y\") == 1\nassert vowels_count(\"abcde\") == 2\nassert vowels_count(\"ACEDY\") == 3\nassert vowels_count(\"hello\") == 2\nassert vowels_count(\"helloy\") == 3\nassert vowels_count(\"yay\") == 2\nassert vowels_count(\"rhythms\") == 0\nassert vowels_count(\"rhythmy\") == 1\nassert vowels_count(\"aeiou\") == 5\nassert vowels_count(\"AEIOU\") == 5\nassert vowels_count(\"aey\") == 3\n```",
+  "prompt_tokens": 302,
+  "completion_tokens": 1148
+}

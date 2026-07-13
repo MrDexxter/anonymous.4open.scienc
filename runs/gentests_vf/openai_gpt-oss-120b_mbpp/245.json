@@ -1,0 +1,23 @@
+{
+  "task_id": "245",
+  "asserts": [
+    "assert max_sum([1, 15, 51, 45, 33, 100, 12, 18, 9]) == 194",
+    "assert max_sum([]) == 0",
+    "assert max_sum([42]) == 42",
+    "assert max_sum([3, 5, 7, 10]) == 25",
+    "assert max_sum([20, 15, 10, 5]) == 50",
+    "assert max_sum([-1, -2, -3, -4]) == -1",
+    "assert max_sum([-2, 1, 3, -1, 2, -3, 4, -2]) == 8",
+    "assert max_sum([5, 5, 5, 5]) == 5",
+    "assert max_sum([1, 2, 3, 4, 3, 2, 1]) == 16",
+    "assert max_sum([10, 20, 30, 5, 15, 25, 35, 20, 10]) == 125",
+    "assert max_sum([-5, -2, 0, 3, 2, 1]) == 6",
+    "assert max_sum([0, 1, 0, -1, 0]) == 1",
+    "assert max_sum([4, 2, 5, 9, 7, 6, 3, 8, 1]) == 35",
+    "assert max_sum([100, 200, 300, 250, 150, 50]) == 1050",
+    "assert max_sum([-10, 5, -2, 6, -1, 7, -3, 2]) == 20"
+  ],
+  "raw": "```python\nassert max_sum([1, 15, 51, 45, 33, 100, 12, 18, 9]) == 194\nassert max_sum([]) == 0\nassert max_sum([42]) == 42\nassert max_sum([3, 5, 7, 10]) == 25\nassert max_sum([20, 15, 10, 5]) == 50\nassert max_sum([-1, -2, -3, -4]) == -1\nassert max_sum([-2, 1, 3, -1, 2, -3, 4, -2]) == 8\nassert max_sum([5, 5, 5, 5]) == 5\nassert max_sum([1, 2, 3, 4, 3, 2, 1]) == 16\nassert max_sum([10, 20, 30, 5, 15, 25, 35, 20, 10]) == 125\nassert max_sum([-5, -2, 0, 3, 2, 1]) == 6\nassert max_sum([0, 1, 0, -1, 0]) == 1\nassert max_sum([4, 2, 5, 9, 7, 6, 3, 8, 1]) == 35\nassert max_sum([100, 200, 300, 250, 150, 50]) == 1050\nassert max_sum([-10, 5, -2, 6, -1, 7, -3, 2]) == 20\n```",
+  "prompt_tokens": 257,
+  "completion_tokens": 7207
+}

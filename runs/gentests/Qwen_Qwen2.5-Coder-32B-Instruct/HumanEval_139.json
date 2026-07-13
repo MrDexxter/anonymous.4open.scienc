@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/139",
+  "asserts": [
+    "assert special_factorial(1) == 1",
+    "assert special_factorial(2) == 2",
+    "assert special_factorial(3) == 12",
+    "assert special_factorial(4) == 288",
+    "assert special_factorial(5) == 34560",
+    "assert special_factorial(6) == 24883200",
+    "assert special_factorial(7) == 125411328000",
+    "assert special_factorial(8) == 7835185981440000",
+    "assert special_factorial(9) == 61902402117120000000",
+    "assert special_factorial(10) == 66355200000000000000000",
+    "assert special_factorial(11) == 1096417286400000000000000000",
+    "assert special_factorial(12) == 2840102638337536000000000000000",
+    "assert special_factorial(13) == 11114903346138951680000000000000000",
+    "assert special_factorial(14) == 58626600000000000000000000000000000000",
+    "assert special_factorial(15) == 405269145600000000000000000000000000000000"
+  ],
+  "raw": "```python\nassert special_factorial(1) == 1\nassert special_factorial(2) == 2\nassert special_factorial(3) == 12\nassert special_factorial(4) == 288\nassert special_factorial(5) == 34560\nassert special_factorial(6) == 24883200\nassert special_factorial(7) == 125411328000\nassert special_factorial(8) == 7835185981440000\nassert special_factorial(9) == 61902402117120000000\nassert special_factorial(10) == 66355200000000000000000\nassert special_factorial(11) == 1096417286400000000000000000\nassert special_factorial(12) == 2840102638337536000000000000000\nassert special_factorial(13) == 11114903346138951680000000000000000\nassert special_factorial(14) == 58626600000000000000000000000000000000\nassert special_factorial(15) == 405269145600000000000000000000000000000000\n```",
+  "prompt_tokens": 218,
+  "completion_tokens": 426
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "167",
+  "asserts": [
+    "assert next_power_of_2(0) == 1",
+    "assert next_power_of_2(1) == 1",
+    "assert next_power_of_2(2) == 2",
+    "assert next_power_of_2(3) == 4",
+    "assert next_power_of_2(5) == 8",
+    "assert next_power_of_2(8) == 8",
+    "assert next_power_of_2(9) == 16",
+    "assert next_power_of_2(15) == 16",
+    "assert next_power_of_2(16) == 16",
+    "assert next_power_of_2(31) == 32",
+    "assert next_power_of_2(1023) == 1024",
+    "assert next_power_of_2(1024) == 1024",
+    "assert next_power_of_2(123456) == 131072",
+    "assert next_power_of_2(1073741823) == 1073741824",
+    "assert next_power_of_2(-7) == 1"
+  ],
+  "raw": "```python\nassert next_power_of_2(0) == 1\nassert next_power_of_2(1) == 1\nassert next_power_of_2(2) == 2\nassert next_power_of_2(3) == 4\nassert next_power_of_2(5) == 8\nassert next_power_of_2(8) == 8\nassert next_power_of_2(9) == 16\nassert next_power_of_2(15) == 16\nassert next_power_of_2(16) == 16\nassert next_power_of_2(31) == 32\nassert next_power_of_2(1023) == 1024\nassert next_power_of_2(1024) == 1024\nassert next_power_of_2(123456) == 131072\nassert next_power_of_2(1073741823) == 1073741824\nassert next_power_of_2(-7) == 1\n```",
+  "prompt_tokens": 223,
+  "completion_tokens": 868
+}

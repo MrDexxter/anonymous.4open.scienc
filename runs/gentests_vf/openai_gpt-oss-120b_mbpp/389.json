@@ -1,0 +1,23 @@
+{
+  "task_id": "389",
+  "asserts": [
+    "assert find_lucas(0) == 2",
+    "assert find_lucas(1) == 1",
+    "assert find_lucas(2) == 3",
+    "assert find_lucas(3) == 4",
+    "assert find_lucas(5) == 11",
+    "assert find_lucas(9) == 76",
+    "assert find_lucas(10) == 123",
+    "assert find_lucas(15) == 1364",
+    "assert find_lucas(20) == 15127",
+    "assert find_lucas(25) == 167761",
+    "assert find_lucas(30) == 1860498",
+    "assert find_lucas(35) == 20633239",
+    "assert find_lucas(40) == 228826127",
+    "assert find_lucas(45) == 2537720636",
+    "assert find_lucas(50) == 28143753123"
+  ],
+  "raw": "```python\nassert find_lucas(0) == 2\nassert find_lucas(1) == 1\nassert find_lucas(2) == 3\nassert find_lucas(3) == 4\nassert find_lucas(5) == 11\nassert find_lucas(9) == 76\nassert find_lucas(10) == 123\nassert find_lucas(15) == 1364\nassert find_lucas(20) == 15127\nassert find_lucas(25) == 167761\nassert find_lucas(30) == 1860498\nassert find_lucas(35) == 20633239\nassert find_lucas(40) == 228826127\nassert find_lucas(45) == 2537720636\nassert find_lucas(50) == 28143753123\n```",
+  "prompt_tokens": 213,
+  "completion_tokens": 1271
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/89",
+  "asserts": [
+    "assert encrypt('hi') == 'lm'",
+    "assert encrypt('asdfghjkl') == 'ewhjklnop'",
+    "assert encrypt('gf') == 'kj'",
+    "assert encrypt('et') == 'ix'",
+    "assert encrypt('xyz') == 'bcd'",
+    "assert encrypt('abc') == 'efg'",
+    "assert encrypt('') == ''",
+    "assert encrypt('a') == 'e'",
+    "assert encrypt('z') == 'd'",
+    "assert encrypt('Hello World!') == 'Jgnnq Yqtnf!'",
+    "assert encrypt('Python3.8') == 'Tbcltq3.8'",
+    "assert encrypt('Rotate THE ALPHABET') == 'Twvgvg VJG CNTRCDVG'",
+    "assert encrypt('12345') == '12345'",
+    "assert encrypt('!@#$%') == '!@#$%'",
+    "assert encrypt('Quick BROWN fox.') == 'Swmeg DTQYP hsa.'"
+  ],
+  "raw": "```python\nassert encrypt('hi') == 'lm'\nassert encrypt('asdfghjkl') == 'ewhjklnop'\nassert encrypt('gf') == 'kj'\nassert encrypt('et') == 'ix'\nassert encrypt('xyz') == 'bcd'\nassert encrypt('abc') == 'efg'\nassert encrypt('') == ''\nassert encrypt('a') == 'e'\nassert encrypt('z') == 'd'\nassert encrypt('Hello World!') == 'Jgnnq Yqtnf!'\nassert encrypt('Python3.8') == 'Tbcltq3.8'\nassert encrypt('Rotate THE ALPHABET') == 'Twvgvg VJG CNTRCDVG'\nassert encrypt('12345') == '12345'\nassert encrypt('!@#$%') == '!@#$%'\nassert encrypt('Quick BROWN fox.') == 'Swmeg DTQYP hsa.'\n```",
+  "prompt_tokens": 227,
+  "completion_tokens": 199
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "307",
+  "asserts": [
+    "assert colon_tuplex((\"HELLO\", 5, [], True), 2, 50) == (\"HELLO\", 5, [50], True)",
+    "assert colon_tuplex((1, 2, 3), 1, 99) == (1, 99, 3)",
+    "assert colon_tuplex((\"a\", \"b\", \"c\"), 0, \"z\") == (\"z\", \"b\", \"c\")",
+    "assert colon_tuplex(([], [1, 2], \"x\"), 0, 5) == ([5], [1, 2], \"x\")",
+    "assert colon_tuplex(((1, 2), 3), 0, 9) == (9, 3)",
+    "assert colon_tuplex((10, 20, 30), -1, 99) == (10, 20, 99)",
+    "assert colon_tuplex((True, False, None), 0, 0) == (0, False, None)",
+    "assert colon_tuplex((1, None, 3), 1, \"x\") == (1, \"x\", 3)",
+    "assert colon_tuplex(({\"a\": 1}, 2), 0, {\"b\": 2}) == ({\"b\": 2}, 2)",
+    "assert colon_tuplex(([],), 0, 7) == ([7],)",
+    "assert colon_tuplex((set(), 1), 0, {5}) == ({5}, 1)",
+    "assert colon_tuplex(([1, 2, 3],), 0, 9) == ([9],)",
+    "assert colon_tuplex((\"hello\",), 0, 123) == (123,)",
+    "assert colon_tuplex((1.5, 2.5), 1, 0.0) == (1.5, 0.0)",
+    "assert colon_tuplex((None, \"test\", []), 2, \"new\") == (None, \"test\", [\"new\"])"
+  ],
+  "raw": "```python\nassert colon_tuplex((\"HELLO\", 5, [], True), 2, 50) == (\"HELLO\", 5, [50], True)\nassert colon_tuplex((1, 2, 3), 1, 99) == (1, 99, 3)\nassert colon_tuplex((\"a\", \"b\", \"c\"), 0, \"z\") == (\"z\", \"b\", \"c\")\nassert colon_tuplex(([], [1, 2], \"x\"), 0, 5) == ([5], [1, 2], \"x\")\nassert colon_tuplex(((1, 2), 3), 0, 9) == (9, 3)\nassert colon_tuplex((10, 20, 30), -1, 99) == (10, 20, 99)\nassert colon_tuplex((True, False, None), 0, 0) == (0, False, None)\nassert colon_tuplex((1, None, 3), 1, \"x\") == (1, \"x\", 3)\nassert colon_tuplex(({\"a\": 1}, 2), 0, {\"b\": 2}) == ({\"b\": 2}, 2)\nassert colon_tuplex(([],), 0, 7) == ([7],)\nassert colon_tuplex((set(), 1), 0, {5}) == ({5}, 1)\nassert colon_tuplex(([1, 2, 3],), 0, 9) == ([9],)\nassert colon_tuplex((\"hello\",), 0, 123) == (123,)\nassert colon_tuplex((1.5, 2.5), 1, 0.0) == (1.5, 0.0)\nassert colon_tuplex((None, \"test\", []), 2, \"new\") == (None, \"test\", [\"new\"])\n```",
+  "prompt_tokens": 232,
+  "completion_tokens": 2182
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/2",
+  "asserts": [
+    "assert truncate_number(3.5) == 0.5",
+    "assert truncate_number(2.999) == 0.999",
+    "assert truncate_number(0.1234) == 0.1234",
+    "assert truncate_number(5.0) == 0.0",
+    "assert truncate_number(100.0001) == 0.0001",
+    "assert truncate_number(1.0) == 0.0",
+    "assert truncate_number(123456789.987654321) == 0.987654321",
+    "assert truncate_number(0.999999999) == 0.999999999",
+    "assert truncate_number(10.01) == 0.01",
+    "assert truncate_number(0.0) == 0.0",
+    "assert truncate_number(42.42) == 0.42",
+    "assert truncate_number(123.456) == 0.456",
+    "assert truncate_number(1e-10) == 1e-10",
+    "assert truncate_number(999999.999999) == 0.999999",
+    "assert truncate_number(3.141592653589793) == 0.141592653589793"
+  ],
+  "raw": "```python\nassert truncate_number(3.5) == 0.5\nassert truncate_number(2.999) == 0.999\nassert truncate_number(0.1234) == 0.1234\nassert truncate_number(5.0) == 0.0\nassert truncate_number(100.0001) == 0.0001\nassert truncate_number(1.0) == 0.0\nassert truncate_number(123456789.987654321) == 0.987654321\nassert truncate_number(0.999999999) == 0.999999999\nassert truncate_number(10.01) == 0.01\nassert truncate_number(0.0) == 0.0\nassert truncate_number(42.42) == 0.42\nassert truncate_number(123.456) == 0.456\nassert truncate_number(1e-10) == 1e-10\nassert truncate_number(999999.999999) == 0.999999\nassert truncate_number(3.141592653589793) == 0.141592653589793\n```",
+  "prompt_tokens": 204,
+  "completion_tokens": 332
+}

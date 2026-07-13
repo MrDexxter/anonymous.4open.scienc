@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/134",
+  "asserts": [
+    "assert check_if_last_char_is_a_letter(\"apple pie\") == False",
+    "assert check_if_last_char_is_a_letter(\"apple pi e\") == True",
+    "assert check_if_last_char_is_a_letter(\"apple pi e \") == False",
+    "assert check_if_last_char_is_a_letter(\"\") == False",
+    "assert check_if_last_char_is_a_letter(\"a\") == True",
+    "assert check_if_last_char_is_a_letter(\"a \") == False",
+    "assert check_if_last_char_is_a_letter(\"123\") == False",
+    "assert check_if_last_char_is_a_letter(\"123 \") == False",
+    "assert check_if_last_char_is_a_letter(\"!@#\") == False",
+    "assert check_if_last_char_is_a_letter(\"!@# \") == False",
+    "assert check_if_last_char_is_a_letter(\"hello world!\") == False",
+    "assert check_if_last_char_is_a_letter(\"hello world a\") == True",
+    "assert check_if_last_char_is_a_letter(\"hello world a \") == False",
+    "assert check_if_last_char_is_a_letter(\"singleLetter\") == False",
+    "assert check_if_last_char_is_a_letter(\"singleLetter \") == False"
+  ],
+  "raw": "```python\nassert check_if_last_char_is_a_letter(\"apple pie\") == False\nassert check_if_last_char_is_a_letter(\"apple pi e\") == True\nassert check_if_last_char_is_a_letter(\"apple pi e \") == False\nassert check_if_last_char_is_a_letter(\"\") == False\nassert check_if_last_char_is_a_letter(\"a\") == True\nassert check_if_last_char_is_a_letter(\"a \") == False\nassert check_if_last_char_is_a_letter(\"123\") == False\nassert check_if_last_char_is_a_letter(\"123 \") == False\nassert check_if_last_char_is_a_letter(\"!@#\") == False\nassert check_if_last_char_is_a_letter(\"!@# \") == False\nassert check_if_last_char_is_a_letter(\"hello world!\") == False\nassert check_if_last_char_is_a_letter(\"hello world a\") == True\nassert check_if_last_char_is_a_letter(\"hello world a \") == False\nassert check_if_last_char_is_a_letter(\"singleLetter\") == False\nassert check_if_last_char_is_a_letter(\"singleLetter \") == False\n```",
+  "prompt_tokens": 266,
+  "completion_tokens": 231
+}

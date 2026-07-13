@@ -1,0 +1,23 @@
+{
+  "task_id": "132",
+  "asserts": [
+    "assert tup_string(('e', 'x', 'e', 'r', 'c', 'i', 's', 'e', 's')) == \"exercises\"",
+    "assert tup_string(()) == \"\"",
+    "assert tup_string(('A',)) == \"A\"",
+    "assert tup_string(('h', 'e', 'l', 'l', 'o', ' ', 'w', 'o', 'r', 'l', 'd')) == \"hello world\"",
+    "assert tup_string(('py', 'thon')) == \"python\"",
+    "assert tup_string((1, 2, 3)) == \"123\"",
+    "assert tup_string(('num', 4, '5')) == \"num45\"",
+    "assert tup_string((True, False)) == \"TrueFalse\"",
+    "assert tup_string((None,)) == \"None\"",
+    "assert tup_string(('!', '@', '#', '$', '%')) == \"!@#$%\"",
+    "assert tup_string(('\\n', '\\t')) == \"\\n\\t\"",
+    "assert tup_string(('\u03b1', '\u03b2', '\u03b3')) == \"\u03b1\u03b2\u03b3\"",
+    "assert tup_string(('a', 'a', 'a')) == \"aaa\"",
+    "assert tup_string(tuple(str(i) for i in range(10))) == \"0123456789\"",
+    "assert tup_string(('mix', 7, None, True, 'end')) == \"mix7NoneTrueend\""
+  ],
+  "raw": "```python\nassert tup_string(('e', 'x', 'e', 'r', 'c', 'i', 's', 'e', 's')) == \"exercises\"\nassert tup_string(()) == \"\"\nassert tup_string(('A',)) == \"A\"\nassert tup_string(('h', 'e', 'l', 'l', 'o', ' ', 'w', 'o', 'r', 'l', 'd')) == \"hello world\"\nassert tup_string(('py', 'thon')) == \"python\"\nassert tup_string((1, 2, 3)) == \"123\"\nassert tup_string(('num', 4, '5')) == \"num45\"\nassert tup_string((True, False)) == \"TrueFalse\"\nassert tup_string((None,)) == \"None\"\nassert tup_string(('!', '@', '#', '$', '%')) == \"!@#$%\"\nassert tup_string(('\\n', '\\t')) == \"\\n\\t\"\nassert tup_string(('\u03b1', '\u03b2', '\u03b3')) == \"\u03b1\u03b2\u03b3\"\nassert tup_string(('a', 'a', 'a')) == \"aaa\"\nassert tup_string(tuple(str(i) for i in range(10))) == \"0123456789\"\nassert tup_string(('mix', 7, None, True, 'end')) == \"mix7NoneTrueend\"\n```",
+  "prompt_tokens": 232,
+  "completion_tokens": 946
+}

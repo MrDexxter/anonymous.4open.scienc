@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/64",
+  "asserts": [
+    "assert vowels_count(\"abcde\") == 2",
+    "assert vowels_count(\"ACEDY\") == 3",
+    "assert vowels_count(\"rhythm\") == 0",
+    "assert vowels_count(\"SYZYGY\") == 1",
+    "assert vowels_count(\"hello\") == 2",
+    "assert vowels_count(\"HELLO\") == 2",
+    "assert vowels_count(\"sky\") == 0",
+    "assert vowels_count(\"SKY\") == 0",
+    "assert vowels_count(\"day\") == 1",
+    "assert vowels_count(\"DAY\") == 1",
+    "assert vowels_count(\"queue\") == 4",
+    "assert vowels_count(\"QUEUE\") == 4",
+    "assert vowels_count(\"a\") == 1",
+    "assert vowels_count(\"A\") == 1",
+    "assert vowels_count(\"\") == 0"
+  ],
+  "raw": "```python\nassert vowels_count(\"abcde\") == 2\nassert vowels_count(\"ACEDY\") == 3\nassert vowels_count(\"rhythm\") == 0\nassert vowels_count(\"SYZYGY\") == 1\nassert vowels_count(\"hello\") == 2\nassert vowels_count(\"HELLO\") == 2\nassert vowels_count(\"sky\") == 0\nassert vowels_count(\"SKY\") == 0\nassert vowels_count(\"day\") == 1\nassert vowels_count(\"DAY\") == 1\nassert vowels_count(\"queue\") == 4\nassert vowels_count(\"QUEUE\") == 4\nassert vowels_count(\"a\") == 1\nassert vowels_count(\"A\") == 1\nassert vowels_count(\"\") == 0\n```",
+  "prompt_tokens": 247,
+  "completion_tokens": 161
+}

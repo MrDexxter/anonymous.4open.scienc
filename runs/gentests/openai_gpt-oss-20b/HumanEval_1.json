@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/1",
+  "asserts": [
+    "assert separate_paren_groups('( ) (( )) (( )( ))') == ['()', '(())', '(()())']",
+    "assert separate_paren_groups('()((()))(()())') == ['()', '(())', '(()())']",
+    "assert separate_paren_groups('(())') == ['(())']",
+    "assert separate_paren_groups(' ( ( ) ) ') == ['(())']",
+    "assert separate_paren_groups('()()()') == ['()', '()', '()']",
+    "assert separate_paren_groups('()  ()  ()') == ['()', '()', '()']",
+    "assert separate_paren_groups('((()))((())())((()))') == ['((()))', '((())())', '((()))']",
+    "assert separate_paren_groups('()((()))((()))()((()))') == ['()', '((()))', '((()))', '()', '((()))']",
+    "assert separate_paren_groups('') == []",
+    "assert separate_paren_groups('   ') == []",
+    "assert separate_paren_groups('   ()((()))   ') == ['()', '((()))']",
+    "assert separate_paren_groups('( ( ) ) ( ( ( ) ) )') == ['(())', '((()))']",
+    "assert separate_paren_groups('(()(()))((()))') == ['(()(()))', '((()))']",
+    "assert separate_paren_groups(' ( ( ( ) ) ) ( ( ) ) ') == ['((()))', '(())']",
+    "assert separate_paren_groups('((())())()((()))((()))((()))()') == ['((())())', '()', '((()))', '((()))', '((()))', '()']"
+  ],
+  "raw": "```python\nassert separate_paren_groups('( ) (( )) (( )( ))') == ['()', '(())', '(()())']\nassert separate_paren_groups('()((()))(()())') == ['()', '(())', '(()())']\nassert separate_paren_groups('(())') == ['(())']\nassert separate_paren_groups(' ( ( ) ) ') == ['(())']\nassert separate_paren_groups('()()()') == ['()', '()', '()']\nassert separate_paren_groups('()  ()  ()') == ['()', '()', '()']\nassert separate_paren_groups('((()))((())())((()))') == ['((()))', '((())())', '((()))']\nassert separate_paren_groups('()((()))((()))()((()))') == ['()', '((()))', '((()))', '()', '((()))']\nassert separate_paren_groups('') == []\nassert separate_paren_groups('   ') == []\nassert separate_paren_groups('   ()((()))   ') == ['()', '((()))']\nassert separate_paren_groups('( ( ) ) ( ( ( ) ) )') == ['(())', '((()))']\nassert separate_paren_groups('(()(()))((()))') == ['(()(()))', '((()))']\nassert separate_paren_groups(' ( ( ( ) ) ) ( ( ) ) ') == ['((()))', '(())']\nassert separate_paren_groups('((())())()((()))((()))((()))()') == ['((())())', '()', '((()))', '((()))', '((()))', '()']\n```",
+  "prompt_tokens": 295,
+  "completion_tokens": 2286
+}

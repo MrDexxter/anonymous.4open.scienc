@@ -1,0 +1,116 @@
+{
+  "run_id": "slm_only-humaneval-20260512T154543-nogit-s1339",
+  "git_sha": "nogit",
+  "seed_base": 1339,
+  "config_snapshot": {
+    "pipeline": "slm_only",
+    "run": {
+      "output_dir": "./runs",
+      "sqlite_path": "./runs/index.sqlite",
+      "problems_in_parallel": 4,
+      "seed_bases": [
+        1337,
+        1338,
+        1339
+      ]
+    },
+    "llm": {
+      "base_url_env": "NSCALE_BASE_URL",
+      "api_key_env": "NSCALE_API_KEY",
+      "timeout_s": 120.0
+    },
+    "explorer": {
+      "model": "Qwen/Qwen2.5-Coder-3B-Instruct",
+      "temperature": 0.8,
+      "max_tokens": 2048,
+      "max_attempts": 8
+    },
+    "selector": {
+      "model": "openai/gpt-oss-120b",
+      "temperature": 0.2,
+      "max_tokens": 4096,
+      "max_candidates": 8,
+      "best_failing_count": 2,
+      "mode": "synthesize"
+    },
+    "slm_only_synthesizer": {
+      "model": "Qwen/Qwen2.5-Coder-3B-Instruct",
+      "temperature": 0.2,
+      "max_tokens": 2048
+    },
+    "baseline": {
+      "model": "openai/gpt-oss-120b",
+      "temperature": 0.2,
+      "max_tokens": 4096
+    },
+    "strategies": [
+      "greedy",
+      "dynamic programming",
+      "recursion with memoization",
+      "mathematical identity / closed form",
+      "brute force enumeration",
+      "divide and conquer",
+      "iterative simulation"
+    ],
+    "prompts": {
+      "feedback_max_chars_per_test": 400,
+      "feedback_total_token_cap": 1500,
+      "reprompt_on_parse_fail": true
+    },
+    "sandbox": {
+      "wall_timeout_s": 8.0,
+      "cpu_timeout_s": 6.0,
+      "memory_mb": 512,
+      "memory_enforcement": "psutil_watchdog",
+      "psutil_poll_ms": 250,
+      "psutil_include_children": false
+    },
+    "benchmarks": {
+      "humaneval": {
+        "dataset": "openai_humaneval",
+        "revision": null,
+        "split": "test",
+        "snapshot_dir": "data/cache/humaneval",
+        "skip_task_ids": [
+          "HumanEval/32"
+        ],
+        "config": null
+      },
+      "mbpp": {
+        "dataset": "google-research-datasets/mbpp",
+        "revision": null,
+        "split": "test",
+        "snapshot_dir": "data/cache/mbpp_sanitized",
+        "skip_task_ids": [],
+        "config": "sanitized"
+      }
+    },
+    "pricing_file": "configs/pricing.yaml",
+    "pricing_strict": true,
+    "api_key": "REDACTED",
+    "base_url": "https://inference.api.nscale.com/v1",
+    "pricing": {
+      "Qwen/Qwen2.5-Coder-3B-Instruct": {
+        "input_per_1m": 0.01,
+        "output_per_1m": 0.03
+      },
+      "openai/gpt-oss-120b": {
+        "input_per_1m": 0.1,
+        "output_per_1m": 0.4
+      }
+    }
+  },
+  "pipeline": "slm_only",
+  "benchmark": "humaneval",
+  "problem_count": 163,
+  "skipped_task_ids": [
+    "HumanEval/32"
+  ],
+  "explorer_model": "Qwen/Qwen2.5-Coder-3B-Instruct",
+  "selector_model": "Qwen/Qwen2.5-Coder-3B-Instruct",
+  "dataset_revisions": {
+    "humaneval": "0.0.0"
+  },
+  "platform": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+  "started_at": "2026-05-12T15:46:15.645947+00:00"
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/99",
+  "asserts": [
+    "assert closest_integer(\"10\") == 10",
+    "assert closest_integer(\"15.3\") == 15",
+    "assert closest_integer(\"-15.3\") == -15",
+    "assert closest_integer(\"14.5\") == 15",
+    "assert closest_integer(\"-14.5\") == -15",
+    "assert closest_integer(\"2.4\") == 2",
+    "assert closest_integer(\"-2.4\") == -2",
+    "assert closest_integer(\"7.6\") == 8",
+    "assert closest_integer(\"-7.6\") == -8",
+    "assert closest_integer(\"0.1\") == 0",
+    "assert closest_integer(\"-0.1\") == 0",
+    "assert closest_integer(\"999999\") == 999999",
+    "assert closest_integer(\"-999999\") == -999999",
+    "assert closest_integer(\"0.5\") == 1",
+    "assert closest_integer(\"-0.5\") == -1"
+  ],
+  "raw": "```python\nassert closest_integer(\"10\") == 10\nassert closest_integer(\"15.3\") == 15\nassert closest_integer(\"-15.3\") == -15\nassert closest_integer(\"14.5\") == 15\nassert closest_integer(\"-14.5\") == -15\nassert closest_integer(\"2.4\") == 2\nassert closest_integer(\"-2.4\") == -2\nassert closest_integer(\"7.6\") == 8\nassert closest_integer(\"-7.6\") == -8\nassert closest_integer(\"0.1\") == 0\nassert closest_integer(\"-0.1\") == 0\nassert closest_integer(\"999999\") == 999999\nassert closest_integer(\"-999999\") == -999999\nassert closest_integer(\"0.5\") == 1\nassert closest_integer(\"-0.5\") == -1\n```",
+  "prompt_tokens": 283,
+  "completion_tokens": 209
+}

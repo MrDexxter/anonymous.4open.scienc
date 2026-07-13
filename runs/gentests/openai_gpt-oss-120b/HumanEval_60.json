@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/60",
+  "asserts": [
+    "assert sum_to_n(2) == 3",
+    "assert sum_to_n(3) == 6",
+    "assert sum_to_n(4) == 10",
+    "assert sum_to_n(6) == 21",
+    "assert sum_to_n(7) == 28",
+    "assert sum_to_n(8) == 36",
+    "assert sum_to_n(9) == 45",
+    "assert sum_to_n(11) == 66",
+    "assert sum_to_n(12) == 78",
+    "assert sum_to_n(13) == 91",
+    "assert sum_to_n(14) == 105",
+    "assert sum_to_n(15) == 120",
+    "assert sum_to_n(20) == 210",
+    "assert sum_to_n(50) == 1275",
+    "assert sum_to_n(1000) == 500500"
+  ],
+  "raw": "```python\nassert sum_to_n(2) == 3\nassert sum_to_n(3) == 6\nassert sum_to_n(4) == 10\nassert sum_to_n(6) == 21\nassert sum_to_n(7) == 28\nassert sum_to_n(8) == 36\nassert sum_to_n(9) == 45\nassert sum_to_n(11) == 66\nassert sum_to_n(12) == 78\nassert sum_to_n(13) == 91\nassert sum_to_n(14) == 105\nassert sum_to_n(15) == 120\nassert sum_to_n(20) == 210\nassert sum_to_n(50) == 1275\nassert sum_to_n(1000) == 500500\n```",
+  "prompt_tokens": 272,
+  "completion_tokens": 501
+}

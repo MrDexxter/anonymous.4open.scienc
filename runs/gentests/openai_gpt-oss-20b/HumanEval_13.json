@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/13",
+  "asserts": [
+    "assert greatest_common_divisor(3, 5) == 1",
+    "assert greatest_common_divisor(25, 15) == 5",
+    "assert greatest_common_divisor(0, 5) == 5",
+    "assert greatest_common_divisor(5, 0) == 5",
+    "assert greatest_common_divisor(0, 0) == 0",
+    "assert greatest_common_divisor(-3, 5) == 1",
+    "assert greatest_common_divisor(3, -5) == 1",
+    "assert greatest_common_divisor(-3, -5) == 1",
+    "assert greatest_common_divisor(12, 18) == 6",
+    "assert greatest_common_divisor(100, 10) == 10",
+    "assert greatest_common_divisor(17, 13) == 1",
+    "assert greatest_common_divisor(123456, 789012) == 4",
+    "assert greatest_common_divisor(1, 1) == 1",
+    "assert greatest_common_divisor(-12, 18) == 6",
+    "assert greatest_common_divisor(2**60, 2**60 + 2**30) == 1073741824"
+  ],
+  "raw": "```python\nassert greatest_common_divisor(3, 5) == 1\nassert greatest_common_divisor(25, 15) == 5\nassert greatest_common_divisor(0, 5) == 5\nassert greatest_common_divisor(5, 0) == 5\nassert greatest_common_divisor(0, 0) == 0\nassert greatest_common_divisor(-3, 5) == 1\nassert greatest_common_divisor(3, -5) == 1\nassert greatest_common_divisor(-3, -5) == 1\nassert greatest_common_divisor(12, 18) == 6\nassert greatest_common_divisor(100, 10) == 10\nassert greatest_common_divisor(17, 13) == 1\nassert greatest_common_divisor(123456, 789012) == 4\nassert greatest_common_divisor(1, 1) == 1\nassert greatest_common_divisor(-12, 18) == 6\nassert greatest_common_divisor(2**60, 2**60 + 2**30) == 1073741824\n```",
+  "prompt_tokens": 251,
+  "completion_tokens": 2216
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/117",
+  "asserts": [
+    "assert select_words(\"Mary had a little lamb\", 4) == [\"little\"]",
+    "assert select_words(\"Mary had a little lamb\", 3) == [\"Mary\", \"lamb\"]",
+    "assert select_words(\"simple white space\", 2) == []",
+    "assert select_words(\"Hello world\", 4) == [\"world\"]",
+    "assert select_words(\"Uncle sam\", 3) == [\"Uncle\"]",
+    "assert select_words(\"\", 1) == []",
+    "assert select_words(\"a e i o u\", 0) == [\"a\", \"e\", \"i\", \"o\", \"u\"]",
+    "assert select_words(\"bc df gh\", 2) == [\"bc\", \"df\", \"gh\"]",
+    "assert select_words(\"This is a test\", 1) == [\"is\", \"a\"]",
+    "assert select_words(\"Consonants are fun\", 5) == [\"Consonants\"]",
+    "assert select_words(\"Python programming\", 6) == [\"programming\"]",
+    "assert select_words(\"Quick brown fox jumps over the lazy dog\", 3) == [\"the\", \"dog\"]",
+    "assert select_words(\"Jumped over the lazy dog\", 4) == [\"Jumped\", \"over\", \"lazy\"]",
+    "assert select_words(\"Beautiful scenery\", 5) == [\"Beautiful\"]",
+    "assert select_words(\"A quick movement of the enemy will jeopardize five gunboats\", 7) == [\"movement\", \"jeopardize\"]"
+  ],
+  "raw": "```python\nassert select_words(\"Mary had a little lamb\", 4) == [\"little\"]\nassert select_words(\"Mary had a little lamb\", 3) == [\"Mary\", \"lamb\"]\nassert select_words(\"simple white space\", 2) == []\nassert select_words(\"Hello world\", 4) == [\"world\"]\nassert select_words(\"Uncle sam\", 3) == [\"Uncle\"]\nassert select_words(\"\", 1) == []\nassert select_words(\"a e i o u\", 0) == [\"a\", \"e\", \"i\", \"o\", \"u\"]\nassert select_words(\"bc df gh\", 2) == [\"bc\", \"df\", \"gh\"]\nassert select_words(\"This is a test\", 1) == [\"is\", \"a\"]\nassert select_words(\"Consonants are fun\", 5) == [\"Consonants\"]\nassert select_words(\"Python programming\", 6) == [\"programming\"]\nassert select_words(\"Quick brown fox jumps over the lazy dog\", 3) == [\"the\", \"dog\"]\nassert select_words(\"Jumped over the lazy dog\", 4) == [\"Jumped\", \"over\", \"lazy\"]\nassert select_words(\"Beautiful scenery\", 5) == [\"Beautiful\"]\nassert select_words(\"A quick movement of the enemy will jeopardize five gunboats\", 7) == [\"movement\", \"jeopardize\"]\n```",
+  "prompt_tokens": 300,
+  "completion_tokens": 288
+}

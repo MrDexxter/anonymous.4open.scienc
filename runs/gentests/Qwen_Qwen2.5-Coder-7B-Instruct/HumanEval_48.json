@@ -1,0 +1,22 @@
+{
+  "task_id": "HumanEval/48",
+  "asserts": [
+    "assert is_palindrome('') == True",
+    "assert is_palindrome('a') == True",
+    "assert is_palindrome('abba') == True",
+    "assert is_palindrome('abcba') == True",
+    "assert is_palindrome('abcdedcba') == True",
+    "assert is_palindrome('zbcd') == False",
+    "assert is_palindrome('palindrome') == False",
+    "assert is_palindrome('racecar') == True",
+    "assert is_palindrome('noon') == True",
+    "assert is_palindrome('radar') == True",
+    "assert is_palindrome('step on no pets') == False",
+    "assert is_palindrome('A man a plan a canal Panama') == False",
+    "assert is_palindrome('Was it a car or a cat I saw?') == False",
+    "assert is_palindrome('No lemon, no melon') == False"
+  ],
+  "raw": "```python\nassert is_palindrome('') == True\nassert is_palindrome('a') == True\nassert is_palindrome('abba') == True\nassert is_palindrome('abcba') == True\nassert is_palindrome('abcdedcba') == True\nassert is_palindrome('zbcd') == False\nassert is_palindrome('palindrome') == False\nassert is_palindrome('racecar') == True\nassert is_palindrome('noon') == True\nassert is_palindrome('radar') == True\nassert is_palindrome('step on no pets') == False\nassert is_palindrome('A man a plan a canal Panama') == False\nassert is_palindrome('Was it a car or a cat I saw?') == False\nassert is_palindrome('No lemon, no melon') == False\nassert is_palindrome('Madam In Eden, I'm Adam') == False\n```",
+  "prompt_tokens": 192,
+  "completion_tokens": 192
+}

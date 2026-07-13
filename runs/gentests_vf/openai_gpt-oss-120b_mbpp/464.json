@@ -1,0 +1,23 @@
+{
+  "task_id": "464",
+  "asserts": [
+    "assert check_value({'a': 5, 'b': 5, 'c': 5}, 5) == True",
+    "assert check_value({'x': 'hello', 'y': 'hello'}, 'hello') == True",
+    "assert check_value({'key1': True, 'key2': True, 'key3': True}, True) == True",
+    "assert check_value({'p': 1, 'q': 2, 'r': 1}, 1) == False",
+    "assert check_value({'only': 42}, 42) == True",
+    "assert check_value({'only': 42}, 7) == False",
+    "assert check_value({}, 0) == True",
+    "assert check_value({'a': 5, 'b': 5}, 5.0) == False",
+    "assert check_value({'n1': None, 'n2': None}, None) == True",
+    "assert check_value({'list1': (1, 2), 'list2': (1, 2)}, (1, 2)) == True",
+    "assert check_value({i: 0 for i in range(100)}, 0) == True",
+    "assert check_value({i: 0 for i in range(99)} | {99: 1}, 0) == False",
+    "assert check_value({'s1': 'test', 's2': 'test', 's3': 'test'}, 'test') == True",
+    "assert check_value({'b1': False, 'b2': False}, False) == True",
+    "assert check_value({'mix1': 1, 'mix2': '1', 'mix3': 1}, 1) == False"
+  ],
+  "raw": "```python\nassert check_value({'a': 5, 'b': 5, 'c': 5}, 5) == True\nassert check_value({'x': 'hello', 'y': 'hello'}, 'hello') == True\nassert check_value({'key1': True, 'key2': True, 'key3': True}, True) == True\nassert check_value({'p': 1, 'q': 2, 'r': 1}, 1) == False\nassert check_value({'only': 42}, 42) == True\nassert check_value({'only': 42}, 7) == False\nassert check_value({}, 0) == True\nassert check_value({'a': 5, 'b': 5}, 5.0) == False\nassert check_value({'n1': None, 'n2': None}, None) == True\nassert check_value({'list1': (1, 2), 'list2': (1, 2)}, (1, 2)) == True\nassert check_value({i: 0 for i in range(100)}, 0) == True\nassert check_value({i: 0 for i in range(99)} | {99: 1}, 0) == False\nassert check_value({'s1': 'test', 's2': 'test', 's3': 'test'}, 'test') == True\nassert check_value({'b1': False, 'b2': False}, False) == True\nassert check_value({'mix1': 1, 'mix2': '1', 'mix3': 1}, 1) == False\n```",
+  "prompt_tokens": 239,
+  "completion_tokens": 916
+}

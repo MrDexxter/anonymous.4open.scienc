@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/68",
+  "asserts": [
+    "assert pluck([4, 2, 3]) == [2, 1]",
+    "assert pluck([1, 2, 3]) == [2, 1]",
+    "assert pluck([]) == []",
+    "assert pluck([5, 0, 3, 0, 4, 2]) == [0, 1]",
+    "assert pluck([8, 6, 4, 2]) == [2, 3]",
+    "assert pluck([7, 9, 11]) == []",
+    "assert pluck([0]) == [0, 0]",
+    "assert pluck([2, 2, 2]) == [2, 0]",
+    "assert pluck([10, 5, 10, 5, 10]) == [10, 0]",
+    "assert pluck([100, 50, 50, 20, 20, 20]) == [20, 3]",
+    "assert pluck([1, 3, 5, 7, 9, 2]) == [2, 5]",
+    "assert pluck([2, 0, 4, 0, 6]) == [0, 1]",
+    "assert pluck([999999, 2, 2, 0]) == [0, 3]",
+    "assert pluck(list(range(1, 19999, 2)) + [2]) == [2, 9999]",
+    "assert pluck([0, 2, 0, 4]) == [0, 0]"
+  ],
+  "raw": "```python\nassert pluck([4, 2, 3]) == [2, 1]\nassert pluck([1, 2, 3]) == [2, 1]\nassert pluck([]) == []\nassert pluck([5, 0, 3, 0, 4, 2]) == [0, 1]\nassert pluck([8, 6, 4, 2]) == [2, 3]\nassert pluck([7, 9, 11]) == []\nassert pluck([0]) == [0, 0]\nassert pluck([2, 2, 2]) == [2, 0]\nassert pluck([10, 5, 10, 5, 10]) == [10, 0]\nassert pluck([100, 50, 50, 20, 20, 20]) == [20, 3]\nassert pluck([1, 3, 5, 7, 9, 2]) == [2, 5]\nassert pluck([2, 0, 4, 0, 6]) == [0, 1]\nassert pluck([999999, 2, 2, 0]) == [0, 3]\nassert pluck(list(range(1, 19999, 2)) + [2]) == [2, 9999]\nassert pluck([0, 2, 0, 4]) == [0, 0]\n```",
+  "prompt_tokens": 487,
+  "completion_tokens": 1097
+}

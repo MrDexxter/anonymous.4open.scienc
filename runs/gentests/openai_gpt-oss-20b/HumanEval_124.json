@@ -1,0 +1,12 @@
+{
+  "task_id": "HumanEval/124",
+  "asserts": [
+    "assert valid_date('03-11-2000') == True",
+    "assert valid_date('15-01-2012') == False",
+    "assert valid_date('04-0-2040') == False",
+    "assert valid_date('06-04-2020')"
+  ],
+  "raw": "```python\nassert valid_date('03-11-2000') == True\nassert valid_date('15-01-2012') == False\nassert valid_date('04-0-2040') == False\nassert valid_date('06-04-2020')",
+  "prompt_tokens": 439,
+  "completion_tokens": 1024
+}

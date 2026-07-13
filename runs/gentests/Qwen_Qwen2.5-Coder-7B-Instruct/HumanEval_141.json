@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/141",
+  "asserts": [
+    "assert file_name_check(\"example.txt\") == \"Yes\"",
+    "assert file_name_check(\"1example.dll\") == \"No\"",
+    "assert file_name_check(\"test.exe\") == \"Yes\"",
+    "assert file_name_check(\"no_extension\") == \"No\"",
+    "assert file_name_check(\".hiddenfile.txt\") == \"No\"",
+    "assert file_name_check(\"too_many_digits1234.txt\") == \"No\"",
+    "assert file_name_check(\"valid123.txt\") == \"Yes\"",
+    "assert file_name_check(\"valid_123.txt\") == \"Yes\"",
+    "assert file_name_check(\"valid123.123\") == \"No\"",
+    "assert file_name_check(\"valid..txt\") == \"No\"",
+    "assert file_name_check(\"valid.txt.\") == \"No\"",
+    "assert file_name_check(\"valid-.txt\") == \"No\"",
+    "assert file_name_check(\"valid.txtx\") == \"No\"",
+    "assert file_name_check(\"Valid.txt\") == \"Yes\"",
+    "assert file_name_check(\"valid.TXT\") == \"Yes\""
+  ],
+  "raw": "```python\nassert file_name_check(\"example.txt\") == \"Yes\"\nassert file_name_check(\"1example.dll\") == \"No\"\nassert file_name_check(\"test.exe\") == \"Yes\"\nassert file_name_check(\"no_extension\") == \"No\"\nassert file_name_check(\".hiddenfile.txt\") == \"No\"\nassert file_name_check(\"too_many_digits1234.txt\") == \"No\"\nassert file_name_check(\"valid123.txt\") == \"Yes\"\nassert file_name_check(\"valid_123.txt\") == \"Yes\"\nassert file_name_check(\"valid123.123\") == \"No\"\nassert file_name_check(\"valid..txt\") == \"No\"\nassert file_name_check(\"valid.txt.\") == \"No\"\nassert file_name_check(\"valid-.txt\") == \"No\"\nassert file_name_check(\"valid.txtx\") == \"No\"\nassert file_name_check(\"Valid.txt\") == \"Yes\"\nassert file_name_check(\"valid.TXT\") == \"Yes\"\n```",
+  "prompt_tokens": 335,
+  "completion_tokens": 209
+}

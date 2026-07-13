@@ -1,0 +1,23 @@
+{
+  "task_id": "396",
+  "asserts": [
+    "assert check_char(\"abba\") == \"Valid\"",
+    "assert check_char(\"abc\") == \"Invalid\"",
+    "assert check_char(\"a\") == \"Valid\"",
+    "assert check_char(\"\") == \"Invalid\"",
+    "assert check_char(\"racecar\") == \"Valid\"",
+    "assert check_char(\"Racecar\") == \"Invalid\"",
+    "assert check_char(\"12321\") == \"Valid\"",
+    "assert check_char(\"12345\") == \"Invalid\"",
+    "assert check_char(\"!hello!\") == \"Valid\"",
+    "assert check_char(\"!hello?\") == \"Invalid\"",
+    "assert check_char(\"   \") == \"Valid\"",
+    "assert check_char(\"\\nabc\\n\") == \"Valid\"",
+    "assert check_char(\"\\nabc\") == \"Invalid\"",
+    "assert check_char(\"\ud83d\ude00test\ud83d\ude00\") == \"Valid\"",
+    "assert check_char(\"\ud83d\ude00test\ud83d\ude03\") == \"Invalid\""
+  ],
+  "raw": "```python\nassert check_char(\"abba\") == \"Valid\"\nassert check_char(\"abc\") == \"Invalid\"\nassert check_char(\"a\") == \"Valid\"\nassert check_char(\"\") == \"Invalid\"\nassert check_char(\"racecar\") == \"Valid\"\nassert check_char(\"Racecar\") == \"Invalid\"\nassert check_char(\"12321\") == \"Valid\"\nassert check_char(\"12345\") == \"Invalid\"\nassert check_char(\"!hello!\") == \"Valid\"\nassert check_char(\"!hello?\") == \"Invalid\"\nassert check_char(\"   \") == \"Valid\"\nassert check_char(\"\\nabc\\n\") == \"Valid\"\nassert check_char(\"\\nabc\") == \"Invalid\"\nassert check_char(\"\ud83d\ude00test\ud83d\ude00\") == \"Valid\"\nassert check_char(\"\ud83d\ude00test\ud83d\ude03\") == \"Invalid\"\n```",
+  "prompt_tokens": 214,
+  "completion_tokens": 661
+}

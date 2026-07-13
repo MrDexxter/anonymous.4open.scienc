@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/145",
+  "asserts": [
+    "assert order_by_points([1, 11, -1, -11, -12]) == [-1, -11, 1, -12, 11]",
+    "assert order_by_points([]) == []",
+    "assert order_by_points([0, 5, 10, 15]) == [0, 10, 5, 15]",
+    "assert order_by_points([-99, 99, 0, 18]) == [0, 18, -99, 99]",
+    "assert order_by_points([123, 321, 213]) == [123, 321, 213]",
+    "assert order_by_points([56, 65, 74, 47]) == [56, 65, 47, 74]",
+    "assert order_by_points([100, 101, 110, 111]) == [100, 101, 110, 111]",
+    "assert order_by_points([-10, -20, -30, -40]) == [-10, -20, -30, -40]",
+    "assert order_by_points([9, 99, 999, 9999]) == [9, 99, 999, 9999]",
+    "assert order_by_points([111, 222, 333, 444]) == [111, 222, 333, 444]",
+    "assert order_by_points([12, 21, 13, 31, 14, 41]) == [12, 21, 13, 31, 14, 41]",
+    "assert order_by_points([-5, -14, -23, -32, -41]) == [-5, -14, -23, -32, -41]",
+    "assert order_by_points([10, 2, 11, 20, 101]) == [2, 10, 20, 11, 101]",
+    "assert order_by_points([5, 15, 25, 35, 45]) == [5, 15, 25, 35, 45]",
+    "assert order_by_points([987, 879, 798, 699, 969]) == [987, 879, 798, 699, 969]"
+  ],
+  "raw": "```python\nassert order_by_points([1, 11, -1, -11, -12]) == [-1, -11, 1, -12, 11]\nassert order_by_points([]) == []\nassert order_by_points([0, 5, 10, 15]) == [0, 10, 5, 15]\nassert order_by_points([-99, 99, 0, 18]) == [0, 18, -99, 99]\nassert order_by_points([123, 321, 213]) == [123, 321, 213]\nassert order_by_points([56, 65, 74, 47]) == [56, 65, 47, 74]\nassert order_by_points([100, 101, 110, 111]) == [100, 101, 110, 111]\nassert order_by_points([-10, -20, -30, -40]) == [-10, -20, -30, -40]\nassert order_by_points([9, 99, 999, 9999]) == [9, 99, 999, 9999]\nassert order_by_points([111, 222, 333, 444]) == [111, 222, 333, 444]\nassert order_by_points([12, 21, 13, 31, 14, 41]) == [12, 21, 13, 31, 14, 41]\nassert order_by_points([-5, -14, -23, -32, -41]) == [-5, -14, -23, -32, -41]\nassert order_by_points([10, 2, 11, 20, 101]) == [2, 10, 20, 11, 101]\nassert order_by_points([5, 15, 25, 35, 45]) == [5, 15, 25, 35, 45]\nassert order_by_points([987, 879, 798, 699, 969]) == [987, 879, 798, 699, 969]\n```",
+  "prompt_tokens": 242,
+  "completion_tokens": 601
+}

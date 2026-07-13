@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/117",
+  "asserts": [
+    "assert select_words(\"Mary had a little lamb\", 4) == [\"little\"]",
+    "assert select_words(\"Mary had a little lamb\", 3) == [\"Mary\", \"lamb\"]",
+    "assert select_words(\"simple white space\", 2) == []",
+    "assert select_words(\"Hello world\", 4) == [\"world\"]",
+    "assert select_words(\"Uncle sam\", 3) == [\"Uncle\"]",
+    "assert select_words(\"\", 5) == []",
+    "assert select_words(\"strengths\", 8) == [\"strengths\"]",
+    "assert select_words(\"aeiou\", 1) == []",
+    "assert select_words(\"cat bat mat\", 2) == [\"cat\", \"bat\", \"mat\"]",
+    "assert select_words(\"Hello WORLD\", 4) == [\"WORLD\"]",
+    "assert select_words(\"  leading and trailing  \", 4) == [\"leading\"]",
+    "assert select_words(\"rhythm\", 6) == [\"rhythm\"]",
+    "assert select_words(\"my\", 2) == [\"my\"]",
+    "assert select_words(\"sky\", 3) == [\"sky\"]",
+    "assert select_words(\"test test test\", 3) == [\"test\", \"test\", \"test\"]"
+  ],
+  "raw": "```python\nassert select_words(\"Mary had a little lamb\", 4) == [\"little\"]\nassert select_words(\"Mary had a little lamb\", 3) == [\"Mary\", \"lamb\"]\nassert select_words(\"simple white space\", 2) == []\nassert select_words(\"Hello world\", 4) == [\"world\"]\nassert select_words(\"Uncle sam\", 3) == [\"Uncle\"]\nassert select_words(\"\", 5) == []\nassert select_words(\"strengths\", 8) == [\"strengths\"]\nassert select_words(\"aeiou\", 1) == []\nassert select_words(\"cat bat mat\", 2) == [\"cat\", \"bat\", \"mat\"]\nassert select_words(\"Hello WORLD\", 4) == [\"WORLD\"]\nassert select_words(\"  leading and trailing  \", 4) == [\"leading\"]\nassert select_words(\"rhythm\", 6) == [\"rhythm\"]\nassert select_words(\"my\", 2) == [\"my\"]\nassert select_words(\"sky\", 3) == [\"sky\"]\nassert select_words(\"test test test\", 3) == [\"test\", \"test\", \"test\"]\n```",
+  "prompt_tokens": 357,
+  "completion_tokens": 1920
+}

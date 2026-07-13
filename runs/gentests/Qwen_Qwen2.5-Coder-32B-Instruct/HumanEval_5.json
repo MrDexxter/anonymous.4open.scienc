@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/5",
+  "asserts": [
+    "assert intersperse([], 4) == []",
+    "assert intersperse([1, 2, 3], 4) == [1, 4, 2, 4, 3]",
+    "assert intersperse([5], 0) == [5]",
+    "assert intersperse([1, 1, 1], 1) == [1, 1, 1, 1, 1]",
+    "assert intersperse([10, 20], 5) == [10, 5, 20]",
+    "assert intersperse([-1, -2, -3], 0) == [-1, 0, -2, 0, -3]",
+    "assert intersperse([0, 0, 0, 0], 1) == [0, 1, 0, 1, 0, 1, 0]",
+    "assert intersperse([1, 2], -1) == [1, -1, 2]",
+    "assert intersperse([100, 200, 300], 10) == [100, 10, 200, 10, 300]",
+    "assert intersperse([1, 3, 5, 7], 2) == [1, 2, 3, 2, 5, 2, 7]",
+    "assert intersperse([10, 20, 30, 40, 50], 0) == [10, 0, 20, 0, 30, 0, 40, 0, 50]",
+    "assert intersperse([1, 2, 3, 4, 5], 1) == [1, 1, 2, 1, 3, 1, 4, 1, 5]",
+    "assert intersperse([9, 8, 7, 6], 9) == [9, 9, 8, 9, 7, 9, 6]",
+    "assert intersperse([1], 99) == [1]",
+    "assert intersperse([1, 2, 3, 4, 5, 6], 0) == [1, 0, 2, 0, 3, 0, 4, 0, 5, 0, 6]"
+  ],
+  "raw": "```python\nassert intersperse([], 4) == []\nassert intersperse([1, 2, 3], 4) == [1, 4, 2, 4, 3]\nassert intersperse([5], 0) == [5]\nassert intersperse([1, 1, 1], 1) == [1, 1, 1, 1, 1]\nassert intersperse([10, 20], 5) == [10, 5, 20]\nassert intersperse([-1, -2, -3], 0) == [-1, 0, -2, 0, -3]\nassert intersperse([0, 0, 0, 0], 1) == [0, 1, 0, 1, 0, 1, 0]\nassert intersperse([1, 2], -1) == [1, -1, 2]\nassert intersperse([100, 200, 300], 10) == [100, 10, 200, 10, 300]\nassert intersperse([1, 3, 5, 7], 2) == [1, 2, 3, 2, 5, 2, 7]\nassert intersperse([10, 20, 30, 40, 50], 0) == [10, 0, 20, 0, 30, 0, 40, 0, 50]\nassert intersperse([1, 2, 3, 4, 5], 1) == [1, 1, 2, 1, 3, 1, 4, 1, 5]\nassert intersperse([9, 8, 7, 6], 9) == [9, 9, 8, 9, 7, 9, 6]\nassert intersperse([1], 99) == [1]\nassert intersperse([1, 2, 3, 4, 5, 6], 0) == [1, 0, 2, 0, 3, 0, 4, 0, 5, 0, 6]\n```",
+  "prompt_tokens": 211,
+  "completion_tokens": 514
+}

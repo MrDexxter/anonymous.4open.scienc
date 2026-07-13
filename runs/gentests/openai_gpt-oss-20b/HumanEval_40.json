@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/40",
+  "asserts": [
+    "assert triples_sum_to_zero([1, 2, 3]) == False",
+    "assert triples_sum_to_zero([1, 2, -3]) == True",
+    "assert triples_sum_to_zero([0, 0, 0]) == True",
+    "assert triples_sum_to_zero([0, 0]) == False",
+    "assert triples_sum_to_zero([5, -2, -3]) == True",
+    "assert triples_sum_to_zero([1, 1, -2]) == True",
+    "assert triples_sum_to_zero([1, 2, 3, 4, -6]) == True",
+    "assert triples_sum_to_zero([1, 2, 3, 4, 5]) == False",
+    "assert triples_sum_to_zero([-1, -2, -3]) == False",
+    "assert triples_sum_to_zero([0, 1, -1]) == True",
+    "assert triples_sum_to_zero([0, 0, 1, -1, 2, -2]) == True",
+    "assert triples_sum_to_zero([]) == False",
+    "assert triples_sum_to_zero([5]) == False",
+    "assert triples_sum_to_zero([5, -5]) == False",
+    "assert triples_sum_to_zero([2, 3, 4]) == False"
+  ],
+  "raw": "```python\nassert triples_sum_to_zero([1, 2, 3]) == False\nassert triples_sum_to_zero([1, 2, -3]) == True\nassert triples_sum_to_zero([0, 0, 0]) == True\nassert triples_sum_to_zero([0, 0]) == False\nassert triples_sum_to_zero([5, -2, -3]) == True\nassert triples_sum_to_zero([1, 1, -2]) == True\nassert triples_sum_to_zero([1, 2, 3, 4, -6]) == True\nassert triples_sum_to_zero([1, 2, 3, 4, 5]) == False\nassert triples_sum_to_zero([-1, -2, -3]) == False\nassert triples_sum_to_zero([0, 1, -1]) == True\nassert triples_sum_to_zero([0, 0, 1, -1, 2, -2]) == True\nassert triples_sum_to_zero([]) == False\nassert triples_sum_to_zero([5]) == False\nassert triples_sum_to_zero([5, -5]) == False\nassert triples_sum_to_zero([2, 3, 4]) == False\n```",
+  "prompt_tokens": 340,
+  "completion_tokens": 1603
+}

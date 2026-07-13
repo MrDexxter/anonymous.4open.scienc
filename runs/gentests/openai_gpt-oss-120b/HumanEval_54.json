@@ -1,0 +1,23 @@
+{
+  "task_id": "HumanEval/54",
+  "asserts": [
+    "assert same_chars('abc', 'cba') == True",
+    "assert same_chars('abc', 'abcc') == True",
+    "assert same_chars('abc', 'abcd') == False",
+    "assert same_chars('aAa', 'Aa') == True",
+    "assert same_chars('aAa', 'A') == False",
+    "assert same_chars('', '') == True",
+    "assert same_chars('', ' ') == False",
+    "assert same_chars('   ', ' ') == True",
+    "assert same_chars('123', '321') == True",
+    "assert same_chars('123', '3214') == False",
+    "assert same_chars('!@#$', '#$@!') == True",
+    "assert same_chars('!@#$', '#$@!%') == False",
+    "assert same_chars('\u00e9\u00e8\u00ea', '\u00ea\u00e8\u00e9') == True",
+    "assert same_chars('\u6f22\u5b57', '\u5b57\u6f22') == True",
+    "assert same_chars('\u6f22\u5b57', '\u6f22') == False"
+  ],
+  "raw": "```python\nassert same_chars('abc', 'cba') == True\nassert same_chars('abc', 'abcc') == True\nassert same_chars('abc', 'abcd') == False\nassert same_chars('aAa', 'Aa') == True\nassert same_chars('aAa', 'A') == False\nassert same_chars('', '') == True\nassert same_chars('', ' ') == False\nassert same_chars('   ', ' ') == True\nassert same_chars('123', '321') == True\nassert same_chars('123', '3214') == False\nassert same_chars('!@#$', '#$@!') == True\nassert same_chars('!@#$', '#$@!%') == False\nassert same_chars('\u00e9\u00e8\u00ea', '\u00ea\u00e8\u00e9') == True\nassert same_chars('\u6f22\u5b57', '\u5b57\u6f22') == True\nassert same_chars('\u6f22\u5b57', '\u6f22') == False\n```",
+  "prompt_tokens": 314,
+  "completion_tokens": 1060
+}

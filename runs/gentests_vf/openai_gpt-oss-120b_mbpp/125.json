@@ -1,0 +1,23 @@
+{
+  "task_id": "125",
+  "asserts": [
+    "assert find_length(\"11000010001\") == 6",
+    "assert find_length(\"0000\") == 4",
+    "assert find_length(\"1111\") == -1",
+    "assert find_length(\"1010\") == 1",
+    "assert find_length(\"10001\") == 3",
+    "assert find_length(\"001100\") == 2",
+    "assert find_length(\"0101010\") == 1",
+    "assert find_length(\"\") == 0",
+    "assert find_length(\"0\") == 1",
+    "assert find_length(\"1\") == -1",
+    "assert find_length(\"1100110011\") == 2",
+    "assert find_length(\"000111000\") == 3",
+    "assert find_length(\"1011110\") == 1",
+    "assert find_length(\"0010100\") == 3",
+    "assert find_length(\"01000\") == 3"
+  ],
+  "raw": "```python\nassert find_length(\"11000010001\") == 6\nassert find_length(\"0000\") == 4\nassert find_length(\"1111\") == -1\nassert find_length(\"1010\") == 1\nassert find_length(\"10001\") == 3\nassert find_length(\"001100\") == 2\nassert find_length(\"0101010\") == 1\nassert find_length(\"\") == 0\nassert find_length(\"0\") == 1\nassert find_length(\"1\") == -1\nassert find_length(\"1100110011\") == 2\nassert find_length(\"000111000\") == 3\nassert find_length(\"1011110\") == 1\nassert find_length(\"0010100\") == 3\nassert find_length(\"01000\") == 3\n```",
+  "prompt_tokens": 229,
+  "completion_tokens": 2449
+}
